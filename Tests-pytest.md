@@ -4,321 +4,321 @@
 
 | ID | Title | Last runs on main | Flakiness | Defects |
 |---|---|---|---|---|
-| [PY-ANALYT-001](#py-analyt-001) | the analytics export is off without a token | ···✓ | too few runs |  |
-| [PY-ANALYT-002](#py-analyt-002) | a first run with no bookmark stores yesterday only | ···✓ | too few runs |  |
-| [PY-ANALYT-003](#py-analyt-003) | a catch-up fetches the missing days in order | ···✓ | too few runs |  |
-| [PY-ANALYT-004](#py-analyt-004) | an empty day is stored once, and two empty days are stored apart | ···✓ | too few runs |  |
-| [PY-ANALYT-005](#py-analyt-005) | a GraphQL error fails the export without moving the bookmark | ···✓ | too few runs |  |
-| [PY-ANALYT-006](#py-analyt-006) | a network error fails the export after one request | ···✓ | too few runs |  |
-| [PY-ANALYT-007](#py-analyt-007) | a full page of rows fails the export as possibly truncated | ···✓ | too few runs |  |
-| [PY-ANALYT-008](#py-analyt-008) | the same rows in another order are not stored again | ···✓ | too few runs |  |
-| [PY-ANALYT-009](#py-analyt-009) | a sampled row marks the stored day as sampled | ···✓ | too few runs |  |
-| [PY-ANALYT-010](#py-analyt-010) | exporting one chosen day stores it | ···✓ | too few runs |  |
-| [PY-ANALYT-011](#py-analyt-011) | the downloads export is off without a zone id | ···✓ | too few runs |  |
-| [PY-ANALYT-012](#py-analyt-012) | downloads are stored in their own dataset with their own bookmark | ···✓ | too few runs |  |
-| [PY-ANALYT-013](#py-analyt-013) | a downloads row has request and byte counts, not page views | ···✓ | too few runs |  |
-| [PY-ANALYT-014](#py-analyt-014) | a downloads answer without the zone fails | ···✓ | too few runs |  |
-| [PY-ANALYT-015](#py-analyt-015) | exporting one day of downloads needs the zone id | ···✓ | too few runs |  |
-| [PY-ARCHIVE-001](#py-archive-001) | a file is stored, then the same bytes are unchanged | ···✓ | too few runs |  |
-| [PY-ARCHIVE-002](#py-archive-002) | a change is stored, and the index survives a reload | ···✓ | too few runs |  |
-| [PY-ARCHIVE-003](#py-archive-003) | a content hash ignores noise in the page | ···✓ | too few runs |  |
-| [PY-ARCHIVE-004](#py-archive-004) | two snapshots in the same second get their own folders | ···✓ | too few runs |  |
-| [PY-ARCHIVE-005](#py-archive-005) | dedupe "any" matches any earlier snapshot | ···✓ | too few runs |  |
-| [PY-ARCHIVE-006](#py-archive-006) | unsafe dataset names are rejected | ···✓ | too few runs |  |
-| [PY-ARCHIVE-007](#py-archive-007) | listing what was stored since a time | ···✓ | too few runs |  |
-| [PY-BACKFILL-001](#py-backfill-001) | a source URL names its archive dataset | ···✓ | too few runs |  |
-| [PY-BACKFILL-002](#py-backfill-002) | seeding copies only files whose checksum matches the manifest | ···✓ | too few runs |  |
-| [PY-BACKFILL-003](#py-backfill-003) | seeding reads SHA256SUMS and takes the date from the folder name | ···✓ | too few runs |  |
-| [PY-BACKFILL-004](#py-backfill-004) | a hand-downloaded file is imported as a manual snapshot | ···✓ | too few runs |  |
-| [PY-BANDS-001](#py-bands-001) | the error bands equal the spread of series built one replicate at a time | ···✓ | too few runs |  |
-| [PY-BANDS-002](#py-bands-002) | years without replicates get no band | ···✓ | too few runs |  |
-| [PY-BANDS-003](#py-bands-003) | bands with same-year weights and tutoring left out match a plain loop | ···✓ | too few runs |  |
-| [PY-BENCH-001](#py-bench-001) | KEPE's timing uses the same year's survey, then the one two years before | ···✓ | too few runs |  |
-| [PY-BENCH-002](#py-bench-002) | baskets are cut to one level of the tree | ···✓ | too few runs |  |
-| [PY-BENCH-003](#py-bench-003) | KEPE's published figures are on file | ···✓ | too few runs |  |
-| [PY-BIBEXP-001](#py-bibexp-001) | fields are read through nested braces with LaTeX markup removed | ···✓ | too few runs |  |
-| [PY-BIBEXP-002](#py-bibexp-002) | the project's bibliography parses completely | ···✓ | too few runs |  |
-| [PY-BOOT-001](#py-boot-001) | replicate factors keep each stratum whole and are reproducible | ···✓ | too few runs |  |
-| [PY-BOOT-002](#py-boot-002) | the bootstrap agrees with the linearised variance of a share | ···✓ | too few runs |  |
-| [PY-BOOT-003](#py-boot-003) | errors cover every published share and flag high relative errors | ···✓ | too few runs |  |
-| [PY-BOOT-004](#py-boot-004) | without areas there are no errors; without strata the region stands in | ···✓ | too few runs |  |
-| [PY-BOOT-005](#py-boot-005) | the design refuses a single-area stratum and an area in two strata | ···✓ | too few runs |  |
-| [PY-BOOT-006](#py-boot-006) | the CV check passes on our own values and fails far from them | ···✓ | too few runs |  |
-| [PY-BOOT-007](#py-boot-007) | income-limit errors are reproducible and shrink with more areas | ···✓ | too few runs |  |
-| [PY-CAT-001](#py-cat-001) | a docstring's case is read into its ID, title, steps and notes | ···✓ | too few runs |  |
-| [PY-CAT-002](#py-cat-002) | a docstring that breaks the convention is reported | ···✓ | too few runs |  |
-| [PY-CAT-003](#py-cat-003) | a case is read from Playwright annotations and from Vitest meta | ···✓ | too few runs |  |
-| [PY-CAT-004](#py-cat-004) | issue numbers are read from a reason | ···✓ | too few runs |  |
-| [PY-CAT-005](#py-cat-005) | a real pytest collection reads an outline and a test with no case | ···✓ | too few runs |  |
-| [PY-CAT-006](#py-cat-006) | tests generated by a loop in a Playwright listing become one outline | ···✓ | too few runs |  |
-| [PY-CAT-007](#py-cat-007) | a copied ID is a duplicate, not an outline | ···✓ | too few runs |  |
-| [PY-CAT-008](#py-cat-008) | a missing ID warns, and is an error only in strict files | ···✓ | too few runs |  |
-| [PY-CAT-009](#py-cat-009) | the rules that are always errors | ···✓ | too few runs |  |
-| [PY-CAT-010](#py-cat-010) | a case without a Then step is reported in a strict file | ···✓ | too few runs |  |
-| [PY-CAT-011](#py-cat-011) | the cross-suite mapping of browser cases is checked | ···✓ | too few runs |  |
-| [PY-CAT-012](#py-cat-012) | a run record gives each test result to its case | ···✓ | too few runs |  |
-| [PY-CAT-013](#py-cat-013) | the microdata job counts as its own suite but feeds pytest cases | ···✓ | too few runs |  |
-| [PY-CAT-014](#py-cat-014) | the history keeps the newest runs and never forgets an obsolete ID | ···✓ | too few runs |  |
-| [PY-CAT-015](#py-cat-015) | the worse result of an example stands | ···✓ | too few runs |  |
-| [PY-CAT-016](#py-cat-016) | Playwright describe titles keep examples apart | ···✓ | too few runs |  |
-| [PY-CAT-017](#py-cat-017) | the catalog never loses IDs to an incomplete run, and a revert is welcome | ···✓ | too few runs |  |
-| [PY-CAT-018](#py-cat-018) | a run record with an unknown trigger is refused | ···✓ | too few runs |  |
-| [PY-CAT-019](#py-cat-019) | a case's flakiness is its share of result changes | ···✓ | too few runs |  |
-| [PY-CAT-020](#py-cat-020) | the generated wiki pages replace the old ones and leave hand-written pages alone | ···✓ | too few runs |  |
-| [PY-CAT-021](#py-cat-021) | the validator runs from the command line and fails on an error | ···✓ | too few runs |  |
-| [PY-CAT-022](#py-cat-022) | release test runs are pulled from the bucket, checked and stored once | ···✓ | too few runs |  |
-| [PY-CAT-023](#py-cat-023) | a release run's meta file is checked | ···✓ | too few runs |  |
-| [PY-CAT-024](#py-cat-024) | bad objects and outages never stop the pull | ···✓ | too few runs |  |
-| [PY-CAT-025](#py-cat-025) | runs pruned from the history are not fetched again | ···✓ | too few runs |  |
-| [PY-CAT-026](#py-cat-026) | an outline over pages takes the title given with its case | ···✓ | too few runs |  |
-| [PY-COMBO-001](#py-combo-001) | 48 settings, with the default first | ···✓ | too few runs |  |
-| [PY-COMBO-002](#py-combo-002) | quality flags follow the price source | ···✓ | too few runs |  |
-| [PY-COMBO-003](#py-combo-003) | small cells are published only inside a rest row | ···✓ | too few runs |  |
-| [PY-COMBO-004](#py-combo-004) | series carry their options, and rule U ends with its surveys | ···✓ | too few runs |  |
-| [PY-COMBO-005](#py-combo-005) | availability greys out what a rule can't cover | ···✓ | too few runs |  |
-| [PY-COMBO-006](#py-combo-006) | a rest row with one cell is flagged low reliability | ···✓ | too few runs |  |
-| [PY-COMBO-007](#py-combo-007) | the code fingerprint ignores line endings | ···✓ | too few runs |  |
-| [PY-COMBO-008](#py-combo-008) | the published metadata has LF line endings | ···✓ | too few runs |  |
-| [PY-COMBO-009](#py-combo-009) | Parquet is written with one thread | ···✓ | too few runs |  |
-| [PY-CONTRIB-001](#py-contrib-001) | Ribe contributions add up to the annual rate every month | ···✓ | too few runs |  |
-| [PY-CPIHIST-001](#py-cpihist-001) | the years argument takes ranges and single years | ···✓ | too few runs |  |
-| [PY-CPIHIST-002](#py-cpihist-002) | the year's table 07 is found on the archived month page | ···✓ | too few runs |  |
-| [PY-CPIHIST-003](#py-cpihist-003) | the table 07 check accepts the right year and flags a wrong one | ···✓ | too few runs |  |
-| [PY-CPIHIST-004](#py-cpihist-004) | a past year's page and table are fetched in both languages, once | ···✓ | too few runs |  |
-| [PY-CPIHIST-005](#py-cpihist-005) | a year without table 07 is a failure | ···✓ | too few runs |  |
-| [PY-ELSTAT-001](#py-elstat-001) | the 2025 English .xls table 07 | ···✓ | too few runs |  |
-| [PY-ELSTAT-002](#py-elstat-002) | the 2026 English .xlsx table 07 for part of a year | ···✓ | too few runs |  |
-| [PY-ELSTAT-003](#py-elstat-003) | the 2011 Greek .xls table 07 without a link month | ···✓ | too few runs |  |
-| [PY-ELSTAT-004](#py-elstat-004) | the table as long rows | ···✓ | too few runs |  |
-| [PY-ELSTAT-005](#py-elstat-005) | a file that isn't Excel is refused | ···✓ | too few runs |  |
-| [PY-ELSTAT-006](#py-elstat-006) | V1-CPI on the 2025 and 2026 tables | ···✓ | too few runs |  |
-| [PY-ENG-001](#py-eng-001) | a code's ancestors stop at the division | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-002](#py-eng-002) | the leaves are the finest codes with a weight | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-003](#py-eng-003) | a negative weight is refused | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-004](#py-eng-004) | weights at one level of the tree | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-005](#py-eng-005) | one link of a two-item basket | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-006](#py-eng-006) | weights in any unit give the same link | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-007](#py-eng-007) | price indices on different bases give the same link | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-008](#py-eng-008) | an item without an index is priced with its parent | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-009](#py-eng-009) | an item with no index anywhere is left out and reported | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-010](#py-eng-010) | the all-items index is never a fallback | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-011](#py-eng-011) | chain-linking at December across a weight change | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-012](#py-eng-012) | the chain stops where a December or a year's weights are missing | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-013](#py-eng-013) | periods limit what is computed | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-014](#py-eng-014) | annual and monthly rates | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-015](#py-eng-015) | the annual average rate compares yearly averages | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-016](#py-eng-016) | rebasing keeps every rate | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-017](#py-eng-017) | each year links to its own file's December | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-018](#py-eng-018) | the pricing map prices an item with another code | ✓✓✓✓ | too few runs |  |
-| [PY-ENG-019](#py-eng-019) | the pricing map's drop takes an item out and rescales | ✓✓✓✓ | too few runs |  |
-| [PY-EUROSTAT-001](#py-eurostat-001) | every Eurostat TSV dataset's fixture parses | ···✓ | too few runs |  |
-| [PY-EUROSTAT-002](#py-eurostat-002) | the EU-SILC income limits parse with their units | ···✓ | too few runs |  |
-| [PY-EUROSTAT-003](#py-eurostat-003) | values are kept as published | ···✓ | too few runs |  |
-| [PY-EUROSTAT-004](#py-eurostat-004) | the item weights parse | ···✓ | too few runs |  |
-| [PY-EUROSTAT-005](#py-eurostat-005) | a flagged empty cell is kept without a value | ···✓ | too few runs |  |
-| [PY-EUROSTAT-006](#py-eurostat-006) | the release dimension is read | ···✓ | too few runs |  |
-| [PY-EUROSTAT-007](#py-eurostat-007) | a file with the wrong dimensions is refused | ···✓ | too few runs |  |
-| [PY-EUROSTAT-008](#py-eurostat-008) | surprises in a file are refused | ···✓ | too few runs |  |
-| [PY-EUROSTAT-009](#py-eurostat-009) | an unexpected period column is refused | ···✓ | too few runs |  |
-| [PY-EXPORT-001](#py-export-001) | the first series is exported from the store with its metadata | ···✓ | too few runs |  |
-| [PY-FIXT-001](#py-fixt-001) | the untouched fixtures match their listed hashes | ···✓ | too few runs |  |
-| [PY-GROUPS-001](#py-groups-001) | household size on the modified OECD scale | ···✓ | too few runs |  |
-| [PY-GROUPS-002](#py-groups-002) | each quintile holds a fifth of the weight | ···✓ | too few runs |  |
-| [PY-GROUPS-003](#py-groups-003) | ties are broken by household id and a straddler goes where its middle is | ···✓ | too few runs |  |
-| [PY-GROUPS-004](#py-groups-004) | a household with no value or no weight gets no quintile | ···✓ | too few runs |  |
-| [PY-GROUPS-005](#py-groups-005) | tenure is renter first, then owner, then housed free | ···✓ | too few runs |  |
-| [PY-GROUPS-006](#py-groups-006) | a household that can't be placed is left out of that grouping only | ···✓ | too few runs |  |
-| [PY-GROUPS-007](#py-groups-007) | the leaves are the finest spending codes | ···✓ | too few runs |  |
-| [PY-GROUPS-008](#py-groups-008) | spending shares are plutocratic and add up | ···✓ | too few runs |  |
-| [PY-GROUPS-009](#py-groups-009) | shares per group count the households that report spending | ···✓ | too few runs |  |
-| [PY-GROUPS-010](#py-groups-010) | reliability tiers by the number of reporting households | ···✓ | too few runs |  |
-| [PY-GROUPS-011](#py-groups-011) | income bands include their top, after rounding to the euro | ···✓ | too few runs |  |
-| [PY-GROUPS-012](#py-groups-012) | size bands, and a wrong band figure fails | ···✓ | too few runs |  |
-| [PY-GROUPS-013](#py-groups-013) | a band whose household count differs fails | ···✓ | too few runs |  |
-| [PY-GROUPS-014](#py-groups-014) | the uncovered share counts absent items whole and cut items in part | ···✓ | too few runs |  |
-| [PY-GROUPS-015](#py-groups-015) | shares leave a household that can't be placed out of that grouping only | ···✓ | too few runs |  |
-| [PY-GROUPS-016](#py-groups-016) | the quintile matrix matches quintiles taken one column at a time | ···✓ | too few runs |  |
-| [PY-GROUPS-017](#py-groups-017) | purchases leave out own production; imputed rent comes from all modes | ···✓ | too few runs |  |
-| [PY-GROUPS-018](#py-groups-018) | deciles, and ranking households instead of persons | ···✓ | too few runs |  |
-| [PY-GROUPS-019](#py-groups-019) | income limits are midpoints between neighbouring households | ···✓ | too few runs |  |
-| [PY-GROUPS-020](#py-groups-020) | cut points skip households without weight and follow each column | ···✓ | too few runs |  |
-| [PY-GROUPS-021](#py-groups-021) | cut points ignore missing values and mark an empty part | ···✓ | too few runs |  |
-| [PY-GROUPS-022](#py-groups-022) | the limits table rounds the midpoints to the euro | ···✓ | too few runs |  |
-| [PY-GROUPS-023](#py-groups-023) | household types follow Eurostat's dependent-child rule | ···✓ | too few runs |  |
-| [PY-GROUPS-024](#py-groups-024) | household types are a grouping, and households without persons are left out | ···✓ | too few runs |  |
-| [PY-GROUPS-025](#py-groups-025) | the types table compares with ELSTAT's type and stops when far apart | ···✓ | too few runs |  |
-| [PY-HBEAT-001](#py-hbeat-001) | the heartbeat sends counts, not details | ···✓ | too few runs |  |
-| [PY-HBEAT-002](#py-hbeat-002) | the heartbeat is off without an address and reports a failed upload | ···✓ | too few runs |  |
-| [PY-HBEAT-003](#py-hbeat-003) | the backup sends the archive, never microdata, and only what changed | ···✓ | too few runs |  |
-| [PY-HBEAT-004](#py-hbeat-004) | the backup's guard refuses microdata even if the filter misses it | ···✓ | too few runs |  |
-| [PY-HBEAT-005](#py-hbeat-005) | the Linux timer runs the job daily at 13:00 Athens time inside the pinned image | ···✓ | too few runs |  |
-| [PY-HBEAT-006](#py-hbeat-006) | the watchdog's verdict on a heartbeat | ···✓ | too few runs |  |
-| [PY-HBEAT-007](#py-hbeat-007) | the VM's shell command runs the same container as the timer | ···✓ | too few runs |  |
-| [PY-HBEAT-008](#py-hbeat-008) | the units and the shell command run the configured image, else the pinned one | ···✓ | too few runs |  |
-| [PY-HBS-001](#py-hbs-001) | HBS table 1.03 in the old layout (2018) | ···✓ | too few runs |  |
-| [PY-HBS-002](#py-hbs-002) | HBS table 1.03 in the new layout (2024) | ···✓ | too few runs |  |
-| [PY-HBS-003](#py-hbs-003) | the year asked for must match the table's own year | ···✓ | too few runs |  |
-| [PY-HBS-004](#py-hbs-004) | the V2 comparison excuses only what a known missing item explains | ···✓ | too few runs |  |
-| [PY-INDEX-001](#py-index-001) | a price rise in one item moves each group by its share | ···✓ | too few runs |  |
-| [PY-INDEX-002](#py-index-002) | an item with no index anywhere fails the run | ···✓ | too few runs |  |
-| [PY-INDEX-003](#py-index-003) | gap rows use the rates as shown | ···✓ | too few runs |  |
-| [PY-INDEX-004](#py-index-004) | values resting on ELSTAT's original tables are flagged | ···✓ | too few runs |  |
-| [PY-JOB-001](#py-job-001) | the first run is always due | ···✓ | too few runs |  |
-| [PY-JOB-002](#py-job-002) | on a release day the run is due only from the run time | ···✓ | too few runs |  |
-| [PY-JOB-003](#py-job-003) | a missed release day is caught up and listed as missed | ···✓ | too few runs |  |
-| [PY-JOB-004](#py-job-004) | no run is due without a release since the last good run | ···✓ | too few runs |  |
-| [PY-JOB-005](#py-job-005) | extra release dates in the configuration make a run due | ···✓ | too few runs |  |
-| [PY-JOB-006](#py-job-006) | a full run stores the sources, and a second run stores nothing new | ···✓ | too few runs |  |
-| [PY-JOB-007](#py-job-007) | changed reuse terms raise an alert | ···✓ | too few runs |  |
-| [PY-JOB-008](#py-job-008) | a new year in ELSTAT's microdata catalogue is reported | ···✓ | too few runs |  |
-| [PY-JOB-009](#py-job-009) | a run with failures doesn't count as a good run | ···✓ | too few runs |  |
-| [PY-JOB-010](#py-job-010) | a dry run plans but fetches and stores nothing | ···✓ | too few runs |  |
-| [PY-JOB-011](#py-job-011) | a morning run doesn't cover that day's release | ···✓ | too few runs |  |
-| [PY-JOB-012](#py-job-012) | marking the backup done leaves nothing stored since the mark | ···✓ | too few runs |  |
-| [PY-JOB-013](#py-job-013) | the heartbeat, backup and release build follow a run with new data | ···✓ | too few runs |  |
-| [PY-JOB-014](#py-job-014) | release builds are off by default | ···✓ | too few runs |  |
-| [PY-JOB-015](#py-job-015) | a day with no run due still exports visit counts and backs them up | ···✓ | too few runs |  |
-| [PY-JOB-016](#py-job-016) | a lost analytics bookmark is rebuilt from the archive | ···✓ | too few runs |  |
-| [PY-JOB-017](#py-job-017) | a failing analytics export alerts only when days are running out | ···✓ | too few runs |  |
-| [PY-JOB-018](#py-job-018) | each analytics feed has its own bookmark and alert | ···✓ | too few runs |  |
-| [PY-LABELS-001](#py-labels-001) | a label loses its notation and keeps its kind | ···✓ | too few runs |  |
-| [PY-LABELS-002](#py-labels-002) | EU vocabulary names come first, and ELSTAT capitals take the single child's name | ···✓ | too few runs |  |
-| [PY-LABELS-003](#py-labels-003) | a name only in capitals, or a missing name, stops the export | ···✓ | too few runs |  |
-| [PY-LOCAL-001](#py-local-001) | ELSTAT microdata files are local-only | ···✓ | too few runs |  |
-| [PY-LOCAL-002](#py-local-002) | public files are not local-only | ···✓ | too few runs |  |
-| [PY-LOCAL-003](#py-local-003) | a new microdata name is still caught | ···✓ | too few runs |  |
-| [PY-LOCAL-004](#py-local-004) | the check refuses a list that includes microdata | ···✓ | too few runs |  |
-| [PY-LOCK-001](#py-lock-001) | the hashed lock files match pyproject.toml's pins | ···✓ | too few runs |  |
-| [PY-MAP-001](#py-map-001) | RAS fits both row and column totals where the links allow | ···✓ | too few runs |  |
-| [PY-MAP-002](#py-map-002) | RAS with conflicting totals keeps the rows exact and reports the misfit | ···✓ | too few runs |  |
-| [PY-MAP-003](#py-map-003) | RAS ignores rows and columns without weight | ···✓ | too few runs |  |
-| [PY-MAP-004](#py-map-004) | a lone subclass takes its published parent's weight | ···✓ | too few runs |  |
-| [PY-MAP-005](#py-map-005) | the COICOP 2018 table records each link's method and share | ···✓ | too few runs |  |
-| [PY-MAP-006](#py-map-006) | the bridge from the older code lists | ···✓ | too few runs |  |
-| [PY-MAP-007](#py-map-007) | moving a survey to COICOP 2018 keeps each household's total and adds parents | ···✓ | too few runs |  |
-| [PY-MAP-008](#py-map-008) | a code with no mapping is refused | ···✓ | too few runs |  |
-| [PY-MAP-009](#py-map-009) | the package's mapping tables chain | ···✓ | too few runs |  |
-| [PY-MAP-010](#py-map-010) | exposure counts only what a split decided | ···✓ | too few runs |  |
-| [PY-MIGRATE-001](#py-migrate-001) | a dry run changes nothing | ···✓ | too few runs |  |
-| [PY-MIGRATE-002](#py-migrate-002) | the migration moves the folders, writes the config and copies the password | ···✓ | too few runs |  |
-| [PY-MIGRATE-003](#py-migrate-003) | a target folder that already exists is a problem, not a merge | ···✓ | too few runs |  |
-| [PY-NOTIFY-001](#py-notify-001) | without email settings a report goes to the outbox | ···✓ | too few runs |  |
-| [PY-NOTIFY-002](#py-notify-002) | the Windows scheduled task runs the archive job daily at 13:00 | ···✓ | too few runs |  |
-| [PY-NOTIFY-003](#py-notify-003) | the example configuration parses | ···✓ | too few runs |  |
-| [PY-OBS-001](#py-obs-001) | a first load, then a revision and a withdrawal | ···✓ | too few runs |  |
-| [PY-OBS-002](#py-obs-002) | observations carry their publication time, its quality and their status | ···✓ | too few runs |  |
-| [PY-OBS-003](#py-obs-003) | an incremental store equals a full rebuild | ···✓ | too few runs |  |
-| [PY-OBS-004](#py-obs-004) | two files feed one dataset without withdrawing each other | ···✓ | too few runs |  |
-| [PY-OBS-005](#py-obs-005) | table 05 is read from the English file only | ···✓ | too few runs |  |
-| [PY-OBS-006](#py-obs-006) | an older snapshot arriving late rebuilds the dataset | ···✓ | too few runs |  |
-| [PY-OBS-007](#py-obs-007) | a parser change rebuilds the dataset | ···✓ | too few runs |  |
-| [PY-OBS-008](#py-obs-008) | a store part without a loaded record is dropped | ···✓ | too few runs |  |
-| [PY-OBS-009](#py-obs-009) | as-of rows come in a fixed order | ···✓ | too few runs |  |
-| [PY-OBS-010](#py-obs-010) | label files come only from the datasets the store reads | ···✓ | too few runs |  |
-| [PY-OETLOCAL-001](#py-oetlocal-001) | a weights table becomes one row per value, keeping its text | ···✓ | too few runs |  |
-| [PY-OETLOCAL-002](#py-oetlocal-002) | files from before the spending dimension read as all modes | ···✓ | too few runs |  |
-| [PY-OETLOCAL-003](#py-oetlocal-003) | duplicate rows and missing columns are refused | ···✓ | too few runs |  |
-| [PY-OETLOCAL-004](#py-oetlocal-004) | archived weights and groups tables reach the store | ···✓ | too few runs |  |
-| [PY-OETLOCAL-005](#py-oetlocal-005) | the CSV writes small counts as text and is repeatable | ···✓ | too few runs |  |
-| [PY-OETLOCAL-006](#py-oetlocal-006) | a bands file has many periods per series | ···✓ | too few runs |  |
-| [PY-OETLOCAL-007](#py-oetlocal-007) | an income limits file is read per fifth | ···✓ | too few runs |  |
-| [PY-ORIG-001](#py-orig-001) | the 2005-based file is put on the 2009 base | ···✓ | too few runs |  |
-| [PY-ORIG-002](#py-orig-002) | a subclass takes its class's row, else its group's, else its division's | ···✓ | too few runs |  |
-| [PY-ORIG-003](#py-orig-003) | old item numbers are never matched to subclasses | ···✓ | too few runs |  |
-| [PY-PARSE-001](#py-parse-001) | document links on ELSTAT's CPI page | ···✓ | too few runs |  |
-| [PY-PARSE-002](#py-parse-002) | release dates on ELSTAT's calendar | ···✓ | too few runs |  |
-| [PY-PARSE-003](#py-parse-003) | rows of ELSTAT's microdata catalogue | ···✓ | too few runs |  |
-| [PY-PARSE-004](#py-parse-004) | a Eurostat dataflow's last update time | ···✓ | too few runs |  |
-| [PY-PARSE-005](#py-parse-005) | release dates on Eurostat's calendar | ···✓ | too few runs |  |
-| [PY-PARSE-006](#py-parse-006) | a Eurostat bulk download URL | ···✓ | too few runs |  |
-| [PY-PARSE-007](#py-parse-007) | visible text skips scripts and the title | ···✓ | too few runs |  |
-| [PY-PRICES-001](#py-prices-001) | each year keeps its own December and borrows one only when missing | ···✓ | too few runs |  |
-| [PY-PRICES-002](#py-prices-002) | two table 07 files for one year are refused | ···✓ | too few runs |  |
-| [PY-PRICES-003](#py-prices-003) | the price update is chained through each December | ···✓ | too few runs |  |
-| [PY-PRICES-004](#py-prices-004) | which index prices each leaf | ···✓ | too few runs |  |
-| [PY-PRICES-005](#py-prices-005) | weights drop and rescale after price-updating | ···✓ | too few runs |  |
-| [PY-PRICES-006](#py-prices-006) | an item that can't be price-updated is refused | ···✓ | too few runs |  |
-| [PY-PRICES-007](#py-prices-007) | imputed rent is priced with actual rents even when its cell is small | ···✓ | too few runs |  |
-| [PY-PRICES-008](#py-prices-008) | tutoring's fraction and exclusion with a COICOP 2018 survey | ···✓ | too few runs |  |
-| [PY-PRICES-009](#py-prices-009) | tutoring exclusion with an older survey uses the group's split | ···✓ | too few runs |  |
-| [PY-PRICES-010](#py-prices-010) | a tutoring split of 1 leaves zero, not negative, weights | ···✓ | too few runs |  |
-| [PY-PRICES-011](#py-prices-011) | tutoring is left out only from 2026 | ···✓ | too few runs |  |
-| [PY-PRICES-012](#py-prices-012) | HICP blocks keep an item only for years it fully prices | ···✓ | too few runs |  |
-| [PY-PUF-001](#py-puf-001) | every era's PUF layout reads the same | ···✓ | too few runs |  |
-| [PY-PUF-002](#py-puf-002) | a total that isn't purchases plus non-monetary spending is refused | ···✓ | too few runs |  |
-| [PY-PUF-003](#py-puf-003) | a person without a household is refused | ···✓ | too few runs |  |
-| [PY-PUF-004](#py-puf-004) | a year not in the archive says how to add it | ···✓ | too few runs |  |
-| [PY-PUF-005](#py-puf-005) | an activity code unknown to that year is refused | ···✓ | too few runs |  |
-| [PY-REFS-001](#py-refs-001) | the bibliography's keys are many and tidy | ···✓ | too few runs |  |
-| [PY-REFS-002](#py-refs-002) | every entry has a title, an author and a way to find it | ···✓ | too few runs |  |
-| [PY-REFS-003](#py-refs-003) | the braces balance | ···✓ | too few runs |  |
-| [PY-REFS-004](#py-refs-004) | missing citation keys are reported | ···✓ | too few runs |  |
-| [PY-REL-001](#py-rel-001) | a good release build keeps its files and reports the preview | ···✓ | too few runs |  |
-| [PY-REL-002](#py-rel-002) | a failed step stops the release build and raises an alert | ···✓ | too few runs |  |
-| [PY-REL-003](#py-rel-003) | the upload is a preview version named from the configuration | ···✓ | too few runs |  |
-| [PY-REL-004](#py-rel-004) | release builds turn on the visit-count beacon | ···✓ | too few runs |  |
-| [PY-REL-005](#py-rel-005) | only a good build can be promoted, and it becomes the baseline | ···✓ | too few runs |  |
-| [PY-REL-006](#py-rel-006) | pruning keeps the newest builds and the promoted one | ···✓ | too few runs |  |
-| [PY-REL-007](#py-rel-007) | the changes since the last release are counted | ···✓ | too few runs |  |
-| [PY-REL-008](#py-rel-008) | only newly stored files that feed the store trigger a release | ···✓ | too few runs |  |
-| [PY-REL-009](#py-rel-009) | a promote to production deploys the build | ···✓ | too few runs |  |
-| [PY-REL-010](#py-rel-010) | a promote to an unknown target is refused | ···✓ | too few runs |  |
-| [PY-REL-011](#py-rel-011) | staging and production serve their own builds | ···✓ | too few runs |  |
-| [PY-REL-012](#py-rel-012) | a promote record from before targets reads as staging | ···✓ | too few runs |  |
-| [PY-REL-013](#py-rel-013) | the browser tests run before the upload and again on the preview | ···✓ | too few runs |  |
-| [PY-REL-014](#py-rel-014) | a build held back by its browser tests publishes nothing and keeps its files | ···✓ | too few runs |  |
-| [PY-REL-015](#py-rel-015) | a retest runs the remaining steps on the build's own files | ···✓ | too few runs |  |
-| [PY-REL-016](#py-rel-016) | a retest after the upload tests the version already uploaded | ···✓ | too few runs |  |
-| [PY-REL-017](#py-rel-017) | a retest refuses what a retest can't fix | ···✓ | too few runs |  |
-| [PY-REL-018](#py-rel-018) | a promote is confirmed only when the target serves the build | ···✓ | too few runs |  |
-| [PY-REL-019](#py-rel-019) | a promote to production needs the public address | ···✓ | too few runs |  |
-| [PY-REL-020](#py-rel-020) | the public address is read from the configuration without a trailing slash | ···✓ | too few runs |  |
-| [PY-REL-021](#py-rel-021) | the failing browser tests are named from their results file | ···✓ | too few runs |  |
-| [PY-REL-022](#py-rel-022) | a browser-test failure email names the tests and the report | ···✓ | too few runs |  |
-| [PY-SCHED-001](#py-sched-001) | final weights where the year before is held, else the newest out in January | ···✓ | too few runs |  |
-| [PY-SCHED-002](#py-sched-002) | with no survey out in time, the schedule is empty | ···✓ | too few runs |  |
-| [PY-SCHED-003](#py-sched-003) | the package's release dates load | ···✓ | too few runs |  |
-| [PY-SCHED-004](#py-sched-004) | rule F's fixed lag starts at the first held survey and never revises | ···✓ | too few runs |  |
-| [PY-SCHED-005](#py-sched-005) | rule F's 2026 equals rule N's first estimate on the package's dates | ···✓ | too few runs |  |
-| [PY-SCHED-006](#py-sched-006) | rule U uses the same year and stops at the newest survey | ···✓ | too few runs |  |
-| [PY-SCHED-007](#py-sched-007) | a missing survey ends rule F rather than skipping a year | ···✓ | too few runs |  |
-| [PY-SITEDATA-001](#py-sitedata-001) | every setting gets its files, and the shared ones are there | ···✓ | too few runs |  |
-| [PY-SITEDATA-002](#py-sitedata-002) | the country card's two rates agree | ···✓ | too few runs |  |
-| [PY-SITEDATA-003](#py-sitedata-003) | the made-up baskets take the special paths | ···✓ | too few runs |  |
-| [PY-SITEEXP-001](#py-siteexp-001) | the calculator file rebuilds every preset exactly | ···✓ | too few runs |  |
-| [PY-SITEEXP-002](#py-siteexp-002) | calculator weights are summed under the index that prices them | ···✓ | too few runs |  |
-| [PY-SITEEXP-003](#py-siteexp-003) | the calculator refuses inputs that don't rebuild the series | ···✓ | too few runs |  |
-| [PY-SITEEXP-004](#py-siteexp-004) | a setting's series file holds the published values on one month axis | ···✓ | too few runs |  |
-| [PY-SITEEXP-005](#py-siteexp-005) | downloads add a CSV of every table only for the default setting | ···✓ | too few runs |  |
-| [PY-SITEEXP-006](#py-siteexp-006) | the official annual rate is computed from the levels in two years' files | ···✓ | too few runs |  |
-| [PY-SITEEXP-007](#py-siteexp-007) | a disagreement with the official rate is reported, not hidden | ···✓ | too few runs |  |
-| [PY-SITEEXP-008](#py-siteexp-008) | our rate and the published one keep their own months | ···✓ | too few runs |  |
-| [PY-SITEEXP-009](#py-siteexp-009) | the official rate refuses a year without the one before | ···✓ | too few runs |  |
-| [PY-SITEEXP-010](#py-siteexp-010) | one EUR/PPS factor for the year, least bent by rounding | ···✓ | too few runs |  |
-| [PY-SITEEXP-011](#py-siteexp-011) | the income limits file names the missing Eurostat dataset | ···✓ | too few runs |  |
-| [PY-SITEEXP-012](#py-siteexp-012) | the PPS factor refuses limits that don't share one | ···✓ | too few runs |  |
-| [PY-TFIVE-001](#py-tfive-001) | the real table 05 for September 2026 | ···✓ | too few runs |  |
-| [PY-TFIVE-002](#py-tfive-002) | the published rate is its own index ratio except in eight months | ···✓ | too few runs |  |
-| [PY-TFIVE-003](#py-tfive-003) | a made-up file in table 05's layout parses | ···✓ | too few runs |  |
-| [PY-TFIVE-004](#py-tfive-004) | a changed layout is refused | ···✓ | too few runs |  |
-| [PY-TRES-001](#py-tres-001) | the build's commit is read from git's own files | ···✓ | too few runs |  |
-| [PY-TRES-002](#py-tres-002) | a worktree checkout is followed to its repository | ···✓ | too few runs |  |
-| [PY-TRES-003](#py-tres-003) | a browser step sends its results first and its meta file last | ···✓ | too few runs |  |
-| [PY-TRES-004](#py-tres-004) | a promote check sends its meta file alone | ···✓ | too few runs |  |
-| [PY-TRES-005](#py-tres-005) | sending is off without a link, and failures are returned, not raised | ···✓ | too few runs |  |
-| [PY-TRES-006](#py-tres-006) | a release build and its promote send every browser step | ···✓ | too few runs |  |
-| [PY-TRES-007](#py-tres-007) | a failed browser step is sent too, and a failed upload is only reported | ···✓ | too few runs |  |
-| [PY-VONE-001](#py-vone-001) | V1 at the finest detail rebuilds Greece's official HICP | ···✓ | too few runs |  |
-| [PY-VONE-002](#py-vone-002) | V1 catches a broken engine | ···✓ | too few runs |  |
-| [PY-WIKI-001](#py-wiki-001) | the wiki has its home page and sidebar | ···✓ | too few runs |  |
-| [PY-WIKI-002](#py-wiki-002) | every path a wiki page names exists in the repository | ···✓ | too few runs |  |
-| [PY-WIKI-003](#py-wiki-003) | every link to another wiki page has a page behind it | ···✓ | too few runs |  |
+| [PY-ANALYT-001](#py-analyt-001) | the analytics export is off without a token | ···✓✓ | too few runs |  |
+| [PY-ANALYT-002](#py-analyt-002) | a first run with no bookmark stores yesterday only | ···✓✓ | too few runs |  |
+| [PY-ANALYT-003](#py-analyt-003) | a catch-up fetches the missing days in order | ···✓✓ | too few runs |  |
+| [PY-ANALYT-004](#py-analyt-004) | an empty day is stored once, and two empty days are stored apart | ···✓✓ | too few runs |  |
+| [PY-ANALYT-005](#py-analyt-005) | a GraphQL error fails the export without moving the bookmark | ···✓✓ | too few runs |  |
+| [PY-ANALYT-006](#py-analyt-006) | a network error fails the export after one request | ···✓✓ | too few runs |  |
+| [PY-ANALYT-007](#py-analyt-007) | a full page of rows fails the export as possibly truncated | ···✓✓ | too few runs |  |
+| [PY-ANALYT-008](#py-analyt-008) | the same rows in another order are not stored again | ···✓✓ | too few runs |  |
+| [PY-ANALYT-009](#py-analyt-009) | a sampled row marks the stored day as sampled | ···✓✓ | too few runs |  |
+| [PY-ANALYT-010](#py-analyt-010) | exporting one chosen day stores it | ···✓✓ | too few runs |  |
+| [PY-ANALYT-011](#py-analyt-011) | the downloads export is off without a zone id | ···✓✓ | too few runs |  |
+| [PY-ANALYT-012](#py-analyt-012) | downloads are stored in their own dataset with their own bookmark | ···✓✓ | too few runs |  |
+| [PY-ANALYT-013](#py-analyt-013) | a downloads row has request and byte counts, not page views | ···✓✓ | too few runs |  |
+| [PY-ANALYT-014](#py-analyt-014) | a downloads answer without the zone fails | ···✓✓ | too few runs |  |
+| [PY-ANALYT-015](#py-analyt-015) | exporting one day of downloads needs the zone id | ···✓✓ | too few runs |  |
+| [PY-ARCHIVE-001](#py-archive-001) | a file is stored, then the same bytes are unchanged | ···✓✓ | too few runs |  |
+| [PY-ARCHIVE-002](#py-archive-002) | a change is stored, and the index survives a reload | ···✓✓ | too few runs |  |
+| [PY-ARCHIVE-003](#py-archive-003) | a content hash ignores noise in the page | ···✓✓ | too few runs |  |
+| [PY-ARCHIVE-004](#py-archive-004) | two snapshots in the same second get their own folders | ···✓✓ | too few runs |  |
+| [PY-ARCHIVE-005](#py-archive-005) | dedupe "any" matches any earlier snapshot | ···✓✓ | too few runs |  |
+| [PY-ARCHIVE-006](#py-archive-006) | unsafe dataset names are rejected | ···✓✓ | too few runs |  |
+| [PY-ARCHIVE-007](#py-archive-007) | listing what was stored since a time | ···✓✓ | too few runs |  |
+| [PY-BACKFILL-001](#py-backfill-001) | a source URL names its archive dataset | ···✓✓ | too few runs |  |
+| [PY-BACKFILL-002](#py-backfill-002) | seeding copies only files whose checksum matches the manifest | ···✓✓ | too few runs |  |
+| [PY-BACKFILL-003](#py-backfill-003) | seeding reads SHA256SUMS and takes the date from the folder name | ···✓✓ | too few runs |  |
+| [PY-BACKFILL-004](#py-backfill-004) | a hand-downloaded file is imported as a manual snapshot | ···✓✓ | too few runs |  |
+| [PY-BANDS-001](#py-bands-001) | the error bands equal the spread of series built one replicate at a time | ···✓✓ | too few runs |  |
+| [PY-BANDS-002](#py-bands-002) | years without replicates get no band | ···✓✓ | too few runs |  |
+| [PY-BANDS-003](#py-bands-003) | bands with same-year weights and tutoring left out match a plain loop | ···✓✓ | too few runs |  |
+| [PY-BENCH-001](#py-bench-001) | KEPE's timing uses the same year's survey, then the one two years before | ···✓✓ | too few runs |  |
+| [PY-BENCH-002](#py-bench-002) | baskets are cut to one level of the tree | ···✓✓ | too few runs |  |
+| [PY-BENCH-003](#py-bench-003) | KEPE's published figures are on file | ···✓✓ | too few runs |  |
+| [PY-BIBEXP-001](#py-bibexp-001) | fields are read through nested braces with LaTeX markup removed | ···✓✓ | too few runs |  |
+| [PY-BIBEXP-002](#py-bibexp-002) | the project's bibliography parses completely | ···✓✓ | too few runs |  |
+| [PY-BOOT-001](#py-boot-001) | replicate factors keep each stratum whole and are reproducible | ···✓✓ | too few runs |  |
+| [PY-BOOT-002](#py-boot-002) | the bootstrap agrees with the linearised variance of a share | ···✓✓ | too few runs |  |
+| [PY-BOOT-003](#py-boot-003) | errors cover every published share and flag high relative errors | ···✓✓ | too few runs |  |
+| [PY-BOOT-004](#py-boot-004) | without areas there are no errors; without strata the region stands in | ···✓✓ | too few runs |  |
+| [PY-BOOT-005](#py-boot-005) | the design refuses a single-area stratum and an area in two strata | ···✓✓ | too few runs |  |
+| [PY-BOOT-006](#py-boot-006) | the CV check passes on our own values and fails far from them | ···✓✓ | too few runs |  |
+| [PY-BOOT-007](#py-boot-007) | income-limit errors are reproducible and shrink with more areas | ···✓✓ | too few runs |  |
+| [PY-CAT-001](#py-cat-001) | a docstring's case is read into its ID, title, steps and notes | ···✓✓ | too few runs |  |
+| [PY-CAT-002](#py-cat-002) | a docstring that breaks the convention is reported | ···✓✓ | too few runs |  |
+| [PY-CAT-003](#py-cat-003) | a case is read from Playwright annotations and from Vitest meta | ···✓✓ | too few runs |  |
+| [PY-CAT-004](#py-cat-004) | issue numbers are read from a reason | ···✓✓ | too few runs |  |
+| [PY-CAT-005](#py-cat-005) | a real pytest collection reads an outline and a test with no case | ···✓✓ | too few runs |  |
+| [PY-CAT-006](#py-cat-006) | tests generated by a loop in a Playwright listing become one outline | ···✓✓ | too few runs |  |
+| [PY-CAT-007](#py-cat-007) | a copied ID is a duplicate, not an outline | ···✓✓ | too few runs |  |
+| [PY-CAT-008](#py-cat-008) | a missing ID warns, and is an error only in strict files | ···✓✓ | too few runs |  |
+| [PY-CAT-009](#py-cat-009) | the rules that are always errors | ···✓✓ | too few runs |  |
+| [PY-CAT-010](#py-cat-010) | a case without a Then step is reported in a strict file | ···✓✓ | too few runs |  |
+| [PY-CAT-011](#py-cat-011) | the cross-suite mapping of browser cases is checked | ···✓✓ | too few runs |  |
+| [PY-CAT-012](#py-cat-012) | a run record gives each test result to its case | ···✓✓ | too few runs |  |
+| [PY-CAT-013](#py-cat-013) | the microdata job counts as its own suite but feeds pytest cases | ···✓✓ | too few runs |  |
+| [PY-CAT-014](#py-cat-014) | the history keeps the newest runs and never forgets an obsolete ID | ···✓✓ | too few runs |  |
+| [PY-CAT-015](#py-cat-015) | the worse result of an example stands | ···✓✓ | too few runs |  |
+| [PY-CAT-016](#py-cat-016) | Playwright describe titles keep examples apart | ···✓✓ | too few runs |  |
+| [PY-CAT-017](#py-cat-017) | the catalog never loses IDs to an incomplete run, and a revert is welcome | ···✓✓ | too few runs |  |
+| [PY-CAT-018](#py-cat-018) | a run record with an unknown trigger is refused | ···✓✓ | too few runs |  |
+| [PY-CAT-019](#py-cat-019) | a case's flakiness is its share of result changes | ···✓✓ | too few runs |  |
+| [PY-CAT-020](#py-cat-020) | the generated wiki pages replace the old ones and leave hand-written pages alone | ···✓✓ | too few runs |  |
+| [PY-CAT-021](#py-cat-021) | the validator runs from the command line and fails on an error | ···✓✓ | too few runs |  |
+| [PY-CAT-022](#py-cat-022) | release test runs are pulled from the bucket, checked and stored once | ···✓✓ | too few runs |  |
+| [PY-CAT-023](#py-cat-023) | a release run's meta file is checked | ···✓✓ | too few runs |  |
+| [PY-CAT-024](#py-cat-024) | bad objects and outages never stop the pull | ···✓✓ | too few runs |  |
+| [PY-CAT-025](#py-cat-025) | runs pruned from the history are not fetched again | ···✓✓ | too few runs |  |
+| [PY-CAT-026](#py-cat-026) | an outline over pages takes the title given with its case | ···✓✓ | too few runs |  |
+| [PY-COMBO-001](#py-combo-001) | 48 settings, with the default first | ···✓✓ | too few runs |  |
+| [PY-COMBO-002](#py-combo-002) | quality flags follow the price source | ···✓✓ | too few runs |  |
+| [PY-COMBO-003](#py-combo-003) | small cells are published only inside a rest row | ···✓✓ | too few runs |  |
+| [PY-COMBO-004](#py-combo-004) | series carry their options, and rule U ends with its surveys | ···✓✓ | too few runs |  |
+| [PY-COMBO-005](#py-combo-005) | availability greys out what a rule can't cover | ···✓✓ | too few runs |  |
+| [PY-COMBO-006](#py-combo-006) | a rest row with one cell is flagged low reliability | ···✓✓ | too few runs |  |
+| [PY-COMBO-007](#py-combo-007) | the code fingerprint ignores line endings | ···✓✓ | too few runs |  |
+| [PY-COMBO-008](#py-combo-008) | the published metadata has LF line endings | ···✓✓ | too few runs |  |
+| [PY-COMBO-009](#py-combo-009) | Parquet is written with one thread | ···✓✓ | too few runs |  |
+| [PY-CONTRIB-001](#py-contrib-001) | Ribe contributions add up to the annual rate every month | ···✓✓ | too few runs |  |
+| [PY-CPIHIST-001](#py-cpihist-001) | the years argument takes ranges and single years | ···✓✓ | too few runs |  |
+| [PY-CPIHIST-002](#py-cpihist-002) | the year's table 07 is found on the archived month page | ···✓✓ | too few runs |  |
+| [PY-CPIHIST-003](#py-cpihist-003) | the table 07 check accepts the right year and flags a wrong one | ···✓✓ | too few runs |  |
+| [PY-CPIHIST-004](#py-cpihist-004) | a past year's page and table are fetched in both languages, once | ···✓✓ | too few runs |  |
+| [PY-CPIHIST-005](#py-cpihist-005) | a year without table 07 is a failure | ···✓✓ | too few runs |  |
+| [PY-ELSTAT-001](#py-elstat-001) | the 2025 English .xls table 07 | ···✓✓ | too few runs |  |
+| [PY-ELSTAT-002](#py-elstat-002) | the 2026 English .xlsx table 07 for part of a year | ···✓✓ | too few runs |  |
+| [PY-ELSTAT-003](#py-elstat-003) | the 2011 Greek .xls table 07 without a link month | ···✓✓ | too few runs |  |
+| [PY-ELSTAT-004](#py-elstat-004) | the table as long rows | ···✓✓ | too few runs |  |
+| [PY-ELSTAT-005](#py-elstat-005) | a file that isn't Excel is refused | ···✓✓ | too few runs |  |
+| [PY-ELSTAT-006](#py-elstat-006) | V1-CPI on the 2025 and 2026 tables | ···✓✓ | too few runs |  |
+| [PY-ENG-001](#py-eng-001) | a code's ancestors stop at the division | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-002](#py-eng-002) | the leaves are the finest codes with a weight | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-003](#py-eng-003) | a negative weight is refused | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-004](#py-eng-004) | weights at one level of the tree | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-005](#py-eng-005) | one link of a two-item basket | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-006](#py-eng-006) | weights in any unit give the same link | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-007](#py-eng-007) | price indices on different bases give the same link | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-008](#py-eng-008) | an item without an index is priced with its parent | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-009](#py-eng-009) | an item with no index anywhere is left out and reported | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-010](#py-eng-010) | the all-items index is never a fallback | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-011](#py-eng-011) | chain-linking at December across a weight change | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-012](#py-eng-012) | the chain stops where a December or a year's weights are missing | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-013](#py-eng-013) | periods limit what is computed | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-014](#py-eng-014) | annual and monthly rates | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-015](#py-eng-015) | the annual average rate compares yearly averages | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-016](#py-eng-016) | rebasing keeps every rate | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-017](#py-eng-017) | each year links to its own file's December | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-018](#py-eng-018) | the pricing map prices an item with another code | ✓✓✓✓✓ | 0% |  |
+| [PY-ENG-019](#py-eng-019) | the pricing map's drop takes an item out and rescales | ✓✓✓✓✓ | 0% |  |
+| [PY-EUROSTAT-001](#py-eurostat-001) | every Eurostat TSV dataset's fixture parses | ···✓✓ | too few runs |  |
+| [PY-EUROSTAT-002](#py-eurostat-002) | the EU-SILC income limits parse with their units | ···✓✓ | too few runs |  |
+| [PY-EUROSTAT-003](#py-eurostat-003) | values are kept as published | ···✓✓ | too few runs |  |
+| [PY-EUROSTAT-004](#py-eurostat-004) | the item weights parse | ···✓✓ | too few runs |  |
+| [PY-EUROSTAT-005](#py-eurostat-005) | a flagged empty cell is kept without a value | ···✓✓ | too few runs |  |
+| [PY-EUROSTAT-006](#py-eurostat-006) | the release dimension is read | ···✓✓ | too few runs |  |
+| [PY-EUROSTAT-007](#py-eurostat-007) | a file with the wrong dimensions is refused | ···✓✓ | too few runs |  |
+| [PY-EUROSTAT-008](#py-eurostat-008) | surprises in a file are refused | ···✓✓ | too few runs |  |
+| [PY-EUROSTAT-009](#py-eurostat-009) | an unexpected period column is refused | ···✓✓ | too few runs |  |
+| [PY-EXPORT-001](#py-export-001) | the first series is exported from the store with its metadata | ···✓✓ | too few runs |  |
+| [PY-FIXT-001](#py-fixt-001) | the untouched fixtures match their listed hashes | ···✓✓ | too few runs |  |
+| [PY-GROUPS-001](#py-groups-001) | household size on the modified OECD scale | ···✓✓ | too few runs |  |
+| [PY-GROUPS-002](#py-groups-002) | each quintile holds a fifth of the weight | ···✓✓ | too few runs |  |
+| [PY-GROUPS-003](#py-groups-003) | ties are broken by household id and a straddler goes where its middle is | ···✓✓ | too few runs |  |
+| [PY-GROUPS-004](#py-groups-004) | a household with no value or no weight gets no quintile | ···✓✓ | too few runs |  |
+| [PY-GROUPS-005](#py-groups-005) | tenure is renter first, then owner, then housed free | ···✓✓ | too few runs |  |
+| [PY-GROUPS-006](#py-groups-006) | a household that can't be placed is left out of that grouping only | ···✓✓ | too few runs |  |
+| [PY-GROUPS-007](#py-groups-007) | the leaves are the finest spending codes | ···✓✓ | too few runs |  |
+| [PY-GROUPS-008](#py-groups-008) | spending shares are plutocratic and add up | ···✓✓ | too few runs |  |
+| [PY-GROUPS-009](#py-groups-009) | shares per group count the households that report spending | ···✓✓ | too few runs |  |
+| [PY-GROUPS-010](#py-groups-010) | reliability tiers by the number of reporting households | ···✓✓ | too few runs |  |
+| [PY-GROUPS-011](#py-groups-011) | income bands include their top, after rounding to the euro | ···✓✓ | too few runs |  |
+| [PY-GROUPS-012](#py-groups-012) | size bands, and a wrong band figure fails | ···✓✓ | too few runs |  |
+| [PY-GROUPS-013](#py-groups-013) | a band whose household count differs fails | ···✓✓ | too few runs |  |
+| [PY-GROUPS-014](#py-groups-014) | the uncovered share counts absent items whole and cut items in part | ···✓✓ | too few runs |  |
+| [PY-GROUPS-015](#py-groups-015) | shares leave a household that can't be placed out of that grouping only | ···✓✓ | too few runs |  |
+| [PY-GROUPS-016](#py-groups-016) | the quintile matrix matches quintiles taken one column at a time | ···✓✓ | too few runs |  |
+| [PY-GROUPS-017](#py-groups-017) | purchases leave out own production; imputed rent comes from all modes | ···✓✓ | too few runs |  |
+| [PY-GROUPS-018](#py-groups-018) | deciles, and ranking households instead of persons | ···✓✓ | too few runs |  |
+| [PY-GROUPS-019](#py-groups-019) | income limits are midpoints between neighbouring households | ···✓✓ | too few runs |  |
+| [PY-GROUPS-020](#py-groups-020) | cut points skip households without weight and follow each column | ···✓✓ | too few runs |  |
+| [PY-GROUPS-021](#py-groups-021) | cut points ignore missing values and mark an empty part | ···✓✓ | too few runs |  |
+| [PY-GROUPS-022](#py-groups-022) | the limits table rounds the midpoints to the euro | ···✓✓ | too few runs |  |
+| [PY-GROUPS-023](#py-groups-023) | household types follow Eurostat's dependent-child rule | ···✓✓ | too few runs |  |
+| [PY-GROUPS-024](#py-groups-024) | household types are a grouping, and households without persons are left out | ···✓✓ | too few runs |  |
+| [PY-GROUPS-025](#py-groups-025) | the types table compares with ELSTAT's type and stops when far apart | ···✓✓ | too few runs |  |
+| [PY-HBEAT-001](#py-hbeat-001) | the heartbeat sends counts, not details | ···✓✓ | too few runs |  |
+| [PY-HBEAT-002](#py-hbeat-002) | the heartbeat is off without an address and reports a failed upload | ···✓✓ | too few runs |  |
+| [PY-HBEAT-003](#py-hbeat-003) | the backup sends the archive, never microdata, and only what changed | ···✓✓ | too few runs |  |
+| [PY-HBEAT-004](#py-hbeat-004) | the backup's guard refuses microdata even if the filter misses it | ···✓✓ | too few runs |  |
+| [PY-HBEAT-005](#py-hbeat-005) | the Linux timer runs the job daily at 13:00 Athens time inside the pinned image | ···✓✓ | too few runs |  |
+| [PY-HBEAT-006](#py-hbeat-006) | the watchdog's verdict on a heartbeat | ···✓✓ | too few runs |  |
+| [PY-HBEAT-007](#py-hbeat-007) | the VM's shell command runs the same container as the timer | ···✓✓ | too few runs |  |
+| [PY-HBEAT-008](#py-hbeat-008) | the units and the shell command run the configured image, else the pinned one | ···✓✓ | too few runs |  |
+| [PY-HBS-001](#py-hbs-001) | HBS table 1.03 in the old layout (2018) | ···✓✓ | too few runs |  |
+| [PY-HBS-002](#py-hbs-002) | HBS table 1.03 in the new layout (2024) | ···✓✓ | too few runs |  |
+| [PY-HBS-003](#py-hbs-003) | the year asked for must match the table's own year | ···✓✓ | too few runs |  |
+| [PY-HBS-004](#py-hbs-004) | the V2 comparison excuses only what a known missing item explains | ···✓✓ | too few runs |  |
+| [PY-INDEX-001](#py-index-001) | a price rise in one item moves each group by its share | ···✓✓ | too few runs |  |
+| [PY-INDEX-002](#py-index-002) | an item with no index anywhere fails the run | ···✓✓ | too few runs |  |
+| [PY-INDEX-003](#py-index-003) | gap rows use the rates as shown | ···✓✓ | too few runs |  |
+| [PY-INDEX-004](#py-index-004) | values resting on ELSTAT's original tables are flagged | ···✓✓ | too few runs |  |
+| [PY-JOB-001](#py-job-001) | the first run is always due | ···✓✓ | too few runs |  |
+| [PY-JOB-002](#py-job-002) | on a release day the run is due only from the run time | ···✓✓ | too few runs |  |
+| [PY-JOB-003](#py-job-003) | a missed release day is caught up and listed as missed | ···✓✓ | too few runs |  |
+| [PY-JOB-004](#py-job-004) | no run is due without a release since the last good run | ···✓✓ | too few runs |  |
+| [PY-JOB-005](#py-job-005) | extra release dates in the configuration make a run due | ···✓✓ | too few runs |  |
+| [PY-JOB-006](#py-job-006) | a full run stores the sources, and a second run stores nothing new | ···✓✓ | too few runs |  |
+| [PY-JOB-007](#py-job-007) | changed reuse terms raise an alert | ···✓✓ | too few runs |  |
+| [PY-JOB-008](#py-job-008) | a new year in ELSTAT's microdata catalogue is reported | ···✓✓ | too few runs |  |
+| [PY-JOB-009](#py-job-009) | a run with failures doesn't count as a good run | ···✓✓ | too few runs |  |
+| [PY-JOB-010](#py-job-010) | a dry run plans but fetches and stores nothing | ···✓✓ | too few runs |  |
+| [PY-JOB-011](#py-job-011) | a morning run doesn't cover that day's release | ···✓✓ | too few runs |  |
+| [PY-JOB-012](#py-job-012) | marking the backup done leaves nothing stored since the mark | ···✓✓ | too few runs |  |
+| [PY-JOB-013](#py-job-013) | the heartbeat, backup and release build follow a run with new data | ···✓✓ | too few runs |  |
+| [PY-JOB-014](#py-job-014) | release builds are off by default | ···✓✓ | too few runs |  |
+| [PY-JOB-015](#py-job-015) | a day with no run due still exports visit counts and backs them up | ···✓✓ | too few runs |  |
+| [PY-JOB-016](#py-job-016) | a lost analytics bookmark is rebuilt from the archive | ···✓✓ | too few runs |  |
+| [PY-JOB-017](#py-job-017) | a failing analytics export alerts only when days are running out | ···✓✓ | too few runs |  |
+| [PY-JOB-018](#py-job-018) | each analytics feed has its own bookmark and alert | ···✓✓ | too few runs |  |
+| [PY-LABELS-001](#py-labels-001) | a label loses its notation and keeps its kind | ···✓✓ | too few runs |  |
+| [PY-LABELS-002](#py-labels-002) | EU vocabulary names come first, and ELSTAT capitals take the single child's name | ···✓✓ | too few runs |  |
+| [PY-LABELS-003](#py-labels-003) | a name only in capitals, or a missing name, stops the export | ···✓✓ | too few runs |  |
+| [PY-LOCAL-001](#py-local-001) | ELSTAT microdata files are local-only | ···✓✓ | too few runs |  |
+| [PY-LOCAL-002](#py-local-002) | public files are not local-only | ···✓✓ | too few runs |  |
+| [PY-LOCAL-003](#py-local-003) | a new microdata name is still caught | ···✓✓ | too few runs |  |
+| [PY-LOCAL-004](#py-local-004) | the check refuses a list that includes microdata | ···✓✓ | too few runs |  |
+| [PY-LOCK-001](#py-lock-001) | the hashed lock files match pyproject.toml's pins | ···✓✓ | too few runs |  |
+| [PY-MAP-001](#py-map-001) | RAS fits both row and column totals where the links allow | ···✓✓ | too few runs |  |
+| [PY-MAP-002](#py-map-002) | RAS with conflicting totals keeps the rows exact and reports the misfit | ···✓✓ | too few runs |  |
+| [PY-MAP-003](#py-map-003) | RAS ignores rows and columns without weight | ···✓✓ | too few runs |  |
+| [PY-MAP-004](#py-map-004) | a lone subclass takes its published parent's weight | ···✓✓ | too few runs |  |
+| [PY-MAP-005](#py-map-005) | the COICOP 2018 table records each link's method and share | ···✓✓ | too few runs |  |
+| [PY-MAP-006](#py-map-006) | the bridge from the older code lists | ···✓✓ | too few runs |  |
+| [PY-MAP-007](#py-map-007) | moving a survey to COICOP 2018 keeps each household's total and adds parents | ···✓✓ | too few runs |  |
+| [PY-MAP-008](#py-map-008) | a code with no mapping is refused | ···✓✓ | too few runs |  |
+| [PY-MAP-009](#py-map-009) | the package's mapping tables chain | ···✓✓ | too few runs |  |
+| [PY-MAP-010](#py-map-010) | exposure counts only what a split decided | ···✓✓ | too few runs |  |
+| [PY-MIGRATE-001](#py-migrate-001) | a dry run changes nothing | ···✓✓ | too few runs |  |
+| [PY-MIGRATE-002](#py-migrate-002) | the migration moves the folders, writes the config and copies the password | ···✓✓ | too few runs |  |
+| [PY-MIGRATE-003](#py-migrate-003) | a target folder that already exists is a problem, not a merge | ···✓✓ | too few runs |  |
+| [PY-NOTIFY-001](#py-notify-001) | without email settings a report goes to the outbox | ···✓✓ | too few runs |  |
+| [PY-NOTIFY-002](#py-notify-002) | the Windows scheduled task runs the archive job daily at 13:00 | ···✓✓ | too few runs |  |
+| [PY-NOTIFY-003](#py-notify-003) | the example configuration parses | ···✓✓ | too few runs |  |
+| [PY-OBS-001](#py-obs-001) | a first load, then a revision and a withdrawal | ···✓✓ | too few runs |  |
+| [PY-OBS-002](#py-obs-002) | observations carry their publication time, its quality and their status | ···✓✓ | too few runs |  |
+| [PY-OBS-003](#py-obs-003) | an incremental store equals a full rebuild | ···✓✓ | too few runs |  |
+| [PY-OBS-004](#py-obs-004) | two files feed one dataset without withdrawing each other | ···✓✓ | too few runs |  |
+| [PY-OBS-005](#py-obs-005) | table 05 is read from the English file only | ···✓✓ | too few runs |  |
+| [PY-OBS-006](#py-obs-006) | an older snapshot arriving late rebuilds the dataset | ···✓✓ | too few runs |  |
+| [PY-OBS-007](#py-obs-007) | a parser change rebuilds the dataset | ···✓✓ | too few runs |  |
+| [PY-OBS-008](#py-obs-008) | a store part without a loaded record is dropped | ···✓✓ | too few runs |  |
+| [PY-OBS-009](#py-obs-009) | as-of rows come in a fixed order | ···✓✓ | too few runs |  |
+| [PY-OBS-010](#py-obs-010) | label files come only from the datasets the store reads | ···✓✓ | too few runs |  |
+| [PY-OETLOCAL-001](#py-oetlocal-001) | a weights table becomes one row per value, keeping its text | ···✓✓ | too few runs |  |
+| [PY-OETLOCAL-002](#py-oetlocal-002) | files from before the spending dimension read as all modes | ···✓✓ | too few runs |  |
+| [PY-OETLOCAL-003](#py-oetlocal-003) | duplicate rows and missing columns are refused | ···✓✓ | too few runs |  |
+| [PY-OETLOCAL-004](#py-oetlocal-004) | archived weights and groups tables reach the store | ···✓✓ | too few runs |  |
+| [PY-OETLOCAL-005](#py-oetlocal-005) | the CSV writes small counts as text and is repeatable | ···✓✓ | too few runs |  |
+| [PY-OETLOCAL-006](#py-oetlocal-006) | a bands file has many periods per series | ···✓✓ | too few runs |  |
+| [PY-OETLOCAL-007](#py-oetlocal-007) | an income limits file is read per fifth | ···✓✓ | too few runs |  |
+| [PY-ORIG-001](#py-orig-001) | the 2005-based file is put on the 2009 base | ···✓✓ | too few runs |  |
+| [PY-ORIG-002](#py-orig-002) | a subclass takes its class's row, else its group's, else its division's | ···✓✓ | too few runs |  |
+| [PY-ORIG-003](#py-orig-003) | old item numbers are never matched to subclasses | ···✓✓ | too few runs |  |
+| [PY-PARSE-001](#py-parse-001) | document links on ELSTAT's CPI page | ···✓✓ | too few runs |  |
+| [PY-PARSE-002](#py-parse-002) | release dates on ELSTAT's calendar | ···✓✓ | too few runs |  |
+| [PY-PARSE-003](#py-parse-003) | rows of ELSTAT's microdata catalogue | ···✓✓ | too few runs |  |
+| [PY-PARSE-004](#py-parse-004) | a Eurostat dataflow's last update time | ···✓✓ | too few runs |  |
+| [PY-PARSE-005](#py-parse-005) | release dates on Eurostat's calendar | ···✓✓ | too few runs |  |
+| [PY-PARSE-006](#py-parse-006) | a Eurostat bulk download URL | ···✓✓ | too few runs |  |
+| [PY-PARSE-007](#py-parse-007) | visible text skips scripts and the title | ···✓✓ | too few runs |  |
+| [PY-PRICES-001](#py-prices-001) | each year keeps its own December and borrows one only when missing | ···✓✓ | too few runs |  |
+| [PY-PRICES-002](#py-prices-002) | two table 07 files for one year are refused | ···✓✓ | too few runs |  |
+| [PY-PRICES-003](#py-prices-003) | the price update is chained through each December | ···✓✓ | too few runs |  |
+| [PY-PRICES-004](#py-prices-004) | which index prices each leaf | ···✓✓ | too few runs |  |
+| [PY-PRICES-005](#py-prices-005) | weights drop and rescale after price-updating | ···✓✓ | too few runs |  |
+| [PY-PRICES-006](#py-prices-006) | an item that can't be price-updated is refused | ···✓✓ | too few runs |  |
+| [PY-PRICES-007](#py-prices-007) | imputed rent is priced with actual rents even when its cell is small | ···✓✓ | too few runs |  |
+| [PY-PRICES-008](#py-prices-008) | tutoring's fraction and exclusion with a COICOP 2018 survey | ···✓✓ | too few runs |  |
+| [PY-PRICES-009](#py-prices-009) | tutoring exclusion with an older survey uses the group's split | ···✓✓ | too few runs |  |
+| [PY-PRICES-010](#py-prices-010) | a tutoring split of 1 leaves zero, not negative, weights | ···✓✓ | too few runs |  |
+| [PY-PRICES-011](#py-prices-011) | tutoring is left out only from 2026 | ···✓✓ | too few runs |  |
+| [PY-PRICES-012](#py-prices-012) | HICP blocks keep an item only for years it fully prices | ···✓✓ | too few runs |  |
+| [PY-PUF-001](#py-puf-001) | every era's PUF layout reads the same | ···✓✓ | too few runs |  |
+| [PY-PUF-002](#py-puf-002) | a total that isn't purchases plus non-monetary spending is refused | ···✓✓ | too few runs |  |
+| [PY-PUF-003](#py-puf-003) | a person without a household is refused | ···✓✓ | too few runs |  |
+| [PY-PUF-004](#py-puf-004) | a year not in the archive says how to add it | ···✓✓ | too few runs |  |
+| [PY-PUF-005](#py-puf-005) | an activity code unknown to that year is refused | ···✓✓ | too few runs |  |
+| [PY-REFS-001](#py-refs-001) | the bibliography's keys are many and tidy | ···✓✓ | too few runs |  |
+| [PY-REFS-002](#py-refs-002) | every entry has a title, an author and a way to find it | ···✓✓ | too few runs |  |
+| [PY-REFS-003](#py-refs-003) | the braces balance | ···✓✓ | too few runs |  |
+| [PY-REFS-004](#py-refs-004) | missing citation keys are reported | ···✓✓ | too few runs |  |
+| [PY-REL-001](#py-rel-001) | a good release build keeps its files and reports the preview | ···✓✓ | too few runs |  |
+| [PY-REL-002](#py-rel-002) | a failed step stops the release build and raises an alert | ···✓✓ | too few runs |  |
+| [PY-REL-003](#py-rel-003) | the upload is a preview version named from the configuration | ···✓✓ | too few runs |  |
+| [PY-REL-004](#py-rel-004) | release builds turn on the visit-count beacon | ···✓✓ | too few runs |  |
+| [PY-REL-005](#py-rel-005) | only a good build can be promoted, and it becomes the baseline | ···✓✓ | too few runs |  |
+| [PY-REL-006](#py-rel-006) | pruning keeps the newest builds and the promoted one | ···✓✓ | too few runs |  |
+| [PY-REL-007](#py-rel-007) | the changes since the last release are counted | ···✓✓ | too few runs |  |
+| [PY-REL-008](#py-rel-008) | only newly stored files that feed the store trigger a release | ···✓✓ | too few runs |  |
+| [PY-REL-009](#py-rel-009) | a promote to production deploys the build | ···✓✓ | too few runs |  |
+| [PY-REL-010](#py-rel-010) | a promote to an unknown target is refused | ···✓✓ | too few runs |  |
+| [PY-REL-011](#py-rel-011) | staging and production serve their own builds | ···✓✓ | too few runs |  |
+| [PY-REL-012](#py-rel-012) | a promote record from before targets reads as staging | ···✓✓ | too few runs |  |
+| [PY-REL-013](#py-rel-013) | the browser tests run before the upload and again on the preview | ···✓✓ | too few runs |  |
+| [PY-REL-014](#py-rel-014) | a build held back by its browser tests publishes nothing and keeps its files | ···✓✓ | too few runs |  |
+| [PY-REL-015](#py-rel-015) | a retest runs the remaining steps on the build's own files | ···✓✓ | too few runs |  |
+| [PY-REL-016](#py-rel-016) | a retest after the upload tests the version already uploaded | ···✓✓ | too few runs |  |
+| [PY-REL-017](#py-rel-017) | a retest refuses what a retest can't fix | ···✓✓ | too few runs |  |
+| [PY-REL-018](#py-rel-018) | a promote is confirmed only when the target serves the build | ···✓✓ | too few runs |  |
+| [PY-REL-019](#py-rel-019) | a promote to production needs the public address | ···✓✓ | too few runs |  |
+| [PY-REL-020](#py-rel-020) | the public address is read from the configuration without a trailing slash | ···✓✓ | too few runs |  |
+| [PY-REL-021](#py-rel-021) | the failing browser tests are named from their results file | ···✓✓ | too few runs |  |
+| [PY-REL-022](#py-rel-022) | a browser-test failure email names the tests and the report | ···✓✓ | too few runs |  |
+| [PY-SCHED-001](#py-sched-001) | final weights where the year before is held, else the newest out in January | ···✓✓ | too few runs |  |
+| [PY-SCHED-002](#py-sched-002) | with no survey out in time, the schedule is empty | ···✓✓ | too few runs |  |
+| [PY-SCHED-003](#py-sched-003) | the package's release dates load | ···✓✓ | too few runs |  |
+| [PY-SCHED-004](#py-sched-004) | rule F's fixed lag starts at the first held survey and never revises | ···✓✓ | too few runs |  |
+| [PY-SCHED-005](#py-sched-005) | rule F's 2026 equals rule N's first estimate on the package's dates | ···✓✓ | too few runs |  |
+| [PY-SCHED-006](#py-sched-006) | rule U uses the same year and stops at the newest survey | ···✓✓ | too few runs |  |
+| [PY-SCHED-007](#py-sched-007) | a missing survey ends rule F rather than skipping a year | ···✓✓ | too few runs |  |
+| [PY-SITEDATA-001](#py-sitedata-001) | every setting gets its files, and the shared ones are there | ···✓✓ | too few runs |  |
+| [PY-SITEDATA-002](#py-sitedata-002) | the country card's two rates agree | ···✓✓ | too few runs |  |
+| [PY-SITEDATA-003](#py-sitedata-003) | the made-up baskets take the special paths | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-001](#py-siteexp-001) | the calculator file rebuilds every preset exactly | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-002](#py-siteexp-002) | calculator weights are summed under the index that prices them | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-003](#py-siteexp-003) | the calculator refuses inputs that don't rebuild the series | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-004](#py-siteexp-004) | a setting's series file holds the published values on one month axis | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-005](#py-siteexp-005) | downloads add a CSV of every table only for the default setting | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-006](#py-siteexp-006) | the official annual rate is computed from the levels in two years' files | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-007](#py-siteexp-007) | a disagreement with the official rate is reported, not hidden | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-008](#py-siteexp-008) | our rate and the published one keep their own months | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-009](#py-siteexp-009) | the official rate refuses a year without the one before | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-010](#py-siteexp-010) | one EUR/PPS factor for the year, least bent by rounding | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-011](#py-siteexp-011) | the income limits file names the missing Eurostat dataset | ···✓✓ | too few runs |  |
+| [PY-SITEEXP-012](#py-siteexp-012) | the PPS factor refuses limits that don't share one | ···✓✓ | too few runs |  |
+| [PY-TFIVE-001](#py-tfive-001) | the real table 05 for September 2026 | ···✓✓ | too few runs |  |
+| [PY-TFIVE-002](#py-tfive-002) | the published rate is its own index ratio except in eight months | ···✓✓ | too few runs |  |
+| [PY-TFIVE-003](#py-tfive-003) | a made-up file in table 05's layout parses | ···✓✓ | too few runs |  |
+| [PY-TFIVE-004](#py-tfive-004) | a changed layout is refused | ···✓✓ | too few runs |  |
+| [PY-TRES-001](#py-tres-001) | the build's commit is read from git's own files | ···✓✓ | too few runs |  |
+| [PY-TRES-002](#py-tres-002) | a worktree checkout is followed to its repository | ···✓✓ | too few runs |  |
+| [PY-TRES-003](#py-tres-003) | a browser step sends its results first and its meta file last | ···✓✓ | too few runs |  |
+| [PY-TRES-004](#py-tres-004) | a promote check sends its meta file alone | ···✓✓ | too few runs |  |
+| [PY-TRES-005](#py-tres-005) | sending is off without a link, and failures are returned, not raised | ···✓✓ | too few runs |  |
+| [PY-TRES-006](#py-tres-006) | a release build and its promote send every browser step | ···✓✓ | too few runs |  |
+| [PY-TRES-007](#py-tres-007) | a failed browser step is sent too, and a failed upload is only reported | ···✓✓ | too few runs |  |
+| [PY-VONE-001](#py-vone-001) | V1 at the finest detail rebuilds Greece's official HICP | ···✓✓ | too few runs |  |
+| [PY-VONE-002](#py-vone-002) | V1 catches a broken engine | ···✓✓ | too few runs |  |
+| [PY-WIKI-001](#py-wiki-001) | the wiki has its home page and sidebar | ···✓✓ | too few runs |  |
+| [PY-WIKI-002](#py-wiki-002) | every path a wiki page names exists in the repository | ···✓✓ | too few runs |  |
+| [PY-WIKI-003](#py-wiki-003) | every link to another wiki page has a page behind it | ···✓✓ | too few runs |  |
 
 ## ANALYT
 
 ### PY-ANALYT-001
 
-**the analytics export is off without a token** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L86)
+**the analytics export is off without a token** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L86)
 
 - **Given** no analytics token or account id in the environment, and none passed
 - **When** the visits export runs
@@ -327,7 +327,7 @@
 
 ### PY-ANALYT-002
 
-**a first run with no bookmark stores yesterday only** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L110)
+**a first run with no bookmark stores yesterday only** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L110)
 
 - **Given** an empty job state and an API that returns one row
 - **When** the visits export runs today
@@ -338,7 +338,7 @@
 
 ### PY-ANALYT-003
 
-**a catch-up fetches the missing days in order** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L153)
+**a catch-up fetches the missing days in order** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L153)
 
 - **Given** a bookmark three days ago
 - **When** the visits export runs today
@@ -348,7 +348,7 @@
 
 ### PY-ANALYT-004
 
-**an empty day is stored once, and two empty days are stored apart** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L187)
+**an empty day is stored once, and two empty days are stored apart** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L187)
 
 - **Given** an API that returns no rows
 - **When** the visits export runs today with no bookmark
@@ -360,7 +360,7 @@
 
 ### PY-ANALYT-005
 
-**a GraphQL error fails the export without moving the bookmark** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L233)
+**a GraphQL error fails the export without moving the bookmark** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L233)
 
 - **Given** an API whose answer carries a GraphQL error
 - **When** the visits export runs today with no bookmark
@@ -370,7 +370,7 @@
 
 ### PY-ANALYT-006
 
-**a network error fails the export after one request** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L264)
+**a network error fails the export after one request** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L264)
 
 - **Given** an API that cannot be reached
 - **When** the visits export runs today
@@ -379,7 +379,7 @@
 
 ### PY-ANALYT-007
 
-**a full page of rows fails the export as possibly truncated** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L293)
+**a full page of rows fails the export as possibly truncated** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L293)
 
 - **Given** an API that returns exactly a page's limit of rows
 - **When** the visits export runs today
@@ -388,7 +388,7 @@
 
 ### PY-ANALYT-008
 
-**the same rows in another order are not stored again** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L320)
+**the same rows in another order are not stored again** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L320)
 
 - **Given** a day's rows already stored
 - **When** the visits export runs again and the API returns the same rows in another order
@@ -396,7 +396,7 @@
 
 ### PY-ANALYT-009
 
-**a sampled row marks the stored day as sampled** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L352)
+**a sampled row marks the stored day as sampled** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L352)
 
 - **Given** an API that returns one unsampled row and one with a sample interval of 10
 - **When** the visits export runs today
@@ -405,7 +405,7 @@
 
 ### PY-ANALYT-010
 
-**exporting one chosen day stores it** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L382)
+**exporting one chosen day stores it** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L382)
 
 - **Given** a job state with an old bookmark, and an API that returns one row
 - **When** yesterday alone is exported
@@ -415,7 +415,7 @@
 
 ### PY-ANALYT-011
 
-**the downloads export is off without a zone id** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L443)
+**the downloads export is off without a zone id** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L443)
 
 - **Given** a token and an account id but no zone id in the environment or passed
 - **When** the downloads export runs
@@ -423,7 +423,7 @@
 
 ### PY-ANALYT-012
 
-**downloads are stored in their own dataset with their own bookmark** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L457)
+**downloads are stored in their own dataset with their own bookmark** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L457)
 
 - **Given** a visits bookmark a week ago, no downloads bookmark, and a zone answer with two data-file rows (one from a bot, one not)
 - **When** the downloads export runs today
@@ -437,7 +437,7 @@
 
 ### PY-ANALYT-013
 
-**a downloads row has request and byte counts, not page views** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L491)
+**a downloads row has request and byte counts, not page views** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L491)
 
 - **Given** a zone answer with one row of 5 requests, 100 bytes and a sample interval of 2
 - **When** the day is fetched for the downloads feed
@@ -446,7 +446,7 @@
 
 ### PY-ANALYT-014
 
-**a downloads answer without the zone fails** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L506)
+**a downloads answer without the zone fails** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L506)
 
 - **Given** an API answer with no zone in it
 - **When** a day is fetched for the downloads feed
@@ -454,7 +454,7 @@
 
 ### PY-ANALYT-015
 
-**exporting one day of downloads needs the zone id** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_analytics.py#L518)
+**exporting one day of downloads needs the zone id** · [`tests/test_analytics.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_analytics.py#L518)
 
 - **Given** no zone id in the environment or passed
 - **When** one day of downloads is exported
@@ -465,7 +465,7 @@
 
 ### PY-ARCHIVE-001
 
-**a file is stored, then the same bytes are unchanged** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_store.py#L10)
+**a file is stored, then the same bytes are unchanged** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_store.py#L10)
 
 - **Given** an empty archive
 - **When** the same bytes are stored twice, a day apart
@@ -478,7 +478,7 @@
 
 ### PY-ARCHIVE-002
 
-**a change is stored, and the index survives a reload** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_store.py#L35)
+**a change is stored, and the index survives a reload** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_store.py#L35)
 
 - **Given** an archive that stored two different versions of a dataset
 - **When** the archive is opened again
@@ -487,7 +487,7 @@
 
 ### PY-ARCHIVE-003
 
-**a content hash ignores noise in the page** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_store.py#L51)
+**a content hash ignores noise in the page** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_store.py#L51)
 
 - **Given** two pages that differ only in a session token, stored with the same content hash
 - **When** both are stored
@@ -495,7 +495,7 @@
 
 ### PY-ARCHIVE-004
 
-**two snapshots in the same second get their own folders** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_store.py#L65)
+**two snapshots in the same second get their own folders** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_store.py#L65)
 
 - **Given** an empty archive
 - **When** two different files are stored with the same retrieval time
@@ -503,7 +503,7 @@
 
 ### PY-ARCHIVE-005
 
-**dedupe "any" matches any earlier snapshot** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_store.py#L78)
+**dedupe "any" matches any earlier snapshot** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_store.py#L78)
 
 - **Given** an archive holding an old and then a new version of a dataset
 - **When** the old bytes are stored again with dedupe "any"
@@ -511,7 +511,7 @@
 
 ### PY-ARCHIVE-006
 
-**unsafe dataset names are rejected** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_store.py#L92)
+**unsafe dataset names are rejected** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_store.py#L92)
 
 - **Given** a dataset name that climbs out of the archive ("../x")
 - **When** a file is stored under it
@@ -519,7 +519,7 @@
 
 ### PY-ARCHIVE-007
 
-**listing what was stored since a time** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_store.py#L106)
+**listing what was stored since a time** · [`tests/test_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_store.py#L106)
 
 - **Given** an archive with one stored file
 - **When** the files stored since no time and since 9999-01-01 are asked for
@@ -531,7 +531,7 @@
 
 ### PY-BACKFILL-001
 
-**a source URL names its archive dataset** · [`tests/test_backfill.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_backfill.py#L15)
+**a source URL names its archive dataset** · [`tests/test_backfill.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_backfill.py#L15)
 
 - **Given** ELSTAT document URLs in English and Greek, Eurostat full TSV, full SDMX-CSV and partial-extract URLs, and another publisher's URL
 - **When** the dataset for each URL is worked out
@@ -542,7 +542,7 @@
 
 ### PY-BACKFILL-002
 
-**seeding copies only files whose checksum matches the manifest** · [`tests/test_backfill.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_backfill.py#L33)
+**seeding copies only files whose checksum matches the manifest** · [`tests/test_backfill.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_backfill.py#L33)
 
 - **Given** a research folder whose MANIFEST.md lists a matching ELSTAT file, a changed ELSTAT file and a file from another publisher
 - **When** the archive is seeded from it
@@ -555,7 +555,7 @@
 
 ### PY-BACKFILL-003
 
-**seeding reads SHA256SUMS and takes the date from the folder name** · [`tests/test_backfill.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_backfill.py#L67)
+**seeding reads SHA256SUMS and takes the date from the folder name** · [`tests/test_backfill.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_backfill.py#L67)
 
 - **Given** a folder named for a date holding a Eurostat file, its SHA256SUMS line and a README table with its source URL
 - **When** the archive is seeded from it
@@ -564,7 +564,7 @@
 
 ### PY-BACKFILL-004
 
-**a hand-downloaded file is imported as a manual snapshot** · [`tests/test_backfill.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_backfill.py#L89)
+**a hand-downloaded file is imported as a manual snapshot** · [`tests/test_backfill.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_backfill.py#L89)
 
 - **Given** a file downloaded by hand, with no dataset or URL given
 - **When** it is imported for ELSTAT with its download date
@@ -577,7 +577,7 @@
 
 ### PY-BANDS-001
 
-**the error bands equal the spread of series built one replicate at a time** · [`tests/test_local_bands.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bands.py#L22)
+**the error bands equal the spread of series built one replicate at a time** · [`tests/test_local_bands.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bands.py#L22)
 
 - **Given** made-up price blocks and five replicate baskets per survey year for group B/Q1
 - **And** the point series built from a fixed basket
@@ -586,7 +586,7 @@
 
 ### PY-BANDS-002
 
-**years without replicates get no band** · [`tests/test_local_bands.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bands.py#L49)
+**years without replicates get no band** · [`tests/test_local_bands.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bands.py#L49)
 
 - **Given** replicate shares for every survey year except 2011
 - **When** the error bands are computed
@@ -596,7 +596,7 @@
 
 ### PY-BANDS-003
 
-**bands with same-year weights and tutoring left out match a plain loop** · [`tests/test_local_bands.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bands.py#L70)
+**bands with same-year weights and tutoring left out match a plain loop** · [`tests/test_local_bands.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bands.py#L70)
 
 - **Given** made-up price blocks including division 10, and four replicate baskets per year to 2026 that include tutoring (10501)
 - **And** the options weights timing "U" and tutoring "excluded"
@@ -609,7 +609,7 @@
 
 ### PY-BENCH-001
 
-**KEPE's timing uses the same year's survey, then the one two years before** · [`tests/test_module1_benchmarks.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_benchmarks.py#L7)
+**KEPE's timing uses the same year's survey, then the one two years before** · [`tests/test_module1_benchmarks.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_benchmarks.py#L7)
 
 - **Given** index years 2016 to 2025 and surveys 2008 to 2024
 - **When** KEPE's weights timing rule is applied
@@ -618,7 +618,7 @@
 
 ### PY-BENCH-002
 
-**baskets are cut to one level of the tree** · [`tests/test_module1_benchmarks.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_benchmarks.py#L20)
+**baskets are cut to one level of the tree** · [`tests/test_module1_benchmarks.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_benchmarks.py#L20)
 
 - **Given** a basket with shares at the division, group and subclass levels
 - **When** it is cut to divisions only, and to the group level
@@ -627,7 +627,7 @@
 
 ### PY-BENCH-003
 
-**KEPE's published figures are on file** · [`tests/test_module1_benchmarks.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_benchmarks.py#L33)
+**KEPE's published figures are on file** · [`tests/test_module1_benchmarks.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_benchmarks.py#L33)
 
 - **Given** the package's file of KEPE's published figures
 - **When** it is read
@@ -639,7 +639,7 @@
 
 ### PY-BIBEXP-001
 
-**fields are read through nested braces with LaTeX markup removed** · [`tests/test_export_bibliography.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_bibliography.py#L24)
+**fields are read through nested braces with LaTeX markup removed** · [`tests/test_export_bibliography.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_bibliography.py#L24)
 
 - **Given** a BibTeX sample with braced authors, escaped characters, a "--" dash and a URL with "_" and "&"
 - **When** it is parsed for the website
@@ -649,7 +649,7 @@
 
 ### PY-BIBEXP-002
 
-**the project's bibliography parses completely** · [`tests/test_export_bibliography.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_bibliography.py#L43)
+**the project's bibliography parses completely** · [`tests/test_export_bibliography.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_bibliography.py#L43)
 
 - **Given** the project's own bibliography
 - **When** it is parsed for the website
@@ -661,7 +661,7 @@
 
 ### PY-BOOT-001
 
-**replicate factors keep each stratum whole and are reproducible** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bootstrap.py#L51)
+**replicate factors keep each stratum whole and are reproducible** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bootstrap.py#L51)
 
 - **Given** a made-up stratified survey of 10 strata with 6 areas each
 - **When** 50 replicate factors are drawn twice from the same seed
@@ -671,7 +671,7 @@
 
 ### PY-BOOT-002
 
-**the bootstrap agrees with the linearised variance of a share** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bootstrap.py#L72)
+**the bootstrap agrees with the linearised variance of a share** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bootstrap.py#L72)
 
 - **Given** a made-up stratified survey
 - **And** the Taylor-linearised standard error of the food share, without imputed rent
@@ -681,7 +681,7 @@
 
 ### PY-BOOT-003
 
-**errors cover every published share and flag high relative errors** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bootstrap.py#L96)
+**errors cover every published share and flag high relative errors** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bootstrap.py#L96)
 
 - **Given** a made-up stratified survey, its groups and 200 bootstrap replicates
 - **When** the shares are joined with their errors
@@ -694,7 +694,7 @@
 
 ### PY-BOOT-004
 
-**without areas there are no errors; without strata the region stands in** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bootstrap.py#L124)
+**without areas there are no errors; without strata the region stands in** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bootstrap.py#L124)
 
 - **Given** a made-up survey without areas
 - **When** standard errors are computed
@@ -705,7 +705,7 @@
 
 ### PY-BOOT-005
 
-**the design refuses a single-area stratum and an area in two strata** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bootstrap.py#L143)
+**the design refuses a single-area stratum and an area in two strata** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bootstrap.py#L143)
 
 - **Given** a made-up survey where one stratum has a single area
 - **When** the design is read
@@ -715,7 +715,7 @@
 
 ### PY-BOOT-006
 
-**the CV check passes on our own values and fails far from them** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bootstrap.py#L162)
+**the CV check passes on our own values and fails far from them** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bootstrap.py#L162)
 
 - **Given** a made-up survey and the coefficients of variation it gives
 - **When** they are checked as if published
@@ -725,7 +725,7 @@
 
 ### PY-BOOT-007
 
-**income-limit errors are reproducible and shrink with more areas** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_bootstrap.py#L177)
+**income-limit errors are reproducible and shrink with more areas** · [`tests/test_local_bootstrap.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_bootstrap.py#L177)
 
 - **Given** a small and a large made-up stratified survey
 - **When** the standard errors of the income limits are computed with 200 replicates
@@ -741,7 +741,7 @@
 
 ### PY-CAT-001
 
-**a docstring's case is read into its ID, title, steps and notes** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L45)
+**a docstring's case is read into its ID, title, steps and notes** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L45)
 
 - **Given** a docstring with an ID and title, Given/And/When/Then steps and a closing note
 - **When** its case is read
@@ -753,7 +753,7 @@
 
 ### PY-CAT-002
 
-**a docstring that breaks the convention is reported** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L65)
+**a docstring that breaks the convention is reported** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L65)
 
 - **Given** a docstring that is missing, has no "ID: title" first line, puts Given after When, starts with And, or has a line that is not a step
 - **When** its case is read
@@ -763,7 +763,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-003
 
-**a case is read from Playwright annotations and from Vitest meta** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L83)
+**a case is read from Playwright annotations and from Vitest meta** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L83)
 
 - **Given** Playwright annotations with an ID, Given/And/When/Then steps and a fixme that names an issue
 - **And** Vitest meta with an ID and steps written as a string or a list
@@ -773,7 +773,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-004
 
-**issue numbers are read from a reason** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L102)
+**issue numbers are read from a reason** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L102)
 
 - **Given** a reason naming issues #12 and #7, and two hashes inside other words
 - **When** the issue numbers are read
@@ -781,7 +781,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-005
 
-**a real pytest collection reads an outline and a test with no case** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L114)
+**a real pytest collection reads an outline and a test with no case** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L114)
 
 - **Given** a throwaway test file with a parametrized test that has a case and an xfail test that names an issue but has no case
 - **When** it is collected through pytest
@@ -790,7 +790,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-006
 
-**tests generated by a loop in a Playwright listing become one outline** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L147)
+**tests generated by a loop in a Playwright listing become one outline** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L147)
 
 - **Given** a Playwright listing with the same case in English and Greek, tagged @smoke
 - **When** the cases are read and outlines merged
@@ -802,7 +802,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-007
 
-**a copied ID is a duplicate, not an outline** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L193)
+**a copied ID is a duplicate, not an outline** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L193)
 
 - **Given** two pytest functions under one ID
 - **And** two Playwright tests under one ID with different steps
@@ -814,7 +814,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-008
 
-**a missing ID warns, and is an error only in strict files** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L221)
+**a missing ID warns, and is an error only in strict files** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L221)
 
 - **Given** a test with no case ID
 - **When** the catalog is validated
@@ -824,7 +824,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-009
 
-**the rules that are always errors** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L236)
+**the rules that are always errors** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L236)
 
 - **Given** a catalog with no file marked strict
 - **When** it is validated
@@ -837,7 +837,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-010
 
-**a case without a Then step is reported in a strict file** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L259)
+**a case without a Then step is reported in a strict file** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L259)
 
 - **Given** a case with no Then step, in a catalog where every file is strict
 - **When** the catalog is validated
@@ -845,7 +845,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-011
 
-**the cross-suite mapping of browser cases is checked** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L269)
+**the cross-suite mapping of browser cases is checked** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L269)
 
 - **Given** a Playwright case and a Selenium case
 - **When** they are mapped to one shared case
@@ -859,7 +859,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-012
 
-**a run record gives each test result to its case** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L326)
+**a run record gives each test result to its case** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L327)
 
 - **Given** a catalog of two pytest cases, and JUnit, Playwright and Vitest result files
 - **When** the run record is made
@@ -873,7 +873,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-013
 
-**the microdata job counts as its own suite but feeds pytest cases** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L350)
+**the microdata job counts as its own suite but feeds pytest cases** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L351)
 
 - **Given** JUnit results from the CI job that runs the tests with the microdata extra
 - **When** they are read as the pytest-local suite
@@ -882,7 +882,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-014
 
-**the history keeps the newest runs and never forgets an obsolete ID** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L365)
+**the history keeps the newest runs and never forgets an obsolete ID** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L366)
 
 - **Given** a run history that keeps three runs per trigger
 - **When** four runs are appended
@@ -892,7 +892,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-015
 
-**the worse result of an example stands** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L387)
+**the worse result of an example stands** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L388)
 
 - **Given** the same example run in both pytest jobs, failed in one and passed in the other
 - **When** the run is finished
@@ -900,7 +900,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-016
 
-**Playwright describe titles keep examples apart** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L401)
+**Playwright describe titles keep examples apart** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L402)
 
 - **Given** one case with the same test title in two describe blocks, failing in one and passing in the other
 - **When** the Playwright results are read
@@ -908,7 +908,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-017
 
-**the catalog never loses IDs to an incomplete run, and a revert is welcome** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L418)
+**the catalog never loses IDs to an incomplete run, and a revert is welcome** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L419)
 
 - **Given** a stored catalog with a pytest and a Playwright case
 - **When** a catalog where Playwright was not collected is stored
@@ -920,7 +920,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-018
 
-**a run record with an unknown trigger is refused** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L443)
+**a run record with an unknown trigger is refused** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L444)
 
 - **Given** a run record whose trigger is not a known one
 - **When** it is appended to the history
@@ -929,7 +929,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-019
 
-**a case's flakiness is its share of result changes** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L460)
+**a case's flakiness is its share of result changes** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L461)
 
 - **Given** a case's recent results
 - **When** its flakiness is computed
@@ -941,7 +941,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-020
 
-**the generated wiki pages replace the old ones and leave hand-written pages alone** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L478)
+**the generated wiki pages replace the old ones and leave hand-written pages alone** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L479)
 
 - **Given** a run history with one run, and a wiki with a stale generated page, a sidebar with a generated block and a hand-written home page
 - **When** the wiki pages are generated
@@ -954,7 +954,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-021
 
-**the validator runs from the command line and fails on an error** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L508)
+**the validator runs from the command line and fails on an error** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L509)
 
 - **Given** a catalog with a malformed ID
 - **When** the validator runs as a script in isolated mode
@@ -963,7 +963,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-022
 
-**release test runs are pulled from the bucket, checked and stored once** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L552)
+**release test runs are pulled from the bucket, checked and stored once** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L553)
 
 - **Given** a bucket listed in pages of two, holding a ui-test run, a failed promote check, a smoke run with a bad commit, a smoke run still uploading and the link check's object
 - **When** the release runs are pulled
@@ -977,7 +977,7 @@ Examples: `none`, `no-header`, `order`, `and-first`, `stray-line`, `and-when`
 
 ### PY-CAT-023
 
-**a release run's meta file is checked** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L592)
+**a release run's meta file is checked** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L593)
 
 - **Given** a meta file whose build differs from its folder, whose result is unknown, or whose environment has an unexpected key
 - **When** it is checked against its folder
@@ -987,7 +987,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CAT-024
 
-**bad objects and outages never stop the pull** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L608)
+**bad objects and outages never stop the pull** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L609)
 
 - **Given** a bucket with a malformed results file, a meta file that is not an object and one nested too deep
 - **When** the release runs are pulled
@@ -999,7 +999,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CAT-025
 
-**runs pruned from the history are not fetched again** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L634)
+**runs pruned from the history are not fetched again** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L635)
 
 - **Given** a history that keeps one ui-test run and holds one newer than the bucket's
 - **When** the release runs are pulled
@@ -1007,7 +1007,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CAT-026
 
-**an outline over pages takes the title given with its case** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_catalog.py#L175)
+**an outline over pages takes the title given with its case** · [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_catalog.py#L175)
 
 - **Given** Playwright tests made one per page, whose own titles are the pages' addresses
 - **And** their case gives a title
@@ -1020,7 +1020,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-001
 
-**48 settings, with the default first** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L28)
+**48 settings, with the default first** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L28)
 
 - **Given** the module 1 options
 - **When** every setting is listed
@@ -1030,7 +1030,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-002
 
-**quality flags follow the price source** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L43)
+**quality flags follow the price source** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L43)
 
 - **Given** periods on each side of the price sources' limits
 - **When** the quality flag of each measure is read
@@ -1040,7 +1040,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-003
 
-**small cells are published only inside a rest row** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L60)
+**small cells are published only inside a rest row** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L60)
 
 - **Given** a year's weights where two small subclasses are priced with their class
 - **When** the published weights are made
@@ -1050,7 +1050,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-004
 
-**series carry their options, and rule U ends with its surveys** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L79)
+**series carry their options, and rule U ends with its surveys** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L79)
 
 - **Given** made-up prices and baskets for B/Q1
 - **When** the series is built with the default options, with weights timing "U" and with weights timing "F"
@@ -1062,7 +1062,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-005
 
-**availability greys out what a rule can't cover** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L102)
+**availability greys out what a rule can't cover** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L102)
 
 - **Given** series for B/Q1 and B/Q5 under weights timing N, F and U
 - **When** the availability table is built and written
@@ -1074,7 +1074,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-006
 
-**a rest row with one cell is flagged low reliability** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L135)
+**a rest row with one cell is flagged low reliability** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L135)
 
 - **Given** a series whose 2015 weights have one small cell (10501) priced with its group
 - **When** its weights-used rows are written
@@ -1082,7 +1082,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-007
 
-**the code fingerprint ignores line endings** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L150)
+**the code fingerprint ignores line endings** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L150)
 
 - **Given** a made-up package with one source file with LF line endings, and its fingerprint
 - **When** the file is rewritten with CRLF line endings
@@ -1092,7 +1092,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-008
 
-**the published metadata has LF line endings** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L177)
+**the published metadata has LF line endings** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L177)
 
 - **Given** an output folder
 - **When** the metadata file is written
@@ -1100,7 +1100,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-COMBO-009
 
-**Parquet is written with one thread** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_combinations.py#L196)
+**Parquet is written with one thread** · [`tests/test_module1_combinations.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_combinations.py#L196)
 
 - **Given** the connection used to write Parquet
 - **When** its thread setting is read
@@ -1111,7 +1111,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CONTRIB-001
 
-**Ribe contributions add up to the annual rate every month** · [`tests/test_module1_contributions.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_contributions.py#L31)
+**Ribe contributions add up to the annual rate every month** · [`tests/test_module1_contributions.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_contributions.py#L31)
 
 - **Given** made-up prices and B/Q1 baskets whose weights change from year to year
 - **When** the series is built and its Ribe contributions computed
@@ -1124,7 +1124,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CPIHIST-001
 
-**the years argument takes ranges and single years** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_history.py#L35)
+**the years argument takes ranges and single years** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_history.py#L35)
 
 - **Given** the years argument "2011-2013,2015"
 - **When** it is read
@@ -1132,7 +1132,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CPIHIST-002
 
-**the year's table 07 is found on the archived month page** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_history.py#L45)
+**the year's table 07 is found on the archived month page** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_history.py#L45)
 
 - **Given** ELSTAT's archived month page listing tables 06, 07 and 08
 - **When** table 07 is looked for, for 2015 and for 2016
@@ -1141,7 +1141,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CPIHIST-003
 
-**the table 07 check accepts the right year and flags a wrong one** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_history.py#L57)
+**the table 07 check accepts the right year and flags a wrong one** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_history.py#L57)
 
 - **Given** the real CPI table 07 for 2025
 - **When** it is checked as 2025 and as 2024
@@ -1150,7 +1150,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CPIHIST-004
 
-**a past year's page and table are fetched in both languages, once** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_history.py#L74)
+**a past year's page and table are fetched in both languages, once** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_history.py#L74)
 
 - **Given** a fake ELSTAT serving the 2015 month page and a table 07 file
 - **When** the history for 2015 is fetched
@@ -1162,7 +1162,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-CPIHIST-005
 
-**a year without table 07 is a failure** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_history.py#L101)
+**a year without table 07 is a failure** · [`tests/test_history.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_history.py#L101)
 
 - **Given** a month page for 2016 that doesn't list a 2016 table 07
 - **When** the history for 2016 is fetched
@@ -1173,7 +1173,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ELSTAT-001
 
-**the 2025 English .xls table 07** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat.py#L14)
+**the 2025 English .xls table 07** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat.py#L14)
 
 - **Given** ELSTAT's CPI table 07 for 2025 in English (.xls)
 - **When** it is parsed
@@ -1185,7 +1185,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ELSTAT-002
 
-**the 2026 English .xlsx table 07 for part of a year** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat.py#L35)
+**the 2026 English .xlsx table 07 for part of a year** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat.py#L35)
 
 - **Given** ELSTAT's CPI table 07 for 2026 in English (.xlsx), January to September
 - **When** it is parsed
@@ -1195,7 +1195,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ELSTAT-003
 
-**the 2011 Greek .xls table 07 without a link month** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat.py#L51)
+**the 2011 Greek .xls table 07 without a link month** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat.py#L51)
 
 - **Given** ELSTAT's CPI table 07 for 2011 in Greek (.xls), from the years whose files carry no December column
 - **When** it is parsed
@@ -1206,7 +1206,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ELSTAT-004
 
-**the table as long rows** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat.py#L70)
+**the table as long rows** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat.py#L70)
 
 - **Given** the 2025 table 07
 - **When** it is turned into long rows
@@ -1215,7 +1215,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ELSTAT-005
 
-**a file that isn't Excel is refused** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat.py#L84)
+**a file that isn't Excel is refused** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat.py#L84)
 
 - **Given** a CSV file
 - **When** it is parsed as table 07
@@ -1223,7 +1223,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ELSTAT-006
 
-**V1-CPI on the 2025 and 2026 tables** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat.py#L97)
+**V1-CPI on the 2025 and 2026 tables** · [`tests/test_parse_elstat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat.py#L97)
 
 - **Given** the 2025 and 2026 tables 07
 - **When** V1-CPI is run on them
@@ -1236,7 +1236,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-001
 
-**a code's ancestors stop at the division** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L16)
+**a code's ancestors stop at the division** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L16)
 
 - **Given** a five-digit COICOP code and a division code
 - **When** their ancestors are listed
@@ -1245,7 +1245,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-002
 
-**the leaves are the finest codes with a weight** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L28)
+**the leaves are the finest codes with a weight** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L28)
 
 - **Given** weights at several levels, a zero-weight group and a special aggregate
 - **When** the leaves are taken
@@ -1255,7 +1255,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-003
 
-**a negative weight is refused** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L41)
+**a negative weight is refused** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L41)
 
 - **Given** a weight below zero
 - **When** the leaves are taken
@@ -1263,7 +1263,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-004
 
-**weights at one level of the tree** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L52)
+**weights at one level of the tree** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L52)
 
 - **Given** weights at the division, group and class levels
 - **When** the group level is asked for
@@ -1271,7 +1271,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-005
 
-**one link of a two-item basket** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L64)
+**one link of a two-item basket** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L64)
 
 - **Given** 60% food up 10% and 40% clothing flat between December and January
 - **When** the January link is computed
@@ -1279,7 +1279,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-006
 
-**weights in any unit give the same link** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L76)
+**weights in any unit give the same link** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L76)
 
 - **Given** the two-item basket with weights 3 and 2 instead of 600 and 400
 - **When** the link is computed
@@ -1287,7 +1287,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-007
 
-**price indices on different bases give the same link** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L87)
+**price indices on different bases give the same link** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L87)
 
 - **Given** food on one base year and clothing on another, with the same movements
 - **When** the link is computed
@@ -1295,7 +1295,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-008
 
-**an item without an index is priced with its parent** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L99)
+**an item without an index is priced with its parent** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L99)
 
 - **Given** a class with two subclasses, one of which has no index
 - **When** the year is chained
@@ -1305,7 +1305,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-009
 
-**an item with no index anywhere is left out and reported** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L116)
+**an item with no index anywhere is left out and reported** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L116)
 
 - **Given** a basket where one division has no index at any level
 - **When** the year is chained
@@ -1315,7 +1315,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-010
 
-**the all-items index is never a fallback** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L132)
+**the all-items index is never a fallback** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L132)
 
 - **Given** an item without an index and an all-items index that moved
 - **When** the year is chained
@@ -1323,7 +1323,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-011
 
-**chain-linking at December across a weight change** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L146)
+**chain-linking at December across a weight change** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L146)
 
 - **Given** two years with different weights and prices that move in December and January
 - **When** the two years are chained
@@ -1332,7 +1332,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-012
 
-**the chain stops where a December or a year's weights are missing** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L167)
+**the chain stops where a December or a year's weights are missing** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L167)
 
 - **Given** prices without December 2025
 - **When** two years are chained, then again without the second year's weights
@@ -1341,7 +1341,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-013
 
-**periods limit what is computed** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L182)
+**periods limit what is computed** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L182)
 
 - **Given** prices for two months
 - **When** the chain is asked for January only
@@ -1349,7 +1349,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-014
 
-**annual and monthly rates** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L200)
+**annual and monthly rates** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L200)
 
 - **Given** an index flat at 100 in 2024 that rises by one point a month in 2025
 - **When** the rates are computed
@@ -1359,7 +1359,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-015
 
-**the annual average rate compares yearly averages** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L215)
+**the annual average rate compares yearly averages** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L215)
 
 - **Given** two years of monthly index levels
 - **When** the annual average rate is computed
@@ -1369,7 +1369,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-016
 
-**rebasing keeps every rate** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L236)
+**rebasing keeps every rate** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L236)
 
 - **Given** an index
 - **When** it is rebased to 2025 = 100
@@ -1378,7 +1378,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-017
 
-**each year links to its own file's December** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L251)
+**each year links to its own file's December** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L251)
 
 - **Given** December 2024 printed on different bases in the 2024 and the 2025 files
 - **When** the years are chained with prices by year
@@ -1387,7 +1387,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-018
 
-**the pricing map prices an item with another code** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L268)
+**the pricing map prices an item with another code** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L268)
 
 - **Given** a pricing map that sends one item to its parent and another to a different class
 - **When** the year is chained
@@ -1396,7 +1396,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-ENG-019
 
-**the pricing map's drop takes an item out and rescales** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_engine.py#L285)
+**the pricing map's drop takes an item out and rescales** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_engine.py#L285)
 
 - **Given** an item mapped to drop
 - **When** the year is chained
@@ -1408,7 +1408,7 @@ Examples: `folder`, `result`, `environment`
 
 ### PY-EUROSTAT-001
 
-**every Eurostat TSV dataset's fixture parses** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L26)
+**every Eurostat TSV dataset's fixture parses** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L26)
 
 - **Given** the trimmed fixture of a Eurostat TSV dataset the catalog lists
 - **When** it is parsed
@@ -1420,7 +1420,7 @@ Examples: `eurostat:ilc_di01`, `eurostat:prc_hicp_fp`, `eurostat:prc_hicp_fpd`, 
 
 ### PY-EUROSTAT-002
 
-**the EU-SILC income limits parse with their units** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L46)
+**the EU-SILC income limits parse with their units** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L46)
 
 - **Given** the ilc_di01 fixture
 - **When** it is parsed
@@ -1428,7 +1428,7 @@ Examples: `eurostat:ilc_di01`, `eurostat:prc_hicp_fp`, `eurostat:prc_hicp_fpd`, 
 
 ### PY-EUROSTAT-003
 
-**values are kept as published** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L59)
+**values are kept as published** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L59)
 
 - **Given** the HICP monthly index fixture
 - **When** it is parsed
@@ -1436,7 +1436,7 @@ Examples: `eurostat:ilc_di01`, `eurostat:prc_hicp_fp`, `eurostat:prc_hicp_fpd`, 
 
 ### PY-EUROSTAT-004
 
-**the item weights parse** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L72)
+**the item weights parse** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L72)
 
 - **Given** the HICP item weights fixture
 - **When** it is parsed
@@ -1444,7 +1444,7 @@ Examples: `eurostat:ilc_di01`, `eurostat:prc_hicp_fp`, `eurostat:prc_hicp_fpd`, 
 
 ### PY-EUROSTAT-005
 
-**a flagged empty cell is kept without a value** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L83)
+**a flagged empty cell is kept without a value** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L83)
 
 - **Given** the HICP monthly index fixture
 - **When** it is parsed
@@ -1453,7 +1453,7 @@ Examples: `eurostat:ilc_di01`, `eurostat:prc_hicp_fp`, `eurostat:prc_hicp_fpd`, 
 
 ### PY-EUROSTAT-006
 
-**the release dimension is read** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L96)
+**the release dimension is read** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L96)
 
 - **Given** the HICP flash estimate fixture
 - **When** it is parsed
@@ -1461,7 +1461,7 @@ Examples: `eurostat:ilc_di01`, `eurostat:prc_hicp_fp`, `eurostat:prc_hicp_fpd`, 
 
 ### PY-EUROSTAT-007
 
-**a file with the wrong dimensions is refused** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L117)
+**a file with the wrong dimensions is refused** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L117)
 
 - **Given** the item weights fixture
 - **When** it is parsed as the monthly index dataset
@@ -1469,7 +1469,7 @@ Examples: `eurostat:ilc_di01`, `eurostat:prc_hicp_fp`, `eurostat:prc_hicp_fpd`, 
 
 ### PY-EUROSTAT-008
 
-**surprises in a file are refused** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L128)
+**surprises in a file are refused** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L128)
 
 - **Given** a made-up weights file with one surprise: an unknown flag, a value that isn't a number, an unknown country code or a series that appears twice
 - **When** it is parsed
@@ -1479,7 +1479,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-EUROSTAT-009
 
-**an unexpected period column is refused** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_eurostat.py#L146)
+**an unexpected period column is refused** · [`tests/test_parse_eurostat.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_eurostat.py#L146)
 
 - **Given** a made-up annual weights file with a monthly period column
 - **When** it is parsed
@@ -1490,7 +1490,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-EXPORT-001
 
-**the first series is exported from the store with its metadata** · [`tests/test_export.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export.py#L19)
+**the first series is exported from the store with its metadata** · [`tests/test_export.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export.py#L19)
 
 - **Given** an archive holding the Eurostat HICP monthly rates and item weights for Greece
 - **And** a store updated from those two datasets
@@ -1506,7 +1506,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-FIXT-001
 
-**the untouched fixtures match their listed hashes** · [`tests/test_fixtures.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_fixtures.py#L19)
+**the untouched fixtures match their listed hashes** · [`tests/test_fixtures.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_fixtures.py#L19)
 
 - **Given** the fixtures README, which lists the SHA-256 of each untouched fixture
 - **When** each listed file is hashed
@@ -1518,7 +1518,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-001
 
-**household size on the modified OECD scale** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L44)
+**household size on the modified OECD scale** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L44)
 
 - **Given** made-up households of one adult; two adults, a 13-year-old and a 3-year-old; and two children with no adult
 - **When** their sizes are worked out
@@ -1528,7 +1528,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-002
 
-**each quintile holds a fifth of the weight** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L61)
+**each quintile holds a fifth of the weight** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L61)
 
 - **Given** ten households of equal weight with values from 10 down to 1
 - **When** they are put in quintiles
@@ -1536,7 +1536,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-003
 
-**ties are broken by household id and a straddler goes where its middle is** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L72)
+**ties are broken by household id and a straddler goes where its middle is** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L72)
 
 - **Given** four households, two with the same value, and one with double weight
 - **When** they are put in quintiles
@@ -1545,7 +1545,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-004
 
-**a household with no value or no weight gets no quintile** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L86)
+**a household with no value or no weight gets no quintile** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L86)
 
 - **Given** three households: one complete, one without a value and one with zero weight
 - **When** they are put in quintiles
@@ -1554,7 +1554,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-005
 
-**tenure is renter first, then owner, then housed free** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L98)
+**tenure is renter first, then owner, then housed free** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L98)
 
 - **Given** households paying rent and imputed rent, imputed rent as owners, imputed rent as housed free, and no rent of any kind
 - **When** their tenure is read
@@ -1563,7 +1563,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-006
 
-**a household that can't be placed is left out of that grouping only** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L116)
+**a household that can't be placed is left out of that grouping only** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L116)
 
 - **Given** ten complete households, four of them living mainly on pensions
 - **And** one more with no persons, no rent and no income source
@@ -1575,7 +1575,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-007
 
-**the leaves are the finest spending codes** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L148)
+**the leaves are the finest spending codes** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L148)
 
 - **Given** a list of codes from the total down to subclasses
 - **When** the leaves are taken
@@ -1583,7 +1583,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-008
 
-**spending shares are plutocratic and add up** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L158)
+**spending shares are plutocratic and add up** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L158)
 
 - **Given** three made-up households with weights and spending on food, rent, imputed rent and energy
 - **When** the spending shares are computed
@@ -1594,7 +1594,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-009
 
-**shares per group count the households that report spending** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L183)
+**shares per group count the households that report spending** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L183)
 
 - **Given** the three made-up households, one of them pensioners with weight 2
 - **When** the spending shares are computed
@@ -1604,7 +1604,7 @@ Examples: `A,CP01,IW,EL\t1.0 \t2.0 zz\n-unknown observation flags`, `A,CP01,IW,E
 
 ### PY-GROUPS-010
 
-**reliability tiers by the number of reporting households** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L201)
+**reliability tiers by the number of reporting households** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L201)
 
 - **Given** a number of reporting households
 - **When** its reliability tier is read
@@ -1614,7 +1614,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-011
 
-**income bands include their top, after rounding to the euro** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L220)
+**income bands include their top, after rounding to the euro** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L220)
 
 - **Given** made-up households with monthly incomes of 500, 750, 750.52 and 2000
 - **And** a published table with bands up to 750, 751-1100 and 1101 and over
@@ -1625,7 +1625,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-012
 
-**size bands, and a wrong band figure fails** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L245)
+**size bands, and a wrong band figure fails** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L245)
 
 - **Given** made-up households of 1, 2 and 4 members and a table whose figure for "3 members and over" is wrong
 - **When** the households are placed in size bands
@@ -1637,7 +1637,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-013
 
-**a band whose household count differs fails** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L268)
+**a band whose household count differs fails** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L268)
 
 - **Given** a table whose household count for the top income band differs from the survey's
 - **When** that band is compared
@@ -1645,7 +1645,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-014
 
-**the uncovered share counts absent items whole and cut items in part** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L283)
+**the uncovered share counts absent items whole and cut items in part** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L283)
 
 - **Given** a published table with an item absent from the survey and an item cut short in it
 - **And** a list of missing items by year, one listed only for another year
@@ -1656,7 +1656,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-015
 
-**shares leave a household that can't be placed out of that grouping only** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L302)
+**shares leave a household that can't be placed out of that grouping only** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L302)
 
 - **Given** five complete households and one with no persons and no income source
 - **When** the spending shares are computed without imputed rent
@@ -1665,7 +1665,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-016
 
-**the quintile matrix matches quintiles taken one column at a time** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L320)
+**the quintile matrix matches quintiles taken one column at a time** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L320)
 
 - **Given** values, one of them missing, and two columns of replicate weights
 - **When** quintiles are taken for all columns at once
@@ -1674,7 +1674,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-017
 
-**purchases leave out own production; imputed rent comes from all modes** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L341)
+**purchases leave out own production; imputed rent comes from all modes** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L341)
 
 - **Given** the three made-up households, one of which grew part of its food, and purchases with no imputed rent
 - **When** shares are computed from purchases and from all modes
@@ -1683,7 +1683,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-018
 
-**deciles, and ranking households instead of persons** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L365)
+**deciles, and ranking households instead of persons** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L365)
 
 - **Given** twenty values of equal weight
 - **And** ten made-up households, the three poorest with three children each
@@ -1695,7 +1695,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-019
 
-**income limits are midpoints between neighbouring households** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L390)
+**income limits are midpoints between neighbouring households** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L390)
 
 - **Given** ten households of equal weight with values 10 to 100
 - **When** the quintile cut points are taken
@@ -1704,7 +1704,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-020
 
-**cut points skip households without weight and follow each column** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L408)
+**cut points skip households without weight and follow each column** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L408)
 
 - **Given** the ten households and two weight columns, the second with one household at zero weight
 - **When** the cut points are taken
@@ -1713,7 +1713,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-021
 
-**cut points ignore missing values and mark an empty part** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L427)
+**cut points ignore missing values and mark an empty part** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L427)
 
 - **Given** three households, one without a value
 - **When** the quintile cut points are taken
@@ -1721,7 +1721,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-022
 
-**the limits table rounds the midpoints to the euro** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L441)
+**the limits table rounds the midpoints to the euro** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L441)
 
 - **Given** twenty made-up single-adult households with incomes 1000.25 to 20000.25
 - **When** the income limits table is made without replicates
@@ -1731,7 +1731,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-023
 
-**household types follow Eurostat's dependent-child rule** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L462)
+**household types follow Eurostat's dependent-child rule** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L462)
 
 - **Given** made-up households: one adult; a parent and a child under 16; a couple with a 20-year-old student child; the same with the child working; a couple with a student nephew; a couple with a parent and a 25-year-old student child; and a child alone
 - **When** their household types are read
@@ -1740,7 +1740,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-024
 
-**household types are a grouping, and households without persons are left out** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L486)
+**household types are a grouping, and households without persons are left out** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L486)
 
 - **Given** three made-up households, the last with no person records
 - **When** the groups are assigned
@@ -1749,7 +1749,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-GROUPS-025
 
-**the types table compares with ELSTAT's type and stops when far apart** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_groups.py#L499)
+**the types table compares with ELSTAT's type and stops when far apart** · [`tests/test_local_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_groups.py#L499)
 
 - **Given** ten made-up single adults, with ELSTAT's type agreeing for nine of them
 - **When** the household types table is made for 2015
@@ -1765,7 +1765,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBEAT-001
 
-**the heartbeat sends counts, not details** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_heartbeat_backup.py#L36)
+**the heartbeat sends counts, not details** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_heartbeat_backup.py#L36)
 
 - **Given** a local storage stand-in and a run record with its failures list, report channel and release days
 - **When** the heartbeat is sent to it
@@ -1774,7 +1774,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBEAT-002
 
-**the heartbeat is off without an address and reports a failed upload** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_heartbeat_backup.py#L52)
+**the heartbeat is off without an address and reports a failed upload** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_heartbeat_backup.py#L52)
 
 - **Given** a heartbeat to send
 - **When** it is sent with no heartbeat address in the environment
@@ -1784,7 +1784,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBEAT-003
 
-**the backup sends the archive, never microdata, and only what changed** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_heartbeat_backup.py#L78)
+**the backup sends the archive, never microdata, and only what changed** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_heartbeat_backup.py#L78)
 
 - **Given** a local storage stand-in and an archive holding prices, HBS microdata, the microdata catalogue page and an outbox report
 - **When** the archive is backed up
@@ -1797,7 +1797,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBEAT-004
 
-**the backup's guard refuses microdata even if the filter misses it** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_heartbeat_backup.py#L104)
+**the backup's guard refuses microdata even if the filter misses it** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_heartbeat_backup.py#L104)
 
 - **Given** an archive holding HBS microdata
 - **And** a broken filter that marks nothing as local-only
@@ -1806,7 +1806,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBEAT-005
 
-**the Linux timer runs the job daily at 13:00 Athens time inside the pinned image** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_heartbeat_backup.py#L118)
+**the Linux timer runs the job daily at 13:00 Athens time inside the pinned image** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_heartbeat_backup.py#L118)
 
 - **Given** a configuration with the run at 13:00 and the VM's user, folders and env file
 - **When** the systemd units are written
@@ -1819,7 +1819,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBEAT-006
 
-**the watchdog's verdict on a heartbeat** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_heartbeat_backup.py#L154)
+**the watchdog's verdict on a heartbeat** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_heartbeat_backup.py#L154)
 
 - **Given** the watchdog at 13:00 UTC
 - **When** it judges a heartbeat
@@ -1831,7 +1831,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBEAT-007
 
-**the VM's shell command runs the same container as the timer** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_heartbeat_backup.py#L177)
+**the VM's shell command runs the same container as the timer** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_heartbeat_backup.py#L177)
 
 - **Given** the VM's user, folders and env file
 - **When** the shell command script and the systemd units are written
@@ -1841,7 +1841,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBEAT-008
 
-**the units and the shell command run the configured image, else the pinned one** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_heartbeat_backup.py#L199)
+**the units and the shell command run the configured image, else the pinned one** · [`tests/test_heartbeat_backup.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_heartbeat_backup.py#L199)
 
 - **Given** a configuration with a browser image, and one with no image
 - **When** the units and the shell command are written for each
@@ -1853,7 +1853,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBS-001
 
-**HBS table 1.03 in the old layout (2018)** · [`tests/test_hbs_tables.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_hbs_tables.py#L13)
+**HBS table 1.03 in the old layout (2018)** · [`tests/test_hbs_tables.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_hbs_tables.py#L13)
 
 - **Given** ELSTAT's published HBS table 1.03 for 2018, in the old .xls layout
 - **When** it is parsed for 2018
@@ -1865,7 +1865,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBS-002
 
-**HBS table 1.03 in the new layout (2024)** · [`tests/test_hbs_tables.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_hbs_tables.py#L32)
+**HBS table 1.03 in the new layout (2024)** · [`tests/test_hbs_tables.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_hbs_tables.py#L32)
 
 - **Given** ELSTAT's published HBS table 1.03 for 2024, in the new .xlsx layout
 - **When** it is parsed for 2024
@@ -1875,7 +1875,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBS-003
 
-**the year asked for must match the table's own year** · [`tests/test_hbs_tables.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_hbs_tables.py#L48)
+**the year asked for must match the table's own year** · [`tests/test_hbs_tables.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_hbs_tables.py#L48)
 
 - **Given** the 2024 table
 - **When** it is parsed as 2023
@@ -1883,7 +1883,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-HBS-004
 
-**the V2 comparison excuses only what a known missing item explains** · [`tests/test_hbs_tables.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_hbs_tables.py#L59)
+**the V2 comparison excuses only what a known missing item explains** · [`tests/test_hbs_tables.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_hbs_tables.py#L59)
 
 - **Given** a made-up two-household survey with annual purchases, and a published table with monthly means per household
 - **And** item 07242 published but absent from the survey, so 07, 072 and the total come out short
@@ -1897,7 +1897,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-INDEX-001
 
-**a price rise in one item moves each group by its share** · [`tests/test_module1_index.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_index.py#L31)
+**a price rise in one item moves each group by its share** · [`tests/test_module1_index.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_index.py#L31)
 
 - **Given** made-up prices where food rises 10% through 2022 and nothing else moves
 - **And** baskets for surveys 2008 to 2024 with food at 60% for Q1 and 20% for Q5
@@ -1909,7 +1909,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-INDEX-002
 
-**an item with no index anywhere fails the run** · [`tests/test_module1_index.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_index.py#L54)
+**an item with no index anywhere fails the run** · [`tests/test_module1_index.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_index.py#L54)
 
 - **Given** baskets with an item (05) whose price index stops after 2014
 - **When** the series is built
@@ -1917,7 +1917,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-INDEX-003
 
-**gap rows use the rates as shown** · [`tests/test_module1_index.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_index.py#L69)
+**gap rows use the rates as shown** · [`tests/test_module1_index.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_index.py#L69)
 
 - **Given** the B/Q1 and B/Q5 series
 - **When** their output rows are made
@@ -1925,7 +1925,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-INDEX-004
 
-**values resting on ELSTAT's original tables are flagged** · [`tests/test_module1_index.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_index.py#L82)
+**values resting on ELSTAT's original tables are flagged** · [`tests/test_module1_index.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_index.py#L82)
 
 - **Given** periods on each side of the end of the original tables
 - **When** the quality flag of each measure is read
@@ -1937,7 +1937,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-001
 
-**the first run is always due** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L30)
+**the first run is always due** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L30)
 
 - **Given** no job state (no good run yet)
 - **When** the scheduled job checks whether a run is due, in the morning before the run time
@@ -1945,7 +1945,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-002
 
-**on a release day the run is due only from the run time** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L40)
+**on a release day the run is due only from the run time** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L40)
 
 - **Given** a known release day after the last good run
 - **When** the scheduled job checks at 12:59 Greek time that day
@@ -1955,7 +1955,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-003
 
-**a missed release day is caught up and listed as missed** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L56)
+**a missed release day is caught up and listed as missed** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L56)
 
 - **Given** a release day that passed with no run since the last good run
 - **When** the scheduled job checks two days later, before the run time
@@ -1964,7 +1964,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-004
 
-**no run is due without a release since the last good run** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L69)
+**no run is due without a release since the last good run** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L69)
 
 - **Given** a last good run on the latest known release day
 - **When** the scheduled job checks the next day after the run time
@@ -1972,7 +1972,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-005
 
-**extra release dates in the configuration make a run due** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L80)
+**extra release dates in the configuration make a run due** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L80)
 
 - **Given** no known release dates but an extra release date in the configuration
 - **When** the scheduled job checks on that date after the run time
@@ -1980,7 +1980,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-006
 
-**a full run stores the sources, and a second run stores nothing new** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L146)
+**a full run stores the sources, and a second run stores nothing new** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L146)
 
 - **Given** fake publishers serving trimmed real pages and files
 - **When** the scheduled job runs for the first time
@@ -1992,7 +1992,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-007
 
-**changed reuse terms raise an alert** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L170)
+**changed reuse terms raise an alert** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L170)
 
 - **Given** a first run that stored a publisher's reuse terms page
 - **When** the page changes and a forced run follows
@@ -2001,7 +2001,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-008
 
-**a new year in ELSTAT's microdata catalogue is reported** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L187)
+**a new year in ELSTAT's microdata catalogue is reported** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L187)
 
 - **Given** a first run that stored ELSTAT's microdata catalogue listing HBS 2008 - 2024
 - **When** the catalogue lists 2008 - 2025 and a forced run follows
@@ -2009,7 +2009,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-009
 
-**a run with failures doesn't count as a good run** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L202)
+**a run with failures doesn't count as a good run** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L202)
 
 - **Given** fake publishers where the microdata catalogue page is missing
 - **When** the scheduled job runs
@@ -2018,7 +2018,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-010
 
-**a dry run plans but fetches and stores nothing** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L217)
+**a dry run plans but fetches and stores nothing** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L217)
 
 - **Given** fake publishers
 - **When** the scheduled job runs as a dry run
@@ -2028,7 +2028,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-011
 
-**a morning run doesn't cover that day's release** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L233)
+**a morning run doesn't cover that day's release** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L233)
 
 - **Given** fake publishers
 - **When** a forced run happens at 09:00, before the run time
@@ -2036,7 +2036,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-012
 
-**marking the backup done leaves nothing stored since the mark** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L245)
+**marking the backup done leaves nothing stored since the mark** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L245)
 
 - **Given** an archive filled by a run
 - **When** the backup is marked done
@@ -2044,7 +2044,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-013
 
-**the heartbeat, backup and release build follow a run with new data** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L259)
+**the heartbeat, backup and release build follow a run with new data** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L259)
 
 - **Given** release builds turned on, and stand-ins for the heartbeat, the backup and the release build
 - **When** the scheduled job runs and stores new files
@@ -2058,7 +2058,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-014
 
-**release builds are off by default** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L292)
+**release builds are off by default** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L292)
 
 - **Given** a configuration with no release section
 - **When** the scheduled job runs and stores new files
@@ -2067,7 +2067,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-015
 
-**a day with no run due still exports visit counts and backs them up** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L314)
+**a day with no run due still exports visit counts and backs them up** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L314)
 
 - **Given** a job state with no release due, an analytics stand-in that stores one day of visits and has downloads off, and stand-ins for the backup and heartbeat
 - **When** the scheduled job runs
@@ -2078,7 +2078,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-016
 
-**a lost analytics bookmark is rebuilt from the archive** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L347)
+**a lost analytics bookmark is rebuilt from the archive** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L347)
 
 - **Given** no bookmark in the job state, and stored visit days of which one was a later manual fill of an older day and one is today's
 - **When** the analytics export runs
@@ -2086,7 +2086,7 @@ Examples: `19-suppressed`, `20-flagged`, `49-flagged`, `50-normal`
 
 ### PY-JOB-017
 
-**a failing analytics export alerts only when days are running out** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L366)
+**a failing analytics export alerts only when days are running out** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L366)
 
 - **Given** a visits bookmark that is recent, several days old, or missing
 - **And** an analytics export that fails
@@ -2098,7 +2098,7 @@ Examples: `2026-11-10-0`, `2026-11-07-1`, `None-1`
 
 ### PY-JOB-018
 
-**each analytics feed has its own bookmark and alert** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_job.py#L384)
+**each analytics feed has its own bookmark and alert** · [`tests/test_job.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_job.py#L384)
 
 - **Given** a visits bookmark, no downloads bookmark and a stored downloads day five days back
 - **And** a downloads export that fails
@@ -2112,7 +2112,7 @@ Examples: `2026-11-10-0`, `2026-11-07-1`, `None-1`
 
 ### PY-LABELS-001
 
-**a label loses its notation and keeps its kind** · [`tests/test_export_labels.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_labels.py#L12)
+**a label loses its notation and keeps its kind** · [`tests/test_export_labels.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_labels.py#L12)
 
 - **Given** category labels in English and Greek with a leading code and an optional kind marker
 - **When** each label is cleaned
@@ -2122,7 +2122,7 @@ Examples: `2026-11-10-0`, `2026-11-07-1`, `None-1`
 
 ### PY-LABELS-002
 
-**EU vocabulary names come first, and ELSTAT capitals take the single child's name** · [`tests/test_export_labels.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_labels.py#L45)
+**EU vocabulary names come first, and ELSTAT capitals take the single child's name** · [`tests/test_export_labels.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_labels.py#L45)
 
 - **Given** an EU vocabulary name for one code
 - **And** ELSTAT HBS tables in English and Greek where another code's name is all capitals and its single child has the same words
@@ -2132,7 +2132,7 @@ Examples: `2026-11-10-0`, `2026-11-07-1`, `None-1`
 
 ### PY-LABELS-003
 
-**a name only in capitals, or a missing name, stops the export** · [`tests/test_export_labels.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_labels.py#L62)
+**a name only in capitals, or a missing name, stops the export** · [`tests/test_export_labels.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_labels.py#L62)
 
 - **Given** a code whose ELSTAT name is all capitals and whose single child has different words
 - **When** its labels are built
@@ -2145,7 +2145,7 @@ Examples: `2026-11-10-0`, `2026-11-07-1`, `None-1`
 
 ### PY-LOCAL-001
 
-**ELSTAT microdata files are local-only** · [`tests/test_local_only.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_only.py#L8)
+**ELSTAT microdata files are local-only** · [`tests/test_local_only.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_only.py#L8)
 
 - **Given** an ELSTAT microdata dataset name
 - **When** it is checked
@@ -2155,7 +2155,7 @@ Examples: `puf-hbs-2024`, `puf-lfs-puf-2025a-gr`, `puf-statistics-on-income-and-
 
 ### PY-LOCAL-002
 
-**public files are not local-only** · [`tests/test_local_only.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_only.py#L19)
+**public files are not local-only** · [`tests/test_local_only.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_only.py#L19)
 
 - **Given** a public dataset, including ELSTAT's microdata catalogue page
 - **When** it is checked
@@ -2165,7 +2165,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-LOCAL-003
 
-**a new microdata name is still caught** · [`tests/test_local_only.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_only.py#L34)
+**a new microdata name is still caught** · [`tests/test_local_only.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_only.py#L34)
 
 - **Given** an ELSTAT microdata dataset name not yet in use
 - **When** it is checked
@@ -2173,7 +2173,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-LOCAL-004
 
-**the check refuses a list that includes microdata** · [`tests/test_local_only.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_only.py#L44)
+**the check refuses a list that includes microdata** · [`tests/test_local_only.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_only.py#L44)
 
 - **Given** a list of public datasets
 - **And** a list that also includes puf-hbs-2024
@@ -2186,7 +2186,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-LOCK-001
 
-**the hashed lock files match pyproject.toml's pins** · [`tests/test_lock_files.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_lock_files.py#L33)
+**the hashed lock files match pyproject.toml's pins** · [`tests/test_lock_files.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_lock_files.py#L33)
 
 - **Given** pyproject.toml's base dependencies and extras
 - **And** the dev, local and selenium lock files
@@ -2201,7 +2201,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-MAP-001
 
-**RAS fits both row and column totals where the links allow** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L17)
+**RAS fits both row and column totals where the links allow** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L17)
 
 - **Given** links A→x, A→y and B→y with row totals A 3, B 1 and column totals x 2, y 2
 - **When** the weights are fitted by RAS
@@ -2210,7 +2210,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-MAP-002
 
-**RAS with conflicting totals keeps the rows exact and reports the misfit** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L32)
+**RAS with conflicting totals keeps the rows exact and reports the misfit** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L32)
 
 - **Given** two separate link groups whose row and column totals differ
 - **And** linked totals that no fit can meet (y wants 1.8 but only B, with 1.0, can give to it)
@@ -2221,7 +2221,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-MAP-003
 
-**RAS ignores rows and columns without weight** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L56)
+**RAS ignores rows and columns without weight** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L56)
 
 - **Given** links where one source row and one target column have zero weight
 - **When** the weights are fitted by RAS
@@ -2229,7 +2229,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-MAP-004
 
-**a lone subclass takes its published parent's weight** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L68)
+**a lone subclass takes its published parent's weight** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L68)
 
 - **Given** published weights at class and subclass levels, and the list of COICOP 2018 subclasses
 - **When** the subclass weights are worked out
@@ -2238,7 +2238,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-MAP-005
 
-**the COICOP 2018 table records each link's method and share** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L82)
+**the COICOP 2018 table records each link's method and share** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L82)
 
 - **Given** links of four kinds: a single link, links needing RAS, links whose source has no weight, and links with no weights at all
 - **When** the old-to-2018 table is built from the two sets of weights
@@ -2250,7 +2250,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-MAP-006
 
-**the bridge from the older code lists** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L110)
+**the bridge from the older code lists** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L110)
 
 - **Given** older codes with their labels by year, the newer labels and 2015 spending
 - **When** the bridge to the newer list is built
@@ -2261,7 +2261,7 @@ Examples: `elstat-puf-catalogue`, `elstat-doc-585819`, `eurostat-prc_hicp_minr`
 
 ### PY-MAP-007
 
-**moving a survey to COICOP 2018 keeps each household's total and adds parents** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L149)
+**moving a survey to COICOP 2018 keeps each household's total and adds parents** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L149)
 
 - **Given** a made-up two-household survey in an older classification
 - **When** it is moved to COICOP 2018
@@ -2275,7 +2275,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-MAP-008
 
-**a code with no mapping is refused** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L177)
+**a code with no mapping is refused** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L177)
 
 - **Given** a made-up survey with a code missing from the mapping tables
 - **When** it is moved to COICOP 2018
@@ -2283,7 +2283,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-MAP-009
 
-**the package's mapping tables chain** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L189)
+**the package's mapping tables chain** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L189)
 
 - **Given** the package's two mapping tables
 - **When** they are loaded
@@ -2292,7 +2292,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-MAP-010
 
-**exposure counts only what a split decided** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_mapping.py#L202)
+**exposure counts only what a split decided** · [`tests/test_local_mapping.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_mapping.py#L202)
 
 - **Given** a made-up survey and a table sending 90% of one code to division 01 and 10% to division 02
 - **When** the exposure of each division to the split is worked out
@@ -2304,7 +2304,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-MIGRATE-001
 
-**a dry run changes nothing** · [`tests/test_migrate.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_migrate.py#L38)
+**a dry run changes nothing** · [`tests/test_migrate.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_migrate.py#L38)
 
 - **Given** a made-up home with the earlier name's archive, store, config and keyring password
 - **When** the migration is run as a dry run
@@ -2314,7 +2314,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-MIGRATE-002
 
-**the migration moves the folders, writes the config and copies the password** · [`tests/test_migrate.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_migrate.py#L55)
+**the migration moves the folders, writes the config and copies the password** · [`tests/test_migrate.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_migrate.py#L55)
 
 - **Given** a made-up home with the earlier name's archive, store, config and keyring password
 - **When** the migration is run
@@ -2327,7 +2327,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-MIGRATE-003
 
-**a target folder that already exists is a problem, not a merge** · [`tests/test_migrate.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_migrate.py#L81)
+**a target folder that already exists is a problem, not a merge** · [`tests/test_migrate.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_migrate.py#L81)
 
 - **Given** a made-up home where the new archive folder already exists
 - **When** the migration is run
@@ -2339,7 +2339,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-NOTIFY-001
 
-**without email settings a report goes to the outbox** · [`tests/test_notify_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_notify_schedule.py#L12)
+**without email settings a report goes to the outbox** · [`tests/test_notify_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_notify_schedule.py#L12)
 
 - **Given** a configuration with no email settings
 - **When** a report titled "hello" is sent
@@ -2348,7 +2348,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-NOTIFY-002
 
-**the Windows scheduled task runs the archive job daily at 13:00** · [`tests/test_notify_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_notify_schedule.py#L25)
+**the Windows scheduled task runs the archive job daily at 13:00** · [`tests/test_notify_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_notify_schedule.py#L25)
 
 - **Given** a default configuration and a Windows Python interpreter
 - **When** the Task Scheduler XML is written
@@ -2359,7 +2359,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-NOTIFY-003
 
-**the example configuration parses** · [`tests/test_notify_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_notify_schedule.py#L43)
+**the example configuration parses** · [`tests/test_notify_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_notify_schedule.py#L43)
 
 - **Given** the repository's config.example.toml
 - **When** it is parsed
@@ -2372,7 +2372,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-001
 
-**a first load, then a revision and a withdrawal** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L64)
+**a first load, then a revision and a withdrawal** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L64)
 
 - **Given** an archive with one snapshot of Eurostat's HICP monthly indices
 - **When** the store is updated
@@ -2386,7 +2386,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-002
 
-**observations carry their publication time, its quality and their status** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L101)
+**observations carry their publication time, its quality and their status** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L101)
 
 - **Given** an archive with one HICP snapshot whose Eurostat update time is 2026-09-16 23:00 +02:00
 - **When** the store is updated
@@ -2395,7 +2395,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-003
 
-**an incremental store equals a full rebuild** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L121)
+**an incremental store equals a full rebuild** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L121)
 
 - **Given** an archive with two HICP snapshots
 - **When** one store is updated after each snapshot
@@ -2404,7 +2404,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-004
 
-**two files feed one dataset without withdrawing each other** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L140)
+**two files feed one dataset without withdrawing each other** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L140)
 
 - **Given** an archive with CPI table 07 for 2025 and for 2026, each its own archive dataset
 - **When** the store is updated for elstat:cpi07
@@ -2414,7 +2414,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-005
 
-**table 05 is read from the English file only** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L162)
+**table 05 is read from the English file only** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L162)
 
 - **Given** an archive with CPI table 05 in English and in Greek
 - **When** the store is updated for elstat:cpi05
@@ -2423,7 +2423,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-006
 
-**an older snapshot arriving late rebuilds the dataset** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L182)
+**an older snapshot arriving late rebuilds the dataset** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L182)
 
 - **Given** a store updated from the newer HICP snapshot
 - **When** an older snapshot is archived and the store is updated
@@ -2432,7 +2432,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-007
 
-**a parser change rebuilds the dataset** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L198)
+**a parser change rebuilds the dataset** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L198)
 
 - **Given** a store updated from one HICP snapshot
 - **When** the Eurostat TSV parser's version changes and the store is updated
@@ -2441,7 +2441,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-008
 
-**a store part without a loaded record is dropped** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L214)
+**a store part without a loaded record is dropped** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L214)
 
 - **Given** a store updated from one HICP snapshot
 - **And** an extra Parquet part with no record in loaded.jsonl, as if a crash came before logging
@@ -2450,7 +2450,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-009
 
-**as-of rows come in a fixed order** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L232)
+**as-of rows come in a fixed order** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L232)
 
 - **Given** an archive with one HICP snapshot
 - **When** the store is updated and read as of now on a 1-thread and a 4-thread connection
@@ -2459,7 +2459,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OBS-010
 
-**label files come only from the datasets the store reads** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_observation_store.py#L256)
+**label files come only from the datasets the store reads** · [`tests/test_observation_store.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_observation_store.py#L256)
 
 - **Given** an archive with a Greek table 07 document and an old original table whose file name the label pattern also matches
 - **When** the label files for elstat:cpi07 are listed
@@ -2470,7 +2470,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OETLOCAL-001
 
-**a weights table becomes one row per value, keeping its text** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_oet_local.py#L32)
+**a weights table becomes one row per value, keeping its text** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_oet_local.py#L32)
 
 - **Given** a made-up weights CSV with a spending column, including a "<20" count and an empty standard error
 - **When** it is read as oet-weights
@@ -2482,7 +2482,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OETLOCAL-002
 
-**files from before the spending dimension read as all modes** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_oet_local.py#L56)
+**files from before the spending dimension read as all modes** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_oet_local.py#L56)
 
 - **Given** a made-up weights CSV without a spending column
 - **When** it is read as oet-weights
@@ -2490,7 +2490,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OETLOCAL-003
 
-**duplicate rows and missing columns are refused** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_oet_local.py#L68)
+**duplicate rows and missing columns are refused** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_oet_local.py#L68)
 
 - **Given** a made-up weights CSV with a row repeated
 - **And** a made-up groups CSV missing the people_weighted column
@@ -2500,7 +2500,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OETLOCAL-004
 
-**archived weights and groups tables reach the store** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_oet_local.py#L87)
+**archived weights and groups tables reach the store** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_oet_local.py#L87)
 
 - **Given** made-up weights and groups tables archived under oet-local
 - **When** the store is updated from them
@@ -2510,7 +2510,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OETLOCAL-005
 
-**the CSV writes small counts as text and is repeatable** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_oet_local.py#L111)
+**the CSV writes small counts as text and is repeatable** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_oet_local.py#L111)
 
 - **Given** counts of 19 and 20, and a table with a missing number and a missing text
 - **When** the counts are formatted and the table is written twice as CSV with a header
@@ -2519,7 +2519,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OETLOCAL-006
 
-**a bands file has many periods per series** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_oet_local.py#L128)
+**a bands file has many periods per series** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_oet_local.py#L128)
 
 - **Given** a made-up bands CSV with one series over two months
 - **And** one with the same month twice
@@ -2529,7 +2529,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-OETLOCAL-007
 
-**an income limits file is read per fifth** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_oet_local.py#L147)
+**an income limits file is read per fifth** · [`tests/test_oet_local.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_oet_local.py#L147)
 
 - **Given** a made-up limits CSV for Q1 and Q2, Q2 without a standard error
 - **When** it is read as oet-limits
@@ -2542,7 +2542,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-ORIG-001
 
-**the 2005-based file is put on the 2009 base** · [`tests/test_module1_originals.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_originals.py#L22)
+**the 2005-based file is put on the 2009 base** · [`tests/test_module1_originals.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_originals.py#L22)
 
 - **Given** a made-up 2009 original table on the 2005 base
 - **When** it is put on the 2009 base
@@ -2550,7 +2550,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-ORIG-002
 
-**a subclass takes its class's row, else its group's, else its division's** · [`tests/test_module1_originals.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_originals.py#L34)
+**a subclass takes its class's row, else its group's, else its division's** · [`tests/test_module1_originals.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_originals.py#L34)
 
 - **Given** a made-up 2010 original table with a class, a group and a division row
 - **And** earlier levels with a December 2009 for the group only
@@ -2562,7 +2562,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-ORIG-003
 
-**old item numbers are never matched to subclasses** · [`tests/test_module1_originals.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_originals.py#L54)
+**old item numbers are never matched to subclasses** · [`tests/test_module1_originals.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_originals.py#L54)
 
 - **Given** a made-up 2010 table where old item 07222 (lubricants) is flat while its class (car fuels) rises 30%
 - **When** the table is carried to COICOP 2018
@@ -2575,7 +2575,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PARSE-001
 
-**document links on ELSTAT's CPI page** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parsers.py#L7)
+**document links on ELSTAT's CPI page** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parsers.py#L7)
 
 - **Given** a saved copy of ELSTAT's CPI page
 - **When** its document links are read
@@ -2584,7 +2584,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PARSE-002
 
-**release dates on ELSTAT's calendar** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parsers.py#L20)
+**release dates on ELSTAT's calendar** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parsers.py#L20)
 
 - **Given** a saved copy of ELSTAT's release calendar
 - **When** its release dates are read
@@ -2594,7 +2594,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PARSE-003
 
-**rows of ELSTAT's microdata catalogue** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parsers.py#L35)
+**rows of ELSTAT's microdata catalogue** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parsers.py#L35)
 
 - **Given** a saved copy of ELSTAT's microdata (PUF) catalogue page
 - **When** its rows are read
@@ -2603,7 +2603,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PARSE-004
 
-**a Eurostat dataflow's last update time** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parsers.py#L48)
+**a Eurostat dataflow's last update time** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parsers.py#L48)
 
 - **Given** a saved Eurostat dataflow for prc_hicp_minr
 - **When** its last update is read
@@ -2611,7 +2611,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PARSE-005
 
-**release dates on Eurostat's calendar** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parsers.py#L58)
+**release dates on Eurostat's calendar** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parsers.py#L58)
 
 - **Given** a saved copy of Eurostat's release calendar
 - **When** its release dates are read
@@ -2619,7 +2619,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PARSE-006
 
-**a Eurostat bulk download URL** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parsers.py#L69)
+**a Eurostat bulk download URL** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parsers.py#L69)
 
 - **Given** the dataset code prc_hicp_minr
 - **When** its bulk URL is made
@@ -2627,7 +2627,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PARSE-007
 
-**visible text skips scripts and the title** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parsers.py#L79)
+**visible text skips scripts and the title** · [`tests/test_parsers.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parsers.py#L79)
 
 - **Given** an HTML page with a title, a script and a paragraph with bold text
 - **When** its visible text is taken
@@ -2638,7 +2638,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-001
 
-**each year keeps its own December and borrows one only when missing** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L34)
+**each year keeps its own December and borrows one only when missing** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L34)
 
 - **Given** CPI table 07 rows for 2012 and 2013 from files with no link month, and 2014 from a file with its own December 2013 on another base
 - **When** the CPI blocks are built
@@ -2648,7 +2648,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-002
 
-**two table 07 files for one year are refused** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L51)
+**two table 07 files for one year are refused** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L51)
 
 - **Given** CPI rows for 2014 from two different files
 - **When** the CPI blocks are built
@@ -2656,7 +2656,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-003
 
-**the price update is chained through each December** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L71)
+**the price update is chained through each December** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L71)
 
 - **Given** blocks where 2021 averages 110 and ends at 220, and 2022 and 2023 each rise 10% December to December
 - **When** a subclass priced through division 01 is updated from survey 2021 to index year 2024
@@ -2667,7 +2667,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-004
 
-**which index prices each leaf** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L88)
+**which index prices each leaf** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L88)
 
 - **Given** a basket with games of chance, education not by level, and suppressed food cells
 - **And** a price source with no index for games of chance or education not by level
@@ -2677,7 +2677,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-005
 
-**weights drop and rescale after price-updating** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L106)
+**weights drop and rescale after price-updating** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L106)
 
 - **Given** a basket with food, games of chance and a flat item, and a source with no index for games of chance
 - **When** the 2022 weights are worked out from survey 2021 as final weights
@@ -2687,7 +2687,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-006
 
-**an item that can't be price-updated is refused** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L125)
+**an item that can't be price-updated is refused** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L125)
 
 - **Given** a basket with an item that has no price index
 - **When** the 2024 weights are worked out from survey 2021
@@ -2695,7 +2695,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-007
 
-**imputed rent is priced with actual rents even when its cell is small** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L137)
+**imputed rent is priced with actual rents even when its cell is small** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L137)
 
 - **Given** a basket whose imputed rent subclasses include a suppressed cell
 - **When** the pricing map is made
@@ -2703,7 +2703,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-008
 
-**tutoring's fraction and exclusion with a COICOP 2018 survey** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L151)
+**tutoring's fraction and exclusion with a COICOP 2018 survey** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L151)
 
 - **Given** a basket coded in COICOP 2018 with education by level and not by level
 - **And** leaves including 10501
@@ -2713,7 +2713,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-009
 
-**tutoring exclusion with an older survey uses the group's split** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L167)
+**tutoring exclusion with an older survey uses the group's split** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L167)
 
 - **Given** education leaves totalling 0.10, with a tutoring split of 0.5
 - **When** tutoring is excluded
@@ -2725,7 +2725,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-010
 
-**a tutoring split of 1 leaves zero, not negative, weights** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L190)
+**a tutoring split of 1 leaves zero, not negative, weights** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L190)
 
 - **Given** education leaves whose shares round badly, with a tutoring split of 1.0
 - **When** tutoring is excluded
@@ -2735,7 +2735,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-011
 
-**tutoring is left out only from 2026** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L216)
+**tutoring is left out only from 2026** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L216)
 
 - **Given** a basket with tutoring and the option tutoring "excluded"
 - **When** the weights are worked out for 2025 and for 2026 from same-year surveys
@@ -2746,7 +2746,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PRICES-012
 
-**HICP blocks keep an item only for years it fully prices** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_prices.py#L251)
+**HICP blocks keep an item only for years it fully prices** · [`tests/test_module1_prices.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_prices.py#L251)
 
 - **Given** HICP rows for food over 2014-2015, an item that stops in 2014-12 and one that starts in 2015-12
 - **When** the HICP blocks are built
@@ -2759,7 +2759,7 @@ Examples: `2016-columns0`, `2010-columns1`
 
 ### PY-PUF-001
 
-**every era's PUF layout reads the same** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_puf.py#L75)
+**every era's PUF layout reads the same** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_puf.py#L75)
 
 - **Given** a synthetic HBS PUF of 120 households of two persons, written in one era's layout and archive format
 - **When** the year is read from the archive
@@ -2777,7 +2777,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-PUF-002
 
-**a total that isn't purchases plus non-monetary spending is refused** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_puf.py#L112)
+**a total that isn't purchases plus non-monetary spending is refused** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_puf.py#L112)
 
 - **Given** a synthetic 2016 PUF where one household's division 01 total is off by 1
 - **When** it is read
@@ -2785,7 +2785,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-PUF-003
 
-**a person without a household is refused** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_puf.py#L125)
+**a person without a household is refused** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_puf.py#L125)
 
 - **Given** a synthetic 2016 PUF with a person whose household doesn't exist
 - **When** it is read
@@ -2793,7 +2793,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-PUF-004
 
-**a year not in the archive says how to add it** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_puf.py#L138)
+**a year not in the archive says how to add it** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_puf.py#L138)
 
 - **Given** an empty archive
 - **When** the 2030 survey is read
@@ -2801,7 +2801,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-PUF-005
 
-**an activity code unknown to that year is refused** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_local_puf.py#L149)
+**an activity code unknown to that year is refused** · [`tests/test_local_puf.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_local_puf.py#L149)
 
 - **Given** a synthetic 2016 PUF with a 2020-style activity code
 - **When** it is read
@@ -2812,7 +2812,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REFS-001
 
-**the bibliography's keys are many and tidy** · [`tests/test_references.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_references.py#L10)
+**the bibliography's keys are many and tidy** · [`tests/test_references.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_references.py#L10)
 
 - **Given** the project's bibliography
 - **When** its entries are read
@@ -2821,7 +2821,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REFS-002
 
-**every entry has a title, an author and a way to find it** · [`tests/test_references.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_references.py#L24)
+**every entry has a title, an author and a way to find it** · [`tests/test_references.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_references.py#L24)
 
 - **Given** the project's bibliography
 - **When** each entry is checked
@@ -2830,7 +2830,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REFS-003
 
-**the braces balance** · [`tests/test_references.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_references.py#L40)
+**the braces balance** · [`tests/test_references.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_references.py#L40)
 
 - **Given** the bibliography's text
 - **When** its braces are counted in order
@@ -2839,7 +2839,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REFS-004
 
-**missing citation keys are reported** · [`tests/test_references.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_references.py#L55)
+**missing citation keys are reported** · [`tests/test_references.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_references.py#L55)
 
 - **Given** two keys in the bibliography and one that isn't
 - **When** the missing keys are asked for
@@ -2850,7 +2850,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-001
 
-**a good release build keeps its files and reports the preview** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L71)
+**a good release build keeps its files and reports the preview** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L71)
 
 - **Given** a configuration with release builds on and steps that all succeed
 - **When** a release build runs
@@ -2863,7 +2863,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-002
 
-**a failed step stops the release build and raises an alert** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L98)
+**a failed step stops the release build and raises an alert** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L98)
 
 - **Given** steps where check-v1 fails
 - **When** a release build runs
@@ -2874,7 +2874,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-003
 
-**the upload is a preview version named from the configuration** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L117)
+**the upload is a preview version named from the configuration** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L117)
 
 - **Given** a release configuration
 - **When** the steps of a build are listed
@@ -2885,7 +2885,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-004
 
-**release builds turn on the visit-count beacon** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L135)
+**release builds turn on the visit-count beacon** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L135)
 
 - **Given** no analytics setting in the environment
 - **When** a release step's environment is made
@@ -2893,7 +2893,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-005
 
-**only a good build can be promoted, and it becomes the baseline** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L147)
+**only a good build can be promoted, and it becomes the baseline** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L147)
 
 - **Given** a build that failed at the series step, and a good build
 - **When** the failed build is promoted to staging
@@ -2905,7 +2905,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-006
 
-**pruning keeps the newest builds and the promoted one** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L171)
+**pruning keeps the newest builds and the promoted one** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L171)
 
 - **Given** a configuration that keeps two builds
 - **And** a promoted build followed by three more
@@ -2914,7 +2914,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-007
 
-**the changes since the last release are counted** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L189)
+**the changes since the last release are counted** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L189)
 
 - **Given** an old and a new set of rate outputs, where the new one revises one month by 0.1 points and adds a month
 - **When** the changes are computed
@@ -2923,7 +2923,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-008
 
-**only newly stored files that feed the store trigger a release** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L211)
+**only newly stored files that feed the store trigger a release** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L211)
 
 - **Given** a run that stored a HICP file and a calendar page, and found another HICP file unchanged
 - **When** the files that feed the store are picked
@@ -2931,7 +2931,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-009
 
-**a promote to production deploys the build** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L228)
+**a promote to production deploys the build** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L228)
 
 - **Given** a good build
 - **When** it is promoted to production
@@ -2939,7 +2939,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-010
 
-**a promote to an unknown target is refused** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L242)
+**a promote to an unknown target is refused** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L242)
 
 - **Given** a good build
 - **When** it is promoted to "preview", which is not a target
@@ -2948,7 +2948,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-011
 
-**staging and production serve their own builds** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L257)
+**staging and production serve their own builds** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L257)
 
 - **Given** two good builds, the first promoted to production and the second to staging
 - **When** the promote records are read
@@ -2959,7 +2959,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-012
 
-**a promote record from before targets reads as staging** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L283)
+**a promote record from before targets reads as staging** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L283)
 
 - **Given** an old single promote record
 - **When** the promote records are read
@@ -2968,7 +2968,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-013
 
-**the browser tests run before the upload and again on the preview** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L298)
+**the browser tests run before the upload and again on the preview** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L298)
 
 - **Given** steps that all succeed
 - **When** a release build runs
@@ -2980,7 +2980,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-014
 
-**a build held back by its browser tests publishes nothing and keeps its files** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L321)
+**a build held back by its browser tests publishes nothing and keeps its files** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L321)
 
 - **Given** steps where ui-test fails
 - **When** a release build runs
@@ -2991,7 +2991,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-015
 
-**a retest runs the remaining steps on the build's own files** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L342)
+**a retest runs the remaining steps on the build's own files** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L342)
 
 - **Given** a build held back at ui-test
 - **And** a later build's files left in the site folder
@@ -3004,7 +3004,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-016
 
-**a retest after the upload tests the version already uploaded** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L369)
+**a retest after the upload tests the version already uploaded** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L369)
 
 - **Given** a build that failed at smoke, after its upload
 - **When** it is retested
@@ -3012,7 +3012,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-017
 
-**a retest refuses what a retest can't fix** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L383)
+**a retest refuses what a retest can't fix** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L383)
 
 - **Given** a good build, a build that failed at check-v1, an unknown build id
 - **And** a build held back at ui-test whose browser tests have changed since
@@ -3024,7 +3024,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-018
 
-**a promote is confirmed only when the target serves the build** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L409)
+**a promote is confirmed only when the target serves the build** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L409)
 
 - **Given** a good build and a host that serves each promoted build's files
 - **When** it is promoted to production
@@ -3037,7 +3037,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-019
 
-**a promote to production needs the public address** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L436)
+**a promote to production needs the public address** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L436)
 
 - **Given** a good build and a release configuration with no production address
 - **When** it is promoted to production
@@ -3046,7 +3046,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-020
 
-**the public address is read from the configuration without a trailing slash** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L454)
+**the public address is read from the configuration without a trailing slash** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L454)
 
 - **Given** a configuration whose production address ends in a slash
 - **When** it is parsed
@@ -3055,7 +3055,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-021
 
-**the failing browser tests are named from their results file** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L481)
+**the failing browser tests are named from their results file** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L481)
 
 - **Given** a Playwright results file with a passing test, a failing nested test and an error outside the tests
 - **When** the failures are read
@@ -3065,7 +3065,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-REL-022
 
-**a browser-test failure email names the tests and the report** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_release.py#L499)
+**a browser-test failure email names the tests and the report** · [`tests/test_release.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_release.py#L499)
 
 - **Given** steps where ui-test fails and writes a results file
 - **When** a release build runs
@@ -3078,7 +3078,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SCHED-001
 
-**final weights where the year before is held, else the newest out in January** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_schedule.py#L12)
+**final weights where the year before is held, else the newest out in January** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_schedule.py#L12)
 
 - **Given** surveys 2021 to 2024 and release dates for 2023 and 2024
 - **When** rule N is applied to index years 2022 to 2026
@@ -3087,7 +3087,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SCHED-002
 
-**with no survey out in time, the schedule is empty** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_schedule.py#L27)
+**with no survey out in time, the schedule is empty** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_schedule.py#L27)
 
 - **Given** only survey 2024, released on 2026-04-01
 - **When** rule N is applied to index years 2026 to 2028
@@ -3095,7 +3095,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SCHED-003
 
-**the package's release dates load** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_schedule.py#L38)
+**the package's release dates load** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_schedule.py#L38)
 
 - **Given** the package's survey release dates
 - **When** they are loaded
@@ -3103,7 +3103,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SCHED-004
 
-**rule F's fixed lag starts at the first held survey and never revises** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_schedule.py#L49)
+**rule F's fixed lag starts at the first held survey and never revises** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_schedule.py#L49)
 
 - **Given** surveys 2008 to 2024
 - **When** rule F is applied to index years 2009 to 2026
@@ -3113,7 +3113,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SCHED-005
 
-**rule F's 2026 equals rule N's first estimate on the package's dates** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_schedule.py#L65)
+**rule F's 2026 equals rule N's first estimate on the package's dates** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_schedule.py#L65)
 
 - **Given** surveys 2008 to 2024 and the package's release dates
 - **When** rules N and F are applied to index years 2009 to 2026
@@ -3122,7 +3122,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SCHED-006
 
-**rule U uses the same year and stops at the newest survey** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_schedule.py#L80)
+**rule U uses the same year and stops at the newest survey** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_schedule.py#L80)
 
 - **Given** surveys 2008 to 2024
 - **When** rule U is applied to index years 2009 to 2026
@@ -3131,7 +3131,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SCHED-007
 
-**a missing survey ends rule F rather than skipping a year** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_module1_schedule.py#L94)
+**a missing survey ends rule F rather than skipping a year** · [`tests/test_module1_schedule.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_module1_schedule.py#L94)
 
 - **Given** surveys 2008, 2009, 2011 and 2012
 - **When** rule F is applied to index years 2011 to 2019
@@ -3142,7 +3142,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEDATA-001
 
-**every setting gets its files, and the shared ones are there** · [`tests/test_sitedata.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_sitedata.py#L21)
+**every setting gets its files, and the shared ones are there** · [`tests/test_sitedata.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_sitedata.py#L21)
 
 - **Given** the made-up site data generated through the real export
 - **When** its files are listed
@@ -3152,7 +3152,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEDATA-002
 
-**the country card's two rates agree** · [`tests/test_sitedata.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_sitedata.py#L38)
+**the country card's two rates agree** · [`tests/test_sitedata.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_sitedata.py#L38)
 
 - **Given** the made-up site data
 - **When** its official rate file is read
@@ -3160,7 +3160,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEDATA-003
 
-**the made-up baskets take the special paths** · [`tests/test_sitedata.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_sitedata.py#L49)
+**the made-up baskets take the special paths** · [`tests/test_sitedata.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_sitedata.py#L49)
 
 - **Given** the made-up site data's weights-used downloads
 - **When** they are read for three settings
@@ -3173,7 +3173,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-001
 
-**the calculator file rebuilds every preset exactly** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L39)
+**the calculator file rebuilds every preset exactly** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L39)
 
 - **Given** made-up price blocks for 2008 to 2026-09 and baskets for every calculator preset
 - **And** the index series built for each preset
@@ -3184,7 +3184,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-002
 
-**calculator weights are summed under the index that prices them** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L61)
+**calculator weights are summed under the index that prices them** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L61)
 
 - **Given** a preset series whose 2020 weights price class 012 with the index of 011
 - **When** the preset's 2020 weights are taken for the calculator
@@ -3193,7 +3193,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-003
 
-**the calculator refuses inputs that don't rebuild the series** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L76)
+**the calculator refuses inputs that don't rebuild the series** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L76)
 
 - **Given** preset series where one published month is changed by 0.5
 - **When** the calculator file is built
@@ -3201,7 +3201,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-004
 
-**a setting's series file holds the published values on one month axis** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L104)
+**a setting's series file holds the published values on one month axis** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L104)
 
 - **Given** module 1 outputs written for three groups under the default setting and with weights timing "U"
 - **And** a standard error for the B Q1-Q5 annual gap in 2015-06
@@ -3215,7 +3215,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-005
 
-**downloads add a CSV of every table only for the default setting** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L132)
+**downloads add a CSV of every table only for the default setting** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L132)
 
 - **Given** module 1 outputs written for the default setting and for weights timing "U"
 - **When** the download files are written for the non-default setting
@@ -3226,7 +3226,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-006
 
-**the official annual rate is computed from the levels in two years' files** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L152)
+**the official annual rate is computed from the levels in two years' files** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L152)
 
 - **Given** two years' CPI files, each holding its own months and the previous December
 - **And** ELSTAT's published twelve-month rates for 2026-08 and 2026-09
@@ -3238,7 +3238,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-007
 
-**a disagreement with the official rate is reported, not hidden** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L178)
+**a disagreement with the official rate is reported, not hidden** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L178)
 
 - **Given** levels that give 5.0% and a published rate of 5.1% for the same month
 - **When** the official rate is compared
@@ -3247,7 +3247,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-008
 
-**our rate and the published one keep their own months** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L193)
+**our rate and the published one keep their own months** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L193)
 
 - **Given** levels up to 2026-09 and published rates up to 2026-10
 - **When** the official rate is compared
@@ -3256,7 +3256,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-009
 
-**the official rate refuses a year without the one before** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L210)
+**the official rate refuses a year without the one before** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L210)
 
 - **Given** CPI levels for 2026 only
 - **When** the official rate is compared
@@ -3264,7 +3264,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-010
 
-**one EUR/PPS factor for the year, least bent by rounding** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L221)
+**one EUR/PPS factor for the year, least bent by rounding** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L221)
 
 - **Given** Eurostat's 2025 EU-SILC income limits for Greece in euros and in PPS, each rounded to a whole unit
 - **When** the PPS factor is worked out
@@ -3273,7 +3273,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-011
 
-**the income limits file names the missing Eurostat dataset** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L237)
+**the income limits file names the missing Eurostat dataset** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L237)
 
 - **Given** a store whose observations hold our own HBS limits but no eurostat:ilc_di01 rows
 - **When** the income limits file is made
@@ -3281,7 +3281,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-SITEEXP-012
 
-**the PPS factor refuses limits that don't share one** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_export_site.py#L260)
+**the PPS factor refuses limits that don't share one** · [`tests/test_export_site.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_export_site.py#L260)
 
 - **Given** euro and PPS limits whose ratios differ by more than rounding allows
 - **When** the PPS factor is worked out
@@ -3294,7 +3294,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-TFIVE-001
 
-**the real table 05 for September 2026** · [`tests/test_parse_elstat_table05.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat_table05.py#L16)
+**the real table 05 for September 2026** · [`tests/test_parse_elstat_table05.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat_table05.py#L16)
 
 - **Given** ELSTAT's CPI table 05 as published for September 2026
 - **When** it is parsed
@@ -3308,7 +3308,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-TFIVE-002
 
-**the published rate is its own index ratio except in eight months** · [`tests/test_parse_elstat_table05.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat_table05.py#L46)
+**the published rate is its own index ratio except in eight months** · [`tests/test_parse_elstat_table05.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat_table05.py#L46)
 
 - **Given** the real table 05 for September 2026
 - **When** each published twelve-month rate is compared with the ratio of its index levels
@@ -3317,7 +3317,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-TFIVE-003
 
-**a made-up file in table 05's layout parses** · [`tests/test_parse_elstat_table05.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat_table05.py#L90)
+**a made-up file in table 05's layout parses** · [`tests/test_parse_elstat_table05.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat_table05.py#L90)
 
 - **Given** a made-up table 05 for 1959 to March 1960
 - **When** it is parsed
@@ -3326,7 +3326,7 @@ Examples: `2016-2016-7z-MA04 = household + person number`, `2020-2020-zip-MA04 i
 
 ### PY-TFIVE-004
 
-**a changed layout is refused** · [`tests/test_parse_elstat_table05.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_parse_elstat_table05.py#L102)
+**a changed layout is refused** · [`tests/test_parse_elstat_table05.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_parse_elstat_table05.py#L102)
 
 - **Given** a made-up table 05 with one thing changed: another table's title, another base year, another rate header, months out of order, or a title whose last month doesn't match the data
 - **When** it is parsed
@@ -3339,7 +3339,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-TRES-001
 
-**the build's commit is read from git's own files** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_testresults.py#L20)
+**the build's commit is read from git's own files** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_testresults.py#L20)
 
 - **Given** a repository whose HEAD points to a branch
 - **When** the commit is read with no ref for the branch yet
@@ -3355,7 +3355,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-TRES-002
 
-**a worktree checkout is followed to its repository** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_testresults.py#L49)
+**a worktree checkout is followed to its repository** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_testresults.py#L49)
 
 - **Given** a worktree whose .git file points into the main repository, on a branch whose ref is kept there
 - **When** the worktree's commit is read
@@ -3363,7 +3363,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-TRES-003
 
-**a browser step sends its results first and its meta file last** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_testresults.py#L67)
+**a browser step sends its results first and its meta file last** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_testresults.py#L67)
 
 - **Given** a ui-test step run with a results file and a bucket link
 - **When** its test results are sent
@@ -3374,7 +3374,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-TRES-004
 
-**a promote check sends its meta file alone** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_testresults.py#L91)
+**a promote check sends its meta file alone** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_testresults.py#L91)
 
 - **Given** a promote check with no results file
 - **When** its test results are sent
@@ -3383,7 +3383,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-TRES-005
 
-**sending is off without a link, and failures are returned, not raised** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_testresults.py#L105)
+**sending is off without a link, and failures are returned, not raised** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_testresults.py#L105)
 
 - **Given** a step's test results to send
 - **When** they are sent with no bucket link in the environment
@@ -3401,7 +3401,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-TRES-006
 
-**a release build and its promote send every browser step** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_testresults.py#L170)
+**a release build and its promote send every browser step** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_testresults.py#L170)
 
 - **Given** a release build whose browser steps write results files, and uploads that succeed
 - **When** the release build runs
@@ -3415,7 +3415,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-TRES-007
 
-**a failed browser step is sent too, and a failed upload is only reported** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_testresults.py#L196)
+**a failed browser step is sent too, and a failed upload is only reported** · [`tests/test_testresults.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_testresults.py#L196)
 
 - **Given** uploads that always fail
 - **And** a release build where ui-test fails
@@ -3431,7 +3431,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-VONE-001
 
-**V1 at the finest detail rebuilds Greece's official HICP** · [`tests/test_v1.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_v1.py#L18)
+**V1 at the finest detail rebuilds Greece's official HICP** · [`tests/test_v1.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_v1.py#L18)
 
 - **Given** a committed Greek extract of the HICP indices and item weights
 - **When** V1 is run
@@ -3440,7 +3440,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-VONE-002
 
-**V1 catches a broken engine** · [`tests/test_v1.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_v1.py#L36)
+**V1 catches a broken engine** · [`tests/test_v1.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_v1.py#L36)
 
 - **Given** the Greek extract with food dropped from every year's basket
 - **When** the index is chained and compared with the official one
@@ -3451,7 +3451,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-WIKI-001
 
-**the wiki has its home page and sidebar** · [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_wiki_pages.py#L39)
+**the wiki has its home page and sidebar** · [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_wiki_pages.py#L39)
 
 - **Given** the hand-written wiki pages in wiki/
 - **When** their names are listed
@@ -3459,7 +3459,7 @@ Examples: `change0`, `change1`, `change2`, `change3`, `change4`
 
 ### PY-WIKI-002
 
-**every path a wiki page names exists in the repository** · [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_wiki_pages.py#L49)
+**every path a wiki page names exists in the repository** · [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_wiki_pages.py#L49)
 
 - **Given** a hand-written wiki page
 - **When** the backticked file and folder names in it are collected (with a slash or a known extension, no placeholders)
@@ -3469,7 +3469,7 @@ Examples: `Adding-a-source-or-country.md`, `Architecture.md`, `Design-principles
 
 ### PY-WIKI-003
 
-**every link to another wiki page has a page behind it** · [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/test_wiki_pages.py#L61)
+**every link to another wiki page has a page behind it** · [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/test_wiki_pages.py#L61)
 
 - **Given** a hand-written wiki page
 - **When** its links to other wiki pages are collected (not URLs, absolute paths, relative files or anchors)

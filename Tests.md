@@ -8,7 +8,7 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
-| Push to main (CI, made-up data): 2026-11-07 14:23 | ✓ passed | [`700536f`](https://github.com/agardelakos/traceconomics/commit/700536f4701bbcec820fe7c37ebfb0600bb6f41e)  | 1231 | 0 | 0 | 70 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/42380656744) |
+| Push to main (CI, made-up data): 2026-11-07 14:40 | ✓ passed | [`f6afc31`](https://github.com/agardelakos/traceconomics/commit/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09)  | 1231 | 0 | 0 | 70 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/42382040179) |
 
 ## Cases per suite
 
@@ -19,6 +19,6 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 | [Playwright](Tests-Playwright) | 79 | – |
 | [Vitest](Tests-Vitest) | 65 | – |
 
-Obsolete cases: 0 ([list](Tests-Obsolete)). Recent runs: [Tests-Runs](Tests-Runs). Catalog as of commit [`700536f`](https://github.com/agardelakos/traceconomics/commit/700536f4701bbcec820fe7c37ebfb0600bb6f41e).
+Obsolete cases: 0 ([list](Tests-Obsolete)). Recent runs: [Tests-Runs](Tests-Runs). Catalog as of commit [`f6afc31`](https://github.com/agardelakos/traceconomics/commit/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09).
 
 Legend: ✓ passed, ✗ failed, ≈ passed on a retry, – skipped, · not in that run.

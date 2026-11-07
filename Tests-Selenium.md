@@ -4,101 +4,101 @@
 
 | ID | Title | Last runs on main | Flakiness | Defects |
 |---|---|---|---|---|
-| [SEL-A11Y-001](#sel-a11y-001) | no serious accessibility problem on a desktop | ···✓ | too few runs |  |
-| [SEL-A11Y-002](#sel-a11y-002) | no serious accessibility problem on a phone | ···✓ | too few runs |  |
-| [SEL-A11Y-003](#sel-a11y-003) | no serious accessibility problem with a header menu open | ···✓ | too few runs |  |
-| [SEL-A11Y-004](#sel-a11y-004) | no serious accessibility problem with the phone menu open | ···✓ | too few runs |  |
-| [SEL-CALC-001](#sel-calc-001) | untouched, the result is the published rate | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-002](#sel-calc-002) | every starting group gives its published rate | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-003](#sel-calc-003) | the address picks the starting group | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-004](#sel-calc-004) | an unknown group in the address is ignored | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-005](#sel-calc-005) | a slider changes the result; Reset restores it | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-006](#sel-calc-006) | each slider says whether it moved | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-007](#sel-calc-007) | a new starting group resets the sliders | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-008](#sel-calc-008) | spending entered in euros | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-009](#sel-calc-009) | a wrong amount is marked and ignored | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-010](#sel-calc-010) | the chart shows the starting group, then yours | ✓✓✓✓ | too few runs |  |
-| [SEL-CALC-011](#sel-calc-011) | data that fails to load says so | ✓✓✓✓ | too few runs |  |
-| [SEL-EXPL-001](#sel-expl-001) | the default view shows the published series | ···✓ | too few runs |  |
-| [SEL-EXPL-002](#sel-expl-002) | the data table matches the published series | ···✓ | too few runs |  |
-| [SEL-EXPL-003](#sel-expl-003) | each option goes into the address and out again | ···✓ | too few runs |  |
-| [SEL-EXPL-004](#sel-expl-004) | an option loads its setting; the files link and citation follow | ···✓ | too few runs |  |
-| [SEL-EXPL-005](#sel-expl-005) | the files link leads to the setting's files | ···✓ | too few runs |  |
-| [SEL-EXPL-006](#sel-expl-006) | groups, measure, gap and view go into the address | ···✓ | too few runs |  |
-| [SEL-EXPL-007](#sel-expl-007) | a reload restores the state | ···✓ | too few runs |  |
-| [SEL-EXPL-008](#sel-expl-008) | unknown values in the address fall back to defaults | ···✓ | too few runs |  |
-| [SEL-EXPL-009](#sel-expl-009) | at most six groups, and at least one | ···✓ | too few runs |  |
-| [SEL-EXPL-010](#sel-expl-010) | an option Greece can't have is not offered | ···✓ | too few runs |  |
-| [SEL-EXPL-011](#sel-expl-011) | the gap is only for the annual rate | ···✓ | too few runs |  |
-| [SEL-EXPL-012](#sel-expl-012) | the breakdown view | ···✓ | too few runs |  |
-| [SEL-EXPL-013](#sel-expl-013) | full screen | ···✓ | too few runs |  |
-| [SEL-EXPL-014](#sel-expl-014) | household types are offered and drawn from the series | ···✓ | too few runs |  |
-| [SEL-GRP-001](#sel-grp-001) | the finder shows once scripts run | ···✓ | too few runs |  |
-| [SEL-GRP-002](#sel-grp-002) | the finder places the income in its fifth | ···✓ | too few runs |  |
-| [SEL-GRP-003](#sel-grp-003) | the finder warns near a limit | ···✓ | too few runs |  |
-| [SEL-GRP-004](#sel-grp-004) | home and pension join the groups and the links | ···✓ | too few runs |  |
-| [SEL-GRP-005](#sel-grp-005) | a start link opens the calculator on its group | ···✓ | too few runs |  |
-| [SEL-GRP-006](#sel-grp-006) | the finder ignores what is not an income | ···✓ | too few runs |  |
-| [SEL-GRP-007](#sel-grp-007) | the finder keeps a count out of range in bounds | ···✓ | too few runs |  |
-| [SEL-GRP-008](#sel-grp-008) | the income panel for each listed household | ···✓ | too few runs |  |
-| [SEL-GRP-009](#sel-grp-009) | the income panel for another household, in euros and PPS | ···✓ | too few runs |  |
-| [SEL-GRP-010](#sel-grp-010) | the income panel starts from our limits and says how they are made | ···✓ | too few runs |  |
-| [SEL-GRP-011](#sel-grp-011) | the finder names the household type | ···✓ | too few runs |  |
-| [SEL-GRP-012](#sel-grp-012) | the household section shows each type's share | ···✓ | too few runs |  |
-| [SEL-HOST-001](#sel-host-001) | pages carry the security headers | ···– | too few runs |  |
-| [SEL-HOST-002](#sel-host-002) | data files are open to other sites | ···– | too few runs |  |
-| [SEL-HOST-003](#sel-host-003) | no page breaks the Content Security Policy | ···– | too few runs |  |
-| [SEL-HOST-004](#sel-host-004) | Explore breaks no policy after changes | ···– | too few runs |  |
-| [SEL-LINK-001](#sel-link-001) | each listed page loads with no console error | ···✓ | too few runs |  |
-| [SEL-LINK-002](#sel-link-002) | the sitemap lists only offered languages | ···✓ | too few runs |  |
-| [SEL-LINK-003](#sel-link-003) | every internal link answers | ···✓ | too few runs |  |
-| [SEL-LINK-004](#sel-link-004) | canonical and alternate links point to built pages | ···✓ | too few runs |  |
-| [SEL-NAV-001](#sel-nav-001) | a quick list opens, ticks the current entry and closes with Escape | ···✓ | too few runs |  |
-| [SEL-NAV-002](#sel-nav-002) | a quick list entry goes to its page | ···✓ | too few runs |  |
-| [SEL-NAV-003](#sel-nav-003) | the country list keeps the page the reader is on | ···✓ | too few runs |  |
-| [SEL-NAV-004](#sel-nav-004) | the current section is marked in the header | ···✓ | too few runs |  |
-| [SEL-NAV-005](#sel-nav-005) | a desktop shows the navigation as a row | ···✓ | too few runs |  |
-| [SEL-NAV-006](#sel-nav-006) | the phone menu opens and closes | ···✓ | too few runs |  |
-| [SEL-NAV-007](#sel-nav-007) | a link in the phone menu goes to its page | ···✓ | too few runs |  |
-| [SEL-NAV-008](#sel-nav-008) | the language switch on an English page | ···✓ | too few runs |  |
-| [SEL-NAV-009](#sel-nav-009) | the language switch on a Greek page | ···✓ | too few runs |  |
-| [SEL-NAV-010](#sel-nav-010) | the skip link moves to the content | ···✓ | too few runs |  |
-| [SEL-NAV-011](#sel-nav-011) | the breadcrumbs show the trail and lead home | ···✓ | too few runs |  |
-| [SEL-NAV-012](#sel-nav-012) | a missing page answers 404 | ···✓ | too few runs |  |
-| [SEL-NOJS-001](#sel-nojs-001) | scripts are really off | ···✓ | too few runs |  |
-| [SEL-NOJS-002](#sel-nojs-002) | Explore says it needs scripts | ···✓ | too few runs |  |
-| [SEL-NOJS-003](#sel-nojs-003) | the calculator says it needs scripts | ···✓ | too few runs |  |
-| [SEL-NOJS-004](#sel-nojs-004) | the finder stays hidden; the income table is written | ···✓ | too few runs |  |
-| [SEL-NOJS-005](#sel-nojs-005) | the topic page shows its figures | ···✓ | too few runs |  |
-| [SEL-NOJS-006](#sel-nojs-006) | menus work without scripts | ···✓ | too few runs |  |
-| [SEL-NOJS-007](#sel-nojs-007) | the root offers the languages | ···✓ | too few runs |  |
-| [SEL-PRIV-001](#sel-priv-001) | the finder keeps the income in the page | ···✓ | too few runs |  |
-| [SEL-PRIV-002](#sel-priv-002) | the calculator keeps the euros in the page | ···✓ | too few runs |  |
-| [SEL-PRIV-003](#sel-priv-003) | the calculator's sliders stay in the page | ···✓ | too few runs |  |
-| [SEL-PRIV-004](#sel-priv-004) | the theme is the only thing stored | ···✓ | too few runs |  |
-| [SEL-SMOKE-001](#sel-smoke-001) | each main page loads | ···✓ | too few runs |  |
-| [SEL-SMOKE-002](#sel-smoke-002) | the root goes to English | ···✓ | too few runs |  |
-| [SEL-TERM-001](#sel-term-001) | pointing opens a term's explanation; leaving closes it | ···✓ | too few runs |  |
-| [SEL-TERM-002](#sel-term-002) | the pointer can move into the explanation | ···✓ | too few runs |  |
-| [SEL-TERM-003](#sel-term-003) | a mouse click goes to the term's page | ···✓ | too few runs |  |
-| [SEL-TERM-004](#sel-term-004) | the keyboard opens and closes the explanation | ···✓ | too few runs |  |
-| [SEL-TERM-005](#sel-term-005) | a tap opens the explanation; a tap elsewhere closes it | ···✓ | too few runs |  |
-| [SEL-TERM-006](#sel-term-006) | the glossary's search filters the terms | ···✓ | too few runs |  |
-| [SEL-TERM-007](#sel-term-007) | the glossary's search ignores accents | ···✓ | too few runs |  |
-| [SEL-THEME-001](#sel-theme-001) | the control starts on the device setting | ···✓ | too few runs |  |
-| [SEL-THEME-002](#sel-theme-002) | a theme choice applies and is stored | ···✓ | too few runs |  |
-| [SEL-THEME-003](#sel-theme-003) | the choice holds from page to page | ···✓ | too few runs |  |
-| [SEL-THEME-004](#sel-theme-004) | "device setting" clears the stored choice | ···✓ | too few runs |  |
-| [SEL-THEME-005](#sel-theme-005) | a stored choice applies before the page is drawn | ···✓ | too few runs |  |
-| [SEL-THEME-006](#sel-theme-006) | the device setting follows the system; a choice overrides it | ···✓ | too few runs |  |
-| [SEL-THEME-007](#sel-theme-007) | an unknown stored value means the device setting | ···✓ | too few runs |  |
-| [SEL-THEME-008](#sel-theme-008) | the phone menu's copy stays in step | ···✓ | too few runs |  |
+| [SEL-A11Y-001](#sel-a11y-001) | no serious accessibility problem on a desktop | ···✓✓ | too few runs |  |
+| [SEL-A11Y-002](#sel-a11y-002) | no serious accessibility problem on a phone | ···✓✓ | too few runs |  |
+| [SEL-A11Y-003](#sel-a11y-003) | no serious accessibility problem with a header menu open | ···✓✓ | too few runs |  |
+| [SEL-A11Y-004](#sel-a11y-004) | no serious accessibility problem with the phone menu open | ···✓✓ | too few runs |  |
+| [SEL-CALC-001](#sel-calc-001) | untouched, the result is the published rate | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-002](#sel-calc-002) | every starting group gives its published rate | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-003](#sel-calc-003) | the address picks the starting group | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-004](#sel-calc-004) | an unknown group in the address is ignored | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-005](#sel-calc-005) | a slider changes the result; Reset restores it | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-006](#sel-calc-006) | each slider says whether it moved | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-007](#sel-calc-007) | a new starting group resets the sliders | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-008](#sel-calc-008) | spending entered in euros | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-009](#sel-calc-009) | a wrong amount is marked and ignored | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-010](#sel-calc-010) | the chart shows the starting group, then yours | ✓✓✓✓✓ | 0% |  |
+| [SEL-CALC-011](#sel-calc-011) | data that fails to load says so | ✓✓✓✓✓ | 0% |  |
+| [SEL-EXPL-001](#sel-expl-001) | the default view shows the published series | ···✓✓ | too few runs |  |
+| [SEL-EXPL-002](#sel-expl-002) | the data table matches the published series | ···✓✓ | too few runs |  |
+| [SEL-EXPL-003](#sel-expl-003) | each option goes into the address and out again | ···✓✓ | too few runs |  |
+| [SEL-EXPL-004](#sel-expl-004) | an option loads its setting; the files link and citation follow | ···✓✓ | too few runs |  |
+| [SEL-EXPL-005](#sel-expl-005) | the files link leads to the setting's files | ···✓✓ | too few runs |  |
+| [SEL-EXPL-006](#sel-expl-006) | groups, measure, gap and view go into the address | ···✓✓ | too few runs |  |
+| [SEL-EXPL-007](#sel-expl-007) | a reload restores the state | ···✓✓ | too few runs |  |
+| [SEL-EXPL-008](#sel-expl-008) | unknown values in the address fall back to defaults | ···✓✓ | too few runs |  |
+| [SEL-EXPL-009](#sel-expl-009) | at most six groups, and at least one | ···✓✓ | too few runs |  |
+| [SEL-EXPL-010](#sel-expl-010) | an option Greece can't have is not offered | ···✓✓ | too few runs |  |
+| [SEL-EXPL-011](#sel-expl-011) | the gap is only for the annual rate | ···✓✓ | too few runs |  |
+| [SEL-EXPL-012](#sel-expl-012) | the breakdown view | ···✓✓ | too few runs |  |
+| [SEL-EXPL-013](#sel-expl-013) | full screen | ···✓✓ | too few runs |  |
+| [SEL-EXPL-014](#sel-expl-014) | household types are offered and drawn from the series | ···✓✓ | too few runs |  |
+| [SEL-GRP-001](#sel-grp-001) | the finder shows once scripts run | ···✓✓ | too few runs |  |
+| [SEL-GRP-002](#sel-grp-002) | the finder places the income in its fifth | ···✓✓ | too few runs |  |
+| [SEL-GRP-003](#sel-grp-003) | the finder warns near a limit | ···✓✓ | too few runs |  |
+| [SEL-GRP-004](#sel-grp-004) | home and pension join the groups and the links | ···✓✓ | too few runs |  |
+| [SEL-GRP-005](#sel-grp-005) | a start link opens the calculator on its group | ···✓✓ | too few runs |  |
+| [SEL-GRP-006](#sel-grp-006) | the finder ignores what is not an income | ···✓✓ | too few runs |  |
+| [SEL-GRP-007](#sel-grp-007) | the finder keeps a count out of range in bounds | ···✓✓ | too few runs |  |
+| [SEL-GRP-008](#sel-grp-008) | the income panel for each listed household | ···✓✓ | too few runs |  |
+| [SEL-GRP-009](#sel-grp-009) | the income panel for another household, in euros and PPS | ···✓✓ | too few runs |  |
+| [SEL-GRP-010](#sel-grp-010) | the income panel starts from our limits and says how they are made | ···✓✓ | too few runs |  |
+| [SEL-GRP-011](#sel-grp-011) | the finder names the household type | ···✓✓ | too few runs |  |
+| [SEL-GRP-012](#sel-grp-012) | the household section shows each type's share | ···✓✓ | too few runs |  |
+| [SEL-HOST-001](#sel-host-001) | pages carry the security headers | ···–– | too few runs |  |
+| [SEL-HOST-002](#sel-host-002) | data files are open to other sites | ···–– | too few runs |  |
+| [SEL-HOST-003](#sel-host-003) | no page breaks the Content Security Policy | ···–– | too few runs |  |
+| [SEL-HOST-004](#sel-host-004) | Explore breaks no policy after changes | ···–– | too few runs |  |
+| [SEL-LINK-001](#sel-link-001) | each listed page loads with no console error | ···✓✓ | too few runs |  |
+| [SEL-LINK-002](#sel-link-002) | the sitemap lists only offered languages | ···✓✓ | too few runs |  |
+| [SEL-LINK-003](#sel-link-003) | every internal link answers | ···✓✓ | too few runs |  |
+| [SEL-LINK-004](#sel-link-004) | canonical and alternate links point to built pages | ···✓✓ | too few runs |  |
+| [SEL-NAV-001](#sel-nav-001) | a quick list opens, ticks the current entry and closes with Escape | ···✓✓ | too few runs |  |
+| [SEL-NAV-002](#sel-nav-002) | a quick list entry goes to its page | ···✓✓ | too few runs |  |
+| [SEL-NAV-003](#sel-nav-003) | the country list keeps the page the reader is on | ···✓✓ | too few runs |  |
+| [SEL-NAV-004](#sel-nav-004) | the current section is marked in the header | ···✓✓ | too few runs |  |
+| [SEL-NAV-005](#sel-nav-005) | a desktop shows the navigation as a row | ···✓✓ | too few runs |  |
+| [SEL-NAV-006](#sel-nav-006) | the phone menu opens and closes | ···✓✓ | too few runs |  |
+| [SEL-NAV-007](#sel-nav-007) | a link in the phone menu goes to its page | ···✓✓ | too few runs |  |
+| [SEL-NAV-008](#sel-nav-008) | the language switch on an English page | ···✓✓ | too few runs |  |
+| [SEL-NAV-009](#sel-nav-009) | the language switch on a Greek page | ···✓✓ | too few runs |  |
+| [SEL-NAV-010](#sel-nav-010) | the skip link moves to the content | ···✓✓ | too few runs |  |
+| [SEL-NAV-011](#sel-nav-011) | the breadcrumbs show the trail and lead home | ···✓✓ | too few runs |  |
+| [SEL-NAV-012](#sel-nav-012) | a missing page answers 404 | ···✓✓ | too few runs |  |
+| [SEL-NOJS-001](#sel-nojs-001) | scripts are really off | ···✓✓ | too few runs |  |
+| [SEL-NOJS-002](#sel-nojs-002) | Explore says it needs scripts | ···✓✓ | too few runs |  |
+| [SEL-NOJS-003](#sel-nojs-003) | the calculator says it needs scripts | ···✓✓ | too few runs |  |
+| [SEL-NOJS-004](#sel-nojs-004) | the finder stays hidden; the income table is written | ···✓✓ | too few runs |  |
+| [SEL-NOJS-005](#sel-nojs-005) | the topic page shows its figures | ···✓✓ | too few runs |  |
+| [SEL-NOJS-006](#sel-nojs-006) | menus work without scripts | ···✓✓ | too few runs |  |
+| [SEL-NOJS-007](#sel-nojs-007) | the root offers the languages | ···✓✓ | too few runs |  |
+| [SEL-PRIV-001](#sel-priv-001) | the finder keeps the income in the page | ···✓✓ | too few runs |  |
+| [SEL-PRIV-002](#sel-priv-002) | the calculator keeps the euros in the page | ···✓✓ | too few runs |  |
+| [SEL-PRIV-003](#sel-priv-003) | the calculator's sliders stay in the page | ···✓✓ | too few runs |  |
+| [SEL-PRIV-004](#sel-priv-004) | the theme is the only thing stored | ···✓✓ | too few runs |  |
+| [SEL-SMOKE-001](#sel-smoke-001) | each main page loads | ···✓✓ | too few runs |  |
+| [SEL-SMOKE-002](#sel-smoke-002) | the root goes to English | ···✓✓ | too few runs |  |
+| [SEL-TERM-001](#sel-term-001) | pointing opens a term's explanation; leaving closes it | ···✓✓ | too few runs |  |
+| [SEL-TERM-002](#sel-term-002) | the pointer can move into the explanation | ···✓✓ | too few runs |  |
+| [SEL-TERM-003](#sel-term-003) | a mouse click goes to the term's page | ···✓✓ | too few runs |  |
+| [SEL-TERM-004](#sel-term-004) | the keyboard opens and closes the explanation | ···✓✓ | too few runs |  |
+| [SEL-TERM-005](#sel-term-005) | a tap opens the explanation; a tap elsewhere closes it | ···✓✓ | too few runs |  |
+| [SEL-TERM-006](#sel-term-006) | the glossary's search filters the terms | ···✓✓ | too few runs |  |
+| [SEL-TERM-007](#sel-term-007) | the glossary's search ignores accents | ···✓✓ | too few runs |  |
+| [SEL-THEME-001](#sel-theme-001) | the control starts on the device setting | ···✓✓ | too few runs |  |
+| [SEL-THEME-002](#sel-theme-002) | a theme choice applies and is stored | ···✓✓ | too few runs |  |
+| [SEL-THEME-003](#sel-theme-003) | the choice holds from page to page | ···✓✓ | too few runs |  |
+| [SEL-THEME-004](#sel-theme-004) | "device setting" clears the stored choice | ···✓✓ | too few runs |  |
+| [SEL-THEME-005](#sel-theme-005) | a stored choice applies before the page is drawn | ···✓✓ | too few runs |  |
+| [SEL-THEME-006](#sel-theme-006) | the device setting follows the system; a choice overrides it | ···✓✓ | too few runs |  |
+| [SEL-THEME-007](#sel-theme-007) | an unknown stored value means the device setting | ···✓✓ | too few runs |  |
+| [SEL-THEME-008](#sel-theme-008) | the phone menu's copy stays in step | ···✓✓ | too few runs |  |
 
 ## A11Y
 
 ### SEL-A11Y-001
 
-**no serious accessibility problem on a desktop** · [`tests/selenium/test_a11y.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_a11y.py#L30)
+**no serious accessibility problem on a desktop** · [`tests/selenium/test_a11y.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_a11y.py#L30)
 
 - **Given** one of the main pages, in English or Greek, with the light or dark theme chosen, on a desktop
 - **And** a page that draws a chart has drawn it
@@ -109,7 +109,7 @@ Examples: `-en-light`, `-en-dark`, `-el-light`, `-el-dark`, `about/-en-light`, `
 
 ### SEL-A11Y-002
 
-**no serious accessibility problem on a phone** · [`tests/selenium/test_a11y.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_a11y.py#L46) · tags: phone
+**no serious accessibility problem on a phone** · [`tests/selenium/test_a11y.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_a11y.py#L46) · tags: phone
 
 - **Given** one of the main pages, in English or Greek, with the light or dark theme chosen, on a phone
 - **And** a page that draws a chart has drawn it
@@ -120,7 +120,7 @@ Examples: `-en-light`, `-en-dark`, `-el-light`, `-el-dark`, `about/-en-light`, `
 
 ### SEL-A11Y-003
 
-**no serious accessibility problem with a header menu open** · [`tests/selenium/test_a11y.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_a11y.py#L63)
+**no serious accessibility problem with a header menu open** · [`tests/selenium/test_a11y.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_a11y.py#L63)
 
 - **Given** the topic page in English, with the light or dark theme chosen, on a desktop
 - **When** one of the header's menus (settings, topics or countries) is opened
@@ -131,7 +131,7 @@ Examples: `#settings-menu-light`, `#settings-menu-dark`, `#topic-menu-light`, `#
 
 ### SEL-A11Y-004
 
-**no serious accessibility problem with the phone menu open** · [`tests/selenium/test_a11y.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_a11y.py#L80) · tags: phone
+**no serious accessibility problem with the phone menu open** · [`tests/selenium/test_a11y.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_a11y.py#L80) · tags: phone
 
 - **Given** the topic page in English, with the light or dark theme chosen, on a phone
 - **When** the menu is opened
@@ -145,7 +145,7 @@ Examples: `light`, `dark`
 
 ### SEL-CALC-001
 
-**untouched, the result is the published rate** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L34)
+**untouched, the result is the published rate** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L34)
 
 - **Given** the calculator, opened with nothing changed
 - **When** the result is drawn
@@ -157,7 +157,7 @@ Examples: `en`, `el`
 
 ### SEL-CALC-002
 
-**every starting group gives its published rate** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L57)
+**every starting group gives its published rate** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L57)
 
 - **Given** the calculator in English
 - **When** a starting group is picked
@@ -168,7 +168,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-003
 
-**the address picks the starting group** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L75)
+**the address picks the starting group** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L75)
 
 - **Given** an address with `?from=pensioners/pensioners`
 - **When** the calculator opens
@@ -176,7 +176,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-004
 
-**an unknown group in the address is ignored** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L88)
+**an unknown group in the address is ignored** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L88)
 
 - **Given** an address with `?from=nobody`
 - **When** the calculator opens
@@ -184,7 +184,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-005
 
-**a slider changes the result; Reset restores it** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L100)
+**a slider changes the result; Reset restores it** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L100)
 
 - **Given** the calculator at the poorest fifth's basket
 - **When** the first category goes up 5 points
@@ -195,7 +195,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-006
 
-**each slider says whether it moved** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L137)
+**each slider says whether it moved** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L137)
 
 - **Given** the calculator at a starting group's basket, every slider saying it is the group's
 - **When** one slider moves
@@ -204,7 +204,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-007
 
-**a new starting group resets the sliders** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L154)
+**a new starting group resets the sliders** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L154)
 
 - **Given** a slider moved away from the group's basket
 - **When** renters are picked as the starting group
@@ -213,7 +213,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-008
 
-**spending entered in euros** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L172)
+**spending entered in euros** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L172)
 
 - **Given** the calculator switched to euros a month
 - **When** three categories get 100, 200 and 100 euros
@@ -224,7 +224,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-009
 
-**a wrong amount is marked and ignored** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L206)
+**a wrong amount is marked and ignored** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L206)
 
 - **Given** the calculator in euros
 - **When** an amount that isn't a number is typed, then a valid one
@@ -235,7 +235,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-010
 
-**the chart shows the starting group, then yours** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L235)
+**the chart shows the starting group, then yours** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L235)
 
 - **Given** the calculator drawn
 - **When** a slider moves
@@ -244,7 +244,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-CALC-011
 
-**data that fails to load says so** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_calculator.py#L252) · tags: console_errors
+**data that fails to load says so** · [`tests/selenium/test_calculator.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_calculator.py#L252) · tags: console_errors
 
 - **Given** the calculator's data file blocked
 - **When** the calculator opens
@@ -255,7 +255,7 @@ Examples: `all/all`, `B/Q1`, `B/Q2`, `B/Q3`, `B/Q4`, `B/Q5`, `tenure/renter`, `t
 
 ### SEL-EXPL-001
 
-**the default view shows the published series** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L79)
+**the default view shows the published series** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L79)
 
 - **Given** Explore, opened with nothing changed
 - **When** it has loaded
@@ -269,7 +269,7 @@ Examples: `en`, `el`
 
 ### SEL-EXPL-002
 
-**the data table matches the published series** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L105)
+**the data table matches the published series** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L105)
 
 - **Given** Explore with nothing changed
 - **When** the data table is unfolded
@@ -279,7 +279,7 @@ Examples: `en`, `el`
 
 ### SEL-EXPL-003
 
-**each option goes into the address and out again** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L136)
+**each option goes into the address and out again** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L136)
 
 - **Given** Explore with nothing changed
 - **When** an option is set to a value other than its default
@@ -291,7 +291,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-004
 
-**an option loads its setting; the files link and citation follow** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L159)
+**an option loads its setting; the files link and citation follow** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L159)
 
 - **Given** Explore with nothing changed
 - **When** the spending option is set to all spending
@@ -301,7 +301,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-005
 
-**the files link leads to the setting's files** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L180)
+**the files link leads to the setting's files** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L180)
 
 - **Given** Explore with nothing changed
 - **When** the link to this setting's files is unfolded and followed
@@ -310,7 +310,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-006
 
-**groups, measure, gap and view go into the address** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L197)
+**groups, measure, gap and view go into the address** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L197)
 
 - **Given** Explore with nothing changed
 - **When** the richest fifth is removed and renters are added
@@ -322,7 +322,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-007
 
-**a reload restores the state** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L224)
+**a reload restores the state** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L224)
 
 - **Given** an address asking for all spending, tutoring excluded, three groups, the index as measure and no gap
 - **When** Explore opens
@@ -333,7 +333,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-008
 
-**unknown values in the address fall back to defaults** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L250)
+**unknown values in the address fall back to defaults** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L250)
 
 - **Given** an address with an unknown spending option, an unknown group beside all households, and an unknown measure and view
 - **When** Explore opens
@@ -343,7 +343,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-009
 
-**at most six groups, and at least one** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L268)
+**at most six groups, and at least one** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L268)
 
 - **Given** Explore with its three default groups
 - **When** three more fifths are added
@@ -354,7 +354,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-010
 
-**an option Greece can't have is not offered** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L292)
+**an option Greece can't have is not offered** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L292)
 
 - **Given** Explore with its options unfolded
 - **When** an old link asking for imputed rent by user cost is opened
@@ -363,7 +363,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-011
 
-**the gap is only for the annual rate** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L311)
+**the gap is only for the annual rate** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L311)
 
 - **Given** Explore with nothing changed
 - **When** the index is picked as the measure
@@ -373,7 +373,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-012
 
-**the breakdown view** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L331)
+**the breakdown view** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L331)
 
 - **Given** Explore with the poorest and richest fifths
 - **When** the breakdown view is picked
@@ -385,7 +385,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-013
 
-**full screen** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L361)
+**full screen** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L361)
 
 - **Given** Explore with nothing changed
 - **When** the full screen button is pressed
@@ -395,7 +395,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-EXPL-014
 
-**household types are offered and drawn from the series** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_explore.py#L381)
+**household types are offered and drawn from the series** · [`tests/selenium/test_explore.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_explore.py#L381)
 
 - **Given** an address asking for single adults and two adults with dependent children
 - **When** Explore opens
@@ -407,7 +407,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-GRP-001
 
-**the finder shows once scripts run** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L31)
+**the finder shows once scripts run** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L31)
 
 - **Given** the Groups page in English
 - **When** it has loaded
@@ -417,7 +417,7 @@ Examples: `spending`, `imputed_rent`, `price_source`, `weights_timing`, `tutorin
 
 ### SEL-GRP-002
 
-**the finder places the income in its fifth** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L49)
+**the finder places the income in its fifth** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L49)
 
 - **Given** the group finder
 - **When** a household is entered (people aged 14 or over, children)
@@ -431,7 +431,7 @@ Examples: `1-0-9000-9000-year-en`, `1-0-9000-9000-year-el`, `2-1-1500-1500-month
 
 ### SEL-GRP-003
 
-**the finder warns near a limit** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L84)
+**the finder warns near a limit** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L84)
 
 - **Given** the group finder, for a single adult
 - **When** a yearly income 2% under the limit between the second and third fifths is typed
@@ -440,7 +440,7 @@ Examples: `1-0-9000-9000-year-en`, `1-0-9000-9000-year-el`, `2-1-1500-1500-month
 
 ### SEL-GRP-004
 
-**home and pension join the groups and the links** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L100)
+**home and pension join the groups and the links** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L100)
 
 - **Given** the group finder, for a single adult with a yearly income
 - **When** renting is chosen, and a pension as the main income
@@ -452,7 +452,7 @@ Examples: `1-0-9000-9000-year-en`, `1-0-9000-9000-year-el`, `2-1-1500-1500-month
 
 ### SEL-GRP-005
 
-**a start link opens the calculator on its group** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L129)
+**a start link opens the calculator on its group** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L129)
 
 - **Given** the group finder
 - **When** owning the home is chosen
@@ -461,7 +461,7 @@ Examples: `1-0-9000-9000-year-en`, `1-0-9000-9000-year-el`, `2-1-1500-1500-month
 
 ### SEL-GRP-006
 
-**the finder ignores what is not an income** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L146)
+**the finder ignores what is not an income** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L146)
 
 - **Given** the group finder
 - **When** something that isn't a positive income is typed
@@ -472,7 +472,7 @@ Examples: `abc`, `1,50,0`, `-5`, `0`
 
 ### SEL-GRP-007
 
-**the finder keeps a count out of range in bounds** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L162)
+**the finder keeps a count out of range in bounds** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L162)
 
 - **Given** the group finder
 - **When** far more people than allowed are entered as aged 14 or over
@@ -480,7 +480,7 @@ Examples: `abc`, `1,50,0`, `-5`, `0`
 
 ### SEL-GRP-008
 
-**the income panel for each listed household** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L219)
+**the income panel for each listed household** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L219)
 
 - **Given** the Groups page, in English or Greek
 - **When** one of the listed households is chosen in the income panel
@@ -491,7 +491,7 @@ Examples: `one-1-0-en`, `one-1-0-el`, `two-2-0-en`, `two-2-0-el`, `two_child-2-1
 
 ### SEL-GRP-009
 
-**the income panel for another household, in euros and PPS** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L238)
+**the income panel for another household, in euros and PPS** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L238)
 
 - **Given** the income panel, its other-household fields hidden
 - **When** another household is chosen, and four people aged 14 or over and three children entered
@@ -503,7 +503,7 @@ Examples: `one-1-0-en`, `one-1-0-el`, `two-2-0-en`, `two-2-0-el`, `two_child-2-1
 
 ### SEL-GRP-010
 
-**the income panel starts from our limits and says how they are made** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L271)
+**the income panel starts from our limits and says how they are made** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L271)
 
 - **Given** the published limits, ours and Eurostat's
 - **When** the Groups page opens
@@ -514,7 +514,7 @@ Examples: `one-1-0-en`, `one-1-0-el`, `two-2-0-en`, `two-2-0-el`, `two_child-2-1
 
 ### SEL-GRP-011
 
-**the finder names the household type** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L300)
+**the finder names the household type** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L300)
 
 - **Given** the group finder
 - **When** people aged 14 or over, children and dependants among the older ones are entered
@@ -525,7 +525,7 @@ Examples: `3-0-0`, `3-0-1`, `1-1-0`, `2-0-2`
 
 ### SEL-GRP-012
 
-**the household section shows each type's share** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_groups.py#L321)
+**the household section shows each type's share** · [`tests/selenium/test_groups.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_groups.py#L321)
 
 - **Given** the published household-type file
 - **When** the Groups page opens
@@ -537,7 +537,7 @@ Examples: `3-0-0`, `3-0-1`, `1-1-0`, `2-0-2`
 
 ### SEL-HOST-001
 
-**pages carry the security headers** · [`tests/selenium/test_host.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_host.py#L37) · tags: host, smoke
+**pages carry the security headers** · [`tests/selenium/test_host.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_host.py#L37) · tags: host, smoke
 
 - **Given** a page served by a host that applies the site's headers file
 - **When** it is fetched
@@ -547,7 +547,7 @@ Examples: `/en/`, `/en/gr/inflation-by-group/explore/`, `/en/data/gr/`
 
 ### SEL-HOST-002
 
-**data files are open to other sites** · [`tests/selenium/test_host.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_host.py#L52) · tags: host, smoke
+**data files are open to other sites** · [`tests/selenium/test_host.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_host.py#L52) · tags: host, smoke
 
 - **Given** the default setting's series file, served by the host
 - **When** it is fetched
@@ -556,7 +556,7 @@ Examples: `/en/`, `/en/gr/inflation-by-group/explore/`, `/en/data/gr/`
 
 ### SEL-HOST-003
 
-**no page breaks the Content Security Policy** · [`tests/selenium/test_host.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_host.py#L67) · tags: host, smoke
+**no page breaks the Content Security Policy** · [`tests/selenium/test_host.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_host.py#L67) · tags: host, smoke
 
 - **Given** a page the sitemap lists, served by the host
 - **When** it opens in the browser
@@ -566,7 +566,7 @@ Examples: `/en/`, `/en/about/`, `/en/countries/`, `/en/data/`, `/en/data/gr/`, `
 
 ### SEL-HOST-004
 
-**Explore breaks no policy after changes** · [`tests/selenium/test_host.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_host.py#L81) · tags: host, smoke
+**Explore breaks no policy after changes** · [`tests/selenium/test_host.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_host.py#L81) · tags: host, smoke
 
 - **Given** Explore, served by the host
 - **When** renters are added, the breakdown view is shown and then the view over time
@@ -579,7 +579,7 @@ Examples: `/en/`, `/en/about/`, `/en/countries/`, `/en/data/`, `/en/data/gr/`, `
 
 ### SEL-LINK-001
 
-**each listed page loads with no console error** · [`tests/selenium/test_links.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_links.py#L61)
+**each listed page loads with no console error** · [`tests/selenium/test_links.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_links.py#L61)
 
 - **Given** a page the sitemap lists, or its Greek twin
 - **When** it opens in the browser
@@ -590,7 +590,7 @@ Examples: `/en/`, `/en/about/`, `/en/countries/`, `/en/data/`, `/en/data/gr/`, `
 
 ### SEL-LINK-002
 
-**the sitemap lists only offered languages** · [`tests/selenium/test_links.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_links.py#L74)
+**the sitemap lists only offered languages** · [`tests/selenium/test_links.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_links.py#L74)
 
 - **Given** the built sitemap
 - **When** its pages are read
@@ -599,7 +599,7 @@ Examples: `/en/`, `/en/about/`, `/en/countries/`, `/en/data/`, `/en/data/gr/`, `
 
 ### SEL-LINK-003
 
-**every internal link answers** · [`tests/selenium/test_links.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_links.py#L86)
+**every internal link answers** · [`tests/selenium/test_links.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_links.py#L86)
 
 - **Given** every page the sitemap lists and its Greek twin, each answering 200
 - **When** each link on them to the site itself is fetched
@@ -609,7 +609,7 @@ Examples: `/en/`, `/en/about/`, `/en/countries/`, `/en/data/`, `/en/data/gr/`, `
 
 ### SEL-LINK-004
 
-**canonical and alternate links point to built pages** · [`tests/selenium/test_links.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_links.py#L122)
+**canonical and alternate links point to built pages** · [`tests/selenium/test_links.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_links.py#L122)
 
 - **Given** every page the sitemap lists and its Greek twin
 - **When** their canonical and alternate links are read
@@ -621,7 +621,7 @@ Examples: `/en/`, `/en/about/`, `/en/countries/`, `/en/data/`, `/en/data/gr/`, `
 
 ### SEL-NAV-001
 
-**a quick list opens, ticks the current entry and closes with Escape** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L20)
+**a quick list opens, ticks the current entry and closes with Escape** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L20)
 
 - **Given** Explore, in English or Greek
 - **When** the arrow next to Topics or Countries is pressed
@@ -634,7 +634,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-002
 
-**a quick list entry goes to its page** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L46)
+**a quick list entry goes to its page** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L46)
 
 - **Given** the About page
 - **When** the countries' quick list is opened and Greece is picked
@@ -642,7 +642,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-003
 
-**the country list keeps the page the reader is on** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L60)
+**the country list keeps the page the reader is on** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L60)
 
 - **Given** the calculator for Greece
 - **When** the countries' quick list is read
@@ -650,7 +650,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-004
 
-**the current section is marked in the header** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L72)
+**the current section is marked in the header** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L72)
 
 - **Given** the glossary
 - **When** its header's navigation is read
@@ -660,7 +660,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-005
 
-**a desktop shows the navigation as a row** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L89)
+**a desktop shows the navigation as a row** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L89)
 
 - **Given** a desktop
 - **When** the home page opens
@@ -669,7 +669,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-006
 
-**the phone menu opens and closes** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L103) · tags: phone
+**the phone menu opens and closes** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L103) · tags: phone
 
 - **Given** the About page on a phone
 - **When** the menu button is pressed
@@ -680,7 +680,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-007
 
-**a link in the phone menu goes to its page** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L127) · tags: phone
+**a link in the phone menu goes to its page** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L127) · tags: phone
 
 - **Given** the home page on a phone, with the menu open
 - **When** the Glossary link is picked
@@ -688,7 +688,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-008
 
-**the language switch on an English page** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L141)
+**the language switch on an English page** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L141)
 
 - **Given** the English About page
 - **When** the language switch is read
@@ -697,7 +697,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-009
 
-**the language switch on a Greek page** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L157)
+**the language switch on a Greek page** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L157)
 
 - **Given** the Greek About page
 - **When** English is picked in the language switch
@@ -706,7 +706,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-010
 
-**the skip link moves to the content** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L172)
+**the skip link moves to the content** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L172)
 
 - **Given** the About page
 - **When** Tab is pressed once
@@ -716,7 +716,7 @@ Examples: `topics-#topic-menu-inflation-by-group-en`, `topics-#topic-menu-inflat
 
 ### SEL-NAV-011
 
-**the breadcrumbs show the trail and lead home** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L190)
+**the breadcrumbs show the trail and lead home** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L190)
 
 - **Given** a page below the home page
 - **When** its breadcrumbs are read
@@ -728,7 +728,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-NAV-012
 
-**a missing page answers 404** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_nav.py#L212)
+**a missing page answers 404** · [`tests/selenium/test_nav.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_nav.py#L212)
 
 - **Given** an address the site doesn't have
 - **When** it is fetched
@@ -739,7 +739,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-NOJS-001
 
-**scripts are really off** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_noscript.py#L10)
+**scripts are really off** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_noscript.py#L10)
 
 - **Given** the browser with scripts turned off
 - **When** the English home page opens
@@ -748,7 +748,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-NOJS-002
 
-**Explore says it needs scripts** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_noscript.py#L23)
+**Explore says it needs scripts** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_noscript.py#L23)
 
 - **Given** the browser with scripts turned off
 - **When** Explore opens
@@ -757,7 +757,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-NOJS-003
 
-**the calculator says it needs scripts** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_noscript.py#L40)
+**the calculator says it needs scripts** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_noscript.py#L40)
 
 - **Given** the browser with scripts turned off
 - **When** the calculator opens
@@ -766,7 +766,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-NOJS-004
 
-**the finder stays hidden; the income table is written** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_noscript.py#L55)
+**the finder stays hidden; the income table is written** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_noscript.py#L55)
 
 - **Given** the browser with scripts turned off
 - **When** the Groups page opens
@@ -776,7 +776,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-NOJS-005
 
-**the topic page shows its figures** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_noscript.py#L74)
+**the topic page shows its figures** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_noscript.py#L74)
 
 - **Given** the browser with scripts turned off
 - **When** the topic page opens
@@ -784,7 +784,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-NOJS-006
 
-**menus work without scripts** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_noscript.py#L85)
+**menus work without scripts** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_noscript.py#L85)
 
 - **Given** the browser with scripts turned off, on the About page
 - **When** the arrow next to Topics is pressed
@@ -792,7 +792,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-NOJS-007
 
-**the root offers the languages** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_noscript.py#L99)
+**the root offers the languages** · [`tests/selenium/test_noscript.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_noscript.py#L99)
 
 - **Given** the browser with scripts turned off
 - **When** the site's root address opens
@@ -804,7 +804,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-PRIV-001
 
-**the finder keeps the income in the page** · [`tests/selenium/test_privacy.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_privacy.py#L38)
+**the finder keeps the income in the page** · [`tests/selenium/test_privacy.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_privacy.py#L38)
 
 - **Given** the group finder
 - **When** an income is typed and renting is chosen
@@ -816,7 +816,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-PRIV-002
 
-**the calculator keeps the euros in the page** · [`tests/selenium/test_privacy.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_privacy.py#L66)
+**the calculator keeps the euros in the page** · [`tests/selenium/test_privacy.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_privacy.py#L66)
 
 - **Given** the calculator, switched to euros a month
 - **When** two amounts are typed and totalled
@@ -827,7 +827,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-PRIV-003
 
-**the calculator's sliders stay in the page** · [`tests/selenium/test_privacy.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_privacy.py#L91)
+**the calculator's sliders stay in the page** · [`tests/selenium/test_privacy.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_privacy.py#L91)
 
 - **Given** the calculator
 - **When** the first slider moves
@@ -837,7 +837,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-PRIV-004
 
-**the theme is the only thing stored** · [`tests/selenium/test_privacy.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_privacy.py#L112)
+**the theme is the only thing stored** · [`tests/selenium/test_privacy.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_privacy.py#L112)
 
 - **Given** the English home page
 - **When** the dark theme is picked
@@ -851,7 +851,7 @@ Examples: `/en/glossary/-trail0`, `/en/data/gr/-trail1`
 
 ### SEL-SMOKE-001
 
-**each main page loads** · [`tests/selenium/test_smoke.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_smoke.py#L15) · tags: smoke
+**each main page loads** · [`tests/selenium/test_smoke.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_smoke.py#L15) · tags: smoke
 
 - **Given** one of the main pages, in English or Greek
 - **When** it opens
@@ -864,7 +864,7 @@ Examples: `-en`, `-el`, `about/-en`, `about/-el`, `countries/-en`, `countries/-e
 
 ### SEL-SMOKE-002
 
-**the root goes to English** · [`tests/selenium/test_smoke.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_smoke.py#L35) · tags: smoke
+**the root goes to English** · [`tests/selenium/test_smoke.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_smoke.py#L35) · tags: smoke
 
 - **Given** the site's root address
 - **When** it opens
@@ -875,7 +875,7 @@ Examples: `-en`, `-el`, `about/-en`, `about/-el`, `countries/-en`, `countries/-e
 
 ### SEL-TERM-001
 
-**pointing opens a term's explanation; leaving closes it** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_terms.py#L21)
+**pointing opens a term's explanation; leaving closes it** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_terms.py#L21)
 
 - **Given** a term with an explanation on the Groups page
 - **When** the mouse points at it
@@ -885,7 +885,7 @@ Examples: `-en`, `-el`, `about/-en`, `about/-el`, `countries/-en`, `countries/-e
 
 ### SEL-TERM-002
 
-**the pointer can move into the explanation** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_terms.py#L38)
+**the pointer can move into the explanation** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_terms.py#L38)
 
 - **Given** a term's explanation opened by pointing at the term
 - **When** the mouse moves into the explanation
@@ -893,7 +893,7 @@ Examples: `-en`, `-el`, `about/-en`, `about/-el`, `countries/-en`, `countries/-e
 
 ### SEL-TERM-003
 
-**a mouse click goes to the term's page** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_terms.py#L55)
+**a mouse click goes to the term's page** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_terms.py#L55)
 
 - **Given** a term with an explanation on the Groups page
 - **When** it is clicked with the mouse
@@ -901,7 +901,7 @@ Examples: `-en`, `-el`, `about/-en`, `about/-el`, `countries/-en`, `countries/-e
 
 ### SEL-TERM-004
 
-**the keyboard opens and closes the explanation** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_terms.py#L68)
+**the keyboard opens and closes the explanation** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_terms.py#L68)
 
 - **Given** a term on the Groups page, focused from the keyboard
 - **When** Enter is pressed
@@ -913,7 +913,7 @@ Examples: `escape`, `enter`
 
 ### SEL-TERM-005
 
-**a tap opens the explanation; a tap elsewhere closes it** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_terms.py#L88) · tags: phone
+**a tap opens the explanation; a tap elsewhere closes it** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_terms.py#L88) · tags: phone
 
 - **Given** a term on the Groups page, on a phone
 - **When** the term is tapped
@@ -923,7 +923,7 @@ Examples: `escape`, `enter`
 
 ### SEL-TERM-006
 
-**the glossary's search filters the terms** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_terms.py#L113)
+**the glossary's search filters the terms** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_terms.py#L113)
 
 - **Given** the English glossary, every term shown
 - **When** "quintile" is typed in the search
@@ -935,7 +935,7 @@ Examples: `escape`, `enter`
 
 ### SEL-TERM-007
 
-**the glossary's search ignores accents** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_terms.py#L139)
+**the glossary's search ignores accents** · [`tests/selenium/test_terms.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_terms.py#L139)
 
 - **Given** the Greek glossary
 - **When** the Greek word for inflation is typed without its accent
@@ -946,7 +946,7 @@ Examples: `escape`, `enter`
 
 ### SEL-THEME-001
 
-**the control starts on the device setting** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_theme.py#L32)
+**the control starts on the device setting** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_theme.py#L32)
 
 - **Given** a first visit
 - **When** the English home page opens
@@ -955,7 +955,7 @@ Examples: `escape`, `enter`
 
 ### SEL-THEME-002
 
-**a theme choice applies and is stored** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_theme.py#L46)
+**a theme choice applies and is stored** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_theme.py#L46)
 
 - **Given** the About page, in English or Greek
 - **When** a theme, light or dark, is picked in the settings menu
@@ -966,7 +966,7 @@ Examples: `light-en`, `light-el`, `dark-en`, `dark-el`
 
 ### SEL-THEME-003
 
-**the choice holds from page to page** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_theme.py#L62)
+**the choice holds from page to page** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_theme.py#L62)
 
 - **Given** the dark theme picked on the home page
 - **When** the Glossary link in the header is followed
@@ -975,7 +975,7 @@ Examples: `light-en`, `light-el`, `dark-en`, `dark-el`
 
 ### SEL-THEME-004
 
-**"device setting" clears the stored choice** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_theme.py#L79)
+**"device setting" clears the stored choice** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_theme.py#L79)
 
 - **Given** the light theme picked
 - **When** "device setting" is picked
@@ -984,7 +984,7 @@ Examples: `light-en`, `light-el`, `dark-en`, `dark-el`
 
 ### SEL-THEME-005
 
-**a stored choice applies before the page is drawn** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_theme.py#L95)
+**a stored choice applies before the page is drawn** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_theme.py#L95)
 
 - **Given** dark stored as the theme
 - **When** the page loads again
@@ -992,7 +992,7 @@ Examples: `light-en`, `light-el`, `dark-en`, `dark-el`
 
 ### SEL-THEME-006
 
-**the device setting follows the system; a choice overrides it** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_theme.py#L111)
+**the device setting follows the system; a choice overrides it** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_theme.py#L111)
 
 - **Given** the home page on the device setting, with a light background
 - **When** the device switches to dark
@@ -1004,7 +1004,7 @@ Examples: `light-en`, `light-el`, `dark-en`, `dark-el`
 
 ### SEL-THEME-007
 
-**an unknown stored value means the device setting** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_theme.py#L133)
+**an unknown stored value means the device setting** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_theme.py#L133)
 
 - **Given** a theme stored that doesn't exist
 - **When** the page loads again
@@ -1013,7 +1013,7 @@ Examples: `light-en`, `light-el`, `dark-en`, `dark-el`
 
 ### SEL-THEME-008
 
-**the phone menu's copy stays in step** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/700536f4701bbcec820fe7c37ebfb0600bb6f41e/tests/selenium/test_theme.py#L148) · tags: phone
+**the phone menu's copy stays in step** · [`tests/selenium/test_theme.py`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/tests/selenium/test_theme.py#L148) · tags: phone
 
 - **Given** the home page on a phone, with the menu open
 - **When** dark is picked in the menu's theme control
