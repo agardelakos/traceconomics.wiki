@@ -4,31 +4,31 @@
 
 | ID | Title | Last runs on main | Flakiness | Defects |
 |---|---|---|---|---|
-| [PY-ENG-001](#py-eng-001) | a code's ancestors stop at the division | ✓ | too few runs |  |
-| [PY-ENG-002](#py-eng-002) | the leaves are the finest codes with a weight | ✓ | too few runs |  |
-| [PY-ENG-003](#py-eng-003) | a negative weight is refused | ✓ | too few runs |  |
-| [PY-ENG-004](#py-eng-004) | weights at one level of the tree | ✓ | too few runs |  |
-| [PY-ENG-005](#py-eng-005) | one link of a two-item basket | ✓ | too few runs |  |
-| [PY-ENG-006](#py-eng-006) | weights in any unit give the same link | ✓ | too few runs |  |
-| [PY-ENG-007](#py-eng-007) | price indices on different bases give the same link | ✓ | too few runs |  |
-| [PY-ENG-008](#py-eng-008) | an item without an index is priced with its parent | ✓ | too few runs |  |
-| [PY-ENG-009](#py-eng-009) | an item with no index anywhere is left out and reported | ✓ | too few runs |  |
-| [PY-ENG-010](#py-eng-010) | the all-items index is never a fallback | ✓ | too few runs |  |
-| [PY-ENG-011](#py-eng-011) | chain-linking at December across a weight change | ✓ | too few runs |  |
-| [PY-ENG-012](#py-eng-012) | the chain stops where a December or a year's weights are missing | ✓ | too few runs |  |
-| [PY-ENG-013](#py-eng-013) | periods limit what is computed | ✓ | too few runs |  |
-| [PY-ENG-014](#py-eng-014) | annual and monthly rates | ✓ | too few runs |  |
-| [PY-ENG-015](#py-eng-015) | the annual average rate compares yearly averages | ✓ | too few runs |  |
-| [PY-ENG-016](#py-eng-016) | rebasing keeps every rate | ✓ | too few runs |  |
-| [PY-ENG-017](#py-eng-017) | each year links to its own file's December | ✓ | too few runs |  |
-| [PY-ENG-018](#py-eng-018) | the pricing map prices an item with another code | ✓ | too few runs |  |
-| [PY-ENG-019](#py-eng-019) | the pricing map's drop takes an item out and rescales | ✓ | too few runs |  |
+| [PY-ENG-001](#py-eng-001) | a code's ancestors stop at the division | ✓✓ | too few runs |  |
+| [PY-ENG-002](#py-eng-002) | the leaves are the finest codes with a weight | ✓✓ | too few runs |  |
+| [PY-ENG-003](#py-eng-003) | a negative weight is refused | ✓✓ | too few runs |  |
+| [PY-ENG-004](#py-eng-004) | weights at one level of the tree | ✓✓ | too few runs |  |
+| [PY-ENG-005](#py-eng-005) | one link of a two-item basket | ✓✓ | too few runs |  |
+| [PY-ENG-006](#py-eng-006) | weights in any unit give the same link | ✓✓ | too few runs |  |
+| [PY-ENG-007](#py-eng-007) | price indices on different bases give the same link | ✓✓ | too few runs |  |
+| [PY-ENG-008](#py-eng-008) | an item without an index is priced with its parent | ✓✓ | too few runs |  |
+| [PY-ENG-009](#py-eng-009) | an item with no index anywhere is left out and reported | ✓✓ | too few runs |  |
+| [PY-ENG-010](#py-eng-010) | the all-items index is never a fallback | ✓✓ | too few runs |  |
+| [PY-ENG-011](#py-eng-011) | chain-linking at December across a weight change | ✓✓ | too few runs |  |
+| [PY-ENG-012](#py-eng-012) | the chain stops where a December or a year's weights are missing | ✓✓ | too few runs |  |
+| [PY-ENG-013](#py-eng-013) | periods limit what is computed | ✓✓ | too few runs |  |
+| [PY-ENG-014](#py-eng-014) | annual and monthly rates | ✓✓ | too few runs |  |
+| [PY-ENG-015](#py-eng-015) | the annual average rate compares yearly averages | ✓✓ | too few runs |  |
+| [PY-ENG-016](#py-eng-016) | rebasing keeps every rate | ✓✓ | too few runs |  |
+| [PY-ENG-017](#py-eng-017) | each year links to its own file's December | ✓✓ | too few runs |  |
+| [PY-ENG-018](#py-eng-018) | the pricing map prices an item with another code | ✓✓ | too few runs |  |
+| [PY-ENG-019](#py-eng-019) | the pricing map's drop takes an item out and rescales | ✓✓ | too few runs |  |
 
 ## ENG
 
 ### PY-ENG-001
 
-**a code's ancestors stop at the division** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L16)
+**a code's ancestors stop at the division** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L16)
 
 - **Given** a five-digit COICOP code and a division code
 - **When** their ancestors are listed
@@ -37,7 +37,7 @@
 
 ### PY-ENG-002
 
-**the leaves are the finest codes with a weight** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L28)
+**the leaves are the finest codes with a weight** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L28)
 
 - **Given** weights at several levels, a zero-weight group and a special aggregate
 - **When** the leaves are taken
@@ -47,7 +47,7 @@
 
 ### PY-ENG-003
 
-**a negative weight is refused** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L41)
+**a negative weight is refused** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L41)
 
 - **Given** a weight below zero
 - **When** the leaves are taken
@@ -55,7 +55,7 @@
 
 ### PY-ENG-004
 
-**weights at one level of the tree** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L52)
+**weights at one level of the tree** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L52)
 
 - **Given** weights at the division, group and class levels
 - **When** the group level is asked for
@@ -63,7 +63,7 @@
 
 ### PY-ENG-005
 
-**one link of a two-item basket** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L64)
+**one link of a two-item basket** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L64)
 
 - **Given** 60% food up 10% and 40% clothing flat between December and January
 - **When** the January link is computed
@@ -71,7 +71,7 @@
 
 ### PY-ENG-006
 
-**weights in any unit give the same link** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L76)
+**weights in any unit give the same link** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L76)
 
 - **Given** the two-item basket with weights 3 and 2 instead of 600 and 400
 - **When** the link is computed
@@ -79,7 +79,7 @@
 
 ### PY-ENG-007
 
-**price indices on different bases give the same link** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L87)
+**price indices on different bases give the same link** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L87)
 
 - **Given** food on one base year and clothing on another, with the same movements
 - **When** the link is computed
@@ -87,7 +87,7 @@
 
 ### PY-ENG-008
 
-**an item without an index is priced with its parent** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L99)
+**an item without an index is priced with its parent** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L99)
 
 - **Given** a class with two subclasses, one of which has no index
 - **When** the year is chained
@@ -97,7 +97,7 @@
 
 ### PY-ENG-009
 
-**an item with no index anywhere is left out and reported** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L116)
+**an item with no index anywhere is left out and reported** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L116)
 
 - **Given** a basket where one division has no index at any level
 - **When** the year is chained
@@ -107,7 +107,7 @@
 
 ### PY-ENG-010
 
-**the all-items index is never a fallback** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L132)
+**the all-items index is never a fallback** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L132)
 
 - **Given** an item without an index and an all-items index that moved
 - **When** the year is chained
@@ -115,7 +115,7 @@
 
 ### PY-ENG-011
 
-**chain-linking at December across a weight change** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L146)
+**chain-linking at December across a weight change** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L146)
 
 - **Given** two years with different weights and prices that move in December and January
 - **When** the two years are chained
@@ -124,7 +124,7 @@
 
 ### PY-ENG-012
 
-**the chain stops where a December or a year's weights are missing** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L167)
+**the chain stops where a December or a year's weights are missing** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L167)
 
 - **Given** prices without December 2025
 - **When** two years are chained, then again without the second year's weights
@@ -133,7 +133,7 @@
 
 ### PY-ENG-013
 
-**periods limit what is computed** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L182)
+**periods limit what is computed** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L182)
 
 - **Given** prices for two months
 - **When** the chain is asked for January only
@@ -141,7 +141,7 @@
 
 ### PY-ENG-014
 
-**annual and monthly rates** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L200)
+**annual and monthly rates** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L200)
 
 - **Given** an index flat at 100 in 2024 that rises by one point a month in 2025
 - **When** the rates are computed
@@ -151,7 +151,7 @@
 
 ### PY-ENG-015
 
-**the annual average rate compares yearly averages** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L215)
+**the annual average rate compares yearly averages** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L215)
 
 - **Given** two years of monthly index levels
 - **When** the annual average rate is computed
@@ -161,7 +161,7 @@
 
 ### PY-ENG-016
 
-**rebasing keeps every rate** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L236)
+**rebasing keeps every rate** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L236)
 
 - **Given** an index
 - **When** it is rebased to 2025 = 100
@@ -170,7 +170,7 @@
 
 ### PY-ENG-017
 
-**each year links to its own file's December** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L251)
+**each year links to its own file's December** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L251)
 
 - **Given** December 2024 printed on different bases in the 2024 and the 2025 files
 - **When** the years are chained with prices by year
@@ -179,7 +179,7 @@
 
 ### PY-ENG-018
 
-**the pricing map prices an item with another code** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L268)
+**the pricing map prices an item with another code** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L268)
 
 - **Given** a pricing map that sends one item to its parent and another to a different class
 - **When** the year is chained
@@ -188,7 +188,7 @@
 
 ### PY-ENG-019
 
-**the pricing map's drop takes an item out and rescales** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/tests/test_engine.py#L285)
+**the pricing map's drop takes an item out and rescales** · [`tests/test_engine.py`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/tests/test_engine.py#L285)
 
 - **Given** an item mapped to drop
 - **When** the year is chained

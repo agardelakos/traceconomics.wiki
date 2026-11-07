@@ -4,19 +4,19 @@
 
 | ID | Title | Last runs on main | Flakiness | Defects |
 |---|---|---|---|---|
-| [PW-CALC-001](#pw-calc-001) | untouched, it shows the published series' latest rate | ✓ | too few runs |  |
-| [PW-CALC-002](#pw-calc-002) | another starting group shows its own rate and goes in the address | ✓ | too few runs |  |
-| [PW-CALC-003](#pw-calc-003) | a household type is a starting group too | ✓ | too few runs |  |
-| [PW-CALC-004](#pw-calc-004) | the group finder's link starts from its group; an unknown one from the default | ✓ | too few runs |  |
-| [PW-CALC-005](#pw-calc-005) | moving a slider gives the engine's rate, adjusts the others, and Reset undoes it | ✓ | too few runs |  |
-| [PW-CALC-006](#pw-calc-006) | in euros a month: shares, a total, the engine's rate; a bad amount is flagged; then back to shares | ✓ | too few runs |  |
-| [PW-CALC-007](#pw-calc-007) | it says so instead of showing a number | ✓ | too few runs |  |
+| [PW-CALC-001](#pw-calc-001) | untouched, it shows the published series' latest rate | ✓✓ | too few runs |  |
+| [PW-CALC-002](#pw-calc-002) | another starting group shows its own rate and goes in the address | ✓✓ | too few runs |  |
+| [PW-CALC-003](#pw-calc-003) | a household type is a starting group too | ✓✓ | too few runs |  |
+| [PW-CALC-004](#pw-calc-004) | the group finder's link starts from its group; an unknown one from the default | ✓✓ | too few runs |  |
+| [PW-CALC-005](#pw-calc-005) | moving a slider gives the engine's rate, adjusts the others, and Reset undoes it | ✓✓ | too few runs |  |
+| [PW-CALC-006](#pw-calc-006) | in euros a month: shares, a total, the engine's rate; a bad amount is flagged; then back to shares | ✓✓ | too few runs |  |
+| [PW-CALC-007](#pw-calc-007) | it says so instead of showing a number | ✓✓ | too few runs |  |
 
 ## CALC
 
 ### PW-CALC-001
 
-**untouched, it shows the published series' latest rate** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/site/tests/ui/calculator.ui.ts#L39)
+**untouched, it shows the published series' latest rate** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/site/tests/ui/calculator.ui.ts#L39)
 
 - **Given** the calculator, opened with nothing changed
 - **When** the result is drawn
@@ -29,7 +29,7 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 
 ### PW-CALC-002
 
-**another starting group shows its own rate and goes in the address** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/site/tests/ui/calculator.ui.ts#L64)
+**another starting group shows its own rate and goes in the address** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/site/tests/ui/calculator.ui.ts#L64)
 
 - **Given** the calculator in English
 - **When** renters are picked as the starting group
@@ -38,7 +38,7 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 
 ### PW-CALC-003
 
-**a household type is a starting group too** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/site/tests/ui/calculator.ui.ts#L78)
+**a household type is a starting group too** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/site/tests/ui/calculator.ui.ts#L78)
 
 - **Given** an address that starts from a household type (`from=hhtype/A2_DCH`)
 - **When** the calculator opens
@@ -47,7 +47,7 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 
 ### PW-CALC-004
 
-**the group finder's link starts from its group; an unknown one from the default** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/site/tests/ui/calculator.ui.ts#L91)
+**the group finder's link starts from its group; an unknown one from the default** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/site/tests/ui/calculator.ui.ts#L91)
 
 - **Given** an address naming a starting group, as the group finder links
 - **When** the calculator opens
@@ -57,7 +57,7 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 
 ### PW-CALC-005
 
-**moving a slider gives the engine's rate, adjusts the others, and Reset undoes it** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/site/tests/ui/calculator.ui.ts#L105)
+**moving a slider gives the engine's rate, adjusts the others, and Reset undoes it** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/site/tests/ui/calculator.ui.ts#L105)
 
 - **Given** the calculator at the poorest fifth's basket
 - **When** one category's share is set to 40%
@@ -68,7 +68,7 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 
 ### PW-CALC-006
 
-**in euros a month: shares, a total, the engine's rate; a bad amount is flagged; then back to shares** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/site/tests/ui/calculator.ui.ts#L151)
+**in euros a month: shares, a total, the engine's rate; a bad amount is flagged; then back to shares** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/site/tests/ui/calculator.ui.ts#L151)
 
 - **Given** the calculator switched to euros a month
 - **When** two categories get 300 and 700 euros
@@ -83,7 +83,7 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 
 ### PW-CALC-007
 
-**it says so instead of showing a number** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2/site/tests/ui/calculator.ui.ts#L203)
+**it says so instead of showing a number** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/985202c92a75f5b626556f49a351e5f7b3b1bb83/site/tests/ui/calculator.ui.ts#L203)
 
 - **Given** the calculator's data file answers with an error
 - **When** the calculator opens
