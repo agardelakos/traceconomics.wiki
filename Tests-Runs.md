@@ -4,7 +4,9 @@
 
 ## Push to main (CI, made-up data)
 
-None recorded yet.
+| Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-07 12:25 | ✓ passed | [`d2f64d4`](https://github.com/agardelakos/traceconomics/commit/d2f64d497b5dd086e9048933e4d9a5c3b475e9e2)  | 1131 | 0 | 0 | 70 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/42371770595) |
 
 ## Release: full browser suite, before upload
 
