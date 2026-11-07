@@ -97,6 +97,8 @@
 
 Examples: `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`
 
+Release runs: ui-test ✓
+
 ### PW-A11Y-002
 
 **the home page passes the accessibility check with each header menu open** · [`site/tests/ui/a11y.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/a11y.ui.ts#L49)
@@ -108,6 +110,8 @@ Examples: `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-
 - **And** Escape closes it again
 
 Examples: `/el/ with each menu open`, `/en/ with each menu open`, `/el/ with each menu open`, `/en/ with each menu open`, `/el/ with each menu open`, `/en/ with each menu open`, `/el/ with each menu open`, `/en/ with each menu open`
+
+Release runs: ui-test ✓
 
 
 ## CALC
@@ -125,6 +129,8 @@ Examples: `/el/ with each menu open`, `/en/ with each menu open`, `/el/ with eac
 
 Examples: `el: untouched, it shows the published series' latest rate`, `en: untouched, it shows the published series' latest rate`
 
+Release runs: ui-test ✓
+
 ### PW-CALC-002
 
 **another starting group shows its own rate and goes in the address** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/calculator.ui.ts#L64)
@@ -134,6 +140,8 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 - **Then** the result is the renters' published latest rate
 - **And** the address carries the group (`from=tenure/renter`)
 
+Release runs: ui-test ✓
+
 ### PW-CALC-003
 
 **a household type is a starting group too** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/calculator.ui.ts#L78)
@@ -142,6 +150,8 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 - **When** the calculator opens
 - **Then** that household type is the starting group, with its published latest rate
 - **And** the list offers the six household types under their own heading
+
+Release runs: ui-test ✓
 
 ### PW-CALC-004
 
@@ -153,6 +163,8 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 - **Then** the named group is the starting group, with its published rate
 - **And** an unknown group falls back to the default, the poorest fifth
 
+Release runs: ui-test ✓
+
 ### PW-CALC-005
 
 **moving a slider gives the engine's rate, adjusts the others, and Reset undoes it** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/calculator.ui.ts#L105)
@@ -163,6 +175,8 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 - **Then** your rate is what the engine computes for those shares, and the difference from the group is stated
 - **And** the moved category says it was changed and the others say they were adjusted to keep 100%
 - **And** Reset brings back the group's basket and rate
+
+Release runs: ui-test ✓
 
 ### PW-CALC-006
 
@@ -179,6 +193,8 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 - **And** the sliders start from the euros' shares
 - **And** clearing empties the amounts
 
+Release runs: ui-test ✓
+
 ### PW-CALC-007
 
 **it says so instead of showing a number** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/calculator.ui.ts#L203)
@@ -186,6 +202,8 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 - **Given** the calculator's data file answers with an error
 - **When** the calculator opens
 - **Then** it says the data couldn't be loaded, and shows no result
+
+Release runs: ui-test ✓
 
 
 ## EXPL
@@ -203,6 +221,8 @@ Examples: `el: untouched, it shows the published series' latest rate`, `en: unto
 
 Examples: `el: the default view's summary is the default setting's latest values`, `en: the default view's summary is the default setting's latest values`
 
+Release runs: ui-test ✓
+
 ### PW-EXPL-002
 
 **the data table lists every month, newest first, with the file's values** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/explore.ui.ts#L81)
@@ -212,6 +232,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Then** the table's columns are the month, each default group and the gap
 - **And** it has one row per month from the first month any group has a value to the latest
 - **And** the first row is the newest month and the last row the oldest, each with the published file's values (a dash where there is none)
+
+Release runs: ui-test ✓
 
 ### PW-EXPL-003
 
@@ -226,6 +248,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** with six groups the count says 6 of 6 and the other groups can't be picked
 - **And** the last group stays picked
 
+Release runs: ui-test ✓
+
 ### PW-EXPL-004
 
 **changing an option loads that setting, counts the change, and puts only that in the address** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/explore.ui.ts#L133)
@@ -237,6 +261,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** the address carries that option and no other
 - **And** it says one option is changed
 - **And** back at the default, it says every option is at its default and the option leaves the address
+
+Release runs: ui-test ✓
 
 ### PW-EXPL-005
 
@@ -251,6 +277,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** a notice says months are left out (the timing rule's effect)
 - **And** with unknown values, the default price source is chosen and the summary is the default view's
 
+Release runs: ui-test ✓
+
 ### PW-EXPL-006
 
 **an option Greece can't have is not offered; an old link asking for it falls back** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/explore.ui.ts#L185)
@@ -260,6 +288,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** Explore opens from an address asking for imputed rent by user cost
 - **Then** user cost is not offered
 - **And** from the old address, imputed rent is excluded (the default), the summary is drawn, and the option leaves the address
+
+Release runs: ui-test ✓
 
 ### PW-EXPL-007
 
@@ -273,6 +303,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** back at the annual rate, the measure leaves the address
 - **And** with the gap off, the address says so (`gap=0`) and the gap panel is hidden
 
+Release runs: ui-test ✓
+
 ### PW-EXPL-008
 
 **household types are a family of their own: each draws its line from the file** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/explore.ui.ts#L229)
@@ -284,6 +316,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** the summary gives those two household types' latest annual rates from the published file
 - **And** the second one is shown as picked
 
+Release runs: ui-test ✓
+
 ### PW-EXPL-009
 
 **the gap note shows when the poorest or richest fifth isn't drawn** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/explore.ui.ts#L247)
@@ -291,6 +325,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Given** an address picking the poorest fifth and all households, but not the richest fifth
 - **When** Explore opens from it
 - **Then** the note about the gap is shown
+
+Release runs: ui-test ✓
 
 ### PW-EXPL-010
 
@@ -305,6 +341,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** there is one line per category
 - **And** beyond five categories, the sixth on is folded away until the button (which gives the number of categories) is pressed, and then shown
 
+Release runs: ui-test ✓
+
 ### PW-EXPL-011
 
 **two groups: a difference line per category, and the gap between them** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/explore.ui.ts#L294)
@@ -317,6 +355,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** the note under it names the poorest fifth
 - **And** back over time, the view leaves the address and the summary is shown
 
+Release runs: ui-test ✓
+
 ### PW-EXPL-012
 
 **the files link and the citation follow the setting** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/explore.ui.ts#L313)
@@ -325,6 +365,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **When** its options are opened and private tutoring is excluded
 - **Then** the link to this view's files points first at the default setting's files, then at the new setting's
 - **And** the citation holds the page's current address and names the changed option
+
+Release runs: ui-test ✓
 
 ### PW-EXPL-013
 
@@ -336,6 +378,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Then** the chart shows an alert saying the data couldn't be loaded, with a Retry button
 - **And** after Retry, the alert goes and the summary is drawn
 
+Release runs: ui-test ✓
+
 ### PW-EXPL-014
 
 **full screen shows the chart alone, and the button says how to leave** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/explore.ui.ts#L354)
@@ -345,6 +389,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** it is pressed again
 - **Then** the button's name changes to say how to leave full screen
 - **And** pressed again, it goes back to its first name
+
+Release runs: ui-test ✓
 
 
 ## GRP
@@ -358,6 +404,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Then** it shows no note that it needs a script
 - **And** it asks for an income first
 - **And** the only group named is the household type of the form as it starts (one adult living alone), with one link to start from
+
+Release runs: ui-test ✓
 
 ### PW-GRP-002
 
@@ -373,6 +421,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** then it is one adult with dependent children
 - **And** with nobody counting as an adult, no household type is named
 
+Release runs: ui-test ✓
+
 ### PW-GRP-003
 
 **places a yearly income in its fifth, and says how big the household counts** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L76)
@@ -383,6 +433,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** it places the income in the middle fifth
 - **And** it no longer asks for an income, and doesn't say the income could be in a neighbouring group
 
+Release runs: ui-test ✓
+
 ### PW-GRP-004
 
 **a monthly amount counts as a twelfth of the year** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L98)
@@ -391,6 +443,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **When** a twelfth of a yearly income inside the fourth fifth is entered, as a monthly amount
 - **Then** the income is placed in the fifth that the yearly amount falls in
 
+Release runs: ui-test ✓
+
 ### PW-GRP-005
 
 **an income just past a limit says it could be either group** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L112)
@@ -398,6 +452,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Given** the group finder, for one adult
 - **When** a yearly income 1% above the second fifth's upper limit is entered
 - **Then** it says the household could also be in the neighbouring fifth, and names it
+
+Release runs: ui-test ✓
 
 ### PW-GRP-006
 
@@ -411,6 +467,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** its link to compare them in Explore carries those four groups
 - **And** no link carries the income
 
+Release runs: ui-test ✓
+
 ### PW-GRP-007
 
 **without an income, the household type, home and main-income groups** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L158)
@@ -420,6 +478,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Then** no income group is shown
 - **And** it offers three links to start from
 
+Release runs: ui-test ✓
+
 ### PW-GRP-008
 
 **out-of-range household numbers are kept within bounds for the sums** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L172)
@@ -427,6 +487,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Given** the group finder
 - **When** no people aged 14 or over and a negative number of children are entered
 - **Then** the household's size is that of one adult with no children
+
+Release runs: ui-test ✓
 
 ### PW-GRP-009
 
@@ -436,6 +498,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **When** its link starting from renters is pressed
 - **Then** the calculator opens, starting from renters
 
+Release runs: ui-test ✓
+
 ### PW-GRP-010
 
 **each household type shows its ranges and its size** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L220)
@@ -444,6 +508,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **When** each of its household types is picked in turn
 - **Then** the panel gives that household's size (its equivalent size)
 - **And** each fifth's yearly and monthly income range, in euros, follows from our limits for that size
+
+Release runs: ui-test ✓
 
 ### PW-GRP-011
 
@@ -455,6 +521,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Then** the boxes are shown
 - **And** each fifth's yearly and monthly income range, in euros, follows from our limits for that household's size
 
+Release runs: ui-test ✓
+
 ### PW-GRP-012
 
 **purchasing power standards replace euros, or are greyed with the reason** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L252)
@@ -463,6 +531,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **When** purchasing power standards are chosen as the unit, where they can be
 - **Then** where our limits have a conversion, each fifth's yearly and monthly range is given in purchasing power standards
 - **And** where they have none yet, the choice is disabled and the reason is shown
+
+Release runs: ui-test ✓
 
 ### PW-GRP-013
 
@@ -475,6 +545,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** each fifth's yearly and monthly range follows from Eurostat's limits, in euros
 - **And** then in purchasing power standards
 
+Release runs: ui-test ✓
+
 ### PW-GRP-014
 
 **our limits say how they are made, and how far Eurostat's are from them** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L287)
@@ -485,6 +557,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** where Eurostat's limits are for the same income year, it compares both poorest-fifth limits and says how much lower or higher Eurostat's is, in percent
 - **And** the group finder says which survey year its limits come from
 
+Release runs: ui-test ✓
+
 ### PW-GRP-015
 
 **each type's share of households and its surveyed households, from the file** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/groups.ui.ts#L315)
@@ -493,6 +567,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **When** its household types section is read
 - **Then** each household type's share of households and number of surveyed households are the published file's
 - **And** its link to compare them in Explore carries every household type, in the file's order
+
+Release runs: ui-test ✓
 
 
 ## HOST
@@ -508,6 +584,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** its referrer policy is same-origin
 - **And** it sets a permissions policy
 
+Release runs: ui-test –; smoke ✓
+
 ### PW-HOST-002
 
 **data files can be read from other sites** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/host.ui.ts#L41) · tags: smoke
@@ -517,6 +595,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Then** it is served
 - **And** it allows any site to read it (CORS: *)
 
+Release runs: ui-test –; smoke ✓
+
 ### PW-HOST-003
 
 **no page breaks the Content Security Policy** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/host.ui.ts#L52) · tags: smoke
@@ -525,6 +605,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **And** the build's sitemap
 - **When** every page in the sitemap, and the Greek twin of every English one, is opened in turn
 - **Then** the browser reports no Content Security Policy violation on any of them
+
+Release runs: ui-test –; smoke ✓
 
 ### PW-HOST-004
 
@@ -537,6 +619,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Then** the parts view's title is drawn
 - **And** the browser reports no Content Security Policy violation
 
+Release runs: ui-test –; smoke ✓
+
 
 ## LINK
 
@@ -547,6 +631,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 - **Given** a built site
 - **When** its sitemap is read
 - **Then** it lists more than 20 pages
+
+Release runs: ui-test ✓
 
 ### PW-LINK-002
 
@@ -560,6 +646,8 @@ Examples: `el: the default view's summary is the default setting's latest values
 
 Examples: `/en/ loads, with a heading, and logs no error`, `/en/about/ loads, with a heading, and logs no error`, `/en/countries/ loads, with a heading, and logs no error`, `/en/data/ loads, with a heading, and logs no error`, `/en/data/gr/ loads, with a heading, and logs no error`, `/en/glossary/ loads, with a heading, and logs no error`, `/en/glossary/actual-rent/ loads, with a heading, and logs no error`, `/en/glossary/annual-average/ loads, with a heading, and logs no error`, `/en/glossary/annual-rate/ loads, with a heading, and logs no error`, `/en/glossary/bootstrap/ loads, with a heading, and logs no error`, `/en/glossary/chain-linking/ loads, with a heading, and logs no error`, `/en/glossary/coicop/ loads, with a heading, and logs no error`, `/en/glossary/consumer-price-index/ loads, with a heading, and logs no error`, `/en/glossary/contribution/ loads, with a heading, and logs no error`, `/en/glossary/democratic-weighting/ loads, with a heading, and logs no error`, `/en/glossary/dependent-child/ loads, with a heading, and logs no error`, `/en/glossary/equivalence-scale/ loads, with a heading, and logs no error`, `/en/glossary/equivalised-income/ loads, with a heading, and logs no error`, `/en/glossary/gap/ loads, with a heading, and logs no error`, `/en/glossary/hicp/ loads, with a heading, and logs no error`, `/en/glossary/household-budget-survey/ loads, with a heading, and logs no error`, `/en/glossary/imputed-rent/ loads, with a heading, and logs no error`, `/en/glossary/inflation/ loads, with a heading, and logs no error`, `/en/glossary/laspeyres-index/ loads, with a heading, and logs no error`, `/en/glossary/microdata/ loads, with a heading, and logs no error`, `/en/glossary/monthly-rate/ loads, with a heading, and logs no error`, `/en/glossary/pensioner-household/ loads, with a heading, and logs no error`, `/en/glossary/percentage-point/ loads, with a heading, and logs no error`, `/en/glossary/plutocratic-weighting/ loads, with a heading, and logs no error`, `/en/glossary/price-index/ loads, with a heading, and logs no error`, `/en/glossary/price-updating/ loads, with a heading, and logs no error`, `/en/glossary/purchasing-power-standard/ loads, with a heading, and logs no error`, `/en/glossary/quintile/ loads, with a heading, and logs no error`, `/en/glossary/reliability/ loads, with a heading, and logs no error`, `/en/glossary/spending-concept/ loads, with a heading, and logs no error`, `/en/glossary/standard-error/ loads, with a heading, and logs no error`, `/en/glossary/tenure/ loads, with a heading, and logs no error`, `/en/glossary/tutoring/ loads, with a heading, and logs no error`, `/en/glossary/weights-timing/ loads, with a heading, and logs no error`, `/en/glossary/weights/ loads, with a heading, and logs no error`, `/en/gr/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/calculator/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/explore/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/groups/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/method/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/method/grouping/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/method/imputed-rent/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/method/price-source/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/method/spending/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/method/tutoring/ loads, with a heading, and logs no error`, `/en/gr/inflation-by-group/method/weights-timing/ loads, with a heading, and logs no error`, `/en/inflation-by-group/ loads, with a heading, and logs no error`, `/en/topics/ loads, with a heading, and logs no error`, `/el/ loads, with a heading, and logs no error`, `/el/about/ loads, with a heading, and logs no error`, `/el/countries/ loads, with a heading, and logs no error`, `/el/data/ loads, with a heading, and logs no error`, `/el/data/gr/ loads, with a heading, and logs no error`, `/el/glossary/ loads, with a heading, and logs no error`, `/el/glossary/actual-rent/ loads, with a heading, and logs no error`, `/el/glossary/annual-average/ loads, with a heading, and logs no error`, `/el/glossary/annual-rate/ loads, with a heading, and logs no error`, `/el/glossary/bootstrap/ loads, with a heading, and logs no error`, `/el/glossary/chain-linking/ loads, with a heading, and logs no error`, `/el/glossary/coicop/ loads, with a heading, and logs no error`, `/el/glossary/consumer-price-index/ loads, with a heading, and logs no error`, `/el/glossary/contribution/ loads, with a heading, and logs no error`, `/el/glossary/democratic-weighting/ loads, with a heading, and logs no error`, `/el/glossary/dependent-child/ loads, with a heading, and logs no error`, `/el/glossary/equivalence-scale/ loads, with a heading, and logs no error`, `/el/glossary/equivalised-income/ loads, with a heading, and logs no error`, `/el/glossary/gap/ loads, with a heading, and logs no error`, `/el/glossary/hicp/ loads, with a heading, and logs no error`, `/el/glossary/household-budget-survey/ loads, with a heading, and logs no error`, `/el/glossary/imputed-rent/ loads, with a heading, and logs no error`, `/el/glossary/inflation/ loads, with a heading, and logs no error`, `/el/glossary/laspeyres-index/ loads, with a heading, and logs no error`, `/el/glossary/microdata/ loads, with a heading, and logs no error`, `/el/glossary/monthly-rate/ loads, with a heading, and logs no error`, `/el/glossary/pensioner-household/ loads, with a heading, and logs no error`, `/el/glossary/percentage-point/ loads, with a heading, and logs no error`, `/el/glossary/plutocratic-weighting/ loads, with a heading, and logs no error`, `/el/glossary/price-index/ loads, with a heading, and logs no error`, `/el/glossary/price-updating/ loads, with a heading, and logs no error`, `/el/glossary/purchasing-power-standard/ loads, with a heading, and logs no error`, `/el/glossary/quintile/ loads, with a heading, and logs no error`, `/el/glossary/reliability/ loads, with a heading, and logs no error`, `/el/glossary/spending-concept/ loads, with a heading, and logs no error`, `/el/glossary/standard-error/ loads, with a heading, and logs no error`, `/el/glossary/tenure/ loads, with a heading, and logs no error`, `/el/glossary/tutoring/ loads, with a heading, and logs no error`, `/el/glossary/weights-timing/ loads, with a heading, and logs no error`, `/el/glossary/weights/ loads, with a heading, and logs no error`, `/el/gr/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/calculator/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/explore/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/groups/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/method/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/method/grouping/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/method/imputed-rent/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/method/price-source/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/method/spending/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/method/tutoring/ loads, with a heading, and logs no error`, `/el/gr/inflation-by-group/method/weights-timing/ loads, with a heading, and logs no error`, `/el/inflation-by-group/ loads, with a heading, and logs no error`, `/el/topics/ loads, with a heading, and logs no error`
 
+Release runs: ui-test ✓
+
 ### PW-LINK-003
 
 **every link to this site answers, and every #spot exists on its page** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/links.ui.ts#L54)
@@ -569,6 +657,8 @@ Examples: `/en/ loads, with a heading, and logs no error`, `/en/about/ loads, wi
 - **Then** more addresses are found than there are pages in the sitemap, and at least one link to a spot on a page
 - **And** every linked address answers with success (200)
 - **And** every linked spot exists on its page
+
+Release runs: ui-test ✓
 
 
 ## NAV
@@ -584,6 +674,8 @@ Examples: `/en/ loads, with a heading, and logs no error`, `/en/about/ loads, wi
 - **And** planned topics are shown as coming soon
 - **And** Escape closes the list
 
+Release runs: ui-test ✓
+
 ### PW-NAV-002
 
 **the Countries quick list ticks the current country and links to the same page there** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/nav.ui.ts#L28)
@@ -593,6 +685,8 @@ Examples: `/en/ loads, with a heading, and logs no error`, `/en/about/ loads, wi
 - **Then** Greece is marked as the current country, and its link goes to the same page (Explore) for Greece
 - **And** a link to all countries goes to the countries page
 
+Release runs: ui-test ✓
+
 ### PW-NAV-003
 
 **opening one quick list closes the other** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/nav.ui.ts#L44)
@@ -601,6 +695,8 @@ Examples: `/en/ loads, with a heading, and logs no error`, `/en/about/ loads, wi
 - **When** the Countries quick list is opened
 - **Then** the Countries list is shown
 - **And** the Topics list is closed
+
+Release runs: ui-test ✓
 
 ### PW-NAV-004
 
@@ -612,6 +708,8 @@ Examples: `/en/ loads, with a heading, and logs no error`, `/en/about/ loads, wi
 
 Examples: `Glossary is marked current on /en/glossary/`, `Topics is marked current on /en/topics/`, `Countries is marked current on /en/gr/inflation-by-group/`
 
+Release runs: ui-test ✓
+
 ### PW-NAV-005
 
 **the breadcrumb leads back home** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/nav.ui.ts#L75)
@@ -620,6 +718,8 @@ Examples: `Glossary is marked current on /en/glossary/`, `Topics is marked curre
 - **When** the breadcrumb's Home link is pressed
 - **Then** the breadcrumb is shown
 - **And** the browser goes to the English home page
+
+Release runs: ui-test ✓
 
 ### PW-NAV-006
 
@@ -631,6 +731,8 @@ Examples: `Glossary is marked current on /en/glossary/`, `Topics is marked curre
 - **And** each language not yet offered is greyed out as unavailable, with no link
 - **And** English is marked as the current language
 
+Release runs: ui-test ✓
+
 ### PW-NAV-007
 
 **the root address sends each browser to its language** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/nav.ui.ts#L114)
@@ -641,6 +743,8 @@ Examples: `Glossary is marked current on /en/glossary/`, `Topics is marked curre
 
 Examples: `is sent from the root to the right language`, `is sent from the root to the right language`, `is sent from the root to the right language`
 
+Release runs: ui-test ✓
+
 ### PW-NAV-008
 
 **offers a link to each offered language** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/nav.ui.ts#L131)
@@ -648,6 +752,8 @@ Examples: `is sent from the root to the right language`, `is sent from the root 
 - **Given** a browser with scripts turned off
 - **When** the site's root address is opened
 - **Then** the page shows a link to the home page of each offered language
+
+Release runs: ui-test ✓
 
 ### PW-NAV-009
 
@@ -660,6 +766,8 @@ Examples: `is sent from the root to the right language`, `is sent from the root 
 - **And** the browser goes to the glossary
 - **And** the navigation is hidden again on the new page
 
+Release runs: ui-test ✓
+
 
 ## NOJS
 
@@ -671,6 +779,8 @@ Examples: `is sent from the root to the right language`, `is sent from the root 
 - **When** the home page opens
 - **Then** the theme setting's button is not shown
 
+Release runs: ui-test ✓
+
 ### PW-NOJS-002
 
 **the header's quick lists still open** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/noscript.ui.ts#L21)
@@ -679,6 +789,8 @@ Examples: `is sent from the root to the right language`, `is sent from the root 
 - **And** the home page
 - **When** the arrow beside Topics in the header is pressed
 - **Then** the quick list of topics opens
+
+Release runs: ui-test ✓
 
 ### PW-NOJS-003
 
@@ -690,6 +802,8 @@ Examples: `is sent from the root to the right language`, `is sent from the root 
 - **Then** its explanation opens
 - **And** the explanation shows its link
 
+Release runs: ui-test ✓
+
 ### PW-NOJS-004
 
 **the Groups page says the finder needs a script, and shows the income table** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/noscript.ui.ts#L46)
@@ -699,6 +813,8 @@ Examples: `is sent from the root to the right language`, `is sent from the root 
 - **Then** it says the group finder needs a script, and the finder's form is not shown
 - **And** the income table shows the poorest fifth's yearly limit from our own limits, for one adult, in euros
 - **And** the table has one row per fifth
+
+Release runs: ui-test ✓
 
 ### PW-NOJS-005
 
@@ -711,6 +827,8 @@ Examples: `is sent from the root to the right language`, `is sent from the root 
 - **And** on Explore, the chart's controls are not shown
 
 Examples: `explore says it needs a script and links to the data files`, `calculator says it needs a script and links to the data files`
+
+Release runs: ui-test ✓
 
 
 ## PRIV
@@ -727,6 +845,8 @@ Examples: `explore says it needs a script and links to the data files`, `calcula
 - **And** nothing is kept in the browser's local or session storage
 - **And** no cookie is set
 
+Release runs: ui-test ✓
+
 ### PW-PRIV-002
 
 **the calculator sends nothing it is told, and stores nothing** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/privacy.ui.ts#L45)
@@ -739,6 +859,8 @@ Examples: `explore says it needs a script and links to the data files`, `calcula
 - **And** nothing is kept in the browser's local or session storage
 - **And** no cookie is set
 
+Release runs: ui-test ✓
+
 ### PW-PRIV-003
 
 **the theme is the only thing kept, under one key** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/privacy.ui.ts#L67)
@@ -748,6 +870,8 @@ Examples: `explore says it needs a script and links to the data files`, `calcula
 - **And** Explore is opened with two groups and shows its summary
 - **Then** the browser's storage holds one entry, the theme, in local storage, and nothing in session storage
 
+Release runs: ui-test ✓
+
 ### PW-PRIV-004
 
 **pages ask nothing of other sites** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/privacy.ui.ts#L81)
@@ -755,6 +879,8 @@ Examples: `explore says it needs a script and links to the data files`, `calcula
 - **Given** the home page, the inflation-by-group page for Greece, Explore, the calculator, the Groups page, the data page for Greece and the glossary
 - **When** each is opened in turn and finishes loading
 - **Then** no request goes to another site, other than to the visit counter (in release builds only, and blocked in tests)
+
+Release runs: ui-test ✓
 
 
 ## SMOKE
@@ -771,6 +897,8 @@ Examples: `explore says it needs a script and links to the data files`, `calcula
 
 Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows its heading and logs no error`, `/en/countries/ loads, shows its heading and logs no error`, `/en/topics/ loads, shows its heading and logs no error`, `/en/gr/ loads, shows its heading and logs no error`, `/en/inflation-by-group/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/groups/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/explore/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/calculator/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/method/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/method/weights-timing/ loads, shows its heading and logs no error`, `/el/gr/inflation-by-group/explore/ loads, shows its heading and logs no error`, `/en/data/ loads, shows its heading and logs no error`, `/en/data/gr/ loads, shows its heading and logs no error`, `/en/glossary/ loads, shows its heading and logs no error`, `/en/glossary/imputed-rent/ loads, shows its heading and logs no error`, `/en/about/ loads, shows its heading and logs no error`
 
+Release runs: ui-test ✓; smoke ✓
+
 ### PW-SMOKE-002
 
 **the root address moves on to a language** · [`site/tests/ui/smoke.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/smoke.ui.ts#L32) · tags: smoke
@@ -779,6 +907,8 @@ Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows 
 - **When** it is opened
 - **Then** the visitor ends up on the English or the Greek home page
 
+Release runs: ui-test ✓; smoke ✓
+
 ### PW-SMOKE-003
 
 **a missing address answers 404** · [`site/tests/ui/smoke.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/smoke.ui.ts#L42) · tags: smoke
@@ -786,6 +916,8 @@ Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows 
 - **Given** an address where the site has no page
 - **When** it is requested
 - **Then** the site answers 404 (not found)
+
+Release runs: ui-test ✓; smoke ✓
 
 
 ## TERM
@@ -801,6 +933,8 @@ Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows 
 - **Then** the explanation opens
 - **And** it closes again
 
+Release runs: ui-test ✓
+
 ### PW-TERM-002
 
 **the explanation stays open while the pointer moves into it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/terms.ui.ts#L34)
@@ -810,6 +944,8 @@ Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows 
 - **When** the pointer moves into the explanation
 - **Then** the explanation stays open
 
+Release runs: ui-test ✓
+
 ### PW-TERM-003
 
 **a click on a term goes to its page** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/terms.ui.ts#L47)
@@ -818,6 +954,8 @@ Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows 
 - **And** the method page
 - **When** its first explained term is clicked
 - **Then** the browser goes to the page the term's explanation links to
+
+Release runs: ui-test ✓
 
 ### PW-TERM-004
 
@@ -829,6 +967,8 @@ Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows 
 - **Then** the explanation opens and the page stays where it is
 - **And** Escape closes it
 
+Release runs: ui-test ✓
+
 ### PW-TERM-005
 
 **a tap opens the explanation, with its link; a tap elsewhere closes it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/terms.ui.ts#L80)
@@ -839,6 +979,8 @@ Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows 
 - **And** the page's main heading is tapped
 - **Then** the explanation opens, showing its link, and the page stays where it is
 - **And** the tap on the heading closes it
+
+Release runs: ui-test ✓
 
 
 ## THEME
@@ -854,6 +996,8 @@ Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows 
 
 Examples: `choosing dark applies it and keeps it in this browser`, `choosing light applies it and keeps it in this browser`
 
+Release runs: ui-test ✓
+
 ### PW-THEME-002
 
 **the menu says the choice stays in this browser** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/theme.ui.ts#L34)
@@ -861,6 +1005,8 @@ Examples: `choosing dark applies it and keeps it in this browser`, `choosing lig
 - **Given** the home page
 - **When** the header's settings menu is opened
 - **Then** it says the choice is kept in this browser
+
+Release runs: ui-test ✓
 
 ### PW-THEME-003
 
@@ -872,6 +1018,8 @@ Examples: `choosing dark applies it and keeps it in this browser`, `choosing lig
 - **Then** that page is dark too
 - **And** dark is the option ticked in the menu
 
+Release runs: ui-test ✓
+
 ### PW-THEME-004
 
 **device setting forgets the choice** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/theme.ui.ts#L59)
@@ -881,6 +1029,8 @@ Examples: `choosing dark applies it and keeps it in this browser`, `choosing lig
 - **Then** the page no longer sets a theme of its own
 - **And** nothing is kept in this browser's storage for the theme
 
+Release runs: ui-test ✓
+
 ### PW-THEME-005
 
 **a stored choice applies before the page's scripts run** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/theme.ui.ts#L73)
@@ -888,6 +1038,8 @@ Examples: `choosing dark applies it and keeps it in this browser`, `choosing lig
 - **Given** a dark theme kept in this browser's storage
 - **When** a page opens, and its content is read but its scripts haven't run yet
 - **Then** the page is already dark
+
+Release runs: ui-test ✓
 
 ### PW-THEME-006
 
@@ -899,6 +1051,8 @@ Examples: `choosing dark applies it and keeps it in this browser`, `choosing lig
 - **Then** the page sets no theme of its own
 - **And** the device setting is the option ticked
 
+Release runs: ui-test ✓
+
 ### PW-THEME-007
 
 **with storage blocked, the choice still applies to this page, without errors** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09/site/tests/ui/theme.ui.ts#L99)
@@ -907,6 +1061,8 @@ Examples: `choosing dark applies it and keeps it in this browser`, `choosing lig
 - **When** the dark theme is chosen on the home page
 - **Then** the page turns dark
 - **And** the browser logs no error
+
+Release runs: ui-test ✓
 
 ### PW-THEME-008
 
@@ -918,3 +1074,5 @@ Examples: `choosing dark applies it and keeps it in this browser`, `choosing lig
 - **Then** the page takes the light theme
 - **And** the choice is kept in this browser's storage
 - **And** the settings button's copy of the setting (hidden at this width) has light ticked too
+
+Release runs: ui-test ✓

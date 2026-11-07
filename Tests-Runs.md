@@ -14,12 +14,18 @@
 
 ## Release: full browser suite, before upload
 
-None recorded yet.
+| Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-07 15:38 | ✓ passed | [`f6afc31`](https://github.com/agardelakos/traceconomics/commit/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09) build `20261107T144217Z` | 357 | 0 | 0 | 4 | linux-aarch64, real data |  |
 
 ## Release: smoke set on the preview
 
-None recorded yet.
+| Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-07 15:45 | ✓ passed | [`f6afc31`](https://github.com/agardelakos/traceconomics/commit/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09) build `20261107T144217Z` | 24 | 0 | 0 | 0 | linux-aarch64, real data |  |
 
 ## Release: check after a promote
 
-None recorded yet.
+| Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-07 15:51 | ✓ passed | [`f6afc31`](https://github.com/agardelakos/traceconomics/commit/f6afc31a01f4d8c1b43c3481c9b621eb2e400e09) build `20261107T144217Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
