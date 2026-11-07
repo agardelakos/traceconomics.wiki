@@ -9,18 +9,15 @@
 
 - [Test strategy](Test-strategy)
 - [Test management as code](Test-management-as-code)
-
-<!-- generated:start -->
-**Tests** (generated)
-
-- [Overview](Tests)
-- [pytest](Tests-pytest)
-- [Selenium](Tests-Selenium)
-- [Playwright](Tests-Playwright)
-- [Vitest](Tests-Vitest)
-- [Runs](Tests-Runs)
-- [Obsolete](Tests-Obsolete)
-<!-- generated:end -->
+  <!-- generated:start -->
+- [Test cases and runs](Tests)
+  - [pytest](Tests-pytest)
+  - [Selenium](Tests-Selenium)
+  - [Playwright](Tests-Playwright)
+  - [Vitest](Tests-Vitest)
+  - [Runs](Tests-Runs)
+  - [Obsolete](Tests-Obsolete)
+  <!-- generated:end -->
 
 **More**
 
