@@ -9,9 +9,9 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
 | Push to main (CI, made-up data): 2026-11-12 15:21 | ✓ passed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f)  | 2009 | 0 | 0 | 175 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/43245086109) |
-| Release: full browser suite, before upload: 2026-11-11 13:20 | ✓ passed | [`c8f0fcd`](https://github.com/agardelakos/traceconomics/commit/c8f0fcd5bd042c1882b749960365be8651f6dfe5) build `20261111T111619Z` | 546 | 0 | 0 | 9 | linux-aarch64, real data |  |
-| Release: smoke set on the preview: 2026-11-11 13:27 | ✓ passed | [`c8f0fcd`](https://github.com/agardelakos/traceconomics/commit/c8f0fcd5bd042c1882b749960365be8651f6dfe5) build `20261111T111619Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
-| Release: check after a promote: 2026-11-11 14:19 | ✓ passed | [`c8f0fcd`](https://github.com/agardelakos/traceconomics/commit/c8f0fcd5bd042c1882b749960365be8651f6dfe5) build `20261111T111619Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
+| Release: full browser suite, before upload: 2026-11-12 18:44 | ✓ passed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f) build `20261112T164132Z` | 546 | 0 | 0 | 9 | linux-aarch64, real data |  |
+| Release: smoke set on the preview: 2026-11-12 18:50 | ✓ passed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f) build `20261112T164132Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
+| Release: check after a promote: 2026-11-12 18:56 | ✓ passed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f) build `20261112T164132Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
 
 ## Cases per suite
 
