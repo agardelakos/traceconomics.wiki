@@ -8,8 +8,8 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
-| Push to main (CI, made-up data): 2026-11-12 15:21 | ✓ passed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f)  | 2009 | 0 | 0 | 175 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/43245086109) |
-| Release: full browser suite, before upload: 2026-11-12 18:44 | ✓ passed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f) build `20261112T164132Z` | 546 | 0 | 0 | 9 | linux-aarch64, real data |  |
+| Push to main (CI, made-up data): 2026-11-18 15:53 | ✓ passed | [`277a821`](https://github.com/agardelakos/traceconomics/commit/277a82155634da222f4e196d89fb4347b18c2da6)  | 2009 | 0 | 0 | 175 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/44338947480) |
+| Release: full browser suite, before upload: 2026-11-18 12:12 | ✗ failed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f) build `20261118T110152Z` | 545 | 1 | 0 | 9 | linux-aarch64, real data |  |
 | Release: smoke set on the preview: 2026-11-12 18:50 | ✓ passed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f) build `20261112T164132Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | Release: check after a promote: 2026-11-12 18:56 | ✓ passed | [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f) build `20261112T164132Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
 
@@ -22,6 +22,6 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 | [Playwright](Tests-Playwright) | 134 | – |
 | [Vitest](Tests-Vitest) | 98 | – |
 
-Obsolete cases: 0 ([list](Tests-Obsolete)). Recent runs: [Tests-Runs](Tests-Runs). Catalog as of commit [`bb7078f`](https://github.com/agardelakos/traceconomics/commit/bb7078f456ad54413ec00a1d6d14d1693b24913f).
+Obsolete cases: 0 ([list](Tests-Obsolete)). Recent runs: [Tests-Runs](Tests-Runs). Catalog as of commit [`277a821`](https://github.com/agardelakos/traceconomics/commit/277a82155634da222f4e196d89fb4347b18c2da6).
 
 Legend: ✓ passed, ✗ failed, ≈ passed on a retry, – skipped, · not in that run.
