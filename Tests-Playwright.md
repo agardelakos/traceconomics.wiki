@@ -153,7 +153,7 @@
 
 Examples: `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/el/official-figures-consistency/`, `/el/gr/official-figures-consistency/`, `/el/gr/official-figures-consistency/method/`, `/el/gr/official-figures-consistency/checks/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/el/gr/official-figures-consistency/same-question/`, `/el/gr/official-figures-consistency/same-question/renters/`, `/el/gr/official-figures-consistency/same-question/rent-paid/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/en/official-figures-consistency/`, `/en/gr/official-figures-consistency/`, `/en/gr/official-figures-consistency/method/`, `/en/gr/official-figures-consistency/checks/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/en/gr/official-figures-consistency/same-question/`, `/en/gr/official-figures-consistency/same-question/renters/`, `/en/gr/official-figures-consistency/same-question/rent-paid/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/el/official-figures-consistency/`, `/el/gr/official-figures-consistency/`, `/el/gr/official-figures-consistency/method/`, `/el/gr/official-figures-consistency/checks/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/el/gr/official-figures-consistency/same-question/`, `/el/gr/official-figures-consistency/same-question/renters/`, `/el/gr/official-figures-consistency/same-question/rent-paid/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/en/official-figures-consistency/`, `/en/gr/official-figures-consistency/`, `/en/gr/official-figures-consistency/method/`, `/en/gr/official-figures-consistency/checks/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/en/gr/official-figures-consistency/same-question/`, `/en/gr/official-figures-consistency/same-question/renters/`, `/en/gr/official-figures-consistency/same-question/rent-paid/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/el/official-figures-consistency/`, `/el/gr/official-figures-consistency/`, `/el/gr/official-figures-consistency/method/`, `/el/gr/official-figures-consistency/checks/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/el/gr/official-figures-consistency/same-question/`, `/el/gr/official-figures-consistency/same-question/renters/`, `/el/gr/official-figures-consistency/same-question/rent-paid/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/en/official-figures-consistency/`, `/en/gr/official-figures-consistency/`, `/en/gr/official-figures-consistency/method/`, `/en/gr/official-figures-consistency/checks/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/en/gr/official-figures-consistency/same-question/`, `/en/gr/official-figures-consistency/same-question/renters/`, `/en/gr/official-figures-consistency/same-question/rent-paid/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/el/official-figures-consistency/`, `/el/gr/official-figures-consistency/`, `/el/gr/official-figures-consistency/method/`, `/el/gr/official-figures-consistency/checks/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/el/gr/official-figures-consistency/same-question/`, `/el/gr/official-figures-consistency/same-question/renters/`, `/el/gr/official-figures-consistency/same-question/rent-paid/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/en/official-figures-consistency/`, `/en/gr/official-figures-consistency/`, `/en/gr/official-figures-consistency/method/`, `/en/gr/official-figures-consistency/checks/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/en/gr/official-figures-consistency/same-question/`, `/en/gr/official-figures-consistency/same-question/renters/`, `/en/gr/official-figures-consistency/same-question/rent-paid/`
 
-Release runs: ui-test ✓✗✓✓✓✓✓✓✓✓
+Release runs: ui-test ✗✓✓✓✓✓✓✓✓✓
 
 ### PW-A11Y-002
 
@@ -180,7 +180,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 Examples: `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 
 ## CALC
@@ -280,7 +280,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** the calculator opens
 - **Then** the starting group is the default, the poorest fifth, with its published rate
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-009
 
@@ -291,7 +291,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** your rate is the renters' published rate
 - **And** Reset is gone: nothing is changed any more
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-010
 
@@ -302,7 +302,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** before the move, the chart's label names the starting group alone
 - **And** after it, the label names the group and your basket
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 
 ## EXPL
@@ -359,7 +359,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** it says one option is changed
 - **And** back at the default, it says every option is at its default and the option leaves the address
 
-Release runs: ui-test ✓✗✓✓✓✓✓✓✓✓
+Release runs: ui-test ✗✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-005
 
@@ -373,7 +373,7 @@ Release runs: ui-test ✓✗✓✓✓✓✓✓✓✓
 - **And** the summary gives that setting's latest index values for those groups
 - **And** a notice says months are left out (the timing rule's effect)
 
-Release runs: ui-test ✓✗✓✓✓✓✓✓✓✓
+Release runs: ui-test ✗✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-006
 
@@ -497,7 +497,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** the summary is the default view's
 - **And** the address drops the unknown price source and measure
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-016
 
@@ -509,7 +509,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** the summary is drawn
 - **And** the option leaves the address
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-017
 
@@ -520,7 +520,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** the measure leaves the address
 - **And** the gap switch can be used again
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-018
 
@@ -531,7 +531,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** the address says so (`gap=0`)
 - **And** the gap panel is hidden
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-019
 
@@ -542,7 +542,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** the browser goes to the data page for Greece, at the default setting's box
 - **And** that box is open, with files to download
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-020
 
@@ -553,7 +553,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** a notice above the chart gives the reason, as the availability file names it
 - **And** the option's own note gives the same reason
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-021
 
@@ -563,7 +563,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** that group is pressed
 - **Then** it stays picked
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-022
 
@@ -573,7 +573,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** its groups are read
 - **Then** a button is shown for each of the six household types
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-023
 
@@ -585,7 +585,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** the chart's summary is written, for the HICP's own last month
 - **And** the page logs no error
 
-Release runs: ui-test ··✓✓✓✓✗–––
+Release runs: ui-test ·✓✓✓✓✗––––
 
 ### PW-EXPL-024
 
@@ -597,7 +597,7 @@ Release runs: ui-test ··✓✓✓✓✗–––
 - **And** the chart's summary is written, for the CPI's last month
 - **And** the page logs no error
 
-Release runs: ui-test ·······✓✓✓
+Release runs: ui-test ······✓✓✓✓
 
 
 ## GRP
@@ -781,7 +781,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **Then** the purchasing power standards choice is disabled
 - **And** the reason is shown
 
-Release runs: ui-test ··––––––––
+Release runs: ui-test ·–––––––––
 
 ### PW-GRP-017
 
@@ -791,7 +791,7 @@ Release runs: ui-test ··––––––––
 - **When** the income panel's notes are read
 - **Then** a note compares both poorest-fifth limits and says how much lower or higher Eurostat's is, in percent
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-018
 
@@ -801,7 +801,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** the income panel's notes are read
 - **Then** there is no note comparing the two
 
-Release runs: ui-test ··––––––––
+Release runs: ui-test ·–––––––––
 
 ### PW-GRP-019
 
@@ -814,7 +814,7 @@ Release runs: ui-test ··––––––––
 
 Examples: `"abc" is not an income, and is ignored`, `"1,50,0" is not an income, and is ignored`, `"-5" is not an income, and is ignored`, `"0" is not an income, and is ignored`
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 
 ## HOST
@@ -830,7 +830,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** its referrer policy is same-origin
 - **And** it sets a permissions policy
 
-Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓
 
 ### PW-HOST-002
 
@@ -841,7 +841,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 - **Then** it is served
 - **And** it allows any site to read it (CORS: *)
 
-Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓
 
 ### PW-HOST-003
 
@@ -852,7 +852,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 - **When** every page in the sitemap, and the Greek twin of every English one, is opened in turn
 - **Then** the browser reports no Content Security Policy violation on any of them
 
-Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓
 
 ### PW-HOST-004
 
@@ -865,7 +865,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 
 Examples: `Explore with its default view draws within the policy`, `Explore with other options draws within the policy`, `Explore with the parts view draws within the policy`
 
-Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓
 
 ### PW-HOST-005
 
@@ -876,7 +876,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 - **Then** it is served as plain text
 - **And** it is the repository's file, byte for byte
 
-Release runs: ui-test ····––––––; smoke ···✓✓✓✓✓
+Release runs: ui-test ···–––––––; smoke ···✓✓✓✓✓✓
 
 
 ## LINK
@@ -925,7 +925,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** its sitemap's pages are read
 - **Then** every page it lists is in a language the site offers
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-LINK-005
 
@@ -935,7 +935,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** its canonical links are read
 - **Then** each page has exactly one, and it points at the page itself
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 
 ## M5
@@ -953,7 +953,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 Examples: `the overview says why, gives three numbers and leads to each part of the topic (en)`, `the overview says why, gives three numbers and leads to each part of the topic (el)`
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-002
 
@@ -969,7 +969,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** it leads to the topic's section of the Data page, which lists the check's CSV
 - **And** the CSV has a header and one row per period compared
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-003
 
@@ -981,7 +981,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** it links back to the check's page
 - **And** its sources list is not empty
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-004
 
@@ -993,7 +993,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** its table has a row per income year with both sources' poorest-fifth limits and the gap
 - **And** the values match checks.json
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-005
 
@@ -1005,7 +1005,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** the data page has a section for the topic listing checks.json and each check's CSV
 - **And** every file listed there answers with success
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-006
 
@@ -1018,7 +1018,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** AADE's figures are also given exactly as published, one row a year
 - **And** the notice of each publisher whose terms ask for one (AADE, the European Commission) is shown, and no other
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-007
 
@@ -1031,7 +1031,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** there is one dot per value in checks.json
 - **And** a line joins only values of consecutive years
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-008
 
@@ -1043,7 +1043,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** the household-types section links to the household-types check
 - **And** following that link opens the check's page
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-009
 
@@ -1055,7 +1055,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** it links to the finding that says what was looked at
 - **And** it invites ideas by email to the project's support address
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-010
 
@@ -1066,7 +1066,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **Then** there is one card per question, each linking to its page with its title and teaser
 - **And** each card has a chip per kind of source, none repeated, the rent-paid card naming tax returns (AADE) and the national accounts (Eurostat)
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-011
 
@@ -1079,7 +1079,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** on the finding's page the same row marks its check as current
 - **And** on the question's page the row lists every question, that question marked current
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-012
 
@@ -1091,7 +1091,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **Then** the row is wider than the screen
 - **And** the question being read is wholly inside the row's visible part
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-013
 
@@ -1102,7 +1102,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **Then** chips of different statuses have different background colours
 - **And** the Consistent chip is drawn with a tick that is not part of its text
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-014
 
@@ -1115,7 +1115,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** after the first press only the explained cards and the key's explained line show, and the count shown is announced
 - **And** after the second press every card shows again and All is pressed
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-015
 
@@ -1127,7 +1127,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** each card asks its question in plain words, linking to the check's page, with its status, "N of M match" and the years actually checked
 - **And** a consistent card whose other figures differ only by rounding says how many, in a note
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-016
 
@@ -1138,7 +1138,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **Then** its heading is the topic's name, with its question under it
 - **And** Greece's card links to Greece's overview and says how many checks it has
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-017
 
@@ -1151,7 +1151,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** it gives the support address for ideas
 - **And** its sources list is not empty
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-018
 
@@ -1162,7 +1162,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **Then** each difference's period reads as the year and the household type's name
 - **And** it links to the household-type finding, in its findings and in what is still open
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-019
 
@@ -1174,7 +1174,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** each difference shown (the first 60, the rest counted in a line) names its year, its column and its item, with ELSTAT's name for the item
 - **And** the finding on the weights opens, its heading naming the three years
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-M5-020
 
@@ -1185,7 +1185,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **Then** one Dataset describes the consistency topic's files: checks.json and each check's and question's CSV
 - **And** its sources include AADE's and the European Commission's datasets, by their cited addresses
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 
 ## NAV
@@ -1303,7 +1303,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** it opens
 - **Then** the Countries link in the navigation is marked as the current section (aria-current="true"), not as the current page
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-011
 
@@ -1313,7 +1313,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** the Countries quick list is opened and Greece is picked
 - **Then** the browser goes to the Greece page
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-012
 
@@ -1324,7 +1324,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** the navigation and the theme setting's button are shown
 - **And** the phone's menu button is not
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-013
 
@@ -1336,7 +1336,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** the skip link has the focus and shows
 - **And** the address moves to the main content (#content)
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-014
 
@@ -1347,7 +1347,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** it is opened
 - **Then** in every row of the bar wider than the screen, the current item is wholly inside the row's visible part
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-NAV-015
 
@@ -1359,7 +1359,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **And** the option being read is plain text marked current; the others link to their pages
 - **And** the Method tab is marked as the current section
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 ### PW-NAV-016
 
@@ -1370,7 +1370,7 @@ Release runs: ui-test ···✓✓✓✓✓✓✓
 - **Then** the list links to both live topics, inflation by household and the consistency of official figures, each to its page
 - **And** the consistency topic is marked as the current one
 
-Release runs: ui-test ···✓✓✓✓✓✓✓
+Release runs: ui-test ··✓✓✓✓✓✓✓✓
 
 
 ## NOJS
@@ -1442,7 +1442,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** the inflation-by-group page for Greece opens
 - **Then** its content shows figures in percent
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 
 ## PRIV
@@ -1511,7 +1511,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows its heading and logs no error`, `/en/countries/ loads, shows its heading and logs no error`, `/en/topics/ loads, shows its heading and logs no error`, `/en/gr/ loads, shows its heading and logs no error`, `/en/inflation-by-group/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/groups/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/explore/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/calculator/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/method/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/method/weights-timing/ loads, shows its heading and logs no error`, `/el/gr/inflation-by-group/explore/ loads, shows its heading and logs no error`, `/en/data/ loads, shows its heading and logs no error`, `/en/data/gr/ loads, shows its heading and logs no error`, `/en/glossary/ loads, shows its heading and logs no error`, `/en/glossary/imputed-rent/ loads, shows its heading and logs no error`, `/en/about/ loads, shows its heading and logs no error`, `/en/official-figures-consistency/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/checks/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/same-question/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/method/ loads, shows its heading and logs no error`
 
-Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓
 
 ### PW-SMOKE-002
 
@@ -1521,7 +1521,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓�
 - **When** it is opened
 - **Then** the visitor ends up on the English or the Greek home page
 
-Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓
 
 ### PW-SMOKE-003
 
@@ -1531,7 +1531,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓�
 - **When** it is requested
 - **Then** the site answers 404 (not found)
 
-Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓
 
 
 ## TERM
@@ -1604,7 +1604,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** "quintile" is typed in the search
 - **Then** fewer terms show, each one containing "quintile"
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-007
 
@@ -1615,7 +1615,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** no term shows
 - **And** no empty category stays
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-008
 
@@ -1625,7 +1625,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** the search is cleared
 - **Then** every term is back
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-009
 
@@ -1635,7 +1635,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** the Greek word for inflation is typed without its accent
 - **Then** the accented term still shows, among fewer terms than before
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 
 ## THEME
@@ -1742,7 +1742,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **Then** the page sets no theme of its own and nothing is stored
 - **And** the device setting is the option ticked
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-010
 
@@ -1752,7 +1752,7 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **When** the device switches to dark
 - **Then** the background changes with the device
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-011
 
@@ -1764,4 +1764,4 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** light brings back the light background, though the device is dark
 - **And** dark brings back the device's dark background
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
