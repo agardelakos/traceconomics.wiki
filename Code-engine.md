@@ -339,3 +339,11 @@ Integration:
 - [PY-VONE-005](Tests-pytest#py-vone-005) V1 fails a year whose item weights repeat the year before's
 
 </details>
+
+## Mutation testing
+
+Coverage says which lines a test runs; mutation testing says whether the tests would notice those lines going wrong. [mutmut](https://github.com/boxed/mutmut) changed the engine's code in 269 small ways, one at a time (a `<` for a `<=`, a `break` for a `continue`), and ran the tests that run the engine on each. A change some test notices is *killed*; one no test notices *survived*: either the tests miss something, or the change behaves the same as the code.
+
+**Score: 100.0%** (killed or timed out, of the changes tested), from commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). Results: killed 269.
+
+No survivors: the tests noticed every change.
