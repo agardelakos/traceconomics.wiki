@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-labelledby="t">
+  <title id="t">Test treemap: three made-up packages</title>
+  <rect x="0" y="0" width="300" height="240" fill="#1f6feb"/>
+  <text x="12" y="28" font-family="sans-serif" font-size="18" fill="#ffffff">engine (unit)</text>
+  <rect x="302" y="0" width="178" height="140" fill="#8250df"/>
+  <text x="314" y="28" font-family="sans-serif" font-size="16" fill="#ffffff">store (integration)</text>
+  <a href="https://github.com/agardelakos/traceconomics">
+    <rect x="302" y="142" width="178" height="98" fill="#bf3989"/>
+    <text x="314" y="170" font-family="sans-serif" font-size="16" fill="#ffffff">site (e2e) — link</text>
+  </a>
+</svg>
