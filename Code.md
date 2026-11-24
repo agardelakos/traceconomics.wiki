@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
-What the tests run comes from the coverage of commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -149,6 +149,7 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-CAT-031](Tests-pytest#py-cat-031) an unreachable bucket is one problem, not a crash
   - [PY-CAT-032](Tests-pytest#py-cat-032) a repeated next-page token ends the listing
   - [PY-CAT-033](Tests-pytest#py-cat-033) each pytest case records its layer, and the wiki pages show it
+  - [PY-CAT-034](Tests-pytest#py-cat-034) the mutation testing page shows the newest run, the score over time, each function and each survivor
 - `tests/test_code_map.py`
   - [PY-CODEMAP-001](Tests-pytest#py-codemap-001) The map gives each line one status and each module and member its tests by layer
   - [PY-CODEMAP-002](Tests-pytest#py-codemap-002) A line run by a repository test, or labelled without a layer or a test, stops the map
@@ -158,6 +159,7 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-MUT-001](Tests-pytest#py-mut-001) mutmut is given the test files the code map says run the engine, and nothing else
   - [PY-MUT-002](Tests-pytest#py-mut-002) The report counts every mutant's result and lists each survivor with its function and change
   - [PY-MUT-003](Tests-pytest#py-mut-003) Every survivor listed as behaving the same as the code has its function, change and reason
+  - [PY-MUT-004](Tests-pytest#py-mut-004) storing a run replaces the newest result and adds its line to the history, the one before kept
 - `tests/test_code_reference.py`
   - [PY-CODEREF-001](Tests-pytest#py-coderef-001) The code reference has a page per package, listing public members linked to their source line
   - [PY-CODEREF-002](Tests-pytest#py-coderef-002) Docstrings become Markdown: indented blocks stay exact code, other text is escaped
@@ -170,7 +172,7 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-CODEREF-009](Tests-pytest#py-coderef-009) A store without a code map gives the same pages as no store
   - [PY-CODEREF-010](Tests-pytest#py-coderef-010) The charts are self-contained SVG, light and dark, with bars that add up and cells that say their share
   - [PY-CODEREF-011](Tests-pytest#py-coderef-011) With a front end in the map, the pages show the charts, the site's own page and the two browser suites compared
-  - [PY-CODEREF-012](Tests-pytest#py-coderef-012) The engine's page ends with the mutation testing result, its survivors and their reasons
+  - [PY-CODEREF-012](Tests-pytest#py-coderef-012) The engine's page ends with the mutation testing result in brief, linked to its own page
 - `tests/test_coverage.py`
   - [PY-COV-001](Tests-pytest#py-cov-001) each badge's parts add up to its total, which is rounded down
   - [PY-COV-002](Tests-pytest#py-cov-002) a split with nothing to count, nothing covered or everything covered

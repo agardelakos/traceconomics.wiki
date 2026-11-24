@@ -21,7 +21,6 @@
   - [sources](Code-sources)
   - [store](Code-store)
   - [validate](Code-validate)
-  - [Front end (site)](Code-site)
   <!-- code:end -->
 
 **Testing**
@@ -34,9 +33,15 @@
   - [Selenium](Tests-Selenium)
   - [Playwright](Tests-Playwright)
   - [Vitest](Tests-Vitest)
+  - [Mutation testing](Tests-Mutation)
   - [Runs](Tests-Runs)
   - [Obsolete](Tests-Obsolete)
   <!-- generated:end -->
+  <!-- codemap:start -->
+- [Code map](Code#the-map)
+  - [Overview](Code#the-map)
+  - [Front end (site)](Code-site)
+  <!-- codemap:end -->
 
 **More**
 

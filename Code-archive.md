@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0).
+Made from commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f).
 
-What the tests run comes from the coverage of commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f). A test that runs a line doesn't always check it.
 
 [Code reference](Code) · [`traceconomics.archive`](#traceconomicsarchive) · [`traceconomics.archive.local_only`](#traceconomicsarchivelocal_only) · [`traceconomics.archive.store`](#traceconomicsarchivestore)
 
@@ -18,7 +18,7 @@ What the tests run comes from the coverage of commit [`47261f9`](https://github.
 
 ## `traceconomics.archive`
 
-[src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/__init__.py)
+[src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/__init__.py)
 
 The raw archive: every source file exactly as received, kept for good.
 
@@ -26,7 +26,7 @@ The raw archive: every source file exactly as received, kept for good.
 
 ## `traceconomics.archive.local_only`
 
-[src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/local_only.py)
+[src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/local_only.py)
 
 Which archived datasets hold microdata and must stay on machines the owner controls.
 
@@ -38,9 +38,9 @@ never on a public site, in shared or cloud storage, or in a release.
 The list is in `traceconomics/data/local_only.toml`; anything that publishes or copies
 archive files must pass them through `check` first.
 
-- class `LocalOnlyError` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/local_only.py#L20)): An attempt to publish or copy microdata.
-- `is_local_only(source, dataset)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/local_only.py#L30)): True if `source/dataset` holds microdata: it matches a listed pattern and isn't an exception. · tests: unit 6
-- `check(items)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/local_only.py#L39)): Raise if any (source, dataset) is local-only. · tests: unit 3
+- class `LocalOnlyError` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/local_only.py#L20)): An attempt to publish or copy microdata.
+- `is_local_only(source, dataset)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/local_only.py#L30)): True if `source/dataset` holds microdata: it matches a listed pattern and isn't an exception. · tests: unit 6
+- `check(items)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/local_only.py#L39)): Raise if any (source, dataset) is local-only. · tests: unit 3
 
 **Tests:** 20 lines with code: run by unit tests 10, by integration tests only 0, imported only 10, no test 0.
 
@@ -59,7 +59,7 @@ Unit:
 
 ## `traceconomics.archive.store`
 
-[src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py)
+[src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py)
 
 Append-only storage for raw source files.
 
@@ -81,30 +81,30 @@ For most files the content is the bytes themselves. For web pages the caller
 passes a hash of the extracted content instead, so that session tokens or
 timestamps in the HTML don't count as a change.
 
-- `utc_now()` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L38)): The current time in UTC, to the whole second. · tests: unit 59, integration 104
-- `iso(ts)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L43)): The time in UTC as ISO 8601 text, e.g. 2026-10-18T11:00:00Z. · tests: unit 56, integration 99
-- `stamp(ts)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L48)): The time in UTC without colons, as snapshot folders are named, e.g. 20261018T110000Z. · tests: unit 59, integration 99
-- `sha256_file(path)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L53)): The SHA-256 of a file's bytes, in hex. · tests: unit 52, integration 99
-- `sha256_text(text)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L62)): The SHA-256 of a text's UTF-8 bytes, in hex. · tests: unit 1, integration 38
-- `read_jsonl(path)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L91)): Every record in a JSON Lines file, blank lines skipped; an empty list if there is no file. · tests: unit 55, integration 114
-- class `StoreResult` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L105)): The outcome of storing one file: a new snapshot (`stored`), or the same content as before (`unchanged`).
-- class `Archive` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L115)): The raw archive under one root folder, creating `raw/` and `tmp/` if they are missing. · tests: unit 47, integration 114
-  - `datasets()` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L134)): Every (source, dataset) with at least one stored snapshot. · tests: unit 4, integration 40
-  - `snapshots(source, dataset)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L138)): Stored snapshots of one dataset, oldest first by fetch time. · tests: unit 29, integration 103
-  - `latest(source, dataset)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L142)): The newest stored snapshot of one dataset (its index record), or None. · tests: unit 22, integration 76
-  - `manifest(record)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L147)): The manifest stored beside a snapshot's payload, given its index record. · tests: unit 4, integration 57
-  - `index()` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L152)): Every line of the index: stored, unchanged and failed attempts, in the order logged. · tests: unit 3, integration 36
-  - `runs()` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L156)): Every job run's record, in the order logged. · tests: unit 1, integration 5
-  - `stored_since(logged_after)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L160)): Index entries stored after a given log time (ISO, UTC), for backup lists. · tests: unit 2, integration 34
-  - `new_tmp(suffix)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L170)): A new, unused path under `tmp/` for a partial download; the file isn't created. · tests: unit 27, integration 88
-  - `store_file(source, dataset, tmp_file, *, url, retrieved_at, ext, content_sha256, http, kind, dedupe, extra, move)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L174)): Store a complete file unless its content matches an existing snapshot. · tests: unit 27, integration 99
-  - `store_bytes(source, dataset, data, **kw)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L262)): Write bytes to a temporary file and store it as `store_file` does, with the same keywords. · tests: unit 27, integration 50
-  - `log_failure(source, dataset, url, error)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L268)): Record a failed fetch attempt in the index. · tests: integration 5
-  - `log_unchanged_check(source, dataset, url, note)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L272)): Record that a cheap check (e.g. a "last updated" time) showed no change. · tests: integration 19
-  - `append_run(record)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L276)): Add one job run's record to `runs.jsonl`. · tests: integration 35
-  - `clean_tmp()` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L280)): Delete the partial downloads left in `tmp/`. · tests: integration 33
+- `utc_now()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L38)): The current time in UTC, to the whole second. · tests: unit 59, integration 104
+- `iso(ts)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L43)): The time in UTC as ISO 8601 text, e.g. 2026-10-18T11:00:00Z. · tests: unit 56, integration 99
+- `stamp(ts)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L48)): The time in UTC without colons, as snapshot folders are named, e.g. 20261018T110000Z. · tests: unit 59, integration 99
+- `sha256_file(path)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L53)): The SHA-256 of a file's bytes, in hex. · tests: unit 52, integration 99
+- `sha256_text(text)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L62)): The SHA-256 of a text's UTF-8 bytes, in hex. · tests: unit 1, integration 38
+- `read_jsonl(path)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L91)): Every record in a JSON Lines file, blank lines skipped; an empty list if there is no file. · tests: unit 55, integration 114
+- class `StoreResult` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L105)): The outcome of storing one file: a new snapshot (`stored`), or the same content as before (`unchanged`).
+- class `Archive` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L115)): The raw archive under one root folder, creating `raw/` and `tmp/` if they are missing. · tests: unit 47, integration 114
+  - `datasets()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L134)): Every (source, dataset) with at least one stored snapshot. · tests: unit 4, integration 40
+  - `snapshots(source, dataset)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L138)): Stored snapshots of one dataset, oldest first by fetch time. · tests: unit 29, integration 103
+  - `latest(source, dataset)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L142)): The newest stored snapshot of one dataset (its index record), or None. · tests: unit 22, integration 76
+  - `manifest(record)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L147)): The manifest stored beside a snapshot's payload, given its index record. · tests: unit 4, integration 57
+  - `index()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L152)): Every line of the index: stored, unchanged and failed attempts, in the order logged. · tests: unit 3, integration 36
+  - `runs()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L156)): Every job run's record, in the order logged. · tests: unit 1, integration 5
+  - `stored_since(logged_after)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L160)): Index entries stored after a given log time (ISO, UTC), for backup lists. · tests: unit 2, integration 34
+  - `new_tmp(suffix)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L170)): A new, unused path under `tmp/` for a partial download; the file isn't created. · tests: unit 27, integration 88
+  - `store_file(source, dataset, tmp_file, *, url, retrieved_at, ext, content_sha256, http, kind, dedupe, extra, move)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L174)): Store a complete file unless its content matches an existing snapshot. · tests: unit 27, integration 99
+  - `store_bytes(source, dataset, data, **kw)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L262)): Write bytes to a temporary file and store it as `store_file` does, with the same keywords. · tests: unit 27, integration 50
+  - `log_failure(source, dataset, url, error)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L268)): Record a failed fetch attempt in the index. · tests: integration 5
+  - `log_unchanged_check(source, dataset, url, note)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L272)): Record that a cheap check (e.g. a "last updated" time) showed no change. · tests: integration 19
+  - `append_run(record)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L276)): Add one job run's record to `runs.jsonl`. · tests: integration 35
+  - `clean_tmp()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L280)): Delete the partial downloads left in `tmp/`. · tests: integration 33
 
-**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/archive/store.py#L283)).
+**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/archive/store.py#L283)).
 
 <details><summary>Test cases that run it: unit 85, integration 118</summary>
 

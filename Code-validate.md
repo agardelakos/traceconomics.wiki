@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0).
+Made from commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f).
 
-What the tests run comes from the coverage of commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f). A test that runs a line doesn't always check it.
 
 [Code reference](Code) · [`traceconomics.validate`](#traceconomicsvalidate) · [`traceconomics.validate.compare`](#traceconomicsvalidatecompare) · [`traceconomics.validate.v1`](#traceconomicsvalidatev1) · [`traceconomics.validate.v1_cpi`](#traceconomicsvalidatev1_cpi)
 
@@ -18,7 +18,7 @@ What the tests run comes from the coverage of commit [`47261f9`](https://github.
 
 ## `traceconomics.validate`
 
-[src/traceconomics/validate/__init__.py](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/__init__.py)
+[src/traceconomics/validate/__init__.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/__init__.py)
 
 Checks of our arithmetic against official figures.
 
@@ -29,7 +29,7 @@ _No lines with code._
 
 ## `traceconomics.validate.compare`
 
-[src/traceconomics/validate/compare.py](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py)
+[src/traceconomics/validate/compare.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py)
 
 Compare a rebuilt index with the official one.
 
@@ -42,14 +42,14 @@ points off, and none further. So a month passes when the rounded rates
 differ by at most 0.1, and the link to December (the part the engine
 computes) is within 0.001 of the official link.
 
-- class `Comparison` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L27)): A rebuilt index against the official one: rate and link gaps, coverage, fallbacks and failures. · tests: unit 1, integration 10
-  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L47)): True when there were months to compare and nothing failed. · tests: unit 1, integration 10
-  - `summary()` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L51)): The comparison as a few lines of text for a report. · tests: unit 1, integration 3
-- `compare(name, result, official, official_rates)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L81)): A rebuilt index's links and annual rates against the official ones, month by month. · tests: integration 15
-- `repeated_baskets(weights, first, last)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L120)): A failure for each year from `first` to `last` whose weights equal the year before's. · tests: unit 1, integration 14
-- `behind(last_checked, newest)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L137)): A failure if the check stopped before the newest month the store holds; None otherwise. · tests: unit 2, integration 3
+- class `Comparison` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L27)): A rebuilt index against the official one: rate and link gaps, coverage, fallbacks and failures. · tests: unit 1, integration 10
+  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L47)): True when there were months to compare and nothing failed. · tests: unit 1, integration 10
+  - `summary()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L51)): The comparison as a few lines of text for a report. · tests: unit 1, integration 3
+- `compare(name, result, official, official_rates)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L81)): A rebuilt index's links and annual rates against the official ones, month by month. · tests: integration 15
+- `repeated_baskets(weights, first, last)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L120)): A failure for each year from `first` to `last` whose weights equal the year before's. · tests: unit 1, integration 14
+- `behind(last_checked, newest)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L137)): A failure if the check stopped before the newest month the store holds; None otherwise. · tests: unit 2, integration 3
 
-**Tests:** 73 lines with code: run by unit tests 11, by integration tests only 28, imported only 29, no test 5 (lines [54](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L54), [69–70](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L69-L70), [77](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L77), [95](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/compare.py#L95)).
+**Tests:** 73 lines with code: run by unit tests 11, by integration tests only 28, imported only 29, no test 5 (lines [54](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L54), [69–70](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L69-L70), [77](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L77), [95](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/compare.py#L95)).
 
 <details><summary>Test cases that run it: unit 3, integration 16</summary>
 
@@ -82,7 +82,7 @@ Integration:
 
 ## `traceconomics.validate.v1`
 
-[src/traceconomics/validate/v1.py](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1.py)
+[src/traceconomics/validate/v1.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1.py)
 
 V1: rebuild a country's official all-items HICP from Eurostat's own sub-indices and item weights.
 
@@ -94,8 +94,8 @@ index. The check runs at several depths: divisions, groups and classes from
 1997, and the finest published detail (subclasses) from 2015, when their
 weights start.
 
-- `load(con, minr, iw, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1.py#L28)): (weights by year, item indices, official index, official annual rates) for one country. · tests: integration 8
-- `run(weights, prices, official, rates, last_year)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1.py#L53)): Rebuild the index at each depth in LEVELS and compare it with the official one: one Comparison each. · tests: integration 7
+- `load(con, minr, iw, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1.py#L28)): (weights by year, item indices, official index, official annual rates) for one country. · tests: integration 8
+- `run(weights, prices, official, rates, last_year)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1.py#L53)): Rebuild the index at each depth in LEVELS and compare it with the official one: one Comparison each. · tests: integration 7
 
 **Tests:** 34 lines with code: run by unit tests 0, by integration tests only 22, imported only 12, no test 0.
 
@@ -116,7 +116,7 @@ Integration:
 
 ## `traceconomics.validate.v1_cpi`
 
-[src/traceconomics/validate/v1_cpi.py](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1_cpi.py)
+[src/traceconomics/validate/v1_cpi.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1_cpi.py)
 
 V1-CPI: rebuild the official Greek CPI from ELSTAT's table 07.
 
@@ -131,12 +131,12 @@ are identical, i.e. a fixed basket. Those years, in their re-issued form
 weights by any linking rule we tried (errors up to about 1%), so they are
 reported, not checked.
 
-- `archived_files(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1_cpi.py#L28)): The newest archived English table 07 per year. · tests: integration 1
-- `assemble(tables)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1_cpi.py#L48)): (weights by year, item indices, official overall index, link-month disagreements). · tests: integration 7
-- `run(tables)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1_cpi.py#L79)): (the strict check from 2014, a report on earlier years if present, link-month disagreements). · tests: integration 7
-- `run_archive(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1_cpi.py#L99)): `run` on the newest archived English table 07 of each year; also returns those files by year. · tests: integration 1
+- `archived_files(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1_cpi.py#L28)): The newest archived English table 07 per year. · tests: integration 1
+- `assemble(tables)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1_cpi.py#L48)): (weights by year, item indices, official overall index, link-month disagreements). · tests: integration 7
+- `run(tables)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1_cpi.py#L79)): (the strict check from 2014, a report on earlier years if present, link-month disagreements). · tests: integration 7
+- `run_archive(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1_cpi.py#L99)): `run` on the newest archived English table 07 of each year; also returns those files by year. · tests: integration 1
 
-**Tests:** 52 lines with code: run by unit tests 0, by integration tests only 37, imported only 14, no test 1 (lines [32](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/src/traceconomics/validate/v1_cpi.py#L32)).
+**Tests:** 52 lines with code: run by unit tests 0, by integration tests only 37, imported only 14, no test 1 (lines [32](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/validate/v1_cpi.py#L32)).
 
 <details><summary>Test cases that run it: integration 7</summary>
 
