@@ -180,7 +180,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 Examples: `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 
 ## CALC
@@ -585,7 +585,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** the chart's summary is written, for the HICP's own last month
 - **And** the page logs no error
 
-Release runs: ui-test ✓✓✓✓✗–––––
+Release runs: ui-test ✓✓✓✗––––––
 
 ### PW-EXPL-024
 
@@ -597,7 +597,7 @@ Release runs: ui-test ✓✓✓✓✗–––––
 - **And** the chart's summary is written, for the CPI's last month
 - **And** the page logs no error
 
-Release runs: ui-test ·····✓✓✓✓✓
+Release runs: ui-test ····✓✓✓✓✓✓
 
 
 ## GRP
@@ -876,7 +876,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 - **Then** it is served as plain text
 - **And** it is the repository's file, byte for byte
 
-Release runs: ui-test ··––––––––; smoke ···✓✓✓✓✓✓✓
+Release runs: ui-test ·–––––––––; smoke ··✓✓✓✓✓✓✓✓
 
 
 ## LINK
@@ -953,7 +953,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 Examples: `the overview says why, gives three numbers and leads to each part of the topic (en)`, `the overview says why, gives three numbers and leads to each part of the topic (el)`
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-002
 
@@ -969,7 +969,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** it leads to the topic's section of the Data page, which lists the check's CSV
 - **And** the CSV has a header and one row per period compared
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-003
 
@@ -981,7 +981,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** it links back to the check's page
 - **And** its sources list is not empty
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-004
 
@@ -993,7 +993,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** its table has a row per income year with both sources' poorest-fifth limits and the gap
 - **And** the values match checks.json
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-005
 
@@ -1005,7 +1005,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** the data page has a section for the topic listing checks.json and each check's CSV
 - **And** every file listed there answers with success
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-006
 
@@ -1018,7 +1018,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** AADE's figures are also given exactly as published, one row a year
 - **And** the notice of each publisher whose terms ask for one (AADE, the European Commission) is shown, and no other
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-007
 
@@ -1031,7 +1031,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** there is one dot per value in checks.json
 - **And** a line joins only values of consecutive years
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-008
 
@@ -1043,7 +1043,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** the household-types section links to the household-types check
 - **And** following that link opens the check's page
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-009
 
@@ -1055,7 +1055,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** it links to the finding that says what was looked at
 - **And** it invites ideas by email to the project's support address
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-010
 
@@ -1066,7 +1066,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** there is one card per question, each linking to its page with its title and teaser
 - **And** each card has a chip per kind of source, none repeated, the rent-paid card naming tax returns (AADE) and the national accounts (Eurostat)
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-011
 
@@ -1079,7 +1079,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** on the finding's page the same row marks its check as current
 - **And** on the question's page the row lists every question, that question marked current
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-012
 
@@ -1091,7 +1091,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** the row is wider than the screen
 - **And** the question being read is wholly inside the row's visible part
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-013
 
@@ -1102,7 +1102,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** chips of different statuses have different background colours
 - **And** the Consistent chip is drawn with a tick that is not part of its text
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-014
 
@@ -1115,7 +1115,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** after the first press only the explained cards and the key's explained line show, and the count shown is announced
 - **And** after the second press every card shows again and All is pressed
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-015
 
@@ -1127,7 +1127,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** each card asks its question in plain words, linking to the check's page, with its status, "N of M match" and the years actually checked
 - **And** a consistent card whose other figures differ only by rounding says how many, in a note
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-016
 
@@ -1138,7 +1138,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** its heading is the topic's name, with its question under it
 - **And** Greece's card links to Greece's overview and says how many checks it has
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-017
 
@@ -1151,7 +1151,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** it gives the support address for ideas
 - **And** its sources list is not empty
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-018
 
@@ -1162,7 +1162,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** each difference's period reads as the year and the household type's name
 - **And** it links to the household-type finding, in its findings and in what is still open
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-019
 
@@ -1174,7 +1174,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** each difference shown (the first 60, the rest counted in a line) names its year, its column and its item, with ELSTAT's name for the item
 - **And** the finding on the weights opens, its heading naming the three years
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-020
 
@@ -1185,7 +1185,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** one Dataset describes the consistency topic's files: checks.json and each check's and question's CSV
 - **And** its sources include AADE's and the European Commission's datasets, by their cited addresses
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 
 ## NAV
@@ -1347,7 +1347,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** it is opened
 - **Then** in every row of the bar wider than the screen, the current item is wholly inside the row's visible part
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-015
 
@@ -1359,7 +1359,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** the option being read is plain text marked current; the others link to their pages
 - **And** the Method tab is marked as the current section
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-016
 
@@ -1370,7 +1370,7 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** the list links to both live topics, inflation by household and the consistency of official figures, each to its page
 - **And** the consistency topic is marked as the current one
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 
 ## NOJS
