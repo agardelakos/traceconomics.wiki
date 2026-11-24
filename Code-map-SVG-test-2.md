@@ -1,24 +1,25 @@
-# Code map SVG test 2 (temporary, delete after)
+# Code map SVG test 3 (temporary, delete after)
 
 ## How to read the map
 
 | | Layer | The line's fastest test |
 |---|---|---|
-| 🟦 | **unit** | a unit test runs the line directly (fast, Python or Vitest) |
-| 🟪 | **integration** | only tests that run it with its real neighbours (files, the store, generated data) |
-| 🟫 | **repository** | only tests that check the repository itself |
-| 🟥 | **e2e** | only the browser tests reach it, through the built site (Playwright) |
+| 🟦 | **unit** | a unit test runs the line directly (fast; pytest or Vitest) |
+| 🟧 | **integration** | only tests that run it with its real neighbours (files, the store, generated data) |
+| 🟩 | **repository** | only tests that check the repository itself (they run no package code, so this colour never shows) |
+| 🟨 | **e2e** | only the browser tests reach it, through the built site (Playwright) |
 | ⬜ | **none** | no test runs the line |
 
-- **Box size:** the module's executable lines.
-- **Bands inside a box:** each line counts once, for the fastest layer that runs it, so the bands add up to the box.
-- **Data:** stage 0 of the code-map plan, commit `ef28db8`. Hover a box for its numbers.
+- **Bar length:** the module's executable lines, on one scale per chart.
+- **Segments:** each line counts once, for the fastest layer that runs it, so the segments add up to the bar.
+- **Heatmaps:** a different count. Each cell is the share of the area's lines that suite runs at all, so a line run by several suites counts in each.
+- **Data:** stage 0 of the code-map plan, commit `ef28db8`. Selenium per-test coverage isn't measured yet.
 
 ## Overview
 
-<img src="code-map-overview.svg" alt="Treemap of the code's areas, each split by the layer of its fastest test" width="880">
+<picture><source media="(prefers-color-scheme: dark)" srcset="code-map-overview-dark.svg"><img src="code-map-overview-light.svg" alt="Stacked bars: lines per area, split by the fastest layer that runs them" width="880"></picture>
 
-| Area | Lines | 🟦 unit | 🟪 integration | 🟫 repository | 🟥 e2e | ⬜ none |
+| Area | Lines | 🟦 unit | 🟧 integration | 🟩 repository | 🟨 e2e | ⬜ none |
 |---|--:|--:|--:|--:|--:|--:|
 | Back end: `(top level)` | 2,679 | 73% | 24% |  |  | 3% |
 | Back end: `local` | 1,695 | 75% | 23% |  |  | 1% |
@@ -38,11 +39,17 @@
 | Front end: `components` | 8 |  |  |  | 100% |  |
 | Front end: `layouts` | 2 |  |  |  | 100% |  |
 
+## Which suites run each area
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="code-map-heat-back-dark.svg"><img src="code-map-heat-back-light.svg" alt="Heatmap: share of each back-end area&#x27;s lines each pytest layer runs" width="880"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="code-map-heat-front-dark.svg"><img src="code-map-heat-front-light.svg" alt="Heatmap: share of each front-end area&#x27;s lines each suite runs" width="880"></picture>
+
 ## Back end: `module1`
 
-<img src="code-map-module1.svg" alt="Treemap of module1's modules by layer" width="880">
+<picture><source media="(prefers-color-scheme: dark)" srcset="code-map-module1-dark.svg"><img src="code-map-module1-light.svg" alt="Stacked bars: module1&#x27;s modules by layer" width="880"></picture>
 
-| Module | Lines | 🟦 unit | 🟪 integration | 🟫 repository | 🟥 e2e | ⬜ none |
+| Module | Lines | 🟦 unit | 🟧 integration | 🟩 repository | 🟨 e2e | ⬜ none |
 |---|--:|--:|--:|--:|--:|--:|
 | `output.py` | 192 | 40% | 54% |  |  | 6% |
 | `benchmarks.py` | 137 | 99% |  |  |  | 1% |
@@ -61,9 +68,9 @@
 
 ## Front end: `lib`
 
-<img src="code-map-site-lib.svg" alt="Treemap of the site's lib files by layer" width="880">
+<picture><source media="(prefers-color-scheme: dark)" srcset="code-map-site-lib-dark.svg"><img src="code-map-site-lib-light.svg" alt="Stacked bars: the site&#x27;s lib files by layer" width="880"></picture>
 
-| Module | Lines | 🟦 unit | 🟪 integration | 🟫 repository | 🟥 e2e | ⬜ none |
+| File | Lines | 🟦 unit | 🟧 integration | 🟩 repository | 🟨 e2e | ⬜ none |
 |---|--:|--:|--:|--:|--:|--:|
 | `glossary-terms.mjs` | 175 | 100% |  |  |  |  |
 | `twin-terms.mjs` | 141 | 100% |  |  |  |  |
