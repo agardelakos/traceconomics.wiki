@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`8bea1da`](https://github.com/agardelakos/traceconomics/commit/8bea1dab962edc50673cd44ccf1eca00cc0216d7). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
-What the tests run comes from the coverage of commit [`8bea1da`](https://github.com/agardelakos/traceconomics/commit/8bea1dab962edc50673cd44ccf1eca00cc0216d7). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -217,6 +217,7 @@ They test helpers under `tests/` (the made-up site data, the bibliography's read
 - [PY-PAGECOV-001](Tests-pytest#py-pagecov-001) Each Selenium test's coverage is taken before every navigation and click, and written per test (unit)
 - [PY-REFS-001](Tests-pytest#py-refs-001) the bibliography's keys are many and tidy (unit)
 - [PY-REFS-002](Tests-pytest#py-refs-002) every entry has a title, an author and a way to find it (unit)
+- [PY-SELSRV-001](Tests-pytest#py-selsrv-001) the server's blank page runs nothing and names an empty icon; the build is served as it is (unit)
 - [PY-SITEDATA-002](Tests-pytest#py-sitedata-002) the country card's two rates are for the same month and agree (integration)
 - [PY-SITEDATA-003](Tests-pytest#py-sitedata-003) the made-up baskets take the special paths (integration)
 - [PY-SITEDATA-004](Tests-pytest#py-sitedata-004) the made-up HICP ends a month earlier, and the availability table says why (integration)

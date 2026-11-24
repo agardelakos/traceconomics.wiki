@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code map on every update of the wiki.
 
-What the tests run comes from the coverage of commit [`8bea1da`](https://github.com/agardelakos/traceconomics/commit/8bea1dab962edc50673cd44ccf1eca00cc0216d7). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). A test that runs a line doesn't always check it.
 
 The site's own code (`site/src`: the scripts, the build code in `lib`, the components' and pages' script blocks), as the front-end coverage badge counts it. Vitest is measured per test file, so a file's Vitest cases are all the cases of the test files that run it; Playwright per case; Selenium per test. Statuses as on [the code reference](Code#the-map). An `.astro` file's script block is numbered as the build numbers it; its line numbers count from the block's start.
 
@@ -38,7 +38,7 @@ The site's own code (`site/src`: the scripts, the build code in `lib`, the compo
 
 ### `src/lib/glossary-terms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/glossary-terms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/glossary-terms.mjs)
 
 **Tests:** 89 lines with code: unit 89, integration 0, e2e 0, none 0.
 
@@ -55,7 +55,7 @@ Vitest unit:
 
 ### `src/lib/twin-terms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/twin-terms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/twin-terms.mjs)
 
 **Tests:** 83 lines with code: unit 83, integration 0, e2e 0, none 0.
 
@@ -71,7 +71,7 @@ Vitest unit:
 
 ### `src/lib/income.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/income.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/income.ts)
 
 **Tests:** 50 lines with code: unit 50, integration 0, e2e 0, none 0.
 
@@ -167,9 +167,9 @@ Selenium:
 
 ### `src/lib/m5.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/m5.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/m5.ts)
 
-**Tests:** 50 lines with code: unit 45, integration 4, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/m5.ts#L65)).
+**Tests:** 50 lines with code: unit 45, integration 4, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/m5.ts#L65)).
 
 <details><summary>Tests that run it: Vitest unit 1, Vitest integration 1</summary>
 
@@ -185,7 +185,7 @@ Vitest integration:
 
 ### `src/lib/topics.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/topics.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/topics.ts)
 
 **Tests:** 47 lines with code: unit 47, integration 0, e2e 0, none 0.
 
@@ -204,9 +204,9 @@ Vitest integration:
 
 ### `src/lib/headline.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/headline.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/headline.ts)
 
-**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/headline.ts#L60)).
+**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/headline.ts#L60)).
 
 <details><summary>Tests that run it: Vitest integration 1</summary>
 
@@ -218,7 +218,7 @@ Vitest integration:
 
 ### `src/lib/data.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/data.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/data.ts)
 
 **Tests:** 32 lines with code: unit 11, integration 21, e2e 0, none 0.
 
@@ -236,7 +236,7 @@ Vitest integration:
 
 ### `src/lib/references.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/references.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/references.ts)
 
 **Tests:** 28 lines with code: unit 0, integration 28, e2e 0, none 0.
 
@@ -250,7 +250,7 @@ Vitest integration:
 
 ### `src/lib/m5-labels.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/m5-labels.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/m5-labels.ts)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -264,7 +264,7 @@ Vitest unit:
 
 ### `src/lib/quoted-figures.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/quoted-figures.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/quoted-figures.mjs)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -279,7 +279,7 @@ Vitest unit:
 
 ### `src/lib/same-in-both.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/same-in-both.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/same-in-both.mjs)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -293,7 +293,7 @@ Vitest unit:
 
 ### `src/lib/final-n.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/final-n.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/final-n.mjs)
 
 **Tests:** 25 lines with code: unit 25, integration 0, e2e 0, none 0.
 
@@ -307,9 +307,9 @@ Vitest unit:
 
 ### `src/lib/i18n.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/i18n.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/i18n.ts)
 
-**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/i18n.ts#L22)).
+**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/i18n.ts#L22)).
 
 <details><summary>Tests that run it: Vitest unit 3, Vitest integration 1</summary>
 
@@ -327,7 +327,7 @@ Vitest integration:
 
 ### `src/lib/format.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/format.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/format.ts)
 
 **Tests:** 14 lines with code: unit 10, integration 0, e2e 3, none 1.
 
@@ -480,7 +480,7 @@ Selenium:
 
 ### `src/lib/sitemap.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/sitemap.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/sitemap.mjs)
 
 **Tests:** 14 lines with code: unit 14, integration 0, e2e 0, none 0.
 
@@ -494,7 +494,7 @@ Vitest unit:
 
 ### `src/lib/structured.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/structured.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/structured.ts)
 
 **Tests:** 13 lines with code: unit 13, integration 0, e2e 0, none 0.
 
@@ -508,7 +508,7 @@ Vitest unit:
 
 ### `src/lib/m5-strip.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/m5-strip.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/m5-strip.ts)
 
 **Tests:** 8 lines with code: unit 0, integration 8, e2e 0, none 0.
 
@@ -522,7 +522,7 @@ Vitest integration:
 
 ### `src/lib/flags.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/flags.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/flags.ts)
 
 **Tests:** 5 lines with code: unit 5, integration 0, e2e 0, none 0.
 
@@ -536,7 +536,7 @@ Vitest unit:
 
 ### `src/lib/analytics.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/analytics.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/analytics.ts)
 
 **Tests:** 4 lines with code: unit 4, integration 0, e2e 0, none 0.
 
@@ -550,7 +550,7 @@ Vitest unit:
 
 ### `src/lib/context.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/context.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/context.ts)
 
 **Tests:** 3 lines with code: unit 0, integration 3, e2e 0, none 0.
 
@@ -564,7 +564,7 @@ Vitest integration:
 
 ### `src/lib/glossary.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/glossary.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/glossary.ts)
 
 **Tests:** 1 lines with code: unit 1, integration 0, e2e 0, none 0.
 
@@ -594,9 +594,9 @@ Vitest unit:
 
 ### `src/scripts/explore.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/explore.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/explore.ts)
 
-**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/explore.ts#L482-L483)).
+**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/explore.ts#L482-L483)).
 
 <details><summary>Tests that run it: Playwright 29, Selenium 32</summary>
 
@@ -671,11 +671,11 @@ Selenium:
 
 ### `src/scripts/calculator.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/calculator.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/calculator.ts)
 
 **Tests:** 106 lines with code: unit 0, integration 0, e2e 106, none 0.
 
-<details><summary>Tests that run it: Playwright 16, Selenium 20</summary>
+<details><summary>Tests that run it: Playwright 17, Selenium 20</summary>
 
 Playwright:
 
@@ -690,6 +690,7 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
+- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -723,11 +724,11 @@ Selenium:
 
 ### `src/scripts/chart.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/chart.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/chart.ts)
 
 **Tests:** 34 lines with code: unit 0, integration 0, e2e 34, none 0.
 
-<details><summary>Tests that run it: Playwright 41, Selenium 47</summary>
+<details><summary>Tests that run it: Playwright 42, Selenium 47</summary>
 
 Playwright:
 
@@ -765,6 +766,7 @@ Playwright:
 - [PW-EXPL-021](Tests-Playwright#pw-expl-021) the last group can't be unpicked
 - [PW-EXPL-022](Tests-Playwright#pw-expl-022) each of the six household types is offered as a group
 - [PW-EXPL-023](Tests-Playwright#pw-expl-023) a price source that publishes later says which month it doesn't have yet
+- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-NAV-002](Tests-Playwright#pw-nav-002) the Countries quick list ticks the current country and links to the same page there
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
@@ -827,7 +829,7 @@ Selenium:
 
 ### `src/scripts/theme.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/theme.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/theme.ts)
 
 **Tests:** 19 lines with code: unit 0, integration 0, e2e 19, none 0.
 
@@ -1076,7 +1078,7 @@ Selenium:
 
 ### `src/scripts/finder.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/finder.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/finder.ts)
 
 **Tests:** 18 lines with code: unit 0, integration 0, e2e 18, none 0.
 
@@ -1142,7 +1144,7 @@ Selenium:
 
 ### `src/scripts/income.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/income.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/income.ts)
 
 **Tests:** 17 lines with code: unit 0, integration 0, e2e 17, none 0.
 
@@ -1208,7 +1210,7 @@ Selenium:
 
 ### `src/scripts/m5-filter.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/m5-filter.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/m5-filter.ts)
 
 **Tests:** 15 lines with code: unit 0, integration 0, e2e 15, none 0.
 
@@ -1239,7 +1241,7 @@ Selenium:
 
 ### `src/scripts/terms.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/terms.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/terms.ts)
 
 **Tests:** 13 lines with code: unit 0, integration 0, e2e 13, none 0.
 
@@ -1488,11 +1490,11 @@ Selenium:
 
 ### `src/scripts/topic-bar.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/topic-bar.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/topic-bar.ts)
 
 **Tests:** 6 lines with code: unit 0, integration 0, e2e 6, none 0.
 
-<details><summary>Tests that run it: Playwright 88, Selenium 91</summary>
+<details><summary>Tests that run it: Playwright 87, Selenium 91</summary>
 
 Playwright:
 
@@ -1570,7 +1572,6 @@ Playwright:
 - [PW-NAV-001](Tests-Playwright#pw-nav-001) the Topics quick list opens, ticks the current topic, and closes with Escape
 - [PW-NAV-002](Tests-Playwright#pw-nav-002) the Countries quick list ticks the current country and links to the same page there
 - [PW-NAV-010](Tests-Playwright#pw-nav-010) on a page inside a section, the header marks the section as current
-- [PW-NAV-011](Tests-Playwright#pw-nav-011) picking a quick-list entry goes to its page
 - [PW-NAV-014](Tests-Playwright#pw-nav-014) on a phone, each row of the topic bar opens scrolled to its current item
 - [PW-NAV-015](Tests-Playwright#pw-nav-015) on a method option's page, the bar's third row lists every option and marks the one being read
 - [PW-NAV-016](Tests-Playwright#pw-nav-016) the Topics quick list names every live topic and leads to its page
@@ -1692,11 +1693,11 @@ Selenium:
 
 ### `src/lib/engine/calculator.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/engine/calculator.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/engine/calculator.ts)
 
 **Tests:** 75 lines with code: unit 64, integration 11, e2e 0, none 0.
 
-<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1, Playwright 16, Selenium 20</summary>
+<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1, Playwright 17, Selenium 20</summary>
 
 Vitest unit:
 
@@ -1719,6 +1720,7 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
+- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -1752,7 +1754,7 @@ Selenium:
 
 ### `src/lib/engine/round.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/lib/engine/round.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/lib/engine/round.ts)
 
 **Tests:** 17 lines with code: unit 17, integration 0, e2e 0, none 0.
 
@@ -1822,7 +1824,7 @@ Selenium:
 
 ### `src/pages/[lang]/glossary/index.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/pages/[lang]/glossary/index.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/pages/[lang]/glossary/index.astro)
 
 **Tests:** 7 lines with code: unit 0, integration 0, e2e 7, none 0.
 
@@ -1861,7 +1863,7 @@ Selenium:
 
 ### `src/pages/[lang]/data/[country].astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/pages/[lang]/data/[country].astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/pages/[lang]/data/[country].astro)
 
 **Tests:** 6 lines with code: unit 0, integration 0, e2e 6, none 0.
 
@@ -1895,7 +1897,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/groups.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/pages/[lang]/[country]/inflation-by-group/groups.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/pages/[lang]/[country]/inflation-by-group/groups.astro)
 
 **Tests:** 4 lines with code: unit 0, integration 0, e2e 4, none 0.
 
@@ -1961,11 +1963,11 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/calculator.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/pages/[lang]/[country]/inflation-by-group/calculator.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/pages/[lang]/[country]/inflation-by-group/calculator.astro)
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
-<details><summary>Tests that run it: Playwright 16, Selenium 20</summary>
+<details><summary>Tests that run it: Playwright 17, Selenium 20</summary>
 
 Playwright:
 
@@ -1980,6 +1982,7 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
+- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -2013,7 +2016,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/explore.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/pages/[lang]/[country]/inflation-by-group/explore.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/pages/[lang]/[country]/inflation-by-group/explore.astro)
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
@@ -2101,11 +2104,11 @@ Selenium:
 
 ### `src/components/CountryBar.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/components/CountryBar.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/components/CountryBar.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
-<details><summary>Tests that run it: Playwright 87, Selenium 90</summary>
+<details><summary>Tests that run it: Playwright 86, Selenium 90</summary>
 
 Playwright:
 
@@ -2182,7 +2185,6 @@ Playwright:
 - [PW-NAV-001](Tests-Playwright#pw-nav-001) the Topics quick list opens, ticks the current topic, and closes with Escape
 - [PW-NAV-002](Tests-Playwright#pw-nav-002) the Countries quick list ticks the current country and links to the same page there
 - [PW-NAV-010](Tests-Playwright#pw-nav-010) on a page inside a section, the header marks the section as current
-- [PW-NAV-011](Tests-Playwright#pw-nav-011) picking a quick-list entry goes to its page
 - [PW-NAV-014](Tests-Playwright#pw-nav-014) on a phone, each row of the topic bar opens scrolled to its current item
 - [PW-NAV-015](Tests-Playwright#pw-nav-015) on a method option's page, the bar's third row lists every option and marks the one being read
 - [PW-NAV-016](Tests-Playwright#pw-nav-016) the Topics quick list names every live topic and leads to its page
@@ -2294,7 +2296,7 @@ Selenium:
 
 ### `src/components/M5CheckCards.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/components/M5CheckCards.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/components/M5CheckCards.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -2325,7 +2327,7 @@ Selenium:
 
 ### `src/components/SiteHeader.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/components/SiteHeader.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/components/SiteHeader.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -2574,7 +2576,7 @@ Selenium:
 
 ### `src/components/TopicBar.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/components/TopicBar.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/components/TopicBar.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -2607,7 +2609,7 @@ Selenium:
 
 ### `src/layouts/Base.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/layouts/Base.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/layouts/Base.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -2860,4 +2862,4 @@ Lines one browser suite runs and the other doesn't. Files where both run the sam
 
 | File | Playwright runs, Selenium doesn't | Selenium runs, Playwright doesn't |
 |---|---|---|
-| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/8bea1dab962edc50673cd44ccf1eca00cc0216d7/site/src/scripts/explore.ts#L232-L233) |  |
+| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/47261f9c635cdd71ff7a6081179ac4013ff39db0/site/src/scripts/explore.ts#L232-L233) |  |
