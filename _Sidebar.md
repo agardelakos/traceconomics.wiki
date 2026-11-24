@@ -7,6 +7,22 @@
 - [Household group methods](Household-group-methods)
 - [How a release goes live](How-a-release-goes-live)
 - [Adding a source or country](Adding-a-source-or-country)
+  <!-- code:start -->
+- [Code reference](Code)
+  - [Top-level modules](Code-top-level)
+  - [archive](Code-archive)
+  - [data](Code-data)
+  - [engine](Code-engine)
+  - [export](Code-export)
+  - [local](Code-local)
+  - [module1](Code-module1)
+  - [module5](Code-module5)
+  - [references](Code-references)
+  - [sources](Code-sources)
+  - [store](Code-store)
+  - [validate](Code-validate)
+  - [Front end (site)](Code-site)
+  <!-- code:end -->
 
 **Testing**
 

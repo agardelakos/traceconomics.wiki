@@ -8,7 +8,7 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
-| Push to main (CI, made-up data): 2026-11-22 20:51 | ✓ passed | [`ef28db8`](https://github.com/agardelakos/traceconomics/commit/ef28db84578c82858c399642948941434cd13d9c)  | 2214 | 0 | 0 | 176 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/45068083246) |
+| Push to main (CI, made-up data): 2026-11-24 16:26 | ✗ failed | [`8bea1da`](https://github.com/agardelakos/traceconomics/commit/8bea1dab962edc50673cd44ccf1eca00cc0216d7)  | 2278 | 1 | 0 | 178 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/45435378444) |
 | Release: full browser suite, before upload: 2026-11-22 19:29 | ✓ passed | [`1d15a5f`](https://github.com/agardelakos/traceconomics/commit/1d15a5f1516599a70e2b7086c75d55452dd6143a) build `20261122T185914Z` | 546 | 0 | 0 | 10 | linux-aarch64, real data |  |
 | Release: smoke set on the preview: 2026-11-22 19:35 | ✓ passed | [`1d15a5f`](https://github.com/agardelakos/traceconomics/commit/1d15a5f1516599a70e2b7086c75d55452dd6143a) build `20261122T185914Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | Release: check after a promote: 2026-11-22 19:41 | ✓ passed | [`1d15a5f`](https://github.com/agardelakos/traceconomics/commit/1d15a5f1516599a70e2b7086c75d55452dd6143a) build `20261122T185914Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
@@ -17,11 +17,13 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 
 | Suite | Cases | Results without a case yet (newest push; an outline counts each example) |
 |---|---|---|
-| [pytest](Tests-pytest) | 655 | 9 |
+| [pytest](Tests-pytest) | 705 | 10 |
 | [Selenium](Tests-Selenium) | 136 | – |
 | [Playwright](Tests-Playwright) | 135 | – |
-| [Vitest](Tests-Vitest) | 106 | – |
+| [Vitest](Tests-Vitest) | 108 | – |
 
-Obsolete cases: 0 ([list](Tests-Obsolete)). Recent runs: [Tests-Runs](Tests-Runs). Catalog as of commit [`ef28db8`](https://github.com/agardelakos/traceconomics/commit/ef28db84578c82858c399642948941434cd13d9c).
+pytest cases by layer: unit 441, integration 182, repository 82. A unit test runs one of our components on its own, an integration test several of them through a real resource (an archive on disk, the store), a repository test checks the repository's own files and runs no package code ([Code reference](Code#checks-on-the-code-itself)).
+
+Obsolete cases: 0 ([list](Tests-Obsolete)). Recent runs: [Tests-Runs](Tests-Runs). Catalog as of commit [`8bea1da`](https://github.com/agardelakos/traceconomics/commit/8bea1dab962edc50673cd44ccf1eca00cc0216d7).
 
 Legend: ✓ passed, ✗ failed, ≈ passed on a retry, – skipped, · not in that run.
