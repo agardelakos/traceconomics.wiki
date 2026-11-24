@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f).
+Made from commit [`d173134`](https://github.com/agardelakos/traceconomics/commit/d1731348e25553c4f44f9e1f6b588feb27a744a0).
 
-What the tests run comes from the coverage of commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`d173134`](https://github.com/agardelakos/traceconomics/commit/d1731348e25553c4f44f9e1f6b588feb27a744a0). A test that runs a line doesn't always check it.
 
 [Code reference](Code) · [`traceconomics.module5`](#traceconomicsmodule5) · [`traceconomics.module5.cpi`](#traceconomicsmodule5cpi) · [`traceconomics.module5.hbs`](#traceconomicsmodule5hbs) · [`traceconomics.module5.questions`](#traceconomicsmodule5questions) · [`traceconomics.module5.rebuilds`](#traceconomicsmodule5rebuilds) · [`traceconomics.module5.record`](#traceconomicsmodule5record) · [`traceconomics.module5.run`](#traceconomicsmodule5run)
 
@@ -21,7 +21,7 @@ What the tests run comes from the coverage of commit [`3940e8c`](https://github.
 
 ## `traceconomics.module5`
 
-[src/traceconomics/module5/__init__.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/__init__.py)
+[src/traceconomics/module5/__init__.py](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/__init__.py)
 
 Consistency of official figures: checks whether the official figures add up.
 
@@ -39,7 +39,7 @@ _No lines with code._
 
 ## `traceconomics.module5.cpi`
 
-[src/traceconomics/module5/cpi.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/cpi.py)
+[src/traceconomics/module5/cpi.py](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/cpi.py)
 
 The Greek CPI's rates: checked against their own index, and against our rebuild.
 
@@ -54,10 +54,10 @@ Two checks, both monthly, both at full precision:
 Two rates "agree" when they differ by at most 1e-9 percentage points: both come from the same
 published levels, so anything larger means one side changed.
 
-- `table05(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/cpi.py#L29)): Table 05 as the store holds it now: ({"YYYY-MM": index}, {"YYYY-MM": rate in percent}). · tests: unit 1
-- `own_index(index, rate, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/cpi.py#L58)): Table 05's twelve-month rates against the rates its own index gives, month by month. · tests: unit 1
-- `rebuilt(blocks, rate, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/cpi.py#L75)): Table 05's twelve-month rates against ours, computed from table 07's overall index. · tests: unit 1
-- `checks(store_con, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/cpi.py#L99)): The two CPI rate checks, from tables 05 and 07 as the store holds them now. · tests: unit 1
+- `table05(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/cpi.py#L29)): Table 05 as the store holds it now: ({"YYYY-MM": index}, {"YYYY-MM": rate in percent}). · tests: unit 1
+- `own_index(index, rate, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/cpi.py#L58)): Table 05's twelve-month rates against the rates its own index gives, month by month. · tests: unit 1
+- `rebuilt(blocks, rate, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/cpi.py#L75)): Table 05's twelve-month rates against ours, computed from table 07's overall index. · tests: unit 1
+- `checks(store_con, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/cpi.py#L99)): The two CPI rate checks, from tables 05 and 07 as the store holds them now. · tests: unit 1
 
 **Tests:** 42 lines with code: run by unit tests 28, by integration tests only 0, imported only 14, no test 0.
 
@@ -74,7 +74,7 @@ Unit:
 
 ## `traceconomics.module5.hbs`
 
-[src/traceconomics/module5/hbs.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py)
+[src/traceconomics/module5/hbs.py](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py)
 
 The household budget survey (HBS) against the office's own variables and against other surveys.
 
@@ -97,14 +97,14 @@ The household budget survey (HBS) against the office's own variables and against
   surveys measure different incomes (the HBS before some taxes and contributions SILC takes
   off), so a gap is expected and explained, not counted as disagreement.
 
-- class `Question` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py#L48)): One question answered by several sources, each with its own definition: no agreement count. · tests: unit 6, integration 2
-  - `summary()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py#L57)): The question as `checks.json` holds it: sources, first and last period, values by source. · tests: unit 6, integration 2
-- `household_types(years, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py#L74)): `years`: year -&gt; type -&gt; measure -&gt; (text, number), as the store holds the archived tables. · tests: unit 1, integration 1
-- `spending(years)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py#L110)): `years`: year -&gt; column (table 1.03's name) -&gt; code -&gt; measure -&gt; (text, number). · tests: unit 1, integration 1
-- `load_spending(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py#L161)): The spending-table rows from the store: year -&gt; column -&gt; code -&gt; measure -&gt; (text, number). · tests: unit 1
-- `income_limits(ours, silc)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py#L171)): `ours`: HBS survey year -&gt; fifth -&gt; limit; `silc`: SILC survey year -&gt; fifth -&gt; limit (EUR). · tests: unit 1, integration 2
-- `load_types(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py#L218)): The household-type rows from the store: year -&gt; type -&gt; measure -&gt; (text, number). · tests: unit 1
-- `load_limits(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/hbs.py#L228)): Each survey year's income limits by fifth (Q1-Q4): ours from the HBS run, and EU-SILC's. · tests: integration 1
+- class `Question` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py#L48)): One question answered by several sources, each with its own definition: no agreement count. · tests: unit 6, integration 2
+  - `summary()` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py#L57)): The question as `checks.json` holds it: sources, first and last period, values by source. · tests: unit 6, integration 2
+- `household_types(years, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py#L74)): `years`: year -&gt; type -&gt; measure -&gt; (text, number), as the store holds the archived tables. · tests: unit 1, integration 1
+- `spending(years)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py#L110)): `years`: year -&gt; column (table 1.03's name) -&gt; code -&gt; measure -&gt; (text, number). · tests: unit 1, integration 1
+- `load_spending(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py#L161)): The spending-table rows from the store: year -&gt; column -&gt; code -&gt; measure -&gt; (text, number). · tests: unit 1
+- `income_limits(ours, silc)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py#L171)): `ours`: HBS survey year -&gt; fifth -&gt; limit; `silc`: SILC survey year -&gt; fifth -&gt; limit (EUR). · tests: unit 1, integration 2
+- `load_types(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py#L218)): The household-type rows from the store: year -&gt; type -&gt; measure -&gt; (text, number). · tests: unit 1
+- `load_limits(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/hbs.py#L228)): Each survey year's income limits by fifth (Q1-Q4): ours from the HBS run, and EU-SILC's. · tests: integration 1
 
 **Tests:** 103 lines with code: run by unit tests 69, by integration tests only 7, imported only 27, no test 0.
 
@@ -131,7 +131,7 @@ Integration:
 
 ## `traceconomics.module5.questions`
 
-[src/traceconomics/module5/questions.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/questions.py)
+[src/traceconomics/module5/questions.py](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/questions.py)
 
 "Same question, different sources": renters, rent paid, household income, unemployment.
 
@@ -161,13 +161,13 @@ division that makes a share; AADE's figures are never changed (its terms forbid 
   and the page says so. No other rent series is independent of the CPI: the rent figures the
   Bank of Greece and the OECD publish are the CPI's own rent index.
 
-- `renters(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/questions.py#L184)): The share of households (and persons) renting, in percent, by source; None with fewer than two. · tests: unit 1, integration 1
-- `rent_paid(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/questions.py#L221)): Rent paid in a year, in euros, by source; None with fewer than two sources. · tests: integration 1
-- `household_income(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/questions.py#L245)): Households' income in a year, in euros: national accounts and tax returns; None without both. · tests: unit 1, integration 1
-- `unemployment(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/questions.py#L268)): Unemployed persons: the labour force survey and the register; None without both. · tests: unit 1, integration 1
-- `rent_weight(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/questions.py#L295)): Actual rent's share of spending, in percent, by source; None with fewer than two sources. · tests: unit 1, integration 1
-- `rent_change(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/questions.py#L349)): Rent as an index, 2015 = 100: the CPI's rent index and the surveys' mean rent paid by renters. · tests: unit 1, integration 1
-- `all_questions(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/questions.py#L374)): Every question with at least two sources in the store now. · tests: integration 1
+- `renters(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/questions.py#L184)): The share of households (and persons) renting, in percent, by source; None with fewer than two. · tests: unit 1, integration 1
+- `rent_paid(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/questions.py#L221)): Rent paid in a year, in euros, by source; None with fewer than two sources. · tests: integration 1
+- `household_income(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/questions.py#L245)): Households' income in a year, in euros: national accounts and tax returns; None without both. · tests: unit 1, integration 1
+- `unemployment(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/questions.py#L268)): Unemployed persons: the labour force survey and the register; None without both. · tests: unit 1, integration 1
+- `rent_weight(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/questions.py#L295)): Actual rent's share of spending, in percent, by source; None with fewer than two sources. · tests: unit 1, integration 1
+- `rent_change(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/questions.py#L349)): Rent as an index, 2015 = 100: the CPI's rent index and the surveys' mean rent paid by renters. · tests: unit 1, integration 1
+- `all_questions(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/questions.py#L374)): Every question with at least two sources in the store now. · tests: integration 1
 
 **Tests:** 60 lines with code: run by unit tests 36, by integration tests only 6, imported only 18, no test 0.
 
@@ -188,7 +188,7 @@ Integration:
 
 ## `traceconomics.module5.rebuilds`
 
-[src/traceconomics/module5/rebuilds.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/rebuilds.py)
+[src/traceconomics/module5/rebuilds.py](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/rebuilds.py)
 
 Official price indices rebuilt from their own parts: the CPI from table 07, the HICP from Eurostat.
 
@@ -206,9 +206,9 @@ The CPI is checked from 2014, when ELSTAT links its index at December as the eng
 years before used a fixed basket, a different method); the HICP at its finest detail from
 2015, the level Eurostat publishes weights for.
 
-- `from_validation(check_id, validation, published, rebuilt, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/rebuilds.py#L29)): A check from a validation's monthly rates: equal at one decimal agrees, 0.1 apart is rounding. · tests: unit 3, integration 1
-- `cpi(archive, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/rebuilds.py#L51)): The CPI rebuilt from the archived table 07 files, as a check (the strictly checked years only). · tests: unit 1
-- `hicp(archive, archive_dir, duck, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/rebuilds.py#L65)): The Greek HICP rebuilt at its finest detail from Eurostat's archived files, as a check. · tests: unit 1
+- `from_validation(check_id, validation, published, rebuilt, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/rebuilds.py#L29)): A check from a validation's monthly rates: equal at one decimal agrees, 0.1 apart is rounding. · tests: unit 3, integration 1
+- `cpi(archive, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/rebuilds.py#L51)): The CPI rebuilt from the archived table 07 files, as a check (the strictly checked years only). · tests: unit 1
+- `hicp(archive, archive_dir, duck, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/rebuilds.py#L65)): The Greek HICP rebuilt at its finest detail from Eurostat's archived files, as a check. · tests: unit 1
 
 **Tests:** 34 lines with code: run by unit tests 25, by integration tests only 0, imported only 9, no test 0.
 
@@ -228,18 +228,18 @@ Integration:
 
 ## `traceconomics.module5.record`
 
-[src/traceconomics/module5/record.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py)
+[src/traceconomics/module5/record.py](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py)
 
 One check's result: every period compared, how often the two sides agree, and why they differ.
 
-- class `Explanation` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py#L17)): A hand-written reason why one check differs in the given periods, with its evidence.
-- class `Comparison` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py#L28)): One period compared: the published and rebuilt values, whether they agree, and why not. · tests: unit 5, integration 4
-  - `difference()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py#L39)): Rebuilt minus published, in the check's unit. · tests: unit 5, integration 4
-- class `Check` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py#L45)): One check: every period compared, with the unit, the tolerance and what each side is. · tests: unit 6, integration 4
-  - `agree()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py#L58)): The number of periods where the two sides agree. · tests: unit 6, integration 4
-  - `summary()` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py#L62)): The check as `checks.json` holds it: counts overall, by year and by reason, and every difference. · tests: unit 6, integration 4
-- `load_explanations(text)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py#L105)): The hand-written explanations; refused if one names an unknown category or has no evidence. · tests: unit 3
-- `explain(check, period, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/record.py#L121)): The explanation written for this check and period, or None. · tests: unit 4, integration 1
+- class `Explanation` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py#L17)): A hand-written reason why one check differs in the given periods, with its evidence.
+- class `Comparison` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py#L28)): One period compared: the published and rebuilt values, whether they agree, and why not. · tests: unit 5, integration 4
+  - `difference()` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py#L39)): Rebuilt minus published, in the check's unit. · tests: unit 5, integration 4
+- class `Check` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py#L45)): One check: every period compared, with the unit, the tolerance and what each side is. · tests: unit 6, integration 4
+  - `agree()` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py#L58)): The number of periods where the two sides agree. · tests: unit 6, integration 4
+  - `summary()` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py#L62)): The check as `checks.json` holds it: counts overall, by year and by reason, and every difference. · tests: unit 6, integration 4
+- `load_explanations(text)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py#L105)): The hand-written explanations; refused if one names an unknown category or has no evidence. · tests: unit 3
+- `explain(check, period, explanations)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/record.py#L121)): The explanation written for this check and period, or None. · tests: unit 4, integration 1
 
 **Tests:** 63 lines with code: run by unit tests 25, by integration tests only 0, imported only 38, no test 0.
 
@@ -268,7 +268,7 @@ Integration:
 
 ## `traceconomics.module5.run`
 
-[src/traceconomics/module5/run.py](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/run.py)
+[src/traceconomics/module5/run.py](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/run.py)
 
 Run every check and write the results: `<out>/<country>/m5/`.
 
@@ -286,11 +286,11 @@ Both are rebuilt from the store on every run, byte-identical wherever they are b
 period order, floats written as Python writes them, text files with "
 ".
 
-- `all_checks(store_con, archive, archive_dir, duck)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/run.py#L45)): Every check. `duck`: a spare DuckDB connection the HICP rebuild parses Eurostat's files into. · tests: unit 1
-- `all_questions(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/run.py#L66)): Every question with data in the store: the income limits, then the other questions. · tests: integration 1
-- `write(checks, out, questions)` ([source](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/run.py#L73)): Write each country's `m5/` folder: a CSV per check and per question, and `checks.json`. · tests: unit 3, integration 3
+- `all_checks(store_con, archive, archive_dir, duck)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/run.py#L45)): Every check. `duck`: a spare DuckDB connection the HICP rebuild parses Eurostat's files into. · tests: unit 1
+- `all_questions(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/run.py#L66)): Every question with data in the store: the income limits, then the other questions. · tests: integration 1
+- `write(checks, out, questions)` ([source](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/run.py#L73)): Write each country's `m5/` folder: a CSV per check and per question, and `checks.json`. · tests: unit 3, integration 3
 
-**Tests:** 60 lines with code: run by unit tests 42, by integration tests only 3, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/src/traceconomics/module5/run.py#L52)).
+**Tests:** 60 lines with code: run by unit tests 42, by integration tests only 3, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/src/traceconomics/module5/run.py#L52)).
 
 <details><summary>Test cases that run it: unit 4, integration 3</summary>
 

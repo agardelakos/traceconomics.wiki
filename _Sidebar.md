@@ -22,29 +22,29 @@
   - [store](Code-store)
   - [validate](Code-validate)
   <!-- code:end -->
-
-**Testing**
-
 - [Test strategy](Test-strategy)
 - [Test management as code](Test-management-as-code)
   <!-- generated:start -->
 - [Test cases and runs](Tests)
   - [pytest](Tests-pytest)
-  - [Selenium](Tests-Selenium)
   - [Playwright](Tests-Playwright)
   - [Vitest](Tests-Vitest)
-  - [Mutation testing](Tests-Mutation)
-  - [Runs](Tests-Runs)
   - [Obsolete](Tests-Obsolete)
   <!-- generated:end -->
+- [Future](Future)
+- [CONTRIBUTING.md](https://github.com/agardelakos/traceconomics/blob/main/CONTRIBUTING.md)
+- [The site](https://traceconomics.com)
+
+**Testing showcase**
+
+- [Testing showcase](Testing-showcase)
+  <!-- showcase:start -->
+- [Selenium cases](Tests-Selenium)
+- [Runs](Tests-Runs)
+- [Mutation testing](Tests-Mutation)
+  <!-- showcase:end -->
   <!-- codemap:start -->
 - [Code map](Code#the-map)
   - [Overview](Code#the-map)
   - [Front end (site)](Code-site)
   <!-- codemap:end -->
-
-**More**
-
-- [Future](Future)
-- [CONTRIBUTING.md](https://github.com/agardelakos/traceconomics/blob/main/CONTRIBUTING.md)
-- [The site](https://traceconomics.com)

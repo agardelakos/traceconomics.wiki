@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`d173134`](https://github.com/agardelakos/traceconomics/commit/d1731348e25553c4f44f9e1f6b588feb27a744a0). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
-What the tests run comes from the coverage of commit [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`d173134`](https://github.com/agardelakos/traceconomics/commit/d1731348e25553c4f44f9e1f6b588feb27a744a0). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -142,7 +142,7 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-CAT-024](Tests-pytest#py-cat-024) bad objects never stop the pull
   - [PY-CAT-025](Tests-pytest#py-cat-025) runs pruned from the history are not fetched again
   - [PY-CAT-026](Tests-pytest#py-cat-026) an outline over pages takes the title given with its case
-  - [PY-CAT-027](Tests-pytest#py-cat-027) unmapped browser cases are a warning, then an error once the mapping must be complete
+  - [PY-CAT-027](Tests-pytest#py-cat-027) an unmapped Selenium case is a warning, then an error once the mapping must be complete
   - [PY-CAT-028](Tests-pytest#py-cat-028) a mapping under the wrong suite, or naming an unknown case, is an error
   - [PY-CAT-029](Tests-pytest#py-cat-029) a shared case in one suite only needs a reason
   - [PY-CAT-030](Tests-pytest#py-cat-030) a removed test's ID becomes obsolete, and a revert takes it off the list
@@ -150,6 +150,9 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-CAT-032](Tests-pytest#py-cat-032) a repeated next-page token ends the listing
   - [PY-CAT-033](Tests-pytest#py-cat-033) each pytest case records its layer, and the wiki pages show it
   - [PY-CAT-034](Tests-pytest#py-cat-034) the mutation testing page shows the newest run, the score over time, each function and each survivor
+  - [PY-CAT-035](Tests-pytest#py-cat-035) an unmapped Playwright case is a warning even when the mapping must be complete
+  - [PY-CAT-036](Tests-pytest#py-cat-036) the Selenium status says whether Selenium ran on main's newest recorded run, and with what result
+  - [PY-CAT-037](Tests-pytest#py-cat-037) the Selenium status lists the Playwright cases the cross-suite mapping doesn't list yet
 - `tests/test_code_map.py`
   - [PY-CODEMAP-001](Tests-pytest#py-codemap-001) The map gives each line one status and each module and member its tests by layer
   - [PY-CODEMAP-002](Tests-pytest#py-codemap-002) A line run by a repository test, or labelled without a layer or a test, stops the map

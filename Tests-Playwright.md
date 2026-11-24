@@ -144,7 +144,7 @@
 
 ### PW-A11Y-001
 
-**every kind of page passes the accessibility check, in each language, width and colour scheme** · [`site/tests/ui/a11y.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/a11y.ui.ts#L81)
+**every kind of page passes the accessibility check, in each language, width and colour scheme** · [`site/tests/ui/a11y.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/a11y.ui.ts#L81)
 
 - **Given** a page of one of the site's kinds, in a language, at phone or desktop width, in light or dark mode
 - **When** it is opened
@@ -153,11 +153,11 @@
 
 Examples: `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/el/official-figures-consistency/`, `/el/gr/official-figures-consistency/`, `/el/gr/official-figures-consistency/method/`, `/el/gr/official-figures-consistency/checks/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/el/gr/official-figures-consistency/same-question/`, `/el/gr/official-figures-consistency/same-question/renters/`, `/el/gr/official-figures-consistency/same-question/rent-paid/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/en/official-figures-consistency/`, `/en/gr/official-figures-consistency/`, `/en/gr/official-figures-consistency/method/`, `/en/gr/official-figures-consistency/checks/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/en/gr/official-figures-consistency/same-question/`, `/en/gr/official-figures-consistency/same-question/renters/`, `/en/gr/official-figures-consistency/same-question/rent-paid/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/el/official-figures-consistency/`, `/el/gr/official-figures-consistency/`, `/el/gr/official-figures-consistency/method/`, `/el/gr/official-figures-consistency/checks/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/el/gr/official-figures-consistency/same-question/`, `/el/gr/official-figures-consistency/same-question/renters/`, `/el/gr/official-figures-consistency/same-question/rent-paid/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/en/official-figures-consistency/`, `/en/gr/official-figures-consistency/`, `/en/gr/official-figures-consistency/method/`, `/en/gr/official-figures-consistency/checks/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/en/gr/official-figures-consistency/same-question/`, `/en/gr/official-figures-consistency/same-question/renters/`, `/en/gr/official-figures-consistency/same-question/rent-paid/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/el/official-figures-consistency/`, `/el/gr/official-figures-consistency/`, `/el/gr/official-figures-consistency/method/`, `/el/gr/official-figures-consistency/checks/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/el/gr/official-figures-consistency/same-question/`, `/el/gr/official-figures-consistency/same-question/renters/`, `/el/gr/official-figures-consistency/same-question/rent-paid/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/en/official-figures-consistency/`, `/en/gr/official-figures-consistency/`, `/en/gr/official-figures-consistency/method/`, `/en/gr/official-figures-consistency/checks/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/en/gr/official-figures-consistency/same-question/`, `/en/gr/official-figures-consistency/same-question/renters/`, `/en/gr/official-figures-consistency/same-question/rent-paid/`, `/el/`, `/el/countries/`, `/el/topics/`, `/el/gr/`, `/el/inflation-by-group/`, `/el/gr/inflation-by-group/`, `/el/gr/inflation-by-group/explore/`, `/el/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/el/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/el/gr/inflation-by-group/calculator/`, `/el/gr/inflation-by-group/method/`, `/el/gr/inflation-by-group/method/weights-timing/`, `/el/gr/inflation-by-group/groups/`, `/el/data/`, `/el/data/gr/`, `/el/glossary/`, `/el/glossary/imputed-rent/`, `/el/about/`, `/el/official-figures-consistency/`, `/el/gr/official-figures-consistency/`, `/el/gr/official-figures-consistency/method/`, `/el/gr/official-figures-consistency/checks/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/el/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/el/gr/official-figures-consistency/same-question/`, `/el/gr/official-figures-consistency/same-question/renters/`, `/el/gr/official-figures-consistency/same-question/rent-paid/`, `/en/`, `/en/countries/`, `/en/topics/`, `/en/gr/`, `/en/inflation-by-group/`, `/en/gr/inflation-by-group/`, `/en/gr/inflation-by-group/explore/`, `/en/gr/inflation-by-group/explore/?weights_timing=U&price_source=hicp&groups=Q1,Q5,tenure/renter`, `/en/gr/inflation-by-group/explore/?groups=Q1,Q5&view=parts`, `/en/gr/inflation-by-group/calculator/`, `/en/gr/inflation-by-group/method/`, `/en/gr/inflation-by-group/method/weights-timing/`, `/en/gr/inflation-by-group/groups/`, `/en/data/`, `/en/data/gr/`, `/en/glossary/`, `/en/glossary/imputed-rent/`, `/en/about/`, `/en/official-figures-consistency/`, `/en/gr/official-figures-consistency/`, `/en/gr/official-figures-consistency/method/`, `/en/gr/official-figures-consistency/checks/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/`, `/en/gr/official-figures-consistency/same-question/`, `/en/gr/official-figures-consistency/same-question/renters/`, `/en/gr/official-figures-consistency/same-question/rent-paid/`
 
-Release runs: ui-test ✗✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-A11Y-002
 
-**the home page passes the accessibility check with each header menu open** · [`site/tests/ui/a11y.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/a11y.ui.ts#L144)
+**the home page passes the accessibility check with each header menu open** · [`site/tests/ui/a11y.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/a11y.ui.ts#L144)
 
 - **Given** the home page, in a language, at phone or desktop width, in light or dark mode
 - **When** each menu for that width is opened in turn (the header's quick lists on a wide screen, the whole menu on a phone)
@@ -171,7 +171,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-A11Y-003
 
-**the consistency topic passes the accessibility check with a status filter applied and a source's definition open** · [`site/tests/ui/a11y.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/a11y.ui.ts#L104)
+**the consistency topic passes the accessibility check with a status filter applied and a source's definition open** · [`site/tests/ui/a11y.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/a11y.ui.ts#L104)
 
 - **Given** the consistency topic's Checks page and a question's page, in a language, at phone or desktop width, in light or dark mode
 - **When** each status button on the Checks page is pressed in turn
@@ -180,14 +180,14 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 Examples: `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/el/gr/official-figures-consistency/ with a status shown alone and a source's definition open`, `/en/gr/official-figures-consistency/ with a status shown alone and a source's definition open`
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 
 ## CALC
 
 ### PW-CALC-001
 
-**untouched, it shows the published series' latest rate** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L58)
+**untouched, it shows the published series' latest rate** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L58)
 
 - **Given** the calculator, opened with nothing changed
 - **When** the result is drawn
@@ -202,7 +202,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-002
 
-**another starting group shows its own rate and goes in the address** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L93)
+**another starting group shows its own rate and goes in the address** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L93)
 
 - **Given** the calculator in English
 - **When** renters are picked as the starting group
@@ -213,7 +213,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-003
 
-**a household type is a starting group too** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L114)
+**a household type is a starting group too** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L114)
 
 - **Given** an address that starts from a household type (`from=hhtype/A2_DCH`)
 - **When** the calculator opens
@@ -224,7 +224,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-004
 
-**the group finder's link starts from its group** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L136)
+**the group finder's link starts from its group** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L136)
 
 - **Given** an address naming a starting group, as the group finder links
 - **When** the calculator opens
@@ -234,7 +234,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-005
 
-**moving a slider gives the engine's rate, adjusts the others, and Reset undoes it** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L168)
+**moving a slider gives the engine's rate, adjusts the others, and Reset undoes it** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L168)
 
 - **Given** the calculator at the poorest fifth's basket
 - **When** one category's share is set to 40%
@@ -247,7 +247,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-006
 
-**in euros a month: shares, a total, the engine's rate; a bad amount is flagged; then back to shares** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L234)
+**in euros a month: shares, a total, the engine's rate; a bad amount is flagged; then back to shares** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L234)
 
 - **Given** the calculator switched to euros a month
 - **When** two categories get 300 and 700 euros
@@ -264,7 +264,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-007
 
-**it says so instead of showing a number** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L323)
+**it says so instead of showing a number** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L323)
 
 - **Given** the calculator's data file answers with an error
 - **When** the calculator opens
@@ -274,42 +274,42 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-008
 
-**an unknown starting group falls back to the default** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L152)
+**an unknown starting group falls back to the default** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L152)
 
 - **Given** an address naming a starting group that doesn't exist
 - **When** the calculator opens
 - **Then** the starting group is the default, the poorest fifth, with its published rate
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-009
 
-**a new starting group resets the sliders** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L340)
+**a new starting group resets the sliders** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L340)
 
 - **Given** the calculator at the poorest fifth's basket, with one category's share moved to 40%
 - **When** renters are picked as the starting group
 - **Then** your rate is the renters' published rate
 - **And** Reset is gone: nothing is changed any more
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-CALC-010
 
-**the chart's label names the starting group, then your basket** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/calculator.ui.ts#L365)
+**the chart's label names the starting group, then your basket** · [`site/tests/ui/calculator.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/calculator.ui.ts#L365)
 
 - **Given** the calculator drawn at the poorest fifth's basket
 - **When** one category's share is moved
 - **Then** before the move, the chart's label names the starting group alone
 - **And** after it, the label names the group and your basket
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 
 ## EXPL
 
 ### PW-EXPL-001
 
-**the default view's summary is the default setting's latest values** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L78)
+**the default view's summary is the default setting's latest values** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L78)
 
 - **Given** Explore, opened with nothing chosen
 - **When** the chart is drawn
@@ -324,7 +324,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-002
 
-**the data table lists every month, newest first, with the file's values** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L110)
+**the data table lists every month, newest first, with the file's values** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L110)
 
 - **Given** Explore at its default view
 - **When** its data table is opened
@@ -336,7 +336,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-003
 
-**groups toggle on and off, up to six, never none, and go in the address** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L159)
+**groups toggle on and off, up to six, never none, and go in the address** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L159)
 
 - **Given** Explore at its default view
 - **When** the middle fifth is picked, then the richest fifth is unpicked
@@ -349,7 +349,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-004
 
-**changing an option loads that setting, counts the change, and puts only that in the address** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L206)
+**changing an option loads that setting, counts the change, and puts only that in the address** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L206)
 
 - **Given** Explore at its default view, with its options open
 - **When** a price source other than the default is picked
@@ -359,11 +359,11 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** it says one option is changed
 - **And** back at the default, it says every option is at its default and the option leaves the address
 
-Release runs: ui-test ✗✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-005
 
-**a shared address opens the same view** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L249)
+**a shared address opens the same view** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L249)
 
 - **Given** an address naming a price source, a weights timing, two groups, the index as the measure and the gap off
 - **When** Explore opens from it
@@ -373,11 +373,11 @@ Release runs: ui-test ✗✓✓✓✓✓✓✓✓✓
 - **And** the summary gives that setting's latest index values for those groups
 - **And** a notice says months are left out (the timing rule's effect)
 
-Release runs: ui-test ✗✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-006
 
-**an option Greece can't have is not offered** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L313)
+**an option Greece can't have is not offered** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L313)
 
 - **Given** Explore, with its options open
 - **When** the imputed-rent options are read
@@ -387,7 +387,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-007
 
-**another measure changes the summary; the gap is for the annual rate only** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L350)
+**another measure changes the summary; the gap is for the annual rate only** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L350)
 
 - **Given** Explore at its default view, with the gap panel shown
 - **When** the measure is set to the monthly rate or the index
@@ -401,7 +401,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-008
 
-**household types are a family of their own: each draws its line from the file** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L436)
+**household types are a family of their own: each draws its line from the file** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L436)
 
 - **Given** an address picking two household types
 - **When** Explore opens from it
@@ -412,7 +412,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-009
 
-**the gap note shows when the poorest or richest fifth isn't drawn** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L460)
+**the gap note shows when the poorest or richest fifth isn't drawn** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L460)
 
 - **Given** an address picking the poorest fifth and all households, but not the richest fifth
 - **When** Explore opens from it
@@ -422,7 +422,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-010
 
-**one group: its latest rate, split by category, with the rest folded** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L475)
+**one group: its latest rate, split by category, with the rest folded** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L475)
 
 - **Given** Explore with the poorest fifth alone
 - **When** the breakdown view is chosen
@@ -437,7 +437,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-011
 
-**two groups: a difference line per category, and the gap between them** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L528)
+**two groups: a difference line per category, and the gap between them** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L528)
 
 - **Given** an address opening Explore's breakdown view for the poorest and richest fifths
 - **When** it opens
@@ -451,7 +451,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-012
 
-**the files link and the citation follow the setting** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L563)
+**the files link and the citation follow the setting** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L563)
 
 - **Given** Explore at its default view
 - **When** its options are opened and private tutoring is excluded
@@ -462,7 +462,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-013
 
-**the chart says so, and Retry tries again** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L595)
+**the chart says so, and Retry tries again** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L595)
 
 - **Given** the chart's data files answer with an error
 - **When** Explore opens
@@ -474,7 +474,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-014
 
-**full screen shows the chart alone, and the button says how to leave** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L619)
+**full screen shows the chart alone, and the button says how to leave** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L619)
 
 - **Given** Explore, in a browser that offers full screen
 - **When** the full-screen button is pressed
@@ -487,7 +487,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-015
 
-**unknown values in a shared address fall back to the defaults** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L283)
+**unknown values in a shared address fall back to the defaults** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L283)
 
 - **Given** an address whose price source, groups and measure are unknown
 - **When** Explore opens from it
@@ -497,11 +497,11 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** the summary is the default view's
 - **And** the address drops the unknown price source and measure
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-016
 
-**an old link asking for an option Greece can't have falls back to the default** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L329)
+**an old link asking for an option Greece can't have falls back to the default** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L329)
 
 - **Given** an address asking for imputed rent by user cost
 - **When** Explore opens from it
@@ -509,75 +509,75 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** the summary is drawn
 - **And** the option leaves the address
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-017
 
-**back at the annual rate, the measure leaves the address** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L379)
+**back at the annual rate, the measure leaves the address** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L379)
 
 - **Given** Explore opened with the index as the measure
 - **When** the measure is set back to the annual rate
 - **Then** the measure leaves the address
 - **And** the gap switch can be used again
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-018
 
-**with the gap off, the address says so and the gap panel is hidden** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L396)
+**with the gap off, the address says so and the gap panel is hidden** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L396)
 
 - **Given** Explore at its default view, with the gap panel shown
 - **When** the gap is turned off
 - **Then** the address says so (`gap=0`)
 - **And** the gap panel is hidden
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-019
 
-**following the files link opens the data page with the setting's box open** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L659)
+**following the files link opens the data page with the setting's box open** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L659)
 
 - **Given** Explore at its default view
 - **When** the link to this view's files is unfolded and followed
 - **Then** the browser goes to the data page for Greece, at the default setting's box
 - **And** that box is open, with files to download
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-020
 
-**months an option leaves out are noted, with the reason** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L683)
+**months an option leaves out are noted, with the reason** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L683)
 
 - **Given** Explore at its default view, and weights timing rule F, which leaves out months before its first survey
 - **When** rule F is chosen
 - **Then** a notice above the chart gives the reason, as the availability file names it
 - **And** the option's own note gives the same reason
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-021
 
-**the last group can't be unpicked** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L190)
+**the last group can't be unpicked** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L190)
 
 - **Given** Explore opened with one group only, the second fifth
 - **When** that group is pressed
 - **Then** it stays picked
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-022
 
-**each of the six household types is offered as a group** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L413)
+**each of the six household types is offered as a group** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L413)
 
 - **Given** Explore at its default view
 - **When** its groups are read
 - **Then** a button is shown for each of the six household types
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-EXPL-023
 
-**a price source that publishes later says which month it doesn't have yet** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L716)
+**a price source that publishes later says which month it doesn't have yet** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L716)
 
 - **Given** Explore in each language, and data whose HICP ends a month before the CPI, as for about a week every month
 - **When** the HICP is chosen as the price source
@@ -585,11 +585,11 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** the chart's summary is written, for the HICP's own last month
 - **And** the page logs no error
 
-Release runs: ui-test ·✓✓✓✓✗––––
+Release runs: ui-test ✓✓✓✓✗–––––
 
 ### PW-EXPL-024
 
-**a price source that has caught up names no missing month** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/explore.ui.ts#L753)
+**a price source that has caught up names no missing month** · [`site/tests/ui/explore.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/explore.ui.ts#L753)
 
 - **Given** Explore in each language, and data whose HICP ends in the same month as the CPI, as for most of every month
 - **When** the HICP is chosen as the price source
@@ -597,14 +597,14 @@ Release runs: ui-test ·✓✓✓✓✗––––
 - **And** the chart's summary is written, for the CPI's last month
 - **And** the page logs no error
 
-Release runs: ui-test ······✓✓✓✓
+Release runs: ui-test ·····✓✓✓✓✓
 
 
 ## GRP
 
 ### PW-GRP-001
 
-**shows the form (not the no-script note) and asks for an income first** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L47)
+**shows the form (not the no-script note) and asks for an income first** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L47)
 
 - **Given** the Groups page
 - **When** the group finder is drawn, with nothing entered
@@ -616,7 +616,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-002
 
-**the household type follows Eurostat's dependent-child rule** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L77)
+**the household type follows Eurostat's dependent-child rule** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L77)
 
 - **Given** the group finder
 - **When** a household is entered: people aged 14 or over, children, and how many of the older ones are dependent children
@@ -629,7 +629,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-003
 
-**places a yearly income in its fifth, and says how big the household counts** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L103)
+**places a yearly income in its fifth, and says how big the household counts** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L103)
 
 - **Given** the group finder, for two people aged 14 or over and one child
 - **When** a yearly income well inside the middle fifth's limits for that household is entered
@@ -641,7 +641,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-004
 
-**a monthly amount counts as a twelfth of the year** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L135)
+**a monthly amount counts as a twelfth of the year** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L135)
 
 - **Given** the group finder, for one adult
 - **When** a twelfth of a yearly income inside the fourth fifth is entered, as a monthly amount
@@ -651,7 +651,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-005
 
-**an income just past a limit says it could be either group** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L155)
+**an income just past a limit says it could be either group** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L155)
 
 - **Given** the group finder, for one adult
 - **When** a yearly income 1% above the second fifth's upper limit is entered
@@ -661,7 +661,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-006
 
-**home and main income add their groups; the links carry the groups, never the income** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L176)
+**home and main income add their groups; the links carry the groups, never the income** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L176)
 
 - **Given** the group finder, for one adult
 - **When** a yearly income inside the second fifth is entered
@@ -675,7 +675,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-007
 
-**without an income, the household type, home and main-income groups** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L229)
+**without an income, the household type, home and main-income groups** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L229)
 
 - **Given** the group finder, with no income entered
 - **When** owning the home is picked, and a pension is not the main income
@@ -686,7 +686,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-008
 
-**out-of-range household numbers are kept within bounds for the sums** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L267)
+**out-of-range household numbers are kept within bounds for the sums** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L267)
 
 - **Given** the group finder
 - **When** no people aged 14 or over and a negative number of children are entered
@@ -696,7 +696,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-009
 
-**the start buttons open the calculator from that group** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L285)
+**the start buttons open the calculator from that group** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L285)
 
 - **Given** the group finder, with renting picked
 - **When** its link starting from renters is pressed
@@ -706,7 +706,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-010
 
-**each household type shows its ranges and its size** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L330)
+**each household type shows its ranges and its size** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L330)
 
 - **Given** the income panel
 - **When** each of its household types is picked in turn
@@ -717,7 +717,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-011
 
-**Other opens the boxes for any household** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L356)
+**Other opens the boxes for any household** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L356)
 
 - **Given** the income panel, with the boxes for any other household hidden
 - **When** Other is picked
@@ -729,7 +729,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-012
 
-**purchasing power standards replace euros** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L381)
+**purchasing power standards replace euros** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L381)
 
 - **Given** the income panel, for one adult, built from our limits with a conversion to purchasing power standards
 - **When** purchasing power standards are chosen as the unit
@@ -739,7 +739,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-013
 
-**Eurostat's limits are one click away, in both units** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L421)
+**Eurostat's limits are one click away, in both units** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L421)
 
 - **Given** the income panel, for one adult, showing our limits
 - **When** Eurostat's limits are chosen
@@ -752,7 +752,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-014
 
-**our limits say how they are made** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L443)
+**our limits say how they are made** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L443)
 
 - **Given** the Groups page
 - **When** the income panel's note on our limits and the group finder are read
@@ -763,7 +763,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-015
 
-**each type's share of households and its surveyed households, from the file** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L532)
+**each type's share of households and its surveyed households, from the file** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L532)
 
 - **Given** the Groups page
 - **When** its household types section is read
@@ -774,38 +774,38 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-016
 
-**without a conversion, purchasing power standards are greyed with the reason** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L401)
+**without a conversion, purchasing power standards are greyed with the reason** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L401)
 
 - **Given** the income panel, built from our limits with no conversion to purchasing power standards yet
 - **When** it is drawn
 - **Then** the purchasing power standards choice is disabled
 - **And** the reason is shown
 
-Release runs: ui-test ·–––––––––
+Release runs: ui-test ––––––––––
 
 ### PW-GRP-017
 
-**for the same income year, a note says how far Eurostat's limits are from ours** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L472)
+**for the same income year, a note says how far Eurostat's limits are from ours** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L472)
 
 - **Given** the Groups page, built from our limits and Eurostat's for the same income year
 - **When** the income panel's notes are read
 - **Then** a note compares both poorest-fifth limits and says how much lower or higher Eurostat's is, in percent
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-GRP-018
 
-**for different income years, the limits are not compared** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L504)
+**for different income years, the limits are not compared** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L504)
 
 - **Given** the Groups page, built from our limits and Eurostat's for different income years
 - **When** the income panel's notes are read
 - **Then** there is no note comparing the two
 
-Release runs: ui-test ·–––––––––
+Release runs: ui-test ––––––––––
 
 ### PW-GRP-019
 
-**an entry that isn't a positive income is ignored** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/groups.ui.ts#L248)
+**an entry that isn't a positive income is ignored** · [`site/tests/ui/groups.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/groups.ui.ts#L248)
 
 - **Given** the group finder
 - **When** something that isn't a positive income is typed as the income: text, a malformed number, a negative amount or zero
@@ -814,14 +814,14 @@ Release runs: ui-test ·–––––––––
 
 Examples: `"abc" is not an income, and is ignored`, `"1,50,0" is not an income, and is ignored`, `"-5" is not an income, and is ignored`, `"0" is not an income, and is ignored`
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 
 ## HOST
 
 ### PW-HOST-001
 
-**pages carry the security headers** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/host.ui.ts#L37) · tags: smoke
+**pages carry the security headers** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/host.ui.ts#L37) · tags: smoke
 
 - **Given** a deployed copy of the site
 - **When** the English home page is requested
@@ -830,33 +830,33 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **And** its referrer policy is same-origin
 - **And** it sets a permissions policy
 
-Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-HOST-002
 
-**data files can be read from other sites** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/host.ui.ts#L62) · tags: smoke
+**data files can be read from other sites** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/host.ui.ts#L62) · tags: smoke
 
 - **Given** a deployed copy of the site
 - **When** a published data file is requested
 - **Then** it is served
 - **And** it allows any site to read it (CORS: *)
 
-Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-HOST-003
 
-**no page breaks the Content Security Policy** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/host.ui.ts#L80) · tags: smoke
+**no page breaks the Content Security Policy** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/host.ui.ts#L80) · tags: smoke
 
 - **Given** a deployed copy of the site
 - **And** the build's sitemap
 - **When** every page in the sitemap, and the Greek twin of every English one, is opened in turn
 - **Then** the browser reports no Content Security Policy violation on any of them
 
-Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-HOST-004
 
-**Explore redraws for other options within the policy** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/host.ui.ts#L143) · tags: smoke
+**Explore redraws for other options within the policy** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/host.ui.ts#L143) · tags: smoke
 
 - **Given** a deployed copy of the site
 - **When** Explore is opened at its default view, with other options (another price source, weights timing, groups and measure), or with the parts view
@@ -865,25 +865,25 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 
 Examples: `Explore with its default view draws within the policy`, `Explore with other options draws within the policy`, `Explore with the parts view draws within the policy`
 
-Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-HOST-005
 
-**security.txt is served as plain text** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/host.ui.ts#L111) · tags: smoke
+**security.txt is served as plain text** · [`site/tests/ui/host.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/host.ui.ts#L111) · tags: smoke
 
 - **Given** a deployed copy of the site
 - **When** /.well-known/security.txt is requested
 - **Then** it is served as plain text
 - **And** it is the repository's file, byte for byte
 
-Release runs: ui-test ···–––––––; smoke ···✓✓✓✓✓✓
+Release runs: ui-test ··––––––––; smoke ···✓✓✓✓✓✓✓
 
 
 ## LINK
 
 ### PW-LINK-001
 
-**the sitemap lists the pages** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/links.ui.ts#L22)
+**the sitemap lists the pages** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/links.ui.ts#L22)
 
 - **Given** a built site
 - **When** its sitemap is read
@@ -893,7 +893,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-LINK-002
 
-**every page in the sitemap loads, with a heading, and logs no error** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/links.ui.ts#L37)
+**every page in the sitemap loads, with a heading, and logs no error** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/links.ui.ts#L37)
 
 - **Given** a page listed in the sitemap, or the twin of an English one in a language not yet offered
 - **When** it is opened and has finished loading its data
@@ -907,7 +907,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-LINK-003
 
-**every link to this site answers, and every #spot exists on its page** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/links.ui.ts#L82)
+**every link to this site answers, and every #spot exists on its page** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/links.ui.ts#L82)
 
 - **Given** every page in the sitemap, and the twin of every English one in a language not yet offered
 - **When** every link on them to this site (page links, and the page's own canonical, language and other links) is followed
@@ -919,30 +919,30 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-LINK-004
 
-**the sitemap lists only pages in offered languages** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/links.ui.ts#L133)
+**the sitemap lists only pages in offered languages** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/links.ui.ts#L133)
 
 - **Given** a built site
 - **When** its sitemap's pages are read
 - **Then** every page it lists is in a language the site offers
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-LINK-005
 
-**each page has exactly one canonical link, to its own address** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/links.ui.ts#L148)
+**each page has exactly one canonical link, to its own address** · [`site/tests/ui/links.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/links.ui.ts#L148)
 
 - **Given** every page in the sitemap, and the twin of every English one in a language not yet offered
 - **When** its canonical links are read
 - **Then** each page has exactly one, and it points at the page itself
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 
 ## M5
 
 ### PW-M5-001
 
-**the overview says why, gives three numbers and leads to each part of the topic** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L31)
+**the overview says why, gives three numbers and leads to each part of the topic** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L31)
 
 - **Given** the consistency topic's overview for Greece, in English or Greek
 - **When** it is opened
@@ -953,11 +953,11 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 Examples: `the overview says why, gives three numbers and leads to each part of the topic (en)`, `the overview says why, gives three numbers and leads to each part of the topic (el)`
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-002
 
-**a check's page lists each difference with its cause and offers every period as CSV** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L76)
+**a check's page lists each difference with its cause and offers every period as CSV** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L76)
 
 - **Given** the page of the check of the CPI's rates against its own index
 - **When** it is opened and its download link is followed
@@ -969,11 +969,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** it leads to the topic's section of the Data page, which lists the check's CSV
 - **And** the CSV has a header and one row per period compared
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-003
 
-**a finding's page tells what happened, links back to its check and lists its sources** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L128)
+**a finding's page tells what happened, links back to its check and lists its sources** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L128)
 
 - **Given** the June 2001 finding's page, reached from its check
 - **When** it is opened and its sources are unfolded
@@ -981,11 +981,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** it links back to the check's page
 - **And** its sources list is not empty
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-004
 
-**a question across sources lines up each source's value by year, reached from the Groups page** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L154)
+**a question across sources lines up each source's value by year, reached from the Groups page** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L154)
 
 - **Given** the Groups page for Greece, whose two income limits are for the same year
 - **When** its link to every year is followed
@@ -993,11 +993,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** its table has a row per income year with both sources' poorest-fifth limits and the gap
 - **And** the values match checks.json
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-005
 
-**the home page's country card and the data page lead to the topic and its files** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L191)
+**the home page's country card and the data page lead to the topic and its files** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L191)
 
 - **Given** the home page and Greece's data page
 - **When** each is opened
@@ -1005,11 +1005,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** the data page has a section for the topic listing checks.json and each check's CSV
 - **And** every file listed there answers with success
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-006
 
-**a question across several sources gives each source's value by year, its definition, and AADE's figures as published** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L216)
+**a question across several sources gives each source's value by year, its definition, and AADE's figures as published** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L216)
 
 - **Given** the rent-paid question's page for Greece
 - **When** it is opened
@@ -1018,11 +1018,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** AADE's figures are also given exactly as published, one row a year
 - **And** the notice of each publisher whose terms ask for one (AADE, the European Commission) is shown, and no other
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-007
 
-**a question's chart draws every source's values, to scale, without joining years apart** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L273)
+**a question's chart draws every source's values, to scale, without joining years apart** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L273)
 
 - **Given** the renters question's page for Greece
 - **When** it is opened
@@ -1031,11 +1031,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** there is one dot per value in checks.json
 - **And** a line joins only values of consecutive years
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-008
 
-**the Groups page leads from tenure and household types to their pages in the consistency topic** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L313)
+**the Groups page leads from tenure and household types to their pages in the consistency topic** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L313)
 
 - **Given** the Groups page for Greece, and checks.json with the renters and rent-weight questions and the household-types check
 - **When** it is opened and the household-types link is followed
@@ -1043,11 +1043,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** the household-types section links to the household-types check
 - **And** following that link opens the check's page
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-009
 
-**a check whose causes aren't all known says what is open, where it is written up, and asks for ideas** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L350)
+**a check whose causes aren't all known says what is open, where it is written up, and asks for ideas** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L350)
 
 - **Given** the spending table check, whose differences have no known cause and link to a finding
 - **When** it is opened
@@ -1055,22 +1055,22 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** it links to the finding that says what was looked at
 - **And** it invites ideas by email to the project's support address
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-010
 
-**the questions page gives each question as a card: its title, a short teaser and a chip per source** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L373)
+**the questions page gives each question as a card: its title, a short teaser and a chip per source** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L373)
 
 - **Given** the "Same question, different sources" page for Greece and the questions in checks.json
 - **When** it is opened
 - **Then** there is one card per question, each linking to its page with its title and teaser
 - **And** each card has a chip per kind of source, none repeated, the rent-paid card naming tax returns (AADE) and the national accounts (Eurostat)
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-011
 
-**inside a section, the bar's third row lists the section's pages by short name and marks the one being read** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L411)
+**inside a section, the bar's third row lists the section's pages by short name and marks the one being read** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L411)
 
 - **Given** a check's page, a finding of that check, and a question's page, with the checks and questions in checks.json
 - **When** each is opened
@@ -1079,11 +1079,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** on the finding's page the same row marks its check as current
 - **And** on the question's page the row lists every question, that question marked current
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-012
 
-**on a phone, the bar's third row opens scrolled to the page being read** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L454)
+**on a phone, the bar's third row opens scrolled to the page being read** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L454)
 
 - **Given** a phone-sized screen
 - **And** a question's page whose row of questions is wider than the screen, the question being read far along it
@@ -1091,22 +1091,22 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **Then** the row is wider than the screen
 - **And** the question being read is wholly inside the row's visible part
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-013
 
-**each status's chip has its own colour, and a consistent check's chip carries a tick** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L484)
+**each status's chip has its own colour, and a consistent check's chip carries a tick** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L484)
 
 - **Given** the consistency topic's Checks page, with consistent, explained and unexplained checks
 - **When** it is opened
 - **Then** chips of different statuses have different background colours
 - **And** the Consistent chip is drawn with a tick that is not part of its text
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-014
 
-**the Checks page's status buttons show one status's checks at a time** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L514)
+**the Checks page's status buttons show one status's checks at a time** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L514)
 
 - **Given** the consistency topic's Checks page, with explained, unexplained and consistent checks and none partly explained
 - **When** the Explained button is pressed
@@ -1115,11 +1115,11 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** after the first press only the explained cards and the key's explained line show, and the count shown is announced
 - **And** after the second press every card shows again and All is pressed
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-015
 
-**the Checks page gives every check as a card, explained first** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L566)
+**the Checks page gives every check as a card, explained first** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L566)
 
 - **Given** the consistency topic's Checks page for Greece, in English, and the checks in checks.json
 - **When** it is opened
@@ -1127,22 +1127,22 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** each card asks its question in plain words, linking to the check's page, with its status, "N of M match" and the years actually checked
 - **And** a consistent card whose other figures differ only by rounding says how many, in a note
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-016
 
-**the topic's page across countries gives its question and a card per country** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L611)
+**the topic's page across countries gives its question and a card per country** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L611)
 
 - **Given** the consistency topic's page across countries, and the checks in Greece's checks.json
 - **When** it is opened
 - **Then** its heading is the topic's name, with its question under it
 - **And** Greece's card links to Greece's overview and says how many checks it has
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-017
 
-**the Method page explains the checks, invites ideas, and lists its sources** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L639)
+**the Method page explains the checks, invites ideas, and lists its sources** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L639)
 
 - **Given** the consistency topic's Method page for Greece
 - **When** it is opened and its sources are unfolded
@@ -1151,22 +1151,22 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** it gives the support address for ideas
 - **And** its sources list is not empty
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-018
 
-**the household-types check names each difference by year and type and leads to its finding** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L668)
+**the household-types check names each difference by year and type and leads to its finding** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L668)
 
 - **Given** the household-types check's page for Greece, whose year with an unusable ELSTAT type differs, and its differences in checks.json
 - **When** it is opened
 - **Then** each difference's period reads as the year and the household type's name
 - **And** it links to the household-type finding, in its findings and in what is still open
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-019
 
-**the spending check spans years, names each differing item, and its finding opens** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L698)
+**the spending check spans years, names each differing item, and its finding opens** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L698)
 
 - **Given** the spending table check's page for Greece and its differences in checks.json
 - **When** it is opened and its finding is followed
@@ -1174,25 +1174,25 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** each difference shown (the first 60, the rest counted in a line) names its year, its column and its item, with ELSTAT's name for the item
 - **And** the finding on the weights opens, its heading naming the three years
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-M5-020
 
-**the data page describes the topic's files for search engines, naming every publisher** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/consistency.ui.ts#L739)
+**the data page describes the topic's files for search engines, naming every publisher** · [`site/tests/ui/consistency.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/consistency.ui.ts#L739)
 
 - **Given** Greece's data page, the topic's checks.json and the bibliography
 - **When** its structured data for search engines is read
 - **Then** one Dataset describes the consistency topic's files: checks.json and each check's and question's CSV
 - **And** its sources include AADE's and the European Commission's datasets, by their cited addresses
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 
 ## NAV
 
 ### PW-NAV-001
 
-**the Topics quick list opens, ticks the current topic, and closes with Escape** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L8)
+**the Topics quick list opens, ticks the current topic, and closes with Escape** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L8)
 
 - **Given** the inflation-by-group page for Greece, with the Topics quick list closed
 - **When** the arrow beside Topics in the header is pressed
@@ -1205,7 +1205,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-002
 
-**the Countries quick list ticks the current country and links to the same page there** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L35)
+**the Countries quick list ticks the current country and links to the same page there** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L35)
 
 - **Given** Explore for Greece
 - **When** the arrow beside Countries in the header is pressed
@@ -1216,7 +1216,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-003
 
-**opening one quick list closes the other** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L120)
+**opening one quick list closes the other** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L120)
 
 - **Given** the home page, with the Topics quick list open
 - **When** the Countries quick list is opened
@@ -1227,7 +1227,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-004
 
-**on a section's own page, the header marks its link as the current page** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L141)
+**on a section's own page, the header marks its link as the current page** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L141)
 
 - **Given** a page that is a section of the navigation (Glossary, Topics)
 - **When** it opens
@@ -1239,7 +1239,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-005
 
-**the breadcrumb leads back home** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L178)
+**the breadcrumb leads back home** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L178)
 
 - **Given** a glossary term's page
 - **When** the breadcrumb's Home link is pressed
@@ -1250,7 +1250,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-006
 
-**the language switch links offered languages to the same page and greys the others** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L196)
+**the language switch links offered languages to the same page and greys the others** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L196)
 
 - **Given** the About page in English
 - **When** the language switch is read
@@ -1262,7 +1262,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-007
 
-**the root address sends each browser to its language** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L231)
+**the root address sends each browser to its language** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L231)
 
 - **Given** a browser set to a language
 - **When** the site's root address is opened
@@ -1274,7 +1274,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-008
 
-**offers a link to each offered language** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L252)
+**offers a link to each offered language** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L252)
 
 - **Given** a browser with scripts turned off
 - **When** the site's root address is opened
@@ -1284,7 +1284,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-009
 
-**the menu button opens the navigation, and its links work** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L271)
+**the menu button opens the navigation, and its links work** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L271)
 
 - **Given** the home page on a phone, with the navigation hidden
 - **When** the menu button is pressed
@@ -1297,38 +1297,38 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-010
 
-**on a page inside a section, the header marks the section as current** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L161)
+**on a page inside a section, the header marks the section as current** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L161)
 
 - **Given** a country's page, which is inside Countries
 - **When** it opens
 - **Then** the Countries link in the navigation is marked as the current section (aria-current="true"), not as the current page
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-011
 
-**picking a quick-list entry goes to its page** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L59)
+**picking a quick-list entry goes to its page** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L59)
 
 - **Given** the About page
 - **When** the Countries quick list is opened and Greece is picked
 - **Then** the browser goes to the Greece page
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-012
 
-**on a desktop the navigation shows as a row, with no menu button** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L79)
+**on a desktop the navigation shows as a row, with no menu button** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L79)
 
 - **Given** a desktop-sized window
 - **When** the home page opens
 - **Then** the navigation and the theme setting's button are shown
 - **And** the phone's menu button is not
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-013
 
-**the skip link takes the keyboard to the main content** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L98)
+**the skip link takes the keyboard to the main content** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L98)
 
 - **Given** the About page
 - **When** Tab is pressed once
@@ -1336,22 +1336,22 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** the skip link has the focus and shows
 - **And** the address moves to the main content (#content)
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-014
 
-**on a phone, each row of the topic bar opens scrolled to its current item** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L297)
+**on a phone, each row of the topic bar opens scrolled to its current item** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L297)
 
 - **Given** a phone-sized screen
 - **And** Greece's page of the consistency topic, whose row of topics is wider than the screen with the current topic last
 - **When** it is opened
 - **Then** in every row of the bar wider than the screen, the current item is wholly inside the row's visible part
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-015
 
-**on a method option's page, the bar's third row lists every option and marks the one being read** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L329)
+**on a method option's page, the bar's third row lists every option and marks the one being read** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L329)
 
 - **Given** the method page, which lists every option, and one option's page
 - **When** the option's page is opened from the method page
@@ -1359,25 +1359,25 @@ Release runs: ui-test ··✓✓✓✓✓✓✓✓
 - **And** the option being read is plain text marked current; the others link to their pages
 - **And** the Method tab is marked as the current section
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 ### PW-NAV-016
 
-**the Topics quick list names every live topic and leads to its page** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/nav.ui.ts#L367)
+**the Topics quick list names every live topic and leads to its page** · [`site/tests/ui/nav.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/nav.ui.ts#L367)
 
 - **Given** Greece's page of the consistency topic
 - **When** the arrow beside Topics in the header is pressed
 - **Then** the list links to both live topics, inflation by household and the consistency of official figures, each to its page
 - **And** the consistency topic is marked as the current one
 
-Release runs: ui-test ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 
 
 ## NOJS
 
 ### PW-NOJS-001
 
-**the theme setting, which needs a script, stays hidden** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/noscript.ui.ts#L11)
+**the theme setting, which needs a script, stays hidden** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/noscript.ui.ts#L11)
 
 - **Given** a browser with scripts turned off
 - **When** the home page opens
@@ -1387,7 +1387,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NOJS-002
 
-**the header's quick lists still open** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/noscript.ui.ts#L25)
+**the header's quick lists still open** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/noscript.ui.ts#L25)
 
 - **Given** a browser with scripts turned off
 - **And** the home page
@@ -1398,7 +1398,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NOJS-003
 
-**a term's explanation still opens, with its link** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/noscript.ui.ts#L42)
+**a term's explanation still opens, with its link** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/noscript.ui.ts#L42)
 
 - **Given** a browser with scripts turned off
 - **And** the method page
@@ -1410,7 +1410,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NOJS-004
 
-**the Groups page says the finder needs a script, and shows the income table** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/noscript.ui.ts#L60)
+**the Groups page says the finder needs a script, and shows the income table** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/noscript.ui.ts#L60)
 
 - **Given** a browser with scripts turned off
 - **When** the Groups page opens
@@ -1422,7 +1422,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NOJS-005
 
-**a page that needs a script says so and links to the data files** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/noscript.ui.ts#L97)
+**a page that needs a script says so and links to the data files** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/noscript.ui.ts#L97)
 
 - **Given** a browser with scripts turned off
 - **When** a page that draws with a script (Explore or the calculator) opens
@@ -1436,20 +1436,20 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-NOJS-006
 
-**the topic page still shows its figures** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/noscript.ui.ts#L125)
+**the topic page still shows its figures** · [`site/tests/ui/noscript.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/noscript.ui.ts#L125)
 
 - **Given** a browser with scripts turned off
 - **When** the inflation-by-group page for Greece opens
 - **Then** its content shows figures in percent
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 
 ## PRIV
 
 ### PW-PRIV-001
 
-**the group finder sends nothing it is told, and stores nothing** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/privacy.ui.ts#L28)
+**the group finder sends nothing it is told, and stores nothing** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/privacy.ui.ts#L28)
 
 - **Given** the Groups page's group finder
 - **When** an income is typed and renting is picked
@@ -1463,7 +1463,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-PRIV-002
 
-**the calculator sends nothing it is told, and stores nothing** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/privacy.ui.ts#L61)
+**the calculator sends nothing it is told, and stores nothing** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/privacy.ui.ts#L61)
 
 - **Given** the calculator
 - **When** it is switched to euros a month and an amount is typed
@@ -1477,7 +1477,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-PRIV-003
 
-**the theme is the only thing kept, under one key** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/privacy.ui.ts#L94)
+**the theme is the only thing kept, under one key** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/privacy.ui.ts#L94)
 
 - **Given** the home page
 - **When** the dark theme is chosen in the settings
@@ -1488,7 +1488,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-PRIV-004
 
-**pages ask nothing of other sites** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/privacy.ui.ts#L115)
+**pages ask nothing of other sites** · [`site/tests/ui/privacy.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/privacy.ui.ts#L115)
 
 - **Given** the home page, the inflation-by-group page for Greece, Explore, the calculator, the Groups page, the data page for Greece and the glossary
 - **When** each is opened in turn and finishes loading
@@ -1501,7 +1501,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-SMOKE-001
 
-**each main page loads, shows its heading and logs no error** · [`site/tests/ui/smoke.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/smoke.ui.ts#L38) · tags: smoke
+**each main page loads, shows its heading and logs no error** · [`site/tests/ui/smoke.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/smoke.ui.ts#L38) · tags: smoke
 
 - **Given** a page of one of the site's kinds
 - **When** it is opened and has finished loading its data
@@ -1511,34 +1511,34 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 Examples: `/en/ loads, shows its heading and logs no error`, `/el/ loads, shows its heading and logs no error`, `/en/countries/ loads, shows its heading and logs no error`, `/en/topics/ loads, shows its heading and logs no error`, `/en/gr/ loads, shows its heading and logs no error`, `/en/inflation-by-group/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/groups/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/explore/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/calculator/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/method/ loads, shows its heading and logs no error`, `/en/gr/inflation-by-group/method/weights-timing/ loads, shows its heading and logs no error`, `/el/gr/inflation-by-group/explore/ loads, shows its heading and logs no error`, `/en/data/ loads, shows its heading and logs no error`, `/en/data/gr/ loads, shows its heading and logs no error`, `/en/glossary/ loads, shows its heading and logs no error`, `/en/glossary/imputed-rent/ loads, shows its heading and logs no error`, `/en/about/ loads, shows its heading and logs no error`, `/en/official-figures-consistency/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/checks/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/checks/cpi-rates-own-index/june-2001/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/same-question/ loads, shows its heading and logs no error`, `/en/gr/official-figures-consistency/method/ loads, shows its heading and logs no error`
 
-Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-SMOKE-002
 
-**the root address moves on to a language** · [`site/tests/ui/smoke.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/smoke.ui.ts#L64) · tags: smoke
+**the root address moves on to a language** · [`site/tests/ui/smoke.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/smoke.ui.ts#L64) · tags: smoke
 
 - **Given** the site's root address, with no language in it
 - **When** it is opened
 - **Then** the visitor ends up on the English or the Greek home page
 
-Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-SMOKE-003
 
-**a missing address answers 404** · [`site/tests/ui/smoke.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/smoke.ui.ts#L81) · tags: smoke
+**a missing address answers 404** · [`site/tests/ui/smoke.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/smoke.ui.ts#L81) · tags: smoke
 
 - **Given** an address where the site has no page
 - **When** it is requested
 - **Then** the site answers 404 (not found)
 
-Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓; smoke ✓✓✓✓✓✓✓✓✓✓
 
 
 ## TERM
 
 ### PW-TERM-001
 
-**pointing at a term opens its explanation; moving away closes it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L20)
+**pointing at a term opens its explanation; moving away closes it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L20)
 
 - **Given** a reader with a mouse
 - **And** the method page, with its first explained term's explanation closed
@@ -1551,7 +1551,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-002
 
-**the explanation stays open while the pointer moves into it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L41)
+**the explanation stays open while the pointer moves into it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L41)
 
 - **Given** a reader with a mouse
 - **And** the method page, with its first explained term's explanation opened by pointing at the term
@@ -1562,7 +1562,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-003
 
-**a click on a term goes to its page** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L61)
+**a click on a term goes to its page** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L61)
 
 - **Given** a reader with a mouse
 - **And** the method page
@@ -1573,7 +1573,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-004
 
-**from the keyboard, Enter opens the explanation and Escape closes it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L78)
+**from the keyboard, Enter opens the explanation and Escape closes it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L78)
 
 - **Given** the method page, with the keyboard focus on its first explained term
 - **When** Enter is pressed
@@ -1585,7 +1585,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-005
 
-**a tap opens the explanation, with its link; a tap elsewhere closes it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L102)
+**a tap opens the explanation, with its link; a tap elsewhere closes it** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L102)
 
 - **Given** a reader on a phone's touch screen
 - **And** the method page
@@ -1598,51 +1598,51 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-006
 
-**filters the terms** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L130)
+**filters the terms** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L130)
 
 - **Given** the English glossary, every term shown
 - **When** "quintile" is typed in the search
 - **Then** fewer terms show, each one containing "quintile"
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-007
 
-**with no match, hides every term and category** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L152)
+**with no match, hides every term and category** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L152)
 
 - **Given** the English glossary
 - **When** letters that match no term are typed in the search
 - **Then** no term shows
 - **And** no empty category stays
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-008
 
-**cleared, brings every term back** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L168)
+**cleared, brings every term back** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L168)
 
 - **Given** the English glossary, filtered by "quintile"
 - **When** the search is cleared
 - **Then** every term is back
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-TERM-009
 
-**ignores Greek accents** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/terms.ui.ts#L187)
+**ignores Greek accents** · [`site/tests/ui/terms.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/terms.ui.ts#L187)
 
 - **Given** the Greek glossary
 - **When** the Greek word for inflation is typed without its accent
 - **Then** the accented term still shows, among fewer terms than before
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 
 ## THEME
 
 ### PW-THEME-001
 
-**choosing a theme applies it and keeps it in this browser** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L20)
+**choosing a theme applies it and keeps it in this browser** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L20)
 
 - **Given** the home page
 - **When** a theme, light or dark, is chosen in the header's settings
@@ -1655,7 +1655,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-002
 
-**the menu says the choice stays in this browser** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L38)
+**the menu says the choice stays in this browser** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L38)
 
 - **Given** the home page
 - **When** the header's settings menu is opened
@@ -1665,7 +1665,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-003
 
-**the choice holds on the next page, ticked in the menu** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L53)
+**the choice holds on the next page, ticked in the menu** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L53)
 
 - **Given** the dark theme, chosen on the home page
 - **When** another page (About) opens
@@ -1677,7 +1677,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-004
 
-**device setting forgets the choice** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L71)
+**device setting forgets the choice** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L71)
 
 - **Given** the dark theme, chosen on the home page
 - **When** the device setting is chosen
@@ -1688,7 +1688,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-005
 
-**a stored choice applies before the page's scripts run** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L92)
+**a stored choice applies before the page's scripts run** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L92)
 
 - **Given** a dark theme kept in this browser's storage
 - **When** a page opens, and its content is read but its scripts haven't run yet
@@ -1698,7 +1698,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-006
 
-**an unknown stored value means the device setting** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L109)
+**an unknown stored value means the device setting** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L109)
 
 - **Given** a theme kept in this browser's storage that the site doesn't know
 - **When** a page opens
@@ -1710,7 +1710,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-007
 
-**with storage blocked, the choice still applies to this page, without errors** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L126)
+**with storage blocked, the choice still applies to this page, without errors** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L126)
 
 - **Given** a browser that refuses the site any storage
 - **When** the dark theme is chosen on the home page
@@ -1721,7 +1721,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-008
 
-**the menu's copy of the setting works and matches the other** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L151)
+**the menu's copy of the setting works and matches the other** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L151)
 
 - **Given** the home page on a phone
 - **When** the menu is opened
@@ -1734,7 +1734,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-009
 
-**on a first visit the control starts on the device setting, with nothing stored** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L176)
+**on a first visit the control starts on the device setting, with nothing stored** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L176)
 
 - **Given** a first visit, with nothing stored
 - **When** the home page opens
@@ -1742,21 +1742,21 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **Then** the page sets no theme of its own and nothing is stored
 - **And** the device setting is the option ticked
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-010
 
-**the device setting follows the system** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L199)
+**the device setting follows the system** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L199)
 
 - **Given** the home page on the device setting, with the device set to light
 - **When** the device switches to dark
 - **Then** the background changes with the device
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 
 ### PW-THEME-011
 
-**a choice overrides the device setting** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f/site/tests/ui/theme.ui.ts#L216)
+**a choice overrides the device setting** · [`site/tests/ui/theme.ui.ts`](https://github.com/agardelakos/traceconomics/blob/d1731348e25553c4f44f9e1f6b588feb27a744a0/site/tests/ui/theme.ui.ts#L216)
 
 - **Given** the home page, its light background noted, then the device switched to dark
 - **When** light is chosen
@@ -1764,4 +1764,4 @@ Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
 - **Then** light brings back the light background, though the device is dark
 - **And** dark brings back the device's dark background
 
-Release runs: ui-test ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
