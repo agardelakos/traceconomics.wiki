@@ -586,7 +586,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** the chart's summary is written, for the HICP's own last month
 - **And** the page logs no error
 
-Release runs: ui-test ✓✓✓✗––––––
+Release runs: ui-test ✓✓✗–––––––
 
 ### PW-EXPL-024
 
@@ -598,7 +598,7 @@ Release runs: ui-test ✓✓✓✗––––––
 - **And** the chart's summary is written, for the CPI's last month
 - **And** the page logs no error
 
-Release runs: ui-test ····✓✓✓✓✓✓
+Release runs: ui-test ···✓✓✓✓✓✓✓
 
 
 ## GRP
@@ -877,7 +877,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 - **Then** it is served as plain text
 - **And** it is the repository's file, byte for byte
 
-Release runs: ui-test ·–––––––––; smoke ··✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ·✓✓✓✓✓✓✓✓✓
 
 
 ## LINK
@@ -1382,6 +1382,8 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** three pages whose bars have rows wider than the screen: the Greek overview of inflation by household and the consistency topic's checks page (the fallback font would misplace the current item), and a method option's page (its row of options gets narrower when the fonts arrive, and the browser moves it by itself)
 - **When** each is opened and the fonts have arrived
 - **Then** in every row wider than the screen, the current item sits in the row's middle (to a pixel, or as near as the row can scroll), measured in the site's own font
+
+Release runs: ui-test ·········✓
 
 
 ## NOJS
