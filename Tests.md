@@ -8,10 +8,10 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
-| Push to main (CI, made-up data): 2026-11-24 21:56 | ✓ passed | [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4)  | 2289 | 0 | 0 | 178 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/45493415750) |
+| Push to main (CI, made-up data): 2026-11-25 20:31 | ✓ passed | [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54)  | 2306 | 0 | 0 | 178 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/45693103523) |
 | Release: full browser suite, before upload: 2026-11-24 22:26 | ✓ passed | [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4) build `20261124T215648Z` | 546 | 0 | 0 | 10 | linux-aarch64, real data |  |
 | Release: smoke set on the preview: 2026-11-24 22:33 | ✓ passed | [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4) build `20261124T215648Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
-| Release: check after a promote: 2026-11-24 20:15 | ✓ passed | [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f) build `20261124T190003Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
+| Release: check after a promote: 2026-11-25 07:50 | ✓ passed | [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4) build `20261124T215648Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
 
 ## Cases per suite
 
@@ -19,15 +19,15 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 |---|---|---|
 | [pytest](Tests-pytest) | 712 | 10 |
 | [Selenium](Tests-Selenium) | 136 | – |
-| [Playwright](Tests-Playwright) | 135 | – |
-| [Vitest](Tests-Vitest) | 108 | – |
+| [Playwright](Tests-Playwright) | 136 | – |
+| [Vitest](Tests-Vitest) | 121 | – |
 
 pytest cases by layer: unit 442, integration 183, repository 87. A unit test runs one of our components on its own, an integration test several of them through a real resource (an archive on disk, the store), a repository test checks the repository's own files and runs no package code ([Code reference](Code#checks-on-the-code-itself)).
 
-Selenium is part of the maintainer's [testing showcase](Testing-showcase): contributors never have to keep it in step, and the maintainer follows up. Selenium ran on the newest recorded run on `main` (2026-11-24, commit [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4)): all passed. Every Playwright case is mapped to its Selenium case, or says why it has none.
+Selenium is part of the maintainer's [testing showcase](Testing-showcase): contributors never have to keep it in step, and the maintainer follows up. Selenium ran on the newest recorded run on `main` (2026-11-25, commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54)): all passed. Every Playwright case is mapped to its Selenium case, or says why it has none.
 
 **Mutation testing** of the engine: 100.0% of 269 changes killed, 0 survived ([`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0)). [Mutation testing](Tests-Mutation).
 
-Obsolete cases: 0 ([list](Tests-Obsolete)). Recent runs: [Tests-Runs](Tests-Runs). Catalog as of commit [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4).
+Obsolete cases: 0 ([list](Tests-Obsolete)). Recent runs: [Tests-Runs](Tests-Runs). Catalog as of commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54).
 
 Legend: ✓ passed, ✗ failed, ≈ passed on a retry, – skipped, · not in that run.

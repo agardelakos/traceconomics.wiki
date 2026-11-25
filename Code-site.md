@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code map on every update of the wiki.
 
-What the tests run comes from the coverage of commit [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54). A test that runs a line doesn't always check it.
 
 The site's own code (`site/src`: the scripts, the build code in `lib`, the components' and pages' script blocks), as the front-end coverage badge counts it. Vitest is measured per test file, so a file's Vitest cases are all the cases of the test files that run it; Playwright per case; Selenium per test. Statuses as on [the code reference](Code#the-map). An `.astro` file's script block is numbered as the build numbers it; its line numbers count from the block's start.
 
@@ -17,10 +17,12 @@ The site's own code (`site/src`: the scripts, the build code in `lib`, the compo
 | `glossary-terms.mjs` | 89 | 100% |  |  |  |
 | `twin-terms.mjs` | 83 | 100% |  |  |  |
 | `income.ts` | 50 | 100% |  |  |  |
-| `m5.ts` | 50 | 90% | 8% |  | 2% |
+| `m5.ts` | 50 | 98% |  |  | 2% |
 | `topics.ts` | 47 | 100% |  |  |  |
 | `headline.ts` | 38 |  | 95% |  | 5% |
-| `data.ts` | 32 | 34% | 66% |  |  |
+| `ui-rules.mjs` | 33 | 100% |  |  |  |
+| `data.ts` | 32 | 47% | 53% |  |  |
+| `strips.ts` | 29 | 90% |  |  | 10% |
 | `references.ts` | 28 |  | 100% |  |  |
 | `m5-labels.ts` | 26 | 100% |  |  |  |
 | `quoted-figures.mjs` | 26 | 100% |  |  |  |
@@ -30,7 +32,6 @@ The site's own code (`site/src`: the scripts, the build code in `lib`, the compo
 | `format.ts` | 14 | 71% |  | 21% | 7% |
 | `sitemap.mjs` | 14 | 100% |  |  |  |
 | `structured.ts` | 13 | 100% |  |  |  |
-| `m5-strip.ts` | 8 |  | 100% |  |  |
 | `flags.ts` | 5 | 100% |  |  |  |
 | `analytics.ts` | 4 | 100% |  |  |  |
 | `context.ts` | 3 |  | 100% |  |  |
@@ -38,7 +39,7 @@ The site's own code (`site/src`: the scripts, the build code in `lib`, the compo
 
 ### `src/lib/glossary-terms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/glossary-terms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/glossary-terms.mjs)
 
 **Tests:** 89 lines with code: unit 89, integration 0, e2e 0, none 0.
 
@@ -55,7 +56,7 @@ Vitest unit:
 
 ### `src/lib/twin-terms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/twin-terms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/twin-terms.mjs)
 
 **Tests:** 83 lines with code: unit 83, integration 0, e2e 0, none 0.
 
@@ -71,7 +72,7 @@ Vitest unit:
 
 ### `src/lib/income.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/income.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/income.ts)
 
 **Tests:** 50 lines with code: unit 50, integration 0, e2e 0, none 0.
 
@@ -167,15 +168,16 @@ Selenium:
 
 ### `src/lib/m5.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/m5.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/m5.ts)
 
-**Tests:** 50 lines with code: unit 45, integration 4, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/m5.ts#L65)).
+**Tests:** 50 lines with code: unit 49, integration 0, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/m5.ts#L65)).
 
-<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1</summary>
+<details><summary>Tests that run it: Vitest unit 2, Vitest integration 1</summary>
 
 Vitest unit:
 
 - `src/lib/m5.test.ts`: [VT-M5-001](Tests-Vitest#vt-m5-001) says where a check stands from its differences alone, [VT-M5-002](Tests-Vitest#vt-m5-002) gives each check an address without its country, and groups findings by page, [VT-M5-003](Tests-Vitest#vt-m5-003) is live for Greece with its four pages, and its texts are Greece's, [VT-M5-004](Tests-Vitest#vt-m5-004) names a period of the survey's spending table by year, column and item, in either language, [VT-M5-005](Tests-Vitest#vt-m5-005) joins the years where everything agrees and puts checks with differences first, [VT-M5-006](Tests-Vitest#vt-m5-006) gives a question's card one chip per kind of source, named by who we take it from, [VT-M5-007](Tests-Vitest#vt-m5-007) names a check's glossary term by its published source, and counts rounding-only figures, [VT-M5-008](Tests-Vitest#vt-m5-008) states the years checked and lists the causes in their fixed order
+- `src/lib/strips.test.ts`: [VT-STRIP-001](Tests-Vitest#vt-strip-001) has a row for every section declared with pages of its own, and for no other, [VT-STRIP-002](Tests-Vitest#vt-strip-002) is built only for a page inside a declared section, and refuses a page inside any other, [VT-STRIP-003](Tests-Vitest#vt-strip-003) marks the page being read, or its parent, and only that, [VT-STRIP-004](Tests-Vitest#vt-strip-004) is built for a check's page in each language, from the page's address alone
 
 Vitest integration:
 
@@ -185,15 +187,16 @@ Vitest integration:
 
 ### `src/lib/topics.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/topics.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/topics.ts)
 
 **Tests:** 47 lines with code: unit 47, integration 0, e2e 0, none 0.
 
-<details><summary>Tests that run it: Vitest unit 2, Vitest integration 1</summary>
+<details><summary>Tests that run it: Vitest unit 3, Vitest integration 1</summary>
 
 Vitest unit:
 
 - `src/lib/m5.test.ts`: [VT-M5-001](Tests-Vitest#vt-m5-001) says where a check stands from its differences alone, [VT-M5-002](Tests-Vitest#vt-m5-002) gives each check an address without its country, and groups findings by page, [VT-M5-003](Tests-Vitest#vt-m5-003) is live for Greece with its four pages, and its texts are Greece's, [VT-M5-004](Tests-Vitest#vt-m5-004) names a period of the survey's spending table by year, column and item, in either language, [VT-M5-005](Tests-Vitest#vt-m5-005) joins the years where everything agrees and puts checks with differences first, [VT-M5-006](Tests-Vitest#vt-m5-006) gives a question's card one chip per kind of source, named by who we take it from, [VT-M5-007](Tests-Vitest#vt-m5-007) names a check's glossary term by its published source, and counts rounding-only figures, [VT-M5-008](Tests-Vitest#vt-m5-008) states the years checked and lists the causes in their fixed order
+- `src/lib/strips.test.ts`: [VT-STRIP-001](Tests-Vitest#vt-strip-001) has a row for every section declared with pages of its own, and for no other, [VT-STRIP-002](Tests-Vitest#vt-strip-002) is built only for a page inside a declared section, and refuses a page inside any other, [VT-STRIP-003](Tests-Vitest#vt-strip-003) marks the page being read, or its parent, and only that, [VT-STRIP-004](Tests-Vitest#vt-strip-004) is built for a check's page in each language, from the page's address alone
 - `src/lib/topics.test.ts`: [VT-TOPICS-001](Tests-Vitest#vt-topics-001) each have a unique slug, and live ones cover at least one country, [VT-TOPICS-002](Tests-Vitest#vt-topics-002) are found by slug, or refused, [VT-TOPICS-003](Tests-Vitest#vt-topics-003) give addresses only for pages that exist, [VT-TOPICS-004](Tests-Vitest#vt-topics-004) give the path inside a language, [VT-TOPICS-005](Tests-Vitest#vt-topics-005) build one page per language and country, [VT-TOPICS-006](Tests-Vitest#vt-topics-006) are the live topics' countries, as two-letter codes, [VT-TOPICS-007](Tests-Vitest#vt-topics-007) have a page and a data page, and an unknown one has neither, [VT-TOPICS-008](Tests-Vitest#vt-topics-008) each have a statistics office, then Eurostat, [VT-TOPICS-009](Tests-Vitest#vt-topics-009) each have a flag, drawn as a hidden SVG; a country without one stops the build, [VT-TOPICS-010](Tests-Vitest#vt-topics-010) have their own written texts, never Greece's borrowed, [VT-TOPICS-011](Tests-Vitest#vt-topics-011) are distinct, [VT-TOPICS-012](Tests-Vitest#vt-topics-012) is on only in release builds, [VT-TOPICS-013](Tests-Vitest#vt-topics-013) loads from Cloudflare over https
 
 Vitest integration:
@@ -204,9 +207,9 @@ Vitest integration:
 
 ### `src/lib/headline.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/headline.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/headline.ts)
 
-**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/headline.ts#L60)).
+**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/headline.ts#L60)).
 
 <details><summary>Tests that run it: Vitest integration 1</summary>
 
@@ -216,17 +219,50 @@ Vitest integration:
 
 </details>
 
+### `src/lib/ui-rules.mjs`
+
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/ui-rules.mjs)
+
+**Tests:** 33 lines with code: unit 33, integration 0, e2e 0, none 0.
+
+<details><summary>Tests that run it: Vitest unit 1</summary>
+
+Vitest unit:
+
+- `src/lib/ui-rules.test.ts`: [VT-UIRULES-001](Tests-Vitest#vt-uirules-001) refuse inline styles other than custom properties, [VT-UIRULES-002](Tests-Vitest#vt-uirules-002) refuse &lt;style&gt; blocks, &lt;nav&gt; in pages and breadcrumb markup outside its component, [VT-UIRULES-003](Tests-Vitest#vt-uirules-003) hold on every .astro file of the site, [VT-UIRULES-004](Tests-Vitest#vt-uirules-004) know which addresses are pages inside a section, [VT-UIRULES-005](Tests-Vitest#vt-uirules-005) require one strip with one current item on a page inside a section
+
+</details>
+
 ### `src/lib/data.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/data.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/data.ts)
 
-**Tests:** 32 lines with code: unit 11, integration 21, e2e 0, none 0.
+**Tests:** 32 lines with code: unit 15, integration 17, e2e 0, none 0.
+
+<details><summary>Tests that run it: Vitest unit 2, Vitest integration 1</summary>
+
+Vitest unit:
+
+- `src/lib/m5.test.ts`: [VT-M5-001](Tests-Vitest#vt-m5-001) says where a check stands from its differences alone, [VT-M5-002](Tests-Vitest#vt-m5-002) gives each check an address without its country, and groups findings by page, [VT-M5-003](Tests-Vitest#vt-m5-003) is live for Greece with its four pages, and its texts are Greece's, [VT-M5-004](Tests-Vitest#vt-m5-004) names a period of the survey's spending table by year, column and item, in either language, [VT-M5-005](Tests-Vitest#vt-m5-005) joins the years where everything agrees and puts checks with differences first, [VT-M5-006](Tests-Vitest#vt-m5-006) gives a question's card one chip per kind of source, named by who we take it from, [VT-M5-007](Tests-Vitest#vt-m5-007) names a check's glossary term by its published source, and counts rounding-only figures, [VT-M5-008](Tests-Vitest#vt-m5-008) states the years checked and lists the causes in their fixed order
+- `src/lib/strips.test.ts`: [VT-STRIP-001](Tests-Vitest#vt-strip-001) has a row for every section declared with pages of its own, and for no other, [VT-STRIP-002](Tests-Vitest#vt-strip-002) is built only for a page inside a declared section, and refuses a page inside any other, [VT-STRIP-003](Tests-Vitest#vt-strip-003) marks the page being read, or its parent, and only that, [VT-STRIP-004](Tests-Vitest#vt-strip-004) is built for a check's page in each language, from the page's address alone
+
+Vitest integration:
+
+- `src/lib/data-files.test.ts`: [VT-DATA-001](Tests-Vitest#vt-data-001) name a default setting that exists, [VT-DATA-002](Tests-Vitest#vt-data-002) say what is missing when a file isn't there, [VT-DATA-003](Tests-Vitest#vt-data-003) give a series' month axis, one entry per value, [VT-DATA-004](Tests-Vitest#vt-data-004) find the last month with a value, [VT-DATA-005](Tests-Vitest#vt-data-005) carry both the published rate and ours, each with its month, [VT-DATA-006](Tests-Vitest#vt-data-006) price the base month's shopping for the poorest and richest fifth, as the index says, [VT-DATA-007](Tests-Vitest#vt-data-007) draw the faint line inside its 330×112 box, [VT-DATA-008](Tests-Vitest#vt-data-008) formats every entry, with a link where it has a DOI or address, [VT-DATA-009](Tests-Vitest#vt-data-009) refuses an unknown key, [VT-DATA-010](Tests-Vitest#vt-data-010) name the peak's year from the peak month, [VT-DATA-011](Tests-Vitest#vt-data-011) show the poorest fifth's average rate above the richest fifth's, [VT-DATA-012](Tests-Vitest#vt-data-012) give both fifths a food share above zero, [VT-DATA-013](Tests-Vitest#vt-data-013) offer the poorest fifth as a calculator preset, [VT-DATA-014](Tests-Vitest#vt-data-014) list every month across a year boundary, [VT-DATA-015](Tests-Vitest#vt-data-015) list the consistency topic's checks and questions in the bar's third row, the one being read marked
+
+</details>
+
+### `src/lib/strips.ts`
+
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/strips.ts)
+
+**Tests:** 29 lines with code: unit 26, integration 0, e2e 0, none 3 (no test: lines [33–34](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/strips.ts#L33-L34), [38](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/strips.ts#L38)).
 
 <details><summary>Tests that run it: Vitest unit 1, Vitest integration 1</summary>
 
 Vitest unit:
 
-- `src/lib/m5.test.ts`: [VT-M5-001](Tests-Vitest#vt-m5-001) says where a check stands from its differences alone, [VT-M5-002](Tests-Vitest#vt-m5-002) gives each check an address without its country, and groups findings by page, [VT-M5-003](Tests-Vitest#vt-m5-003) is live for Greece with its four pages, and its texts are Greece's, [VT-M5-004](Tests-Vitest#vt-m5-004) names a period of the survey's spending table by year, column and item, in either language, [VT-M5-005](Tests-Vitest#vt-m5-005) joins the years where everything agrees and puts checks with differences first, [VT-M5-006](Tests-Vitest#vt-m5-006) gives a question's card one chip per kind of source, named by who we take it from, [VT-M5-007](Tests-Vitest#vt-m5-007) names a check's glossary term by its published source, and counts rounding-only figures, [VT-M5-008](Tests-Vitest#vt-m5-008) states the years checked and lists the causes in their fixed order
+- `src/lib/strips.test.ts`: [VT-STRIP-001](Tests-Vitest#vt-strip-001) has a row for every section declared with pages of its own, and for no other, [VT-STRIP-002](Tests-Vitest#vt-strip-002) is built only for a page inside a declared section, and refuses a page inside any other, [VT-STRIP-003](Tests-Vitest#vt-strip-003) marks the page being read, or its parent, and only that, [VT-STRIP-004](Tests-Vitest#vt-strip-004) is built for a check's page in each language, from the page's address alone
 
 Vitest integration:
 
@@ -236,7 +272,7 @@ Vitest integration:
 
 ### `src/lib/references.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/references.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/references.ts)
 
 **Tests:** 28 lines with code: unit 0, integration 28, e2e 0, none 0.
 
@@ -250,7 +286,7 @@ Vitest integration:
 
 ### `src/lib/m5-labels.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/m5-labels.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/m5-labels.ts)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -264,7 +300,7 @@ Vitest unit:
 
 ### `src/lib/quoted-figures.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/quoted-figures.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/quoted-figures.mjs)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -279,7 +315,7 @@ Vitest unit:
 
 ### `src/lib/same-in-both.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/same-in-both.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/same-in-both.mjs)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -293,7 +329,7 @@ Vitest unit:
 
 ### `src/lib/final-n.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/final-n.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/final-n.mjs)
 
 **Tests:** 25 lines with code: unit 25, integration 0, e2e 0, none 0.
 
@@ -307,16 +343,17 @@ Vitest unit:
 
 ### `src/lib/i18n.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/i18n.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/i18n.ts)
 
-**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/i18n.ts#L22)).
+**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/i18n.ts#L22)).
 
-<details><summary>Tests that run it: Vitest unit 3, Vitest integration 1</summary>
+<details><summary>Tests that run it: Vitest unit 4, Vitest integration 1</summary>
 
 Vitest unit:
 
 - `src/lib/i18n.test.ts`: [VT-I18N-001](Tests-Vitest#vt-i18n-001) returns a text in each language, with its slots filled, [VT-I18N-002](Tests-Vitest#vt-i18n-002) refuses a missing key, never falling back to the other language, [VT-I18N-003](Tests-Vitest#vt-i18n-003) refuses a missing slot value, [VT-I18N-004](Tests-Vitest#vt-i18n-004) have the same keys, [VT-I18N-005](Tests-Vitest#vt-i18n-005) offer only built languages, at least one, [VT-I18N-006](Tests-Vitest#vt-i18n-006) switch to the other language, [VT-I18N-007](Tests-Vitest#vt-i18n-007) puts a path under its language, with one slash at each end
 - `src/lib/m5.test.ts`: [VT-M5-001](Tests-Vitest#vt-m5-001) says where a check stands from its differences alone, [VT-M5-002](Tests-Vitest#vt-m5-002) gives each check an address without its country, and groups findings by page, [VT-M5-003](Tests-Vitest#vt-m5-003) is live for Greece with its four pages, and its texts are Greece's, [VT-M5-004](Tests-Vitest#vt-m5-004) names a period of the survey's spending table by year, column and item, in either language, [VT-M5-005](Tests-Vitest#vt-m5-005) joins the years where everything agrees and puts checks with differences first, [VT-M5-006](Tests-Vitest#vt-m5-006) gives a question's card one chip per kind of source, named by who we take it from, [VT-M5-007](Tests-Vitest#vt-m5-007) names a check's glossary term by its published source, and counts rounding-only figures, [VT-M5-008](Tests-Vitest#vt-m5-008) states the years checked and lists the causes in their fixed order
+- `src/lib/strips.test.ts`: [VT-STRIP-001](Tests-Vitest#vt-strip-001) has a row for every section declared with pages of its own, and for no other, [VT-STRIP-002](Tests-Vitest#vt-strip-002) is built only for a page inside a declared section, and refuses a page inside any other, [VT-STRIP-003](Tests-Vitest#vt-strip-003) marks the page being read, or its parent, and only that, [VT-STRIP-004](Tests-Vitest#vt-strip-004) is built for a check's page in each language, from the page's address alone
 - `src/lib/topics.test.ts`: [VT-TOPICS-001](Tests-Vitest#vt-topics-001) each have a unique slug, and live ones cover at least one country, [VT-TOPICS-002](Tests-Vitest#vt-topics-002) are found by slug, or refused, [VT-TOPICS-003](Tests-Vitest#vt-topics-003) give addresses only for pages that exist, [VT-TOPICS-004](Tests-Vitest#vt-topics-004) give the path inside a language, [VT-TOPICS-005](Tests-Vitest#vt-topics-005) build one page per language and country, [VT-TOPICS-006](Tests-Vitest#vt-topics-006) are the live topics' countries, as two-letter codes, [VT-TOPICS-007](Tests-Vitest#vt-topics-007) have a page and a data page, and an unknown one has neither, [VT-TOPICS-008](Tests-Vitest#vt-topics-008) each have a statistics office, then Eurostat, [VT-TOPICS-009](Tests-Vitest#vt-topics-009) each have a flag, drawn as a hidden SVG; a country without one stops the build, [VT-TOPICS-010](Tests-Vitest#vt-topics-010) have their own written texts, never Greece's borrowed, [VT-TOPICS-011](Tests-Vitest#vt-topics-011) are distinct, [VT-TOPICS-012](Tests-Vitest#vt-topics-012) is on only in release builds, [VT-TOPICS-013](Tests-Vitest#vt-topics-013) loads from Cloudflare over https
 
 Vitest integration:
@@ -327,17 +364,18 @@ Vitest integration:
 
 ### `src/lib/format.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/format.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/format.ts)
 
 **Tests:** 14 lines with code: unit 10, integration 0, e2e 3, none 1.
 
-<details><summary>Tests that run it: Vitest unit 4, Vitest integration 1, Playwright 60, Selenium 66</summary>
+<details><summary>Tests that run it: Vitest unit 5, Vitest integration 1, Playwright 60, Selenium 66</summary>
 
 Vitest unit:
 
 - `src/lib/format.test.ts`: [VT-FMT-001](Tests-Vitest#vt-fmt-001) keeps each language's decimal mark, [VT-FMT-002](Tests-Vitest#vt-fmt-002) splits thousands with a narrow space in both languages
 - `src/lib/i18n.test.ts`: [VT-I18N-001](Tests-Vitest#vt-i18n-001) returns a text in each language, with its slots filled, [VT-I18N-002](Tests-Vitest#vt-i18n-002) refuses a missing key, never falling back to the other language, [VT-I18N-003](Tests-Vitest#vt-i18n-003) refuses a missing slot value, [VT-I18N-004](Tests-Vitest#vt-i18n-004) have the same keys, [VT-I18N-005](Tests-Vitest#vt-i18n-005) offer only built languages, at least one, [VT-I18N-006](Tests-Vitest#vt-i18n-006) switch to the other language, [VT-I18N-007](Tests-Vitest#vt-i18n-007) puts a path under its language, with one slash at each end
 - `src/lib/m5.test.ts`: [VT-M5-001](Tests-Vitest#vt-m5-001) says where a check stands from its differences alone, [VT-M5-002](Tests-Vitest#vt-m5-002) gives each check an address without its country, and groups findings by page, [VT-M5-003](Tests-Vitest#vt-m5-003) is live for Greece with its four pages, and its texts are Greece's, [VT-M5-004](Tests-Vitest#vt-m5-004) names a period of the survey's spending table by year, column and item, in either language, [VT-M5-005](Tests-Vitest#vt-m5-005) joins the years where everything agrees and puts checks with differences first, [VT-M5-006](Tests-Vitest#vt-m5-006) gives a question's card one chip per kind of source, named by who we take it from, [VT-M5-007](Tests-Vitest#vt-m5-007) names a check's glossary term by its published source, and counts rounding-only figures, [VT-M5-008](Tests-Vitest#vt-m5-008) states the years checked and lists the causes in their fixed order
+- `src/lib/strips.test.ts`: [VT-STRIP-001](Tests-Vitest#vt-strip-001) has a row for every section declared with pages of its own, and for no other, [VT-STRIP-002](Tests-Vitest#vt-strip-002) is built only for a page inside a declared section, and refuses a page inside any other, [VT-STRIP-003](Tests-Vitest#vt-strip-003) marks the page being read, or its parent, and only that, [VT-STRIP-004](Tests-Vitest#vt-strip-004) is built for a check's page in each language, from the page's address alone
 - `src/lib/topics.test.ts`: [VT-TOPICS-001](Tests-Vitest#vt-topics-001) each have a unique slug, and live ones cover at least one country, [VT-TOPICS-002](Tests-Vitest#vt-topics-002) are found by slug, or refused, [VT-TOPICS-003](Tests-Vitest#vt-topics-003) give addresses only for pages that exist, [VT-TOPICS-004](Tests-Vitest#vt-topics-004) give the path inside a language, [VT-TOPICS-005](Tests-Vitest#vt-topics-005) build one page per language and country, [VT-TOPICS-006](Tests-Vitest#vt-topics-006) are the live topics' countries, as two-letter codes, [VT-TOPICS-007](Tests-Vitest#vt-topics-007) have a page and a data page, and an unknown one has neither, [VT-TOPICS-008](Tests-Vitest#vt-topics-008) each have a statistics office, then Eurostat, [VT-TOPICS-009](Tests-Vitest#vt-topics-009) each have a flag, drawn as a hidden SVG; a country without one stops the build, [VT-TOPICS-010](Tests-Vitest#vt-topics-010) have their own written texts, never Greece's borrowed, [VT-TOPICS-011](Tests-Vitest#vt-topics-011) are distinct, [VT-TOPICS-012](Tests-Vitest#vt-topics-012) is on only in release builds, [VT-TOPICS-013](Tests-Vitest#vt-topics-013) loads from Cloudflare over https
 
 Vitest integration:
@@ -480,7 +518,7 @@ Selenium:
 
 ### `src/lib/sitemap.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/sitemap.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/sitemap.mjs)
 
 **Tests:** 14 lines with code: unit 14, integration 0, e2e 0, none 0.
 
@@ -494,7 +532,7 @@ Vitest unit:
 
 ### `src/lib/structured.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/structured.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/structured.ts)
 
 **Tests:** 13 lines with code: unit 13, integration 0, e2e 0, none 0.
 
@@ -506,23 +544,9 @@ Vitest unit:
 
 </details>
 
-### `src/lib/m5-strip.ts`
-
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/m5-strip.ts)
-
-**Tests:** 8 lines with code: unit 0, integration 8, e2e 0, none 0.
-
-<details><summary>Tests that run it: Vitest integration 1</summary>
-
-Vitest integration:
-
-- `src/lib/data-files.test.ts`: [VT-DATA-001](Tests-Vitest#vt-data-001) name a default setting that exists, [VT-DATA-002](Tests-Vitest#vt-data-002) say what is missing when a file isn't there, [VT-DATA-003](Tests-Vitest#vt-data-003) give a series' month axis, one entry per value, [VT-DATA-004](Tests-Vitest#vt-data-004) find the last month with a value, [VT-DATA-005](Tests-Vitest#vt-data-005) carry both the published rate and ours, each with its month, [VT-DATA-006](Tests-Vitest#vt-data-006) price the base month's shopping for the poorest and richest fifth, as the index says, [VT-DATA-007](Tests-Vitest#vt-data-007) draw the faint line inside its 330×112 box, [VT-DATA-008](Tests-Vitest#vt-data-008) formats every entry, with a link where it has a DOI or address, [VT-DATA-009](Tests-Vitest#vt-data-009) refuses an unknown key, [VT-DATA-010](Tests-Vitest#vt-data-010) name the peak's year from the peak month, [VT-DATA-011](Tests-Vitest#vt-data-011) show the poorest fifth's average rate above the richest fifth's, [VT-DATA-012](Tests-Vitest#vt-data-012) give both fifths a food share above zero, [VT-DATA-013](Tests-Vitest#vt-data-013) offer the poorest fifth as a calculator preset, [VT-DATA-014](Tests-Vitest#vt-data-014) list every month across a year boundary, [VT-DATA-015](Tests-Vitest#vt-data-015) list the consistency topic's checks and questions in the bar's third row, the one being read marked
-
-</details>
-
 ### `src/lib/flags.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/flags.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/flags.ts)
 
 **Tests:** 5 lines with code: unit 5, integration 0, e2e 0, none 0.
 
@@ -536,7 +560,7 @@ Vitest unit:
 
 ### `src/lib/analytics.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/analytics.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/analytics.ts)
 
 **Tests:** 4 lines with code: unit 4, integration 0, e2e 0, none 0.
 
@@ -550,7 +574,7 @@ Vitest unit:
 
 ### `src/lib/context.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/context.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/context.ts)
 
 **Tests:** 3 lines with code: unit 0, integration 3, e2e 0, none 0.
 
@@ -564,7 +588,7 @@ Vitest integration:
 
 ### `src/lib/glossary.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/glossary.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/glossary.ts)
 
 **Tests:** 1 lines with code: unit 1, integration 0, e2e 0, none 0.
 
@@ -590,13 +614,13 @@ Vitest unit:
 | `income.ts` | 17 |  |  | 100% |  |
 | `m5-filter.ts` | 15 |  |  | 100% |  |
 | `terms.ts` | 13 |  |  | 100% |  |
-| `topic-bar.ts` | 6 |  |  | 100% |  |
+| `topic-bar.ts` | 13 |  |  | 100% |  |
 
 ### `src/scripts/explore.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/explore.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/explore.ts)
 
-**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/explore.ts#L482-L483)).
+**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/explore.ts#L482-L483)).
 
 <details><summary>Tests that run it: Playwright 29, Selenium 32</summary>
 
@@ -671,11 +695,11 @@ Selenium:
 
 ### `src/scripts/calculator.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/calculator.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/calculator.ts)
 
 **Tests:** 106 lines with code: unit 0, integration 0, e2e 106, none 0.
 
-<details><summary>Tests that run it: Playwright 17, Selenium 20</summary>
+<details><summary>Tests that run it: Playwright 16, Selenium 20</summary>
 
 Playwright:
 
@@ -690,7 +714,6 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
-- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -724,11 +747,11 @@ Selenium:
 
 ### `src/scripts/chart.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/chart.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/chart.ts)
 
 **Tests:** 34 lines with code: unit 0, integration 0, e2e 34, none 0.
 
-<details><summary>Tests that run it: Playwright 42, Selenium 47</summary>
+<details><summary>Tests that run it: Playwright 41, Selenium 47</summary>
 
 Playwright:
 
@@ -766,7 +789,6 @@ Playwright:
 - [PW-EXPL-021](Tests-Playwright#pw-expl-021) the last group can't be unpicked
 - [PW-EXPL-022](Tests-Playwright#pw-expl-022) each of the six household types is offered as a group
 - [PW-EXPL-023](Tests-Playwright#pw-expl-023) a price source that publishes later says which month it doesn't have yet
-- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-NAV-002](Tests-Playwright#pw-nav-002) the Countries quick list ticks the current country and links to the same page there
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
@@ -829,11 +851,11 @@ Selenium:
 
 ### `src/scripts/theme.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/theme.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/theme.ts)
 
 **Tests:** 19 lines with code: unit 0, integration 0, e2e 19, none 0.
 
-<details><summary>Tests that run it: Playwright 115, Selenium 118</summary>
+<details><summary>Tests that run it: Playwright 116, Selenium 118</summary>
 
 Playwright:
 
@@ -926,6 +948,7 @@ Playwright:
 - [PW-NAV-014](Tests-Playwright#pw-nav-014) on a phone, each row of the topic bar opens scrolled to its current item
 - [PW-NAV-015](Tests-Playwright#pw-nav-015) on a method option's page, the bar's third row lists every option and marks the one being read
 - [PW-NAV-016](Tests-Playwright#pw-nav-016) the Topics quick list names every live topic and leads to its page
+- [PW-NAV-017](Tests-Playwright#pw-nav-017) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
 - [PW-PRIV-003](Tests-Playwright#pw-priv-003) the theme is the only thing kept, under one key
@@ -1078,7 +1101,7 @@ Selenium:
 
 ### `src/scripts/finder.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/finder.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/finder.ts)
 
 **Tests:** 18 lines with code: unit 0, integration 0, e2e 18, none 0.
 
@@ -1144,7 +1167,7 @@ Selenium:
 
 ### `src/scripts/income.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/income.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/income.ts)
 
 **Tests:** 17 lines with code: unit 0, integration 0, e2e 17, none 0.
 
@@ -1210,11 +1233,11 @@ Selenium:
 
 ### `src/scripts/m5-filter.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/m5-filter.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/m5-filter.ts)
 
 **Tests:** 15 lines with code: unit 0, integration 0, e2e 15, none 0.
 
-<details><summary>Tests that run it: Playwright 7, Selenium 8</summary>
+<details><summary>Tests that run it: Playwright 8, Selenium 8</summary>
 
 Playwright:
 
@@ -1224,6 +1247,7 @@ Playwright:
 - [PW-M5-013](Tests-Playwright#pw-m5-013) each status's chip has its own colour, and a consistent check's chip carries a tick
 - [PW-M5-014](Tests-Playwright#pw-m5-014) the Checks page's status buttons show one status's checks at a time
 - [PW-M5-015](Tests-Playwright#pw-m5-015) the Checks page gives every check as a card, explained first
+- [PW-NAV-017](Tests-Playwright#pw-nav-017) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [PW-SMOKE-001](Tests-Playwright#pw-smoke-001) each main page loads, shows its heading and logs no error
 
 Selenium:
@@ -1241,11 +1265,11 @@ Selenium:
 
 ### `src/scripts/terms.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/terms.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/terms.ts)
 
 **Tests:** 13 lines with code: unit 0, integration 0, e2e 13, none 0.
 
-<details><summary>Tests that run it: Playwright 115, Selenium 118</summary>
+<details><summary>Tests that run it: Playwright 116, Selenium 118</summary>
 
 Playwright:
 
@@ -1338,6 +1362,7 @@ Playwright:
 - [PW-NAV-014](Tests-Playwright#pw-nav-014) on a phone, each row of the topic bar opens scrolled to its current item
 - [PW-NAV-015](Tests-Playwright#pw-nav-015) on a method option's page, the bar's third row lists every option and marks the one being read
 - [PW-NAV-016](Tests-Playwright#pw-nav-016) the Topics quick list names every live topic and leads to its page
+- [PW-NAV-017](Tests-Playwright#pw-nav-017) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
 - [PW-PRIV-003](Tests-Playwright#pw-priv-003) the theme is the only thing kept, under one key
@@ -1490,11 +1515,11 @@ Selenium:
 
 ### `src/scripts/topic-bar.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/topic-bar.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/topic-bar.ts)
 
-**Tests:** 6 lines with code: unit 0, integration 0, e2e 6, none 0.
+**Tests:** 13 lines with code: unit 0, integration 0, e2e 13, none 0.
 
-<details><summary>Tests that run it: Playwright 88, Selenium 91</summary>
+<details><summary>Tests that run it: Playwright 89, Selenium 91</summary>
 
 Playwright:
 
@@ -1576,6 +1601,7 @@ Playwright:
 - [PW-NAV-014](Tests-Playwright#pw-nav-014) on a phone, each row of the topic bar opens scrolled to its current item
 - [PW-NAV-015](Tests-Playwright#pw-nav-015) on a method option's page, the bar's third row lists every option and marks the one being read
 - [PW-NAV-016](Tests-Playwright#pw-nav-016) the Topics quick list names every live topic and leads to its page
+- [PW-NAV-017](Tests-Playwright#pw-nav-017) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
 - [PW-PRIV-003](Tests-Playwright#pw-priv-003) the theme is the only thing kept, under one key
@@ -1694,11 +1720,11 @@ Selenium:
 
 ### `src/lib/engine/calculator.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/engine/calculator.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/engine/calculator.ts)
 
 **Tests:** 75 lines with code: unit 64, integration 11, e2e 0, none 0.
 
-<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1, Playwright 17, Selenium 20</summary>
+<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1, Playwright 16, Selenium 20</summary>
 
 Vitest unit:
 
@@ -1721,7 +1747,6 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
-- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -1755,7 +1780,7 @@ Selenium:
 
 ### `src/lib/engine/round.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/lib/engine/round.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/lib/engine/round.ts)
 
 **Tests:** 17 lines with code: unit 17, integration 0, e2e 0, none 0.
 
@@ -1825,7 +1850,7 @@ Selenium:
 
 ### `src/pages/[lang]/glossary/index.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/pages/[lang]/glossary/index.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/pages/[lang]/glossary/index.astro)
 
 **Tests:** 7 lines with code: unit 0, integration 0, e2e 7, none 0.
 
@@ -1864,7 +1889,7 @@ Selenium:
 
 ### `src/pages/[lang]/data/[country].astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/pages/[lang]/data/[country].astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/pages/[lang]/data/[country].astro)
 
 **Tests:** 6 lines with code: unit 0, integration 0, e2e 6, none 0.
 
@@ -1898,7 +1923,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/groups.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/pages/[lang]/[country]/inflation-by-group/groups.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/pages/[lang]/[country]/inflation-by-group/groups.astro)
 
 **Tests:** 4 lines with code: unit 0, integration 0, e2e 4, none 0.
 
@@ -1964,11 +1989,11 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/calculator.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/pages/[lang]/[country]/inflation-by-group/calculator.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/pages/[lang]/[country]/inflation-by-group/calculator.astro)
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
-<details><summary>Tests that run it: Playwright 17, Selenium 20</summary>
+<details><summary>Tests that run it: Playwright 16, Selenium 20</summary>
 
 Playwright:
 
@@ -1983,7 +2008,6 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
-- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -2017,7 +2041,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/explore.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/pages/[lang]/[country]/inflation-by-group/explore.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/pages/[lang]/[country]/inflation-by-group/explore.astro)
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
@@ -2099,17 +2123,17 @@ Selenium:
 | File | Lines | unit | integration | e2e | none |
 |---|--:|--:|--:|--:|--:|
 | `CountryBar.astro (script 0)` | 1 |  |  | 100% |  |
-| `M5CheckCards.astro (script 0)` | 1 |  |  | 100% |  |
 | `SiteHeader.astro (script 0)` | 1 |  |  | 100% |  |
 | `TopicBar.astro (script 0)` | 1 |  |  | 100% |  |
+| `M5CheckCards.astro (script 0)` | 1 |  |  | 100% |  |
 
 ### `src/components/CountryBar.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/components/CountryBar.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/components/CountryBar.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
-<details><summary>Tests that run it: Playwright 87, Selenium 90</summary>
+<details><summary>Tests that run it: Playwright 88, Selenium 90</summary>
 
 Playwright:
 
@@ -2190,6 +2214,7 @@ Playwright:
 - [PW-NAV-014](Tests-Playwright#pw-nav-014) on a phone, each row of the topic bar opens scrolled to its current item
 - [PW-NAV-015](Tests-Playwright#pw-nav-015) on a method option's page, the bar's third row lists every option and marks the one being read
 - [PW-NAV-016](Tests-Playwright#pw-nav-016) the Topics quick list names every live topic and leads to its page
+- [PW-NAV-017](Tests-Playwright#pw-nav-017) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
 - [PW-PRIV-003](Tests-Playwright#pw-priv-003) the theme is the only thing kept, under one key
@@ -2296,44 +2321,13 @@ Selenium:
 
 </details>
 
-### `src/components/M5CheckCards.astro (script 0)`
-
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/components/M5CheckCards.astro)
-
-**Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
-
-<details><summary>Tests that run it: Playwright 7, Selenium 8</summary>
-
-Playwright:
-
-- [PW-A11Y-001](Tests-Playwright#pw-a11y-001) every kind of page passes the accessibility check, in each language, width and colour scheme
-- [PW-A11Y-003](Tests-Playwright#pw-a11y-003) the consistency topic passes the accessibility check with a status filter applied and a source's definition open
-- [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
-- [PW-M5-013](Tests-Playwright#pw-m5-013) each status's chip has its own colour, and a consistent check's chip carries a tick
-- [PW-M5-014](Tests-Playwright#pw-m5-014) the Checks page's status buttons show one status's checks at a time
-- [PW-M5-015](Tests-Playwright#pw-m5-015) the Checks page gives every check as a card, explained first
-- [PW-SMOKE-001](Tests-Playwright#pw-smoke-001) each main page loads, shows its heading and logs no error
-
-Selenium:
-
-- [SEL-A11Y-005](Tests-Selenium#sel-a11y-005) the consistency topic passes the accessibility check with a status filter applied and a source's definition open
-- [SEL-A11Y-001](Tests-Selenium#sel-a11y-001) no serious accessibility problem on a desktop
-- [SEL-A11Y-002](Tests-Selenium#sel-a11y-002) no serious accessibility problem on a phone
-- [SEL-M5-015](Tests-Selenium#sel-m5-015) the Checks page gives every check as a card, explained first
-- [SEL-M5-014](Tests-Selenium#sel-m5-014) the Checks page's status buttons show one status's checks at a time
-- [SEL-M5-013](Tests-Selenium#sel-m5-013) each status's chip has its own colour, and a consistent check's chip carries a tick
-- [SEL-LINK-001](Tests-Selenium#sel-link-001) each listed page loads with no console error
-- [SEL-SMOKE-001](Tests-Selenium#sel-smoke-001) each main page loads
-
-</details>
-
 ### `src/components/SiteHeader.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/components/SiteHeader.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/components/SiteHeader.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
-<details><summary>Tests that run it: Playwright 115, Selenium 118</summary>
+<details><summary>Tests that run it: Playwright 116, Selenium 118</summary>
 
 Playwright:
 
@@ -2426,6 +2420,7 @@ Playwright:
 - [PW-NAV-014](Tests-Playwright#pw-nav-014) on a phone, each row of the topic bar opens scrolled to its current item
 - [PW-NAV-015](Tests-Playwright#pw-nav-015) on a method option's page, the bar's third row lists every option and marks the one being read
 - [PW-NAV-016](Tests-Playwright#pw-nav-016) the Topics quick list names every live topic and leads to its page
+- [PW-NAV-017](Tests-Playwright#pw-nav-017) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
 - [PW-PRIV-003](Tests-Playwright#pw-priv-003) the theme is the only thing kept, under one key
@@ -2578,7 +2573,7 @@ Selenium:
 
 ### `src/components/TopicBar.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/components/TopicBar.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/components/TopicBar.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -2601,6 +2596,38 @@ Selenium:
 
 </details>
 
+### `src/components/topics/official-figures-consistency/M5CheckCards.astro (script 0)`
+
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/components/topics/official-figures-consistency/M5CheckCards.astro)
+
+**Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
+
+<details><summary>Tests that run it: Playwright 8, Selenium 8</summary>
+
+Playwright:
+
+- [PW-A11Y-001](Tests-Playwright#pw-a11y-001) every kind of page passes the accessibility check, in each language, width and colour scheme
+- [PW-A11Y-003](Tests-Playwright#pw-a11y-003) the consistency topic passes the accessibility check with a status filter applied and a source's definition open
+- [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
+- [PW-M5-013](Tests-Playwright#pw-m5-013) each status's chip has its own colour, and a consistent check's chip carries a tick
+- [PW-M5-014](Tests-Playwright#pw-m5-014) the Checks page's status buttons show one status's checks at a time
+- [PW-M5-015](Tests-Playwright#pw-m5-015) the Checks page gives every check as a card, explained first
+- [PW-NAV-017](Tests-Playwright#pw-nav-017) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
+- [PW-SMOKE-001](Tests-Playwright#pw-smoke-001) each main page loads, shows its heading and logs no error
+
+Selenium:
+
+- [SEL-A11Y-005](Tests-Selenium#sel-a11y-005) the consistency topic passes the accessibility check with a status filter applied and a source's definition open
+- [SEL-A11Y-001](Tests-Selenium#sel-a11y-001) no serious accessibility problem on a desktop
+- [SEL-A11Y-002](Tests-Selenium#sel-a11y-002) no serious accessibility problem on a phone
+- [SEL-M5-015](Tests-Selenium#sel-m5-015) the Checks page gives every check as a card, explained first
+- [SEL-M5-014](Tests-Selenium#sel-m5-014) the Checks page's status buttons show one status's checks at a time
+- [SEL-M5-013](Tests-Selenium#sel-m5-013) each status's chip has its own colour, and a consistent check's chip carries a tick
+- [SEL-LINK-001](Tests-Selenium#sel-link-001) each listed page loads with no console error
+- [SEL-SMOKE-001](Tests-Selenium#sel-smoke-001) each main page loads
+
+</details>
+
 ## layouts
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="code-map-site-layouts-dark.svg"><img src="code-map-site-layouts-light.svg" alt="Stacked bars: the lines of each file in layouts, by status" width="880"></picture>
@@ -2611,11 +2638,11 @@ Selenium:
 
 ### `src/layouts/Base.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/layouts/Base.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/layouts/Base.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
-<details><summary>Tests that run it: Playwright 115, Selenium 118</summary>
+<details><summary>Tests that run it: Playwright 116, Selenium 118</summary>
 
 Playwright:
 
@@ -2708,6 +2735,7 @@ Playwright:
 - [PW-NAV-014](Tests-Playwright#pw-nav-014) on a phone, each row of the topic bar opens scrolled to its current item
 - [PW-NAV-015](Tests-Playwright#pw-nav-015) on a method option's page, the bar's third row lists every option and marks the one being read
 - [PW-NAV-016](Tests-Playwright#pw-nav-016) the Topics quick list names every live topic and leads to its page
+- [PW-NAV-017](Tests-Playwright#pw-nav-017) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
 - [PW-PRIV-003](Tests-Playwright#pw-priv-003) the theme is the only thing kept, under one key
@@ -2864,4 +2892,4 @@ Lines one browser suite runs and the other doesn't. Files where both run the sam
 
 | File | Playwright runs, Selenium doesn't | Selenium runs, Playwright doesn't |
 |---|---|---|
-| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/site/src/scripts/explore.ts#L232-L233) |  |
+| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/site/src/scripts/explore.ts#L232-L233) |  |

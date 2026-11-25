@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4).
+Made from commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54).
 
-What the tests run comes from the coverage of commit [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54). A test that runs a line doesn't always check it.
 
 [Code reference](Code) · [`traceconomics.engine`](#traceconomicsengine) · [`traceconomics.engine.chain`](#traceconomicsenginechain) · [`traceconomics.engine.rates`](#traceconomicsenginerates) · [`traceconomics.engine.tree`](#traceconomicsenginetree)
 
@@ -19,7 +19,7 @@ What the tests run comes from the coverage of commit [`c8d8ae7`](https://github.
 
 ## `traceconomics.engine`
 
-[src/traceconomics/engine/__init__.py](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/__init__.py)
+[src/traceconomics/engine/__init__.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/__init__.py)
 
 The aggregation engine: weights and item price indices in, an aggregate index out.
 
@@ -32,7 +32,7 @@ each year is linked at December of the previous year.
 
 ## `traceconomics.engine.chain`
 
-[src/traceconomics/engine/chain.py](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/chain.py)
+[src/traceconomics/engine/chain.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/chain.py)
 
 Annual chain-linking at December.
 
@@ -59,13 +59,13 @@ Two options keep the method out of the engine but let it say what to do:
   it (the search for an index then starts there and climbs its ancestors), or
   to DROP, which takes the item out of that year's basket and rescales the rest.
 
-- class `Fallback` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/chain.py#L38)): One month in which a weighted item was priced with an ancestor's index, or could not be priced.
-- class `ChainResult` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/chain.py#L47)): The chained index, each month's link and priced share, and every fallback the chain used. · tests: unit 3, integration 15
-  - `fallback_summary()` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/chain.py#L55)): (code, ancestor used) -&gt; number of months, for reports. · tests: unit 3, integration 15
-- `link_month(year)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/chain.py#L63)): The link month for `year`: December of the year before, as "YYYY-12". · tests: unit 40, integration 26
-- `months(year)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/chain.py#L68)): The twelve months of `year`, as "YYYY-MM". · tests: unit 42, integration 26
-- `link(weights, prices, period, base, result, price_with)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/chain.py#L85)): One month's link to the base month, or None if no item could be priced. · tests: unit 36, integration 26
-- `chain(weights, prices, *, first_year, last_year, base_value, periods, by_year, price_with)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/chain.py#L119)): Chain-link years first\_year..last\_year, starting from base\_value in December first\_year-1. · tests: unit 32, integration 26
+- class `Fallback` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/chain.py#L38)): One month in which a weighted item was priced with an ancestor's index, or could not be priced.
+- class `ChainResult` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/chain.py#L47)): The chained index, each month's link and priced share, and every fallback the chain used. · tests: unit 3, integration 15
+  - `fallback_summary()` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/chain.py#L55)): (code, ancestor used) -&gt; number of months, for reports. · tests: unit 3, integration 15
+- `link_month(year)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/chain.py#L63)): The link month for `year`: December of the year before, as "YYYY-12". · tests: unit 40, integration 26
+- `months(year)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/chain.py#L68)): The twelve months of `year`, as "YYYY-MM". · tests: unit 42, integration 26
+- `link(weights, prices, period, base, result, price_with)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/chain.py#L85)): One month's link to the base month, or None if no item could be priced. · tests: unit 36, integration 26
+- `chain(weights, prices, *, first_year, last_year, base_value, periods, by_year, price_with)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/chain.py#L119)): Chain-link years first\_year..last\_year, starting from base\_value in December first\_year-1. · tests: unit 32, integration 26
 
 **Tests:** 79 lines with code: run by unit tests 55, by integration tests only 0, imported only 24, no test 0.
 
@@ -155,7 +155,7 @@ Integration:
 
 ## `traceconomics.engine.rates`
 
-[src/traceconomics/engine/rates.py](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/rates.py)
+[src/traceconomics/engine/rates.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/rates.py)
 
 Rates of change from a monthly index, as statistics offices publish them.
 
@@ -164,11 +164,11 @@ All rates are returned as percentages and unrounded. Official practice
 the published, rounded indices and to round rates to one decimal; callers
 that need to reproduce a published figure round the index first.
 
-- `annual_rate(index, period)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/rates.py#L20)): Change on the same month a year earlier (the headline inflation rate). · tests: unit 17, integration 27
-- `monthly_rate(index, period)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/rates.py#L27)): Change on the previous month. · tests: unit 7, integration 7
-- `annual_average(index, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/rates.py#L36)): The mean of the year's twelve monthly values, or None if any month is missing. · tests: unit 19, integration 10
-- `annual_average_rate(index, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/rates.py#L42)): Change in the annual average index: Eurostat's annual inflation figure. · tests: unit 9, integration 7
-- `rebase(index, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/rates.py#L49)): The same index with the average of `year` set to 100. · tests: unit 15, integration 10
+- `annual_rate(index, period)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/rates.py#L20)): Change on the same month a year earlier (the headline inflation rate). · tests: unit 17, integration 27
+- `monthly_rate(index, period)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/rates.py#L27)): Change on the previous month. · tests: unit 7, integration 7
+- `annual_average(index, year)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/rates.py#L36)): The mean of the year's twelve monthly values, or None if any month is missing. · tests: unit 19, integration 10
+- `annual_average_rate(index, year)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/rates.py#L42)): Change in the annual average index: Eurostat's annual inflation figure. · tests: unit 9, integration 7
+- `rebase(index, year)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/rates.py#L49)): The same index with the average of `year` set to 100. · tests: unit 15, integration 10
 
 **Tests:** 25 lines with code: run by unit tests 17, by integration tests only 0, imported only 8, no test 0.
 
@@ -239,7 +239,7 @@ Integration:
 
 ## `traceconomics.engine.tree`
 
-[src/traceconomics/engine/tree.py](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/tree.py)
+[src/traceconomics/engine/tree.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/tree.py)
 
 The COICOP tree, read from the codes themselves.
 
@@ -249,10 +249,10 @@ further (6). A code's parent is the code with its last digit removed; the
 parent of a division is all items, `TOTAL`. Codes that aren't digits (special
 aggregates such as energy) are not part of the tree.
 
-- `is_item(code)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/tree.py#L15)): True for a code in the COICOP tree: digits only, a division (two digits) or finer. · tests: unit 40, integration 26
-- `ancestors(code)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/tree.py#L20)): Parents up to the division, nearest first. · tests: unit 46, integration 26
-- `leaves(weights)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/tree.py#L28)): The items an aggregate is built from: weighted codes with no weighted code below them. · tests: unit 39, integration 26
-- `at_level(weights, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/engine/tree.py#L48)): Only the codes with exactly this many digits, e.g. 2 for divisions. · tests: unit 1, integration 7
+- `is_item(code)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/tree.py#L15)): True for a code in the COICOP tree: digits only, a division (two digits) or finer. · tests: unit 40, integration 26
+- `ancestors(code)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/tree.py#L20)): Parents up to the division, nearest first. · tests: unit 46, integration 26
+- `leaves(weights)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/tree.py#L28)): The items an aggregate is built from: weighted codes with no weighted code below them. · tests: unit 39, integration 26
+- `at_level(weights, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/engine/tree.py#L48)): Only the codes with exactly this many digits, e.g. 2 for divisions. · tests: unit 1, integration 7
 
 **Tests:** 16 lines with code: run by unit tests 10, by integration tests only 0, imported only 6, no test 0.
 

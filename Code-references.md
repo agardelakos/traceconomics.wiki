@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4).
+Made from commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54).
 
-What the tests run comes from the coverage of commit [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54). A test that runs a line doesn't always check it.
 
 [Code reference](Code) · [`traceconomics.references`](#traceconomicsreferences)
 
@@ -16,19 +16,19 @@ What the tests run comes from the coverage of commit [`c8d8ae7`](https://github.
 
 ## `traceconomics.references`
 
-[src/traceconomics/references/__init__.py](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/references/__init__.py)
+[src/traceconomics/references/__init__.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/references/__init__.py)
 
 The bibliography: every source the published numbers and their method rely on.
 
 `references.bib` is BibTeX (biblatex style, UTF-8). The build checks that
 every cited key exists here; reading the keys needs no BibTeX library.
 
-- class `Entry` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/references/__init__.py#L19)): One bibliography entry: its type, key and the names of its fields. · tests: integration 1
-- `text()` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/references/__init__.py#L27)): The bibliography file's text. · tests: unit 2, integration 3
-- `entries()` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/references/__init__.py#L33)): Every bibliography entry, by key. · tests: integration 2
-- `missing(cited)` ([source](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/references/__init__.py#L50)): The cited keys that aren't in the bibliography, sorted. · tests: unit 2, integration 8
+- class `Entry` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/references/__init__.py#L19)): One bibliography entry: its type, key and the names of its fields. · tests: integration 1
+- `text()` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/references/__init__.py#L27)): The bibliography file's text. · tests: unit 2, integration 3
+- `entries()` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/references/__init__.py#L33)): Every bibliography entry, by key. · tests: integration 2
+- `missing(cited)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/references/__init__.py#L50)): The cited keys that aren't in the bibliography, sorted. · tests: unit 2, integration 8
 
-**Tests:** 29 lines with code: run by unit tests 3, by integration tests only 25, imported only 0, no test 1 (lines [45](https://github.com/agardelakos/traceconomics/blob/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4/src/traceconomics/references/__init__.py#L45)).
+**Tests:** 29 lines with code: run by unit tests 3, by integration tests only 25, imported only 0, no test 1 (lines [45](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/references/__init__.py#L45)).
 
 <details><summary>Test cases that run it: unit 4, integration 8</summary>
 
