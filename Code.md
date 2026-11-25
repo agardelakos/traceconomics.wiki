@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
-What the tests run comes from the coverage of commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -153,6 +153,19 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-CAT-035](Tests-pytest#py-cat-035) an unmapped Playwright case is a warning even when the mapping must be complete
   - [PY-CAT-036](Tests-pytest#py-cat-036) the Selenium status says whether Selenium ran on main's newest recorded run, and with what result
   - [PY-CAT-037](Tests-pytest#py-cat-037) the Selenium status lists the Playwright cases the cross-suite mapping doesn't list yet
+- `tests/test_checks_page.py`
+  - [PY-CHECKS-001](Tests-pytest#py-checks-001) The real registry has exactly one entry for every CI job and release step
+  - [PY-CHECKS-002](Tests-pytest#py-checks-002) A new CI job or release step without an entry, or an entry without one, is reported
+  - [PY-CHECKS-003](Tests-pytest#py-checks-003) Only the keys directly under `jobs:` are read as jobs
+  - [PY-CHECKS-004](Tests-pytest#py-checks-004) The site checks are read from the header only, and a gap in their numbers is reported
+  - [PY-CHECKS-005](Tests-pytest#py-checks-005) The repository checks are the test files marked `repository`, with their docstring's first sentence
+  - [PY-CHECKS-006](Tests-pytest#py-checks-006) The registry's required checks must match the branch rules on main
+  - [PY-CHECKS-007](Tests-pytest#py-checks-007) The page is not written while the registry disagrees with the sources or the rules
+  - [PY-CHECKS-008](Tests-pytest#py-checks-008) The page shows every job, step, site check, repository check, gate and setting
+  - [PY-CHECKS-009](Tests-pytest#py-checks-009) Stylelint appears on the page once its configuration exists
+  - [PY-CHECKS-010](Tests-pytest#py-checks-010) The real page is byte-identical from run to run and holds nothing private
+  - [PY-CHECKS-011](Tests-pytest#py-checks-011) The command line reads the rules from a file and writes the page
+  - [PY-CHECKS-012](Tests-pytest#py-checks-012) Tags named in a source stay text, and Stylelint's opening comment describes it
 - `tests/test_code_map.py`
   - [PY-CODEMAP-001](Tests-pytest#py-codemap-001) The map gives each line one status and each module and member its tests by layer
   - [PY-CODEMAP-002](Tests-pytest#py-codemap-002) A line run by a repository test, or labelled without a layer or a test, stops the map

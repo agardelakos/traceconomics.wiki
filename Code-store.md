@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54).
+Made from commit [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28).
 
-What the tests run comes from the coverage of commit [`4843130`](https://github.com/agardelakos/traceconomics/commit/48431306beafccc1ef4e5fda74bad985b3eade54). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28). A test that runs a line doesn't always check it.
 
 [Code reference](Code) · [`traceconomics.store`](#traceconomicsstore) · [`traceconomics.store.build`](#traceconomicsstorebuild) · [`traceconomics.store.db`](#traceconomicsstoredb) · [`traceconomics.store.query`](#traceconomicsstorequery) · [`traceconomics.store.registry`](#traceconomicsstoreregistry)
 
@@ -19,7 +19,7 @@ What the tests run comes from the coverage of commit [`4843130`](https://github.
 
 ## `traceconomics.store`
 
-[src/traceconomics/store/__init__.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/__init__.py)
+[src/traceconomics/store/__init__.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/__init__.py)
 
 The observation store: a cache of every parsed value, rebuilt from the raw archive.
 
@@ -27,7 +27,7 @@ _No lines with code._
 
 ## `traceconomics.store.build`
 
-[src/traceconomics/store/build.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py)
+[src/traceconomics/store/build.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py)
 
 Build the observation store from the raw archive.
 
@@ -49,15 +49,15 @@ table 07): a 2010 file must not "withdraw" 2026 values it never had.
 So "what did we know on date X" is the latest row per series and period
 published or retrieved by X (see `query.py`), and nothing is ever lost.
 
-- class `DatasetReport` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L64)): What one store update did to one dataset: snapshots read, values added or withdrawn, any full re-read. · tests: integration 3
-  - `line()` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L74)): The report as one line of text. · tests: integration 3
-- `folder_name(spec)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L83)): The name of a dataset's folder in the store: `source.name`. · tests: integration 16
-- class `Store` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L103)): The observation store under one root folder, creating `observations/` and `labels/` if they are missing. · tests: unit 1, integration 16
-  - `loaded(dataset_id)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L113)): The records in `loaded.jsonl`, all or one dataset's, in the order written. · tests: unit 1, integration 16
-  - `forget(dataset_id, folder)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L124)): Drop a dataset's parts and its loaded records, before re-reading it. · tests: unit 1, integration 4
-- `update(archive, store, con, *, only, full)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L134)): Read new archived snapshots into the store, for every catalogued dataset or only those in `only`. · tests: integration 16
+- class `DatasetReport` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L64)): What one store update did to one dataset: snapshots read, values added or withdrawn, any full re-read. · tests: integration 3
+  - `line()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L74)): The report as one line of text. · tests: integration 3
+- `folder_name(spec)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L83)): The name of a dataset's folder in the store: `source.name`. · tests: integration 16
+- class `Store` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L103)): The observation store under one root folder, creating `observations/` and `labels/` if they are missing. · tests: unit 1, integration 16
+  - `loaded(dataset_id)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L113)): The records in `loaded.jsonl`, all or one dataset's, in the order written. · tests: unit 1, integration 16
+  - `forget(dataset_id, folder)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L124)): Drop a dataset's parts and its loaded records, before re-reading it. · tests: unit 1, integration 4
+- `update(archive, store, con, *, only, full)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L134)): Read new archived snapshots into the store, for every catalogued dataset or only those in `only`. · tests: integration 16
 
-**Tests:** 191 lines with code: run by unit tests 20, by integration tests only 125, imported only 43, no test 3 (lines [267](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L267), [284](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L284), [368](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/build.py#L368)).
+**Tests:** 191 lines with code: run by unit tests 20, by integration tests only 125, imported only 43, no test 3 (lines [267](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L267), [284](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L284), [368](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/build.py#L368)).
 
 <details><summary>Test cases that run it: unit 1, integration 18</summary>
 
@@ -90,7 +90,7 @@ Integration:
 
 ## `traceconomics.store.db`
 
-[src/traceconomics/store/db.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/db.py)
+[src/traceconomics/store/db.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/db.py)
 
 DuckDB connections with bounded memory.
 
@@ -99,7 +99,7 @@ laptop but not on a small CI runner, so every connection is capped; DuckDB
 spills to disk beyond the cap. Measured on the largest Eurostat file
 (22.5 million values): 2 GB and 4 threads cost about 15% in time.
 
-- `connect(memory_limit, threads)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/db.py#L16)): A new in-memory DuckDB connection with a memory cap and, if given, a number of threads. · tests: unit 3, integration 7
+- `connect(memory_limit, threads)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/db.py#L16)): A new in-memory DuckDB connection with a memory cap and, if given, a number of threads. · tests: unit 3, integration 7
 
 **Tests:** 10 lines with code: run by unit tests 10, by integration tests only 0, imported only 0, no test 0.
 
@@ -125,14 +125,14 @@ Integration:
 
 ## `traceconomics.store.query`
 
-[src/traceconomics/store/query.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/query.py)
+[src/traceconomics/store/query.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/query.py)
 
 Reading the store: every row, or what was known on a given date.
 
-- `open_views(con, store_root)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/query.py#L11)): Views `observations` (every row of every dataset) and `labels`. · tests: unit 1, integration 17
-- `as_of(con, dataset, when, *, by, where)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/query.py#L28)): The latest value per series and period of `dataset`, as known at `when` (UTC; None = now). · tests: unit 8, integration 8
+- `open_views(con, store_root)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/query.py#L11)): Views `observations` (every row of every dataset) and `labels`. · tests: unit 1, integration 17
+- `as_of(con, dataset, when, *, by, where)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/query.py#L28)): The latest value per series and period of `dataset`, as known at `when` (UTC; None = now). · tests: unit 8, integration 8
 
-**Tests:** 24 lines with code: run by unit tests 11, by integration tests only 6, imported only 6, no test 1 (lines [45](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/query.py#L45)).
+**Tests:** 24 lines with code: run by unit tests 11, by integration tests only 6, imported only 6, no test 1 (lines [45](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/query.py#L45)).
 
 <details><summary>Test cases that run it: unit 9, integration 17</summary>
 
@@ -172,15 +172,15 @@ Integration:
 
 ## `traceconomics.store.registry`
 
-[src/traceconomics/store/registry.py](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/registry.py)
+[src/traceconomics/store/registry.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/registry.py)
 
 Which archived snapshots feed which store dataset, in the order they must be read.
 
-- class `Snapshot` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/registry.py#L13)): One archived snapshot that feeds a store dataset: its payload, hash, fetch time and manifest.
-- `snapshots(archive, spec)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/registry.py#L23)): The archived snapshots that feed a store dataset, by archive dataset, oldest first. · tests: integration 16
-- `label_files(archive, spec)` ([source](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/registry.py#L46)): The newest snapshot of every archived file read for labels, oldest first. · tests: integration 2
+- class `Snapshot` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/registry.py#L13)): One archived snapshot that feeds a store dataset: its payload, hash, fetch time and manifest.
+- `snapshots(archive, spec)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/registry.py#L23)): The archived snapshots that feed a store dataset, by archive dataset, oldest first. · tests: integration 16
+- `label_files(archive, spec)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/registry.py#L46)): The newest snapshot of every archived file read for labels, oldest first. · tests: integration 2
 
-**Tests:** 33 lines with code: run by unit tests 0, by integration tests only 18, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/48431306beafccc1ef4e5fda74bad985b3eade54/src/traceconomics/store/registry.py#L52)).
+**Tests:** 33 lines with code: run by unit tests 0, by integration tests only 18, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/store/registry.py#L52)).
 
 <details><summary>Test cases that run it: integration 17</summary>
 

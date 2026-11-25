@@ -1,0 +1,116 @@
+> Generated, do not edit. Made from the repository on every wiki run (`tests/catalog/checks_page.py`); a correction goes into the check or into `tests/catalog/checks.toml`, and this page follows.
+
+# Checks
+
+Every check that runs by itself: on a pull request, in a release build, and on the live site. What each one proves, what stops when it fails, and how to run it before you push. [Test strategy](Test-strategy) says why the tests are layered the way they are; the [test pages](Tests) list every test case.
+
+## On every push and pull request
+
+The pipeline ([`.github/workflows/tests.yml`](https://github.com/agardelakos/traceconomics/blob/main/.github/workflows/tests.yml)) runs these jobs side by side on every push and pull request. A pull request merges only when the required ones pass (checked against the branch rules on `main` when this page was made). A job that isn't required still turns the run red.
+
+| Job | Required | What it checks | Run it first |
+| --- | --- | --- | --- |
+| `python`: Python tests | yes | The pytest suite, offline, on saved publisher files and synthetic data, without the optional `local` extra. | `.venv/bin/python -I -m pytest` |
+| `lint`: Code style | yes | Ruff, Prettier, ESLint and Stylelint in check mode (settings below): nothing to reformat, no likely bug, no style value outside the tokens. | `.venv/bin/ruff format --check && .venv/bin/ruff check`, then `cd site && npm run format:check && npm run lint` |
+| `python-local`: Microdata code | no | The tests that need the optional `local` extra (pandas), on synthetic surveys. | `.venv/bin/python -m pip install --require-hashes --no-deps -r requirements-local.txt`, then `.venv/bin/python -I -m pytest` |
+| `site`: Site | yes | On made-up data: type check, Vitest, build, the site checks (below), the Playwright suite, and the site's coverage floor. | `cd site && npm run check && npm run test:ui` |
+| `coverage`: Coverage by layer | no | Joins the Python runs and fails below the Python coverage floor or when a covered line has a wrong or missing layer. | `.venv/bin/python -I -m coverage run -m pytest`, then `.venv/bin/python -I -m coverage html` |
+| `data-states`: Other data states | no | The site's checks and browser tests again on each other state of the made-up data (January, a new survey year, the HICP caught up). | `.venv/bin/python tests/sitedata.py site/public/data --state <state>`, then `cd site && npm run check && npm run test:ui` |
+| `same-in-both`: Figures follow the data | no | Builds the site on two different made-up data sets and fails on any figure that is the same in both, that is, typed into a page instead of read from the data. | – |
+| `catalog`: Test catalog | yes | Every test in every suite has a well-formed ID, Given/When/Then steps, no reused or duplicate ID, and a valid cross-suite mapping. | `.venv/bin/python -I tests/catalog/collect.py --out /tmp/catalog.json --no-selenium && .venv/bin/python -I tests/catalog/validate.py /tmp/catalog.json` |
+| `codeql`: Code scanning | code scanning results | CodeQL on the Python, the TypeScript and the workflows; also weekly, for new queries. | – |
+
+Not a check: `badges` (On main only: writes the README's coverage badges to their own branch.)
+
+### Code style
+
+| Tool | Settings | Configuration |
+| --- | --- | --- |
+| Ruff (Python) | formatter, width 120; linter, rule sets `E4`, `E7`, `E9`, `F`, `I`, `B`, `UP`; target `py314` | [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml) |
+| Prettier (the site, Markdown, the wiki) | width 100; plugins `prettier-plugin-astro` | [`site/.prettierrc.json`](https://github.com/agardelakos/traceconomics/blob/main/site/.prettierrc.json) |
+| ESLint (the site's code) | rule sets `@eslint/js` recommended, `typescript-eslint` recommended, `eslint-plugin-astro` recommended | [`site/eslint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/eslint.config.mjs) |
+| Stylelint (the site's CSS) | extends `stylelint-config-recommended`. The recommended rules (likely mistakes only, like ESLint's; formatting is Prettier's job), then the site's own rules: spacing, control heights, font sizes, font weights and colours come only from src/styles/tokens.css, and the breakpoints are an agreed list. | [`site/stylelint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/stylelint.config.mjs) |
+| Astro (types) | `astro check`, in `npm run check` | [`site/tsconfig.json`](https://github.com/agardelakos/traceconomics/blob/main/site/tsconfig.json) |
+
+Nobody formats by hand; a rule switched off for one line names its reason on that line.
+
+### Site checks
+
+Run after every build ([`site/scripts/checks.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/scripts/checks.mjs)): in the `site` job, in each data state, and in the release step `site-check`. Each failure is listed; any one fails the run.
+
+1. Text: both languages have the same keys; every content page exists in both languages, and each glossary term sits in the same category in both.
+2. Sources: every source key in the content exists in the bibliography.
+3. Nothing private or internal in the built pages: no decision numbers ("D" and digits), no links to the private notes ("docs/"), no local paths, no e-mail addresses but the project's public support address (a forwarding alias, published on purpose for readers' ideas and reports).
+4. Security: no inline scripts (but JSON-LD data blocks, which browsers never run) and no inline style blocks; scripts, styles, fonts and images only from this site, except the visit-count beacon in release builds: that exact file, once per page, with the site's token.
+5. Budgets: each page's HTML, CSS and scripts at most 300 KB compressed; any file at most 20 MiB; at most 20,000 files (the hosts' limits).
+6. Links: every link to a page or file of this site leads to one that was built, and every page but the root lives under a language (/el/ or /en/), so addresses stay stable; every id is used once per page (popovers and labels find their element by id).
+7. For search engines and AI tools: every page names itself as canonical, at its full address; the sitemap lists exactly the pages in the offered languages; robots.txt names the sitemap; every link of this site in llms.txt leads to a page or file that was built, and it links every topic's page for each country and every country's data page (it is written by hand, so a new topic or country fails here until it is described there).
+8. security.txt: built at /.well-known/security.txt with a Contact and exactly one Expires that parses as a date. An expiry less than 30 days away, or past, is only a warning: a release of new data must not be held back by a calendar date (renewing it is a yearly task).
+9. Terms: where the English uses a glossary term, its Greek twin uses the same term in one of its Greek forms (src/lib/twin-terms.mjs), so one concept is never said two ways. Only the pairs on src/i18n/terms-allow.json may miss, and an entry that no longer misses fails too, so that list only shrinks. `npm run terms:report` lists every miss with both texts.
+10. The final ν in the Greek (src/lib/final-n.mjs): «δεν», «την», «στην» keep it before a vowel or κ, π, τ, ξ, ψ, μπ, ντ, γκ and drop it before other consonants; «μην» and «αυτήν» drop it there too.
+11. Figures typed into the text (src/lib/quoted-figures.mjs): every number with a unit (%, points, euros, PPS) in the interface strings and the content pages is on src/i18n/figures-allow.json, pair by pair and exactly as written, with its kind; typed figures don't follow the data, so a new or changed one fails until it is looked at and listed, and an entry that no longer matches fails too. `npm run figures:report`.
+12. UI rules on the sources (src/lib/ui-rules.mjs): a `style` attribute only sets custom properties; no &lt;style> blocks (CSS lives in src/styles/, where Stylelint checks it); no &lt;nav> in pages (navigation comes from components); breadcrumb markup only in its component.
+13. UI rules on the built pages: a page inside a section of a topic for one country shows the bar's third row once, with one item marked as the page being read.
+
+### Repository checks
+
+pytest tests of the repository's own files (layer `repository`), in the `python` job.
+
+| File | What it checks |
+| --- | --- |
+| [`tests/test_catalog.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_catalog.py) | The test catalog's own tooling (tests/catalog/): reading cases, the validator, the run history and the wiki pages. |
+| [`tests/test_checks_page.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_checks_page.py) | The wiki page Checks (tests/catalog/checks_page.py): the registry stays complete, the page is right. |
+| [`tests/test_code_map.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_code_map.py) | The code map's back end (tests/coverage/code_map.py): which tests run which module and member. |
+| [`tests/test_code_reference.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_code_reference.py) | The wiki's code reference (tests/catalog/code_reference.py): its pages, its Markdown and its limits. |
+| [`tests/test_coverage.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_coverage.py) | The coverage split by layer: the layer marks every test carries (tests/conftest.py) and the badges' arithmetic and drawing (tests/coverage/overview.py). |
+| [`tests/test_docstrings.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_docstrings.py) | Every part of the package's public interface says what it is for, in a docstring. |
+| [`tests/test_fixtures.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_fixtures.py) | The untouched fixtures are still byte-identical to what the publishers served. |
+| [`tests/test_lint_config.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_lint_config.py) | The formatters and linters never reach files that must stay as they are. |
+| [`tests/test_lock_files.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_lock_files.py) | The hashed lock files agree with pyproject.toml's pins. |
+| [`tests/test_security_txt.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_security_txt.py) | The site's security.txt (site/public/.well-known/security.txt) follows RFC 9116 and agrees with SECURITY.md. |
+| [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_wiki_pages.py) | The wiki's hand-written pages (wiki/) stay true to the repository: every file or folder they name exists, every link to another wiki page has a page behind it, and every block they quote from the code still says what the code's docstring says. |
+
+### Gates inside the runs
+
+| Gate | What fails | Where |
+| --- | --- | --- |
+| Every test has a layer | pytest stops before running anything if a test file declares no layer (unit, integration or repository). | [`tests/conftest.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/conftest.py) |
+| Python coverage | Fails below the floor, and when a covered line has a wrong or missing layer. Floor: 90%. | [`tests/coverage/overview.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/coverage/overview.py) |
+| Site coverage | Vitest and Playwright merged; fails below the floor, or when a file of the site's code is loaded by no test. Floor: 90%. | [`site/scripts/coverage.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/scripts/coverage.mjs) |
+| Catalog rules | The rules the catalog job applies; tests/catalog/strict.toml makes every rule an error in every file. | [`tests/catalog/validate.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/catalog/validate.py) |
+
+## In a release build
+
+The release server runs these steps in order ([`src/traceconomics/release.py`](https://github.com/agardelakos/traceconomics/blob/main/src/traceconomics/release.py)). A step that fails stops the build there and the owner gets an alert naming it; nothing reaches the live site without every step passing, and a person or the automatic-promotion rules decide whether it goes live.
+
+| # | Step | Kind | What it does | Run it first |
+| --- | --- | --- | --- | --- |
+| 1 | `inputs`: Our survey tables match their inputs | check | The survey tables match the code and every file they were built from: a build on stale tables would be wrong. | `.venv/bin/python -I -m traceconomics check inputs` |
+| 2 | `store`: Update the store | build | New archived files into the observation store. | – |
+| 3 | `series`: Compute the series | build | Inflation by household group, every option combination. | – |
+| 4 | `bands`: Compute the bands | build | The uncertainty bands, by bootstrap. | – |
+| 5 | `store-bands`: Store the bands | build | The bands into the observation store. | – |
+| 6 | `check-v1`: HICP rebuilt | check | The engine rebuilds Eurostat's HICP for Greece from its items, within the stated margins. | `.venv/bin/python -I -m traceconomics check v1` |
+| 7 | `check-v1-cpi`: CPI rebuilt | check | The engine rebuilds ELSTAT's CPI from its items, within the stated margins. | `.venv/bin/python -I -m traceconomics check v1-cpi` |
+| 8 | `check-combos`: Every combination | check | The identities every option combination must hold, read from the written files: contributions add up to the rate, the default equals the saved earlier build, every series is in the availability table. | – |
+| 9 | `check-weights`: Our weights switch | check | Where our own weights change (a new year, a new survey year), the outputs follow the rule for it: nothing published shows that switch. | – |
+| 10 | `consistency`: Official figures against their inputs | check | Computes the consistency topic; a difference never fails it (it is what the topic publishes), only an input it can't read. | – |
+| 11 | `export`: Export the site's data | build | The files the site reads. | – |
+| 12 | `check-figures`: Figures typed into the text | check | Past figures typed into the site's text, against the data just exported: a revision that changes one stops the build. | – |
+| 13 | `npm-ci`: Install the site's packages | build | From the lock file. | – |
+| 14 | `site-check`: Site | check | Type check, Vitest, build and the site checks, on the real data. | `cd site && npm run check` |
+| 15 | `ui-test`: Browser tests | check | The full Playwright suite on the built files, before anything leaves the machine. | `cd site && npm run test:ui` |
+| 16 | `upload`: Upload a preview | build | The built site to a private preview address. | – |
+| 17 | `smoke`: Smoke tests on the preview | check | The @smoke set on the preview, with the host's real headers. | `cd site && npx wrangler dev --port 8788`, then `BASE_URL=http://127.0.0.1:8788 npm run test:ui -- --grep @smoke` |
+
+## After a build, and on the live site
+
+| Check | When | What it checks | Where |
+| --- | --- | --- | --- |
+| The promoted build is served | after every promote | After every promote, the target address must serve the promoted build's own files, byte for byte, within two minutes; otherwise the promote is reported as unconfirmed. | [`src/traceconomics/release.py`](https://github.com/agardelakos/traceconomics/blob/main/src/traceconomics/release.py) |
+| The release server is alive | daily (GitHub starts it hours late at times) | The release server's heartbeat must be recent and report no failure; otherwise the workflow fails and its failure email is the alert. | [`.github/workflows/watchdog.yml`](https://github.com/agardelakos/traceconomics/blob/main/.github/workflows/watchdog.yml) |
+| Dependency updates | monthly | Monthly update proposals for the pinned dependencies (actions, Python, the site), at least 14 days old, no major versions; each one is a pull request that runs the pipeline above. | [`.github/dependabot.yml`](https://github.com/agardelakos/traceconomics/blob/main/.github/dependabot.yml) |
+
+## Not listed here
+
+The [testing showcase](Testing-showcase) (a second browser suite, the comparison of the two, the code map, mutation testing) runs in a workflow of its own after the pipeline on `main`: never on a pull request, never a required check or a release step.
