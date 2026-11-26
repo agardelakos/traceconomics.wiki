@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`e0ba57c`](https://github.com/agardelakos/traceconomics/commit/e0ba57c03878204ef928e25e789a493ddcbe70ca). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`ef34ba8`](https://github.com/agardelakos/traceconomics/commit/ef34ba8cad251c5ee1643aad13a9e541ecb5f3c6). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
-What the tests run comes from the coverage of commit [`e0ba57c`](https://github.com/agardelakos/traceconomics/commit/e0ba57c03878204ef928e25e789a493ddcbe70ca). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`ef34ba8`](https://github.com/agardelakos/traceconomics/commit/ef34ba8cad251c5ee1643aad13a9e541ecb5f3c6). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -207,6 +207,17 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-DOCS-003](Tests-pytest#py-docs-003) Every public docstring starts with one whole sentence on its first line
 - `tests/test_fixtures.py`
   - [PY-FIXT-001](Tests-pytest#py-fixt-001) the untouched fixtures match their listed hashes
+- `tests/test_guards.py`
+  - [PY-GUARD-001](Tests-pytest#py-guard-001) A connection to another machine is refused, recorded, and named as a rule break
+  - [PY-GUARD-002](Tests-pytest#py-guard-002) Code that catches every exception can't hide a refused call
+  - [PY-GUARD-003](Tests-pytest#py-guard-003) A server the test started on this machine can still be reached
+  - [PY-GUARD-004](Tests-pytest#py-guard-004) In a real run, a test that reaches the network fails, even if it hides the error
+  - [PY-GUARD-005](Tests-pytest#py-guard-005) Lint refuses pandas or numpy anywhere but the microdata code
+  - [PY-GUARD-006](Tests-pytest#py-guard-006) Each kind of private text planted in a file is found, and public text is not
+  - [PY-GUARD-007](Tests-pytest#py-guard-007) An allow entry excuses one kind of hit in one file, and fails once nothing needs it
+  - [PY-GUARD-008](Tests-pytest#py-guard-008) A skip added to a test fails the ratchet, and so does a listed one that's gone
+  - [PY-GUARD-009](Tests-pytest#py-guard-009) A publisher's file edited, re-saved with other line endings, or removed is found
+  - [PY-GUARD-010](Tests-pytest#py-guard-010) A dependency changed in pyproject.toml without regenerating the locks is found
 - `tests/test_lint_config.py`
   - [PY-STYLE-001](Tests-pytest#py-style-001) Ruff formats and lints only the project's own Python, never the fixtures
   - [PY-STYLE-002](Tests-pytest#py-style-002) Prettier's ignore file lists every path that must not be rewritten
@@ -216,10 +227,22 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-LOCK-001](Tests-pytest#py-lock-001) the hashed lock files match pyproject.toml's pins
 - `tests/test_module1_combinations.py`
   - [PY-COMBO-019](Tests-pytest#py-combo-019) every reason the availability table can give has a text in both site languages
+- `tests/test_private_text.py`
+  - [PY-PRIVATE-001](Tests-pytest#py-private-001) No tracked file holds an e-mail address, local path, decision number or private link
+  - [PY-PRIVATE-002](Tests-pytest#py-private-002) No tracked file names the people behind the project, except where it must
+  - [PY-PRIVATE-003](Tests-pytest#py-private-003) The built pages are checked for the same kinds of private text as the source
+- `tests/test_rules_page.py`
+  - [PY-RULES-001](Tests-pytest#py-rules-001) The real registry holds every hard rule, and everything it names exists
+  - [PY-RULES-002](Tests-pytest#py-rules-002) A hard rule added, reworded or moved in AGENTS.md without the registry is reported
+  - [PY-RULES-003](Tests-pytest#py-rules-003) An entry naming a missing test or file, or claiming a guard it can't prove, is reported
+  - [PY-RULES-004](Tests-pytest#py-rules-004) Nothing is written while the registry disagrees with the sources
+  - [PY-RULES-005](Tests-pytest#py-rules-005) The real page is byte-identical from run to run, lists every rule, and holds nothing private
 - `tests/test_security_txt.py`
   - [PY-SECTXT-001](Tests-pytest#py-sectxt-001) security.txt has the fields RFC 9116 requires, in its format
   - [PY-SECTXT-002](Tests-pytest#py-sectxt-002) security.txt and SECURITY.md name the same contacts
   - [PY-SECTXT-003](Tests-pytest#py-sectxt-003) security.txt's policy is SECURITY.md
+- `tests/test_skips.py`
+  - [PY-SKIPS-001](Tests-pytest#py-skips-001) The skips in the test code are exactly the reviewed list, each with its reason
 - `tests/test_wiki_pages.py`
   - [PY-WIKI-001](Tests-pytest#py-wiki-001) the wiki has its home page and sidebar
   - [PY-WIKI-002](Tests-pytest#py-wiki-002) every path a wiki page names exists in the repository

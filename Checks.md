@@ -26,7 +26,7 @@ Not a check: `badges` (On main only: writes the README's coverage badges to thei
 
 | Tool | Settings | Configuration |
 | --- | --- | --- |
-| Ruff (Python) | formatter, width 120; linter, rule sets `E4`, `E7`, `E9`, `F`, `I`, `B`, `UP`; target `py314` | [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml) |
+| Ruff (Python) | formatter, width 120; linter, rule sets `E4`, `E7`, `E9`, `F`, `I`, `B`, `UP`, `TID251`; target `py314` | [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml) |
 | Prettier (the site, Markdown, the wiki) | width 100; plugins `prettier-plugin-astro` | [`site/.prettierrc.json`](https://github.com/agardelakos/traceconomics/blob/main/site/.prettierrc.json) |
 | ESLint (the site's code) | rule sets `@eslint/js` recommended, `typescript-eslint` recommended, `eslint-plugin-astro` recommended | [`site/eslint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/eslint.config.mjs) |
 | Stylelint (the site's CSS) | extends `stylelint-config-recommended`. The recommended rules (likely mistakes only, like ESLint's; formatting is Prettier's job), then the site's own rules: spacing, control heights, font sizes, font weights and colours come only from src/styles/tokens.css, and the breakpoints are an agreed list. | [`site/stylelint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/stylelint.config.mjs) |
@@ -65,9 +65,13 @@ pytest tests of the repository's own files (layer `repository`), in the `python`
 | [`tests/test_coverage.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_coverage.py) | The coverage split by layer: the layer marks every test carries (tests/conftest.py) and the badges' arithmetic and drawing (tests/coverage/overview.py). |
 | [`tests/test_docstrings.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_docstrings.py) | Every part of the package's public interface says what it is for, in a docstring. |
 | [`tests/test_fixtures.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_fixtures.py) | The untouched fixtures are still byte-identical to what the publishers served. |
+| [`tests/test_guards.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_guards.py) | The harness tested: each guard behind a hard rule fires when the rule is broken. |
 | [`tests/test_lint_config.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_lint_config.py) | The formatters and linters never reach files that must stay as they are. |
 | [`tests/test_lock_files.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_lock_files.py) | The hashed lock files agree with pyproject.toml's pins. |
+| [`tests/test_private_text.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_private_text.py) | Nothing private or internal in the repository's own files: no personal names, e-mail addresses or local paths, no decision numbers or links to private notes, in any tracked file but where `tests/private_text.toml` expects one, with its reason. |
+| [`tests/test_rules_page.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_rules_page.py) | The wiki page Rules-and-their-guards can't fall behind the rules: the registry `tests/catalog/rules.toml` holds exactly AGENTS.md's hard rules, every test and file it names exists, and every rule a machine guards has a guard test (tests/catalog/rules_page.py). |
 | [`tests/test_security_txt.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_security_txt.py) | The site's security.txt (site/public/.well-known/security.txt) follows RFC 9116 and agrees with SECURITY.md. |
+| [`tests/test_skips.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_skips.py) | The skip ratchet: every skip, skipif, xfail, `test.skip` and `test.fixme` in the test code is on the reviewed list `tests/skips.toml`, with its reason, and the list holds nothing that is gone. |
 | [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_wiki_pages.py) | The wiki's hand-written pages (wiki/) stay true to the repository: every file or folder they name exists, every link to another wiki page has a page behind it, and every block they quote from the code still says what the code's docstring says. |
 
 ### Gates inside the runs
