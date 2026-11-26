@@ -2,37 +2,15 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`8eb9621`](https://github.com/agardelakos/traceconomics/commit/8eb9621537ef23366478bcab70608c4ce56f74e5).
+Made from commit [`8b0b281`](https://github.com/agardelakos/traceconomics/commit/8b0b281c4658cd12a7ec01a7391719739468aaba).
 
-What the tests run comes from the coverage of commit [`8eb9621`](https://github.com/agardelakos/traceconomics/commit/8eb9621537ef23366478bcab70608c4ce56f74e5). A test that runs a line doesn't always check it.
+What the tests run, module by module: [Code map: `traceconomics.local`](Code-map-local).
 
 [Code reference](Code) · [`traceconomics.local`](#traceconomicslocal) · [`traceconomics.local.bands`](#traceconomicslocalbands) · [`traceconomics.local.bootstrap`](#traceconomicslocalbootstrap) · [`traceconomics.local.calibration`](#traceconomicslocalcalibration) · [`traceconomics.local.csv_table`](#traceconomicslocalcsv_table) · [`traceconomics.local.groups`](#traceconomicslocalgroups) · [`traceconomics.local.hospital_check`](#traceconomicslocalhospital_check) · [`traceconomics.local.inputs`](#traceconomicslocalinputs) · [`traceconomics.local.mapping`](#traceconomicslocalmapping) · [`traceconomics.local.mapping_check`](#traceconomicslocalmapping_check) · [`traceconomics.local.puf`](#traceconomicslocalpuf) · [`traceconomics.local.sensitivity`](#traceconomicslocalsensitivity) · [`traceconomics.local.shares`](#traceconomicslocalshares) · [`traceconomics.local.silc`](#traceconomicslocalsilc) · [`traceconomics.local.survey_tables`](#traceconomicslocalsurvey_tables) · [`traceconomics.local.tenure_check`](#traceconomicslocaltenure_check) · [`traceconomics.local.v2`](#traceconomicslocalv2) · [`traceconomics.local.weights`](#traceconomicslocalweights)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="code-map-local-dark.svg"><img src="code-map-local-light.svg" alt="Stacked bars: the lines of each module of local, by status" width="880"></picture>
-
-| Module | Lines | unit | integration | imported | none |
-|---|--:|--:|--:|--:|--:|
-| bands.py | 164 | 78% |  | 19% | 3% |
-| bootstrap.py | 109 | 75% |  | 24% | 1% |
-| calibration.py | 74 | 64% |  | 36% |  |
-| csv\_table.py | 16 | 56% |  | 44% |  |
-| groups.py | 85 | 75% |  | 24% | 1% |
-| hospital\_check.py | 55 | 73% |  | 27% |  |
-| inputs.py | 127 |  | 71% | 22% | 7% |
-| mapping.py | 211 | 66% | 19% | 15% |  |
-| mapping\_check.py | 110 | 61% |  | 38% | 1% |
-| puf.py | 141 | 1% | 69% | 28% | 2% |
-| sensitivity.py | 16 | 44% |  | 56% |  |
-| shares.py | 65 | 62% |  | 37% | 2% |
-| silc.py | 107 |  | 72% | 28% |  |
-| survey\_tables.py | 60 | 42% | 2% | 57% |  |
-| tenure\_check.py | 59 | 73% |  | 27% |  |
-| v2.py | 151 | 64% |  | 36% | 1% |
-| weights.py | 157 | 66% |  | 34% |  |
-
 ## `traceconomics.local`
 
-[src/traceconomics/local/__init__.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/__init__.py)
+[src/traceconomics/local/__init__.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/__init__.py)
 
 Code that reads microdata and therefore runs only on the owner's machine.
 
@@ -40,11 +18,9 @@ The code is public; the data it reads never are. It needs the optional
 `local` dependencies (`pip install -e .[local]`). Everything it writes is
 aggregated: group totals and shares, never a household's record.
 
-_No lines with code._
-
 ## `traceconomics.local.bands`
 
-[src/traceconomics/local/bands.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py)
+[src/traceconomics/local/bands.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bands.py)
 
 Error bands for the group series: how much the rates could move with another sample of households.
 
@@ -67,31 +43,16 @@ Leaving tutoring out (from 2026) is done within each replicate, with the group's
 The bands cover the sampling of households only: not the sampling error of the price indices
 themselves (unpublished), so they are a lower bound.
 
-- `replicate_leaf_shares(survey, groups, wanted, spending, replicates, seed, option, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py#L51)): (design, leaves, {(grouping, group): leaves x replicates shares}); None shares without a design. · tests: unit 2
-- `without_tutoring(leaves, reps, fraction)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py#L90)): The replicates' shares with tutoring left out, as `weights_used.exclude_tutoring` does for the estimate. · tests: unit 1
-- class `Bands` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py#L110)): The standard errors of one setting's series, and the years each series has no band for.
-- `series_rates(index, start)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py#L121)): An index's annual rates and annual-average rates, from `start` on. · tests: unit 5
-- `bands(series, blocks, replicate_sets, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py#L144)): Standard errors of each series' annual and annual-average rates, and of every quintile Q1-Q5 gap. · tests: unit 5
-- `run(archive, con, replicates, only, log)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py#L220)): Compute the bands for every combination in `only` (default: all) and archive them in one file. · tests: unit 3
-
-**Tests:** 164 lines with code: run by unit tests 128, by integration tests only 0, imported only 31, no test 5 (lines [101–104](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py#L101-L104), [182](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bands.py#L182)).
-
-<details><summary>Test cases that run it: unit 6</summary>
-
-Unit:
-
-- [PY-BANDS-001](Tests-pytest#py-bands-001) the error bands equal the spread of series built one replicate at a time
-- [PY-BANDS-002](Tests-pytest#py-bands-002) years without replicates get no band
-- [PY-BANDS-003](Tests-pytest#py-bands-003) bands with same-year weights and tutoring left out match a plain loop
-- [PY-BANDS-004](Tests-pytest#py-bands-004) the bands run archives a standard error for every rate of every series and of the gap
-- [PY-BANDS-005](Tests-pytest#py-bands-005) index years fed by a survey published without its sampling design get no band
-- [PY-BANDS-006](Tests-pytest#py-bands-006) a bands run prepares each survey once, and every option's replicates get that survey's calibration
-
-</details>
+- `replicate_leaf_shares(survey, groups, wanted, spending, replicates, seed, option, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bands.py#L51)): (design, leaves, {(grouping, group): leaves x replicates shares}); None shares without a design.
+- `without_tutoring(leaves, reps, fraction)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bands.py#L90)): The replicates' shares with tutoring left out, as `weights_used.exclude_tutoring` does for the estimate.
+- class `Bands` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bands.py#L110)): The standard errors of one setting's series, and the years each series has no band for.
+- `series_rates(index, start)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bands.py#L121)): An index's annual rates and annual-average rates, from `start` on.
+- `bands(series, blocks, replicate_sets, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bands.py#L144)): Standard errors of each series' annual and annual-average rates, and of every quintile Q1-Q5 gap.
+- `run(archive, con, replicates, only, log)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bands.py#L220)): Compute the bands for every combination in `only` (default: all) and archive them in one file.
 
 ## `traceconomics.local.bootstrap`
 
-[src/traceconomics/local/bootstrap.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py)
+[src/traceconomics/local/bootstrap.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bootstrap.py)
 
 Standard errors of the spending shares: a rescaled bootstrap over the survey's primary sampling units.
 
@@ -124,46 +85,17 @@ Per year the design is what the files support:
 - no strata column (2008): the region `HA08` stands in for the strata, labelled an approximation;
 - no area column (2017-2019): no standard errors, with that reason. They are never invented.
 
-- class `Design` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py#L53)): The sampling design a survey's files support, why, and each household's stratum and area.
-- `design(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py#L62)): The survey's design for the bootstrap: full, approximate (the region as strata) or unavailable. · tests: unit 19
-- `replicate_factors(d, replicates, rng)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py#L89)): households x replicates: each household's weight factor, from its area's draws. · tests: unit 14
-- `replicate(w, factors, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py#L102)): Replicate weights: the survey's weights rescaled by each replicate's draws, then calibrated again. · tests: unit 12
-- `standard_errors(survey, groups, replicates, seed, spending, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py#L112)): The design used and the standard error of every share of the published groupings. · tests: unit 8
-- `limit_errors(survey, grouping, replicates, seed, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py#L182)): The design used and the standard error of each limit between the grouping's parts. · tests: unit 5
-- `with_errors(shares, errors, d)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py#L215)): The shares table plus se, rse (se / share), high\_rse (rse of 25% or more) and the design status. · tests: unit 7
-
-**Tests:** 109 lines with code: run by unit tests 82, by integration tests only 0, imported only 26, no test 1 (lines [159](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/bootstrap.py#L159)).
-
-<details><summary>Test cases that run it: unit 20</summary>
-
-Unit:
-
-- [PY-BANDS-004](Tests-pytest#py-bands-004) the bands run archives a standard error for every rate of every series and of the gap
-- [PY-BANDS-005](Tests-pytest#py-bands-005) index years fed by a survey published without its sampling design get no band
-- [PY-BOOT-001](Tests-pytest#py-boot-001) replicate factors keep each stratum whole and are reproducible
-- [PY-BOOT-002](Tests-pytest#py-boot-002) the bootstrap agrees with the linearised variance of a share
-- [PY-BOOT-003](Tests-pytest#py-boot-003) errors cover every published share and flag high relative errors
-- [PY-BOOT-004](Tests-pytest#py-boot-004) without areas there are no errors
-- [PY-BOOT-005](Tests-pytest#py-boot-005) the design refuses a single-area stratum and an area in two strata
-- [PY-BOOT-006](Tests-pytest#py-boot-006) the CV check passes on our own values
-- [PY-BOOT-007](Tests-pytest#py-boot-007) income-limit errors are reproducible and shrink with more areas
-- [PY-BOOT-008](Tests-pytest#py-boot-008) without strata the region stands in
-- [PY-BOOT-009](Tests-pytest#py-boot-009) the CV check fails far from our values
-- [PY-BOOT-010](Tests-pytest#py-boot-010) without areas, the income limits have no standard errors
-- [PY-CALIB-004](Tests-pytest#py-calib-004) each bootstrap replicate's weights are calibrated again, as the survey's were
-- [PY-GROUPS-022](Tests-pytest#py-groups-022) the limits table rounds the midpoints to the euro
-- [PY-MAP-013](Tests-pytest#py-map-013) all households' shares come with standard errors only when replicates are asked for
-- [PY-MAP-014](Tests-pytest#py-map-014) the last year in the old codes, mapped, is compared with the next, and unexplained mapping effects fail it
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-010](Tests-pytest#py-oetlocal-010) the income limits get standard errors from the bootstrap when replicates are asked for
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-
-</details>
+- class `Design` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bootstrap.py#L53)): The sampling design a survey's files support, why, and each household's stratum and area.
+- `design(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bootstrap.py#L62)): The survey's design for the bootstrap: full, approximate (the region as strata) or unavailable.
+- `replicate_factors(d, replicates, rng)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bootstrap.py#L89)): households x replicates: each household's weight factor, from its area's draws.
+- `replicate(w, factors, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bootstrap.py#L102)): Replicate weights: the survey's weights rescaled by each replicate's draws, then calibrated again.
+- `standard_errors(survey, groups, replicates, seed, spending, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bootstrap.py#L112)): The design used and the standard error of every share of the published groupings.
+- `limit_errors(survey, grouping, replicates, seed, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bootstrap.py#L182)): The design used and the standard error of each limit between the grouping's parts.
+- `with_errors(shares, errors, d)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/bootstrap.py#L215)): The shares table plus se, rse (se / share), high\_rse (rse of 25% or more) and the design status.
 
 ## `traceconomics.local.calibration`
 
-[src/traceconomics/local/calibration.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/calibration.py)
+[src/traceconomics/local/calibration.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/calibration.py)
 
 Household weights calibrated to the census's tenure split: renters counted in full.
 
@@ -202,73 +134,27 @@ What it is and isn't:
 - In the bootstrap, each replicate's weights are calibrated again, as survey practice does for
   calibrated weights, so the standard errors include the calibration.
 
-- class `Target` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/calibration.py#L61)): One survey year's target: tenure -&gt; share of households, and how it was set.
-- `census_part(year)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/calibration.py#L91)): How much of the step between the censuses a survey year carries, from 0 to 1. · tests: unit 1
-- `target(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/calibration.py#L99)): The tenure split a survey year's weights are calibrated to, from the archived EU-SILC tables. · tests: unit 5
-- `member(tenure, label)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/calibration.py#L122)): Which households have tenure `label` (households with no tenure are not members). · tests: unit 15
-- `calibrate(weights, tenure, shares)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/calibration.py#L127)): The weights scaled within each tenure class so the classes make up `shares` of the known tenures. · tests: unit 15
-- `calibrated(survey, tenure, t)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/calibration.py#L149)): (the survey with calibrated household weights, each tenure's weight factor). · tests: unit 13
-
-**Tests:** 74 lines with code: run by unit tests 47, by integration tests only 0, imported only 27, no test 0.
-
-<details><summary>Test cases that run it: unit 17</summary>
-
-Unit:
-
-- [PY-BANDS-004](Tests-pytest#py-bands-004) the bands run archives a standard error for every rate of every series and of the gap
-- [PY-BANDS-005](Tests-pytest#py-bands-005) index years fed by a survey published without its sampling design get no band
-- [PY-BANDS-006](Tests-pytest#py-bands-006) a bands run prepares each survey once, and every option's replicates get that survey's calibration
-- [PY-CALIB-001](Tests-pytest#py-calib-001) the target is EU-SILC's split, plus the step to the 2021 census spread over 2012-2021
-- [PY-CALIB-002](Tests-pytest#py-calib-002) a missing EU-SILC table, or one with a tenure missing or not adding up, is refused
-- [PY-CALIB-003](Tests-pytest#py-calib-003) calibration gives each tenure its share, keeps the total, and works column by column
-- [PY-CALIB-004](Tests-pytest#py-calib-004) each bootstrap replicate's weights are calibrated again, as the survey's were
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-- [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
-- [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
-- [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
-- [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
-
-</details>
+- class `Target` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/calibration.py#L61)): One survey year's target: tenure -&gt; share of households, and how it was set.
+- `census_part(year)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/calibration.py#L91)): How much of the step between the censuses a survey year carries, from 0 to 1.
+- `target(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/calibration.py#L99)): The tenure split a survey year's weights are calibrated to, from the archived EU-SILC tables.
+- `member(tenure, label)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/calibration.py#L122)): Which households have tenure `label` (households with no tenure are not members).
+- `calibrate(weights, tenure, shares)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/calibration.py#L127)): The weights scaled within each tenure class so the classes make up `shares` of the known tenures.
+- `calibrated(survey, tenure, t)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/calibration.py#L149)): (the survey with calibrated household weights, each tenure's weight factor).
 
 ## `traceconomics.local.csv_table`
 
-[src/traceconomics/local/csv_table.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/csv_table.py)
+[src/traceconomics/local/csv_table.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/csv_table.py)
 
 Our survey tables as CSV: `#` lines first (what the table is, its provenance), then the rows.
 
 Shared by `weights run` and `silc run`, so both write numbers the same way; a change here changes
 both kinds of table, and both fingerprints cover this file.
 
-- `to_csv(table, header)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/csv_table.py#L20)): A table as UTF-8 CSV bytes: each header line as a `# ` line, then the columns and rows. · tests: unit 7, integration 1
-
-**Tests:** 16 lines with code: run by unit tests 9, by integration tests only 0, imported only 7, no test 0.
-
-<details><summary>Test cases that run it: unit 7, integration 1</summary>
-
-Unit:
-
-- [PY-CALIB-001](Tests-pytest#py-calib-001) the target is EU-SILC's split, plus the step to the 2021 census spread over 2012-2021
-- [PY-CALIB-002](Tests-pytest#py-calib-002) a missing EU-SILC table, or one with a tenure missing or not adding up, is refused
-- [PY-OETLOCAL-005](Tests-pytest#py-oetlocal-005) the CSV writes small counts as text and is repeatable
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-009](Tests-pytest#py-oetlocal-009) a year whose household types disagree with ELSTAT's stops the weights run
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-
-Integration:
-
-- [PY-SILC-002](Tests-pytest#py-silc-002) the SILC run archives each year's table once, as oet-local
-
-</details>
+- `to_csv(table, header)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/csv_table.py#L20)): A table as UTF-8 CSV bytes: each header line as a `# ` line, then the columns and rows.
 
 ## `traceconomics.local.groups`
 
-[src/traceconomics/local/groups.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py)
+[src/traceconomics/local/groups.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py)
 
 Assign each surveyed household to its groups.
 
@@ -309,80 +195,20 @@ cut point goes to the quintile holding the middle of its weight; ties in the
 ranking value are broken by household identifier, so the result is
 reproducible.
 
-- `household_size(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L50)): Each household's size and modified-OECD equivalence scale, by household id. · tests: unit 41
-- `quintile_matrix(value, weights, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L67)): Quintile 1-5 (or 1..parts: deciles with parts=10) per row and per column of weights. · tests: unit 45
-- `cut_points(value, weights, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L85)): (parts - 1) x R: where each part ends, per column of weights, in the units of `value`. · tests: unit 9
-- `quintiles(value, weight, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L110)): Quintile 1-5 (or 1..parts) per row; rows with a missing value or weight get NA. · tests: unit 38
-- `dependent_child(persons)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L120)): True for a dependent child (see the module docstring), per person. · tests: unit 35
-- `household_type(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L126)): Each household's type, aligned with survey.households. · tests: unit 35
-- `tenure(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L139)): Each household's tenure (renter, owner or rent\_free), from the main-residence rent columns. · tests: unit 35
-- `total_spending(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L158)): All-modes consumption spending: the sum of the finest codes, the same spending the shares describe. · tests: unit 37
-- `ranking(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L170)): (the value each quintile grouping ranks by, one column per grouping; household size). · tests: unit 37
-- `assign(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L204)): One row per household (aligned with survey.households): its group in each grouping. · tests: unit 34
-
-**Tests:** 85 lines with code: run by unit tests 64, by integration tests only 0, imported only 20, no test 1 (lines [152](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/groups.py#L152)).
-
-<details><summary>Test cases that run it: unit 51</summary>
-
-Unit:
-
-- [PY-BANDS-004](Tests-pytest#py-bands-004) the bands run archives a standard error for every rate of every series and of the gap
-- [PY-BANDS-005](Tests-pytest#py-bands-005) index years fed by a survey published without its sampling design get no band
-- [PY-BOOT-002](Tests-pytest#py-boot-002) the bootstrap agrees with the linearised variance of a share
-- [PY-BOOT-003](Tests-pytest#py-boot-003) errors cover every published share and flag high relative errors
-- [PY-BOOT-004](Tests-pytest#py-boot-004) without areas there are no errors
-- [PY-BOOT-007](Tests-pytest#py-boot-007) income-limit errors are reproducible and shrink with more areas
-- [PY-CALIB-003](Tests-pytest#py-calib-003) calibration gives each tenure its share, keeps the total, and works column by column
-- [PY-CALIB-004](Tests-pytest#py-calib-004) each bootstrap replicate's weights are calibrated again, as the survey's were
-- [PY-GROUPS-001](Tests-pytest#py-groups-001) household size on the modified OECD scale
-- [PY-GROUPS-002](Tests-pytest#py-groups-002) each quintile holds a fifth of the weight
-- [PY-GROUPS-003](Tests-pytest#py-groups-003) ties are broken by household id and a straddler goes where its middle is
-- [PY-GROUPS-004](Tests-pytest#py-groups-004) a household with no value or no weight gets no quintile
-- [PY-GROUPS-005](Tests-pytest#py-groups-005) tenure is renter first, then owner, then housed free
-- [PY-GROUPS-006](Tests-pytest#py-groups-006) a household that can't be placed is left out of that grouping only
-- [PY-GROUPS-008](Tests-pytest#py-groups-008) spending shares are plutocratic and add up
-- [PY-GROUPS-009](Tests-pytest#py-groups-009) shares per group count the households that report spending
-- [PY-GROUPS-012](Tests-pytest#py-groups-012) households are placed in size bands
-- [PY-GROUPS-015](Tests-pytest#py-groups-015) shares leave a household that can't be placed out of that grouping only
-- [PY-GROUPS-016](Tests-pytest#py-groups-016) the quintile matrix matches quintiles taken one column at a time
-- [PY-GROUPS-017](Tests-pytest#py-groups-017) purchases leave out own production; imputed rent comes from all modes
-- [PY-GROUPS-018](Tests-pytest#py-groups-018) deciles hold equal parts, in order
-- [PY-GROUPS-019](Tests-pytest#py-groups-019) income limits are midpoints between neighbouring households
-- [PY-GROUPS-020](Tests-pytest#py-groups-020) cut points skip households without weight and follow each column
-- [PY-GROUPS-021](Tests-pytest#py-groups-021) cut points ignore missing values and mark an empty part
-- [PY-GROUPS-022](Tests-pytest#py-groups-022) the limits table rounds the midpoints to the euro
-- [PY-GROUPS-023](Tests-pytest#py-groups-023) household types follow Eurostat's dependent-child rule
-- [PY-GROUPS-024](Tests-pytest#py-groups-024) household types are a grouping, and households without persons are left out
-- [PY-GROUPS-025](Tests-pytest#py-groups-025) the types table compares with ELSTAT's type
-- [PY-GROUPS-026](Tests-pytest#py-groups-026) a wrong band figure fails that band only
-- [PY-GROUPS-027](Tests-pytest#py-groups-027) ranking households instead of persons
-- [PY-GROUPS-028](Tests-pytest#py-groups-028) the types table stops when far from ELSTAT's type
-- [PY-GROUPS-029](Tests-pytest#py-groups-029) in 2023, ELSTAT's type is marked unusable, not compared
-- [PY-GROUPS-030](Tests-pytest#py-groups-030) every household lies between its fifth's income limits
-- [PY-GROUPS-031](Tests-pytest#py-groups-031) the rent table gives rent paid in euros a year, by tenure and for all households
-- [PY-HBS-008](Tests-pytest#py-hbs-008) households are banded by size in 2013, and bands that don't fit are refused
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-- [PY-MAP-013](Tests-pytest#py-map-013) all households' shares come with standard errors only when replicates are asked for
-- [PY-MAP-014](Tests-pytest#py-map-014) the last year in the old codes, mapped, is compared with the next, and unexplained mapping effects fail it
-- [PY-MAP-015](Tests-pytest#py-map-015) a code's usual yearly change is its median change over the 2016-2023 surveys
-- [PY-MAP-016](Tests-pytest#py-map-016) ELSTAT's CPI weights are compared with our mapped shares of the survey one and two years before
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-009](Tests-pytest#py-oetlocal-009) a year whose household types disagree with ELSTAT's stops the weights run
-- [PY-OETLOCAL-010](Tests-pytest#py-oetlocal-010) the income limits get standard errors from the bootstrap when replicates are asked for
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-- [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
-- [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
-- [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
-- [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
-
-</details>
+- `household_size(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L50)): Each household's size and modified-OECD equivalence scale, by household id.
+- `quintile_matrix(value, weights, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L67)): Quintile 1-5 (or 1..parts: deciles with parts=10) per row and per column of weights.
+- `cut_points(value, weights, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L85)): (parts - 1) x R: where each part ends, per column of weights, in the units of `value`.
+- `quintiles(value, weight, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L110)): Quintile 1-5 (or 1..parts) per row; rows with a missing value or weight get NA.
+- `dependent_child(persons)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L120)): True for a dependent child (see the module docstring), per person.
+- `household_type(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L126)): Each household's type, aligned with survey.households.
+- `tenure(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L139)): Each household's tenure (renter, owner or rent\_free), from the main-residence rent columns.
+- `total_spending(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L158)): All-modes consumption spending: the sum of the finest codes, the same spending the shares describe.
+- `ranking(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L170)): (the value each quintile grouping ranks by, one column per grouping; household size).
+- `assign(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/groups.py#L204)): One row per household (aligned with survey.households): its group in each grouping.
 
 ## `traceconomics.local.hospital_check`
 
-[src/traceconomics/local/hospital_check.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/hospital_check.py)
+[src/traceconomics/local/hospital_check.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/hospital_check.py)
 
 The hospital-services check: how much the series change with the hospital spending put back.
 
@@ -395,26 +221,13 @@ rebuilt for the years those surveys feed; the report is the change in each group
 rate and in the Q1-Q5 gap. Bands are rebuilt as in V2: exactly where the counts match (2010-2013),
 approximately otherwise (2008, 2009 and 2014: monthly money income rounded to the euro), and labelled.
 
-- `with_hospital(survey, table)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/hospital_check.py#L30)): Each household's yearly hospital spending, from its band's published monthly average. · tests: unit 4
-- `baskets_with_hospital(archive, year, groups_wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/hospital_check.py#L40)): One survey's group baskets with hospital spending put back, how its bands were drawn, and its share. · tests: unit 3
-- `run(archive, con, groups_wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/hospital_check.py#L64)): The change hospital spending makes to each group's annual-average rate and to the B grouping's Q1-Q5 gap. · tests: unit 2
-
-**Tests:** 55 lines with code: run by unit tests 40, by integration tests only 0, imported only 15, no test 0.
-
-<details><summary>Test cases that run it: unit 4</summary>
-
-Unit:
-
-- [PY-HOSP-001](Tests-pytest#py-hosp-001) each household gets its income band's published hospital spending
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-
-</details>
+- `with_hospital(survey, table)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/hospital_check.py#L30)): Each household's yearly hospital spending, from its band's published monthly average.
+- `baskets_with_hospital(archive, year, groups_wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/hospital_check.py#L40)): One survey's group baskets with hospital spending put back, how its bands were drawn, and its share.
+- `run(archive, con, groups_wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/hospital_check.py#L64)): The change hospital spending makes to each group's annual-average rate and to the B grouping's Q1-Q5 gap.
 
 ## `traceconomics.local.inputs`
 
-[src/traceconomics/local/inputs.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py)
+[src/traceconomics/local/inputs.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/inputs.py)
 
 Check that our survey tables still match what they were built from (`traceconomics check inputs`).
 
@@ -435,37 +248,15 @@ hash, so a table is stale when any of these moved since:
 Standard library only: the release build runs this before any step reads the tables, and CI
 runs its tests without pandas. A stale table fails the check; nothing here rebuilds anything.
 
-- class `Report` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L37)): The result of `check`: the stale tables' problems, the table sets that match, and whether EU-SILC's are stale. · tests: integration 9
-  - `ok()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L45)): True when no table is stale. · tests: integration 9
-  - `fix()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L50)): What to run to rebuild the stale tables (EU-SILC's first when those are stale), or None. · tests: integration 7
-- `provenance(path)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L57)): The table's provenance line (the JSON after `# provenance: `), as written. · tests: integration 11
-- `check(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L97)): Check every archived survey table, EU-SILC's then the household budget survey's, against its inputs. · tests: integration 13
-
-**Tests:** 127 lines with code: run by unit tests 0, by integration tests only 90, imported only 28, no test 9 (lines [62](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L62), [65](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L65), [87–88](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L87-L88), [91](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L91), [125](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L125), [131](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L131), [173](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L173), [179](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/inputs.py#L179)).
-
-<details><summary>Test cases that run it: integration 13</summary>
-
-Integration:
-
-- [PY-INPUTS-001](Tests-pytest#py-inputs-001) tables built by this code from the archive's newest inputs pass
-- [PY-INPUTS-002](Tests-pytest#py-inputs-002) a change to the code that shapes the survey tables makes them stale
-- [PY-INPUTS-003](Tests-pytest#py-inputs-003) rebuilding the EU-SILC table makes the weights calibrated to it stale
-- [PY-INPUTS-004](Tests-pytest#py-inputs-004) stale EU-SILC tables are named first, with the fix that rebuilds both
-- [PY-INPUTS-005](Tests-pytest#py-inputs-005) a newer copy of a survey file makes the tables built from it stale
-- [PY-INPUTS-006](Tests-pytest#py-inputs-006) a newer ELSTAT table 1.03 for the year makes the survey's tables stale
-- [PY-INPUTS-007](Tests-pytest#py-inputs-007) a year whose six tables come from different runs fails
-- [PY-INPUTS-008](Tests-pytest#py-inputs-008) changed mapping tables make the survey's tables stale
-- [PY-INPUTS-009](Tests-pytest#py-inputs-009) an archive with no survey files and no tables passes, with nothing checked
-- [PY-INPUTS-010](Tests-pytest#py-inputs-010) an archived survey file with no tables built from it fails
-- [PY-INPUTS-011](Tests-pytest#py-inputs-011) tables whose provenance names no EU-SILC table are stale
-- [PY-INPUTS-012](Tests-pytest#py-inputs-012) `check inputs` exits 0 and says so when the tables match
-- [PY-INPUTS-013](Tests-pytest#py-inputs-013) `check inputs` exits 1 and prints the fix when the tables are stale
-
-</details>
+- class `Report` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/inputs.py#L37)): The result of `check`: the stale tables' problems, the table sets that match, and whether EU-SILC's are stale.
+  - `ok()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/inputs.py#L45)): True when no table is stale.
+  - `fix()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/inputs.py#L50)): What to run to rebuild the stale tables (EU-SILC's first when those are stale), or None.
+- `provenance(path)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/inputs.py#L57)): The table's provenance line (the JSON after `# provenance: `), as written.
+- `check(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/inputs.py#L97)): Check every archived survey table, EU-SILC's then the household budget survey's, against its inputs.
 
 ## `traceconomics.local.mapping`
 
-[src/traceconomics/local/mapping.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py)
+[src/traceconomics/local/mapping.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py)
 
 Map survey spending to COICOP 2018.
 
@@ -498,70 +289,21 @@ source code's spending:
 store (the weights); `to_2018` applies them to a survey, household by household, so totals are
 kept and every grouping can be computed on the result.
 
-- `load(name)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L57)): One of the package's mapping tables as a DataFrame: from\_code, to\_code, share, method, note. · tests: unit 16, integration 1
-- `with_parents(leaf_frame)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L75)): Add every parent code (2 to 4 digits) as the sum of its subclasses, as in the survey files. · tests: unit 27, integration 1
-- `to_2018(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L85)): The same survey with spending and purchases in COICOP 2018 subclasses (and their parents). · tests: unit 18
-- `correspondence(path)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L109)): The official links at subclass level: columns v1, v2 (5 digits, no dots). · tests: unit 1, integration 1
-- `subclass_weights(weights, subclasses)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L123)): Per mille per subclass. · tests: unit 2, integration 1
-- `ras(links, rows, cols, tolerance, max_iter)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L146)): Fit a table on `links` (columns v1, v2) to row totals `rows` (v1) and column totals `cols` (v2). · tests: unit 4, integration 1
-- `build_v1_to_2018(links, w1, w2)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L199)): Rows from\_code, to\_code, share, method, note for every v1 subclass in the correspondence. · tests: unit 1, integration 1
-- class `OldList` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L236)): One code of the 2008-2014 list: its label per year and the years it appears in.
-- `build_old_to_v1(old_codes, v1_labels, v1_spending)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L247)): Rows from\_code, to\_code, share, method, note for every code of the 2008-2014 surveys. · tests: unit 1, integration 1
-- `build(archive, store_root, out_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L296)): Write both tables into out\_dir from the archive and the store; return a report. · tests: unit 1, integration 1
-- `write(table, path, header)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping.py#L378)): Write a mapping table to `path` as CSV: the header as `# ` lines, rows by from\_code and to\_code. · tests: integration 1
-
-**Tests:** 211 lines with code: run by unit tests 140, by integration tests only 40, imported only 31, no test 0.
-
-<details><summary>Test cases that run it: unit 36, integration 1</summary>
-
-Unit:
-
-- [PY-BANDS-004](Tests-pytest#py-bands-004) the bands run archives a standard error for every rate of every series and of the gap
-- [PY-BANDS-005](Tests-pytest#py-bands-005) index years fed by a survey published without its sampling design get no band
-- [PY-CALIB-003](Tests-pytest#py-calib-003) calibration gives each tenure its share, keeps the total, and works column by column
-- [PY-CALIB-004](Tests-pytest#py-calib-004) each bootstrap replicate's weights are calibrated again, as the survey's were
-- [PY-HBS-007](Tests-pytest#py-hbs-007) V2 compares all households every year, and each band where the bands can be rebuilt
-- [PY-HBS-008](Tests-pytest#py-hbs-008) households are banded by size in 2013, and bands that don't fit are refused
-- [PY-HBS-010](Tests-pytest#py-hbs-010) V2 keeps every figure it compares, with ELSTAT's value, ours and the result
-- [PY-HOSP-001](Tests-pytest#py-hosp-001) each household gets its income band's published hospital spending
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-- [PY-MAP-001](Tests-pytest#py-map-001) RAS fits both row and column totals where the links allow
-- [PY-MAP-002](Tests-pytest#py-map-002) RAS with conflicting totals keeps the rows exact and reports the misfit
-- [PY-MAP-003](Tests-pytest#py-map-003) RAS ignores rows and columns without weight
-- [PY-MAP-004](Tests-pytest#py-map-004) a lone subclass takes its published parent's weight
-- [PY-MAP-005](Tests-pytest#py-map-005) the COICOP 2018 table records each link's method and share
-- [PY-MAP-006](Tests-pytest#py-map-006) the bridge from the older code lists
-- [PY-MAP-007](Tests-pytest#py-map-007) moving a survey to COICOP 2018 keeps each household's total and adds parents
-- [PY-MAP-008](Tests-pytest#py-map-008) a code with no mapping is refused
-- [PY-MAP-009](Tests-pytest#py-map-009) the package's mapping tables add up and chain
-- [PY-MAP-010](Tests-pytest#py-map-010) exposure counts only what a split decided
-- [PY-MAP-011](Tests-pytest#py-map-011) each survey's own codes map to COICOP 2018 in one step
-- [PY-MAP-013](Tests-pytest#py-map-013) all households' shares come with standard errors only when replicates are asked for
-- [PY-MAP-014](Tests-pytest#py-map-014) the last year in the old codes, mapped, is compared with the next, and unexplained mapping effects fail it
-- [PY-MAP-015](Tests-pytest#py-map-015) a code's usual yearly change is its median change over the 2016-2023 surveys
-- [PY-MAP-016](Tests-pytest#py-map-016) ELSTAT's CPI weights are compared with our mapped shares of the survey one and two years before
-- [PY-MAP-018](Tests-pytest#py-map-018) a correspondence file without its columns or with too few subclass links is refused
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-009](Tests-pytest#py-oetlocal-009) a year whose household types disagree with ELSTAT's stops the weights run
-- [PY-OETLOCAL-010](Tests-pytest#py-oetlocal-010) the income limits get standard errors from the bootstrap when replicates are asked for
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-- [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
-- [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
-- [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
-- [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
-
-Integration:
-
-- [PY-MAP-017](Tests-pytest#py-map-017) the mapping tables are rebuilt from the correspondence, the HICP weights and the surveys
-
-</details>
+- `load(name)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L57)): One of the package's mapping tables as a DataFrame: from\_code, to\_code, share, method, note.
+- `with_parents(leaf_frame)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L75)): Add every parent code (2 to 4 digits) as the sum of its subclasses, as in the survey files.
+- `to_2018(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L85)): The same survey with spending and purchases in COICOP 2018 subclasses (and their parents).
+- `correspondence(path)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L109)): The official links at subclass level: columns v1, v2 (5 digits, no dots).
+- `subclass_weights(weights, subclasses)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L123)): Per mille per subclass.
+- `ras(links, rows, cols, tolerance, max_iter)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L146)): Fit a table on `links` (columns v1, v2) to row totals `rows` (v1) and column totals `cols` (v2).
+- `build_v1_to_2018(links, w1, w2)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L199)): Rows from\_code, to\_code, share, method, note for every v1 subclass in the correspondence.
+- class `OldList` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L236)): One code of the 2008-2014 list: its label per year and the years it appears in.
+- `build_old_to_v1(old_codes, v1_labels, v1_spending)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L247)): Rows from\_code, to\_code, share, method, note for every code of the 2008-2014 surveys.
+- `build(archive, store_root, out_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L296)): Write both tables into out\_dir from the archive and the store; return a report.
+- `write(table, path, header)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping.py#L378)): Write a mapping table to `path` as CSV: the header as `# ` lines, rows by from\_code and to\_code.
 
 ## `traceconomics.local.mapping_check`
 
-[src/traceconomics/local/mapping_check.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py)
+[src/traceconomics/local/mapping_check.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py)
 
 Checks of the mapping to COICOP 2018: a year mapped against the next year in the new codes.
 
@@ -586,37 +328,21 @@ A second, report-only comparison sets each year's mapped shares against ELSTAT's
 re-issued in COICOP 2018 (table 07): those come from the same surveys, but are price-updated and
 lag them, so they can't be held to a tolerance.
 
-- class `Flag` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L48)): A code whose share moved between the two years by more than the thresholds allow. · tests: unit 1
-  - `from_mapping()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L60)): True when a large enough part of the code's spending was decided by a split (`EXPOSURE`). · tests: unit 1
-- class `Comparison` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L66)): One older year mapped against the next year, all households, and the codes it flags. · tests: unit 1
-  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L75)): True when every flag is explained or can't come from the mapping. · tests: unit 1
-- `explained()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L80)): {"2023-2024": {code: reason}} from the package data file. · tests: unit 1
-- `all_households(survey, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L88)): code -&gt; share and se (%), all households, option 1, divisions and groups. · tests: unit 4
-- `effective_table(year)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L101)): The survey's own codes mapped to COICOP 2018: from\_code, to\_code, share. · tests: unit 2
-- `exposure(survey, table)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L117)): Per COICOP 2018 division and group: the part of its mapped spending that a split decided. · tests: unit 2
-- `compare(archive, older_year, newer_year, usual, reasons, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L138)): Compare the older year's mapped shares with the newer year's and flag the differences. · tests: unit 1
-- `usual_change(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L169)): Median absolute year-to-year change per code (pp), over the mapped 2016-2023 surveys. · tests: unit 1
-- `cpi_report(archive, con, lags)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L176)): Mean absolute difference (per mille) per division between ELSTAT's CPI weights and our shares. · tests: unit 1
-
-**Tests:** 110 lines with code: run by unit tests 67, by integration tests only 0, imported only 42, no test 1 (lines [193](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/mapping_check.py#L193)).
-
-<details><summary>Test cases that run it: unit 7</summary>
-
-Unit:
-
-- [PY-MAP-010](Tests-pytest#py-map-010) exposure counts only what a split decided
-- [PY-MAP-011](Tests-pytest#py-map-011) each survey's own codes map to COICOP 2018 in one step
-- [PY-MAP-012](Tests-pytest#py-map-012) the reasons for known differences after the mapping are read by year pair and code
-- [PY-MAP-013](Tests-pytest#py-map-013) all households' shares come with standard errors only when replicates are asked for
-- [PY-MAP-014](Tests-pytest#py-map-014) the last year in the old codes, mapped, is compared with the next, and unexplained mapping effects fail it
-- [PY-MAP-015](Tests-pytest#py-map-015) a code's usual yearly change is its median change over the 2016-2023 surveys
-- [PY-MAP-016](Tests-pytest#py-map-016) ELSTAT's CPI weights are compared with our mapped shares of the survey one and two years before
-
-</details>
+- class `Flag` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L48)): A code whose share moved between the two years by more than the thresholds allow.
+  - `from_mapping()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L60)): True when a large enough part of the code's spending was decided by a split (`EXPOSURE`).
+- class `Comparison` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L66)): One older year mapped against the next year, all households, and the codes it flags.
+  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L75)): True when every flag is explained or can't come from the mapping.
+- `explained()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L80)): {"2023-2024": {code: reason}} from the package data file.
+- `all_households(survey, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L88)): code -&gt; share and se (%), all households, option 1, divisions and groups.
+- `effective_table(year)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L101)): The survey's own codes mapped to COICOP 2018: from\_code, to\_code, share.
+- `exposure(survey, table)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L117)): Per COICOP 2018 division and group: the part of its mapped spending that a split decided.
+- `compare(archive, older_year, newer_year, usual, reasons, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L138)): Compare the older year's mapped shares with the newer year's and flag the differences.
+- `usual_change(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L169)): Median absolute year-to-year change per code (pp), over the mapped 2016-2023 surveys.
+- `cpi_report(archive, con, lags)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/mapping_check.py#L176)): Mean absolute difference (per mille) per division between ELSTAT's CPI weights and our shares.
 
 ## `traceconomics.local.puf`
 
-[src/traceconomics/local/puf.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/puf.py)
+[src/traceconomics/local/puf.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/puf.py)
 
 Read one year of ELSTAT's household budget survey public use file (PUF), from the archived download.
 
@@ -655,59 +381,14 @@ The files differ by era, and this module hides that:
   dependent children; 9 other), kept only to compare with ours: in the 2023 file it doesn't match
   the households' own sizes.
 
-- `dataset(year)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/puf.py#L59)): The archive's dataset name for a year's public use file, e.g. `puf-hbs-2024`. · tests: unit 4, integration 5
-- `classification(year)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/puf.py#L64)): The survey's code list: "hbs-gr-2008", "ecoicop1" or "coicop2018". · tests: unit 27, integration 2
-- class `Survey` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/puf.py#L74)): One year of the household budget survey's public use file, as read: households, persons and spending.
-- `read(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/puf.py#L190)): Read one year's public use file from the archive, in memory, into a `Survey`. · tests: integration 5
-
-**Tests:** 141 lines with code: run by unit tests 2, by integration tests only 97, imported only 39, no test 3 (lines [131](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/puf.py#L131), [244](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/puf.py#L244), [246](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/puf.py#L246)).
-
-<details><summary>Test cases that run it: unit 27, integration 6</summary>
-
-Unit:
-
-- [PY-BANDS-004](Tests-pytest#py-bands-004) the bands run archives a standard error for every rate of every series and of the gap
-- [PY-BANDS-005](Tests-pytest#py-bands-005) index years fed by a survey published without its sampling design get no band
-- [PY-CALIB-003](Tests-pytest#py-calib-003) calibration gives each tenure its share, keeps the total, and works column by column
-- [PY-CALIB-004](Tests-pytest#py-calib-004) each bootstrap replicate's weights are calibrated again, as the survey's were
-- [PY-HBS-007](Tests-pytest#py-hbs-007) V2 compares all households every year, and each band where the bands can be rebuilt
-- [PY-HBS-008](Tests-pytest#py-hbs-008) households are banded by size in 2013, and bands that don't fit are refused
-- [PY-HBS-010](Tests-pytest#py-hbs-010) V2 keeps every figure it compares, with ELSTAT's value, ours and the result
-- [PY-HOSP-001](Tests-pytest#py-hosp-001) each household gets its income band's published hospital spending
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-- [PY-MAP-007](Tests-pytest#py-map-007) moving a survey to COICOP 2018 keeps each household's total and adds parents
-- [PY-MAP-008](Tests-pytest#py-map-008) a code with no mapping is refused
-- [PY-MAP-010](Tests-pytest#py-map-010) exposure counts only what a split decided
-- [PY-MAP-013](Tests-pytest#py-map-013) all households' shares come with standard errors only when replicates are asked for
-- [PY-MAP-014](Tests-pytest#py-map-014) the last year in the old codes, mapped, is compared with the next, and unexplained mapping effects fail it
-- [PY-MAP-015](Tests-pytest#py-map-015) a code's usual yearly change is its median change over the 2016-2023 surveys
-- [PY-MAP-016](Tests-pytest#py-map-016) ELSTAT's CPI weights are compared with our mapped shares of the survey one and two years before
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-009](Tests-pytest#py-oetlocal-009) a year whose household types disagree with ELSTAT's stops the weights run
-- [PY-OETLOCAL-010](Tests-pytest#py-oetlocal-010) the income limits get standard errors from the bootstrap when replicates are asked for
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-- [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
-- [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
-- [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
-- [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
-
-Integration:
-
-- [PY-MAP-017](Tests-pytest#py-map-017) the mapping tables are rebuilt from the correspondence, the HICP weights and the surveys
-- [PY-PUF-001](Tests-pytest#py-puf-001) every era's PUF layout reads the same
-- [PY-PUF-002](Tests-pytest#py-puf-002) a total that isn't purchases plus non-monetary spending is refused
-- [PY-PUF-003](Tests-pytest#py-puf-003) a person without a household is refused
-- [PY-PUF-004](Tests-pytest#py-puf-004) a year not in the archive says how to add it
-- [PY-PUF-005](Tests-pytest#py-puf-005) an activity code unknown to that year is refused
-
-</details>
+- `dataset(year)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/puf.py#L59)): The archive's dataset name for a year's public use file, e.g. `puf-hbs-2024`.
+- `classification(year)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/puf.py#L64)): The survey's code list: "hbs-gr-2008", "ecoicop1" or "coicop2018".
+- class `Survey` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/puf.py#L74)): One year of the household budget survey's public use file, as read: households, persons and spending.
+- `read(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/puf.py#L190)): Read one year's public use file from the archive, in memory, into a `Survey`.
 
 ## `traceconomics.local.sensitivity`
 
-[src/traceconomics/local/sensitivity.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/sensitivity.py)
+[src/traceconomics/local/sensitivity.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/sensitivity.py)
 
 What the sensitivity checks share: a survey's group baskets, built the way the weights run builds them.
 
@@ -719,27 +400,11 @@ Only the default basket is built: purchases, imputed rent excluded. The checks m
 the default series move (the headline figures always use the default setting); the other options
 are not measured.
 
-- `baskets_from(year, mapped, groups, wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/sensitivity.py#L25)): {(survey year, grouping, group): Basket} for the wanted (grouping, group) pairs. · tests: unit 7
-
-**Tests:** 16 lines with code: run by unit tests 7, by integration tests only 0, imported only 9, no test 0.
-
-<details><summary>Test cases that run it: unit 7</summary>
-
-Unit:
-
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-- [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
-- [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
-- [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
-- [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
-
-</details>
+- `baskets_from(year, mapped, groups, wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/sensitivity.py#L25)): {(survey year, grouping, group): Basket} for the wanted (grouping, group) pairs.
 
 ## `traceconomics.local.shares`
 
-[src/traceconomics/local/shares.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py)
+[src/traceconomics/local/shares.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py)
 
 Spending shares per group and item: each group's basket.
 
@@ -769,76 +434,18 @@ Which spending (`SPENDING`, the user chooses):
 The sums are matrix products over households, so the same code serves one set of
 weights (the estimate) or many (bootstrap replicates, see `bootstrap`).
 
-- `leaves(codes)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L46)): The finest codes among `codes`, sorted: those no other code starts with (the total, `00`, left out). · tests: unit 44, integration 1
-- `reliability(n)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L52)): The publication tier for a number of reporting households: suppressed, flagged or normal. · tests: unit 23
-- class `Tree` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L58)): The leaves in scope under one imputed-rent option, and every code above them. · tests: unit 23
-  - `build(all_leaves, option)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L67)): The tree for one imputed-rent option: imputed rent dropped under option 1, every parent code added. · tests: unit 23
-- `group_shares(x, weights, tree)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L76)): One group's shares, codes x R, from spending and weights already zero outside the group. · tests: unit 23
-- `basket(survey, spending, option)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L85)): The leaves in scope and households x leaves euros, for one spending concept and imputed-rent option. · tests: unit 23
-- `memberships(groups, groupings)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L104)): (grouping, group, member mask) for every group; households without a group are in none. · tests: unit 23
-- `shares(survey, groups, spending)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L114)): The groups' spending shares as a long table, one row per grouping, group, option and code. · tests: unit 22
-
-**Tests:** 65 lines with code: run by unit tests 40, by integration tests only 0, imported only 24, no test 1 (lines [100](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/shares.py#L100)).
-
-<details><summary>Test cases that run it: unit 45, integration 1</summary>
-
-Unit:
-
-- [PY-BANDS-004](Tests-pytest#py-bands-004) the bands run archives a standard error for every rate of every series and of the gap
-- [PY-BANDS-005](Tests-pytest#py-bands-005) index years fed by a survey published without its sampling design get no band
-- [PY-BOOT-002](Tests-pytest#py-boot-002) the bootstrap agrees with the linearised variance of a share
-- [PY-BOOT-003](Tests-pytest#py-boot-003) errors cover every published share and flag high relative errors
-- [PY-BOOT-004](Tests-pytest#py-boot-004) without areas there are no errors
-- [PY-BOOT-007](Tests-pytest#py-boot-007) income-limit errors are reproducible and shrink with more areas
-- [PY-CALIB-003](Tests-pytest#py-calib-003) calibration gives each tenure its share, keeps the total, and works column by column
-- [PY-CALIB-004](Tests-pytest#py-calib-004) each bootstrap replicate's weights are calibrated again, as the survey's were
-- [PY-GROUPS-006](Tests-pytest#py-groups-006) a household that can't be placed is left out of that grouping only
-- [PY-GROUPS-007](Tests-pytest#py-groups-007) the leaves are the finest spending codes
-- [PY-GROUPS-008](Tests-pytest#py-groups-008) spending shares are plutocratic and add up
-- [PY-GROUPS-009](Tests-pytest#py-groups-009) shares per group count the households that report spending
-- [PY-GROUPS-010](Tests-pytest#py-groups-010) reliability tiers by the number of reporting households
-- [PY-GROUPS-015](Tests-pytest#py-groups-015) shares leave a household that can't be placed out of that grouping only
-- [PY-GROUPS-017](Tests-pytest#py-groups-017) purchases leave out own production; imputed rent comes from all modes
-- [PY-GROUPS-022](Tests-pytest#py-groups-022) the limits table rounds the midpoints to the euro
-- [PY-GROUPS-024](Tests-pytest#py-groups-024) household types are a grouping, and households without persons are left out
-- [PY-GROUPS-025](Tests-pytest#py-groups-025) the types table compares with ELSTAT's type
-- [PY-GROUPS-027](Tests-pytest#py-groups-027) ranking households instead of persons
-- [PY-GROUPS-028](Tests-pytest#py-groups-028) the types table stops when far from ELSTAT's type
-- [PY-GROUPS-029](Tests-pytest#py-groups-029) in 2023, ELSTAT's type is marked unusable, not compared
-- [PY-GROUPS-030](Tests-pytest#py-groups-030) every household lies between its fifth's income limits
-- [PY-GROUPS-031](Tests-pytest#py-groups-031) the rent table gives rent paid in euros a year, by tenure and for all households
-- [PY-HBS-004](Tests-pytest#py-hbs-004) the V2 comparison excuses what a known missing item explains
-- [PY-HBS-005](Tests-pytest#py-hbs-005) the V2 comparison excuses a missing item only in the years it is listed for
-- [PY-HBS-007](Tests-pytest#py-hbs-007) V2 compares all households every year, and each band where the bands can be rebuilt
-- [PY-HBS-010](Tests-pytest#py-hbs-010) V2 keeps every figure it compares, with ELSTAT's value, ours and the result
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-- [PY-MAP-007](Tests-pytest#py-map-007) moving a survey to COICOP 2018 keeps each household's total and adds parents
-- [PY-MAP-008](Tests-pytest#py-map-008) a code with no mapping is refused
-- [PY-MAP-013](Tests-pytest#py-map-013) all households' shares come with standard errors only when replicates are asked for
-- [PY-MAP-014](Tests-pytest#py-map-014) the last year in the old codes, mapped, is compared with the next, and unexplained mapping effects fail it
-- [PY-MAP-015](Tests-pytest#py-map-015) a code's usual yearly change is its median change over the 2016-2023 surveys
-- [PY-MAP-016](Tests-pytest#py-map-016) ELSTAT's CPI weights are compared with our mapped shares of the survey one and two years before
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-009](Tests-pytest#py-oetlocal-009) a year whose household types disagree with ELSTAT's stops the weights run
-- [PY-OETLOCAL-010](Tests-pytest#py-oetlocal-010) the income limits get standard errors from the bootstrap when replicates are asked for
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-- [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
-- [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
-- [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
-- [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
-
-Integration:
-
-- [PY-MAP-017](Tests-pytest#py-map-017) the mapping tables are rebuilt from the correspondence, the HICP weights and the surveys
-
-</details>
+- `leaves(codes)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py#L46)): The finest codes among `codes`, sorted: those no other code starts with (the total, `00`, left out).
+- `reliability(n)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py#L52)): The publication tier for a number of reporting households: suppressed, flagged or normal.
+- class `Tree` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py#L58)): The leaves in scope under one imputed-rent option, and every code above them.
+  - `build(all_leaves, option)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py#L67)): The tree for one imputed-rent option: imputed rent dropped under option 1, every parent code added.
+- `group_shares(x, weights, tree)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py#L76)): One group's shares, codes x R, from spending and weights already zero outside the group.
+- `basket(survey, spending, option)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py#L85)): The leaves in scope and households x leaves euros, for one spending concept and imputed-rent option.
+- `memberships(groups, groupings)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py#L104)): (grouping, group, member mask) for every group; households without a group are in none.
+- `shares(survey, groups, spending)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/shares.py#L114)): The groups' spending shares as a long table, one row per grouping, group, option and code.
 
 ## `traceconomics.local.silc`
 
-[src/traceconomics/local/silc.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/silc.py)
+[src/traceconomics/local/silc.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/silc.py)
 
 EU-SILC public use files: tenure and rent paid, by household and by person.
 
@@ -869,27 +476,15 @@ ELSTAT's description of the 2008 and 2010 files gives as 1 owner, 2 tenant at ma
 data as .xlsb (Excel's binary workbook), read with `pyxlsb`.
 Anything else is refused, never guessed.
 
-- `years(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/silc.py#L70)): {survey year: archive dataset} for every SILC public use file in the archive. · tests: integration 3
-- `read(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/silc.py#L83)): The D, H and R sheets of a year's file, as text, read from the archived 7z in memory. · tests: integration 3
-- `table(sheets, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/silc.py#L129)): One survey year's tenure table from its D, H and R sheets: one row per tenure class. · tests: integration 3
-- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/silc.py#L177)): The hash of the code that shapes the table (the list: `survey_tables`). · tests: integration 1
-- `run(archive, only)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/silc.py#L185)): Build and archive each year's table (every archived SILC year unless `only`); one line of report each. · tests: integration 1
-
-**Tests:** 107 lines with code: run by unit tests 0, by integration tests only 77, imported only 30, no test 0.
-
-<details><summary>Test cases that run it: integration 3</summary>
-
-Integration:
-
-- [PY-SILC-001](Tests-pytest#py-silc-001) the SILC table gives tenure and rent paid by household and person, from the archived file read in memory
-- [PY-SILC-002](Tests-pytest#py-silc-002) the SILC run archives each year's table once, as oet-local
-- [PY-SILC-003](Tests-pytest#py-silc-003) a 2003-2009 file's tenure is read from HH020 with its own codes; an unknown code is refused
-
-</details>
+- `years(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/silc.py#L70)): {survey year: archive dataset} for every SILC public use file in the archive.
+- `read(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/silc.py#L83)): The D, H and R sheets of a year's file, as text, read from the archived 7z in memory.
+- `table(sheets, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/silc.py#L129)): One survey year's tenure table from its D, H and R sheets: one row per tenure class.
+- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/silc.py#L177)): The hash of the code that shapes the table (the list: `survey_tables`).
+- `run(archive, only)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/silc.py#L185)): Build and archive each year's table (every archived SILC year unless `only`); one line of report each.
 
 ## `traceconomics.local.survey_tables`
 
-[src/traceconomics/local/survey_tables.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/survey_tables.py)
+[src/traceconomics/local/survey_tables.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/survey_tables.py)
 
 Our survey tables: their names, where their inputs are found, and the code that shapes them.
 
@@ -906,47 +501,15 @@ read as they are. `tests/test_survey_tables.py` walks the imports of `weights.py
 `silc.py` and fails if a file they reach is neither covered here nor exempted there with its
 reason, so the lists can't fall behind the code.
 
-- `code_text(source)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/survey_tables.py#L85)): A module as the fingerprint reads it: its code alone, without docstrings or comments, in one layout. · tests: unit 5, integration 14
-- `weights_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/survey_tables.py#L115)): sha256 over the code and data files that shape the household budget survey's tables. · tests: unit 3, integration 13
-- `silc_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/survey_tables.py#L120)): sha256 over the code that shapes the EU-SILC tables. · tests: integration 14
-- `mapping_hashes()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/survey_tables.py#L125)): The mapping tables' hashes as the provenance records them (raw bytes, 12 characters). · tests: unit 3, integration 13
-- `archived_tables(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/survey_tables.py#L133)): The newest archived English table 1.03 per survey year. · tests: unit 4, integration 12
-
-**Tests:** 60 lines with code: run by unit tests 25, by integration tests only 1, imported only 34, no test 0.
-
-<details><summary>Test cases that run it: unit 6, integration 14</summary>
-
-Unit:
-
-- [PY-HBS-006](Tests-pytest#py-hbs-006) V2 finds the newest archived English table 1.03 of each survey year
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-- [PY-TABLES-003](Tests-pytest#py-tables-003) a file checked out with Windows line endings gives the same fingerprint
-- [PY-TABLES-004](Tests-pytest#py-tables-004) a code fingerprint changes with the code, not with its docstrings, comments or layout
-
-Integration:
-
-- [PY-INPUTS-001](Tests-pytest#py-inputs-001) tables built by this code from the archive's newest inputs pass
-- [PY-INPUTS-002](Tests-pytest#py-inputs-002) a change to the code that shapes the survey tables makes them stale
-- [PY-INPUTS-003](Tests-pytest#py-inputs-003) rebuilding the EU-SILC table makes the weights calibrated to it stale
-- [PY-INPUTS-004](Tests-pytest#py-inputs-004) stale EU-SILC tables are named first, with the fix that rebuilds both
-- [PY-INPUTS-005](Tests-pytest#py-inputs-005) a newer copy of a survey file makes the tables built from it stale
-- [PY-INPUTS-006](Tests-pytest#py-inputs-006) a newer ELSTAT table 1.03 for the year makes the survey's tables stale
-- [PY-INPUTS-007](Tests-pytest#py-inputs-007) a year whose six tables come from different runs fails
-- [PY-INPUTS-008](Tests-pytest#py-inputs-008) changed mapping tables make the survey's tables stale
-- [PY-INPUTS-009](Tests-pytest#py-inputs-009) an archive with no survey files and no tables passes, with nothing checked
-- [PY-INPUTS-010](Tests-pytest#py-inputs-010) an archived survey file with no tables built from it fails
-- [PY-INPUTS-011](Tests-pytest#py-inputs-011) tables whose provenance names no EU-SILC table are stale
-- [PY-INPUTS-012](Tests-pytest#py-inputs-012) `check inputs` exits 0 and says so when the tables match
-- [PY-INPUTS-013](Tests-pytest#py-inputs-013) `check inputs` exits 1 and prints the fix when the tables are stale
-- [PY-SILC-002](Tests-pytest#py-silc-002) the SILC run archives each year's table once, as oet-local
-
-</details>
+- `code_text(source)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/survey_tables.py#L85)): A module as the fingerprint reads it: its code alone, without docstrings or comments, in one layout.
+- `weights_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/survey_tables.py#L115)): sha256 over the code and data files that shape the household budget survey's tables.
+- `silc_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/survey_tables.py#L120)): sha256 over the code that shapes the EU-SILC tables.
+- `mapping_hashes()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/survey_tables.py#L125)): The mapping tables' hashes as the provenance records them (raw bytes, 12 characters).
+- `archived_tables(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/survey_tables.py#L133)): The newest archived English table 1.03 per survey year.
 
 ## `traceconomics.local.tenure_check`
 
-[src/traceconomics/local/tenure_check.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/tenure_check.py)
+[src/traceconomics/local/tenure_check.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/tenure_check.py)
 
 The tenure check: what calibrating the survey's weights to the census's tenure split changes.
 
@@ -964,28 +527,13 @@ the comparison would be with something else), and the tenure groups' own baskets
 (scaling all members of a group alike leaves its shares as they were). It reads the archive and
 the store and changes nothing.
 
-- `renter_share(weights, tenure)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/tenure_check.py#L38)): Renters' share of the weighted households whose tenure is known. · tests: unit 6
-- `survey_baskets(p, wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/tenure_check.py#L44)): (baskets on ELSTAT's weights, baskets calibrated, the year's note). · tests: unit 4
-- `run(archive, con, groups_wanted, years)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/tenure_check.py#L68)): The change calibrating to the census's tenure split makes to each group's series and baskets. · tests: unit 3
-
-**Tests:** 59 lines with code: run by unit tests 43, by integration tests only 0, imported only 16, no test 0.
-
-<details><summary>Test cases that run it: unit 6</summary>
-
-Unit:
-
-- [PY-CALIB-003](Tests-pytest#py-calib-003) calibration gives each tenure its share, keeps the total, and works column by column
-- [PY-CALIB-004](Tests-pytest#py-calib-004) each bootstrap replicate's weights are calibrated again, as the survey's were
-- [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
-- [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
-- [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
-- [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
-
-</details>
+- `renter_share(weights, tenure)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/tenure_check.py#L38)): Renters' share of the weighted households whose tenure is known.
+- `survey_baskets(p, wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/tenure_check.py#L44)): (baskets on ELSTAT's weights, baskets calibrated, the year's note).
+- `run(archive, con, groups_wanted, years)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/tenure_check.py#L68)): The change calibrating to the census's tenure split makes to each group's series and baskets.
 
 ## `traceconomics.local.v2`
 
-[src/traceconomics/local/v2.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py)
+[src/traceconomics/local/v2.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py)
 
 V2: rebuild ELSTAT's published household spending from the survey microdata.
 
@@ -1008,53 +556,23 @@ Where ELSTAT publishes coefficients of variation for mean purchases per division
 (`data/hbs_published_cvs.toml`), the bootstrap that gives our shares their standard
 errors is run on the same statistic and must give the same values (`cv_check`).
 
-- class `V2Result` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L58)): One year's V2 comparison for one group: the published spending against ours, item by item. · tests: unit 9
-  - `same_households()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L75)): True when the survey's weighted households match the table's, within rounding. · tests: unit 9
-  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L80)): True when the households match and no figure differs (excused items aside). · tests: unit 5
-- class `CVResult` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L86)): One year's coefficients of variation: ELSTAT's published ones against our bootstrap's. · tests: unit 3
-  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L95)): True when every division's CV is within its tolerance of ELSTAT's. · tests: unit 3
-- `published_cvs()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L100)): {year: entry} from the package data file of ELSTAT's published coefficients of variation. · tests: unit 1
-- `cv_check(survey, published, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L108)): Our bootstrap CV (%) of mean purchases per division against ELSTAT's. · tests: unit 2
-- `missing_items()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L129)): {code: [years]} of items the PUF lacks or cuts, from the package data file. · tests: unit 1
-- `uncovered(survey, table, missing)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L137)): The share of all households' purchases that the PUF lacks, and the euros a month per item. · tests: unit 6
-- `bands(survey, table, by)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L168)): Each household's band in the table (aligned with survey.households), from the band labels. · tests: unit 12
-- `compare(survey, table, missing, group, members)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L197)): Compare one column of the table: all households, or one band given its member households. · tests: unit 10
-- `compare_all(survey, table, missing)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L244)): The V2 comparisons for all households, then for each band the year's bands can be rebuilt for. · tests: unit 5
-- `run(archive, years)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L261)): All households for every year, then each band for the years in BANDED. · tests: unit 2
-
-**Tests:** 151 lines with code: run by unit tests 96, by integration tests only 0, imported only 54, no test 1 (lines [215](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/v2.py#L215)).
-
-<details><summary>Test cases that run it: unit 21</summary>
-
-Unit:
-
-- [PY-BOOT-006](Tests-pytest#py-boot-006) the CV check passes on our own values
-- [PY-BOOT-009](Tests-pytest#py-boot-009) the CV check fails far from our values
-- [PY-GROUPS-011](Tests-pytest#py-groups-011) income bands include their top, after rounding to the euro
-- [PY-GROUPS-012](Tests-pytest#py-groups-012) households are placed in size bands
-- [PY-GROUPS-013](Tests-pytest#py-groups-013) a band whose household count differs fails
-- [PY-GROUPS-014](Tests-pytest#py-groups-014) the uncovered share counts absent items whole and cut items in part
-- [PY-GROUPS-026](Tests-pytest#py-groups-026) a wrong band figure fails that band only
-- [PY-GROUPS-032](Tests-pytest#py-groups-032) the spending check table gives each column's household totals, then every figure compared
-- [PY-HBS-004](Tests-pytest#py-hbs-004) the V2 comparison excuses what a known missing item explains
-- [PY-HBS-005](Tests-pytest#py-hbs-005) the V2 comparison excuses a missing item only in the years it is listed for
-- [PY-HBS-007](Tests-pytest#py-hbs-007) V2 compares all households every year, and each band where the bands can be rebuilt
-- [PY-HBS-008](Tests-pytest#py-hbs-008) households are banded by size in 2013, and bands that don't fit are refused
-- [PY-HBS-009](Tests-pytest#py-hbs-009) the published coefficients of variation and the PUF's missing items are on file
-- [PY-HBS-010](Tests-pytest#py-hbs-010) V2 keeps every figure it compares, with ELSTAT's value, ours and the result
-- [PY-HOSP-001](Tests-pytest#py-hosp-001) each household gets its income band's published hospital spending
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-
-</details>
+- class `V2Result` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L58)): One year's V2 comparison for one group: the published spending against ours, item by item.
+  - `same_households()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L75)): True when the survey's weighted households match the table's, within rounding.
+  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L80)): True when the households match and no figure differs (excused items aside).
+- class `CVResult` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L86)): One year's coefficients of variation: ELSTAT's published ones against our bootstrap's.
+  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L95)): True when every division's CV is within its tolerance of ELSTAT's.
+- `published_cvs()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L100)): {year: entry} from the package data file of ELSTAT's published coefficients of variation.
+- `cv_check(survey, published, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L108)): Our bootstrap CV (%) of mean purchases per division against ELSTAT's.
+- `missing_items()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L129)): {code: [years]} of items the PUF lacks or cuts, from the package data file.
+- `uncovered(survey, table, missing)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L137)): The share of all households' purchases that the PUF lacks, and the euros a month per item.
+- `bands(survey, table, by)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L168)): Each household's band in the table (aligned with survey.households), from the band labels.
+- `compare(survey, table, missing, group, members)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L197)): Compare one column of the table: all households, or one band given its member households.
+- `compare_all(survey, table, missing)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L244)): The V2 comparisons for all households, then for each band the year's bands can be rebuilt for.
+- `run(archive, years)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/v2.py#L261)): All households for every year, then each band for the years in BANDED.
 
 ## `traceconomics.local.weights`
 
-[src/traceconomics/local/weights.py](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py)
+[src/traceconomics/local/weights.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py)
 
 The whole run for one survey year: archived microdata -&gt; weights table -&gt; archive (source `oet-local`).
 
@@ -1097,43 +615,13 @@ used for computation, priced at the parent level.
 The files hold no run date, so rerunning with the same inputs and code gives the same bytes and
 the archive keeps a single copy.
 
-- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L150)): sha256 over the code and data files that shape the result (the list: `survey_tables`). · tests: unit 3
-- class `Prepared` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L160)): One survey ready for the groups' shares: as read, and with its weights calibrated. · tests: unit 3
-  - `recalibrate(w)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L171)): The same calibration applied to other weights (bootstrap replicates). · tests: unit 3
-- `prepare(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L176)): One survey year read and calibrated to its tenure target, with its groups and its COICOP 2018 mapping. · tests: unit 12
-- `build(archive, year, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L186)): (weights, groups, limits, household types, rent, spending check, provenance) for one survey year. · tests: unit 3
-- `types_table(survey, groups, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L295)): Our household types next to ELSTAT's own. · tests: unit 7
-- `rent_table(survey, groups, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L337)): Rent paid for the main home, by tenure and for all households. · tests: unit 4
-- `spending_table(results, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L366)): V2's comparison as a table, with a row of household totals per column and every item compared. · tests: unit 4
-- `limits_table(survey, year, replicates, source_version, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L405)): The limits between the default grouping's parts, rounded to the euro (half to even). · tests: unit 5
-- `run(archive, years, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8eb9621537ef23366478bcab70608c4ce56f74e5/src/traceconomics/local/weights.py#L441)): Build and archive each year; return one line of report per year. · tests: unit 3
-
-**Tests:** 157 lines with code: run by unit tests 103, by integration tests only 0, imported only 54, no test 0.
-
-<details><summary>Test cases that run it: unit 21</summary>
-
-Unit:
-
-- [PY-BANDS-004](Tests-pytest#py-bands-004) the bands run archives a standard error for every rate of every series and of the gap
-- [PY-BANDS-005](Tests-pytest#py-bands-005) index years fed by a survey published without its sampling design get no band
-- [PY-GROUPS-022](Tests-pytest#py-groups-022) the limits table rounds the midpoints to the euro
-- [PY-GROUPS-025](Tests-pytest#py-groups-025) the types table compares with ELSTAT's type
-- [PY-GROUPS-028](Tests-pytest#py-groups-028) the types table stops when far from ELSTAT's type
-- [PY-GROUPS-029](Tests-pytest#py-groups-029) in 2023, ELSTAT's type is marked unusable, not compared
-- [PY-GROUPS-031](Tests-pytest#py-groups-031) the rent table gives rent paid in euros a year, by tenure and for all households
-- [PY-GROUPS-032](Tests-pytest#py-groups-032) the spending check table gives each column's household totals, then every figure compared
-- [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
-- [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
-- [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
-- [PY-OETLOCAL-005](Tests-pytest#py-oetlocal-005) the CSV writes small counts as text and is repeatable
-- [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
-- [PY-OETLOCAL-009](Tests-pytest#py-oetlocal-009) a year whose household types disagree with ELSTAT's stops the weights run
-- [PY-OETLOCAL-010](Tests-pytest#py-oetlocal-010) the income limits get standard errors from the bootstrap when replicates are asked for
-- [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
-- [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
-- [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
-- [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
-- [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
-- [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
-
-</details>
+- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L150)): sha256 over the code and data files that shape the result (the list: `survey_tables`).
+- class `Prepared` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L160)): One survey ready for the groups' shares: as read, and with its weights calibrated.
+  - `recalibrate(w)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L171)): The same calibration applied to other weights (bootstrap replicates).
+- `prepare(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L176)): One survey year read and calibrated to its tenure target, with its groups and its COICOP 2018 mapping.
+- `build(archive, year, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L186)): (weights, groups, limits, household types, rent, spending check, provenance) for one survey year.
+- `types_table(survey, groups, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L295)): Our household types next to ELSTAT's own.
+- `rent_table(survey, groups, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L337)): Rent paid for the main home, by tenure and for all households.
+- `spending_table(results, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L366)): V2's comparison as a table, with a row of household totals per column and every item compared.
+- `limits_table(survey, year, replicates, source_version, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L405)): The limits between the default grouping's parts, rounded to the euro (half to even).
+- `run(archive, years, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/local/weights.py#L441)): Build and archive each year; return one line of report per year.

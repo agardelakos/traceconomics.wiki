@@ -6,6 +6,7 @@
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-26 20:30 | ✓ passed | [`8b0b281`](https://github.com/agardelakos/traceconomics/commit/8b0b281c4658cd12a7ec01a7391719739468aaba)  | 2382 | 0 | 0 | 168 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/45889773181) |
 | 2026-11-26 17:13 | ✓ passed | [`8eb9621`](https://github.com/agardelakos/traceconomics/commit/8eb9621537ef23366478bcab70608c4ce56f74e5)  | 2364 | 0 | 0 | 179 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/45863690924) |
 | 2026-11-26 15:38 | ✓ passed | [`ef34ba8`](https://github.com/agardelakos/traceconomics/commit/ef34ba8cad251c5ee1643aad13a9e541ecb5f3c6)  | 2357 | 0 | 0 | 179 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/45848628753) |
 | 2026-11-26 08:52 | ✓ passed | [`e0ba57c`](https://github.com/agardelakos/traceconomics/commit/e0ba57c03878204ef928e25e789a493ddcbe70ca)  | 2320 | 0 | 0 | 178 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/45784738145) |
@@ -35,7 +36,6 @@
 | 2026-11-10 21:54 | ✓ passed | [`2e7dd09`](https://github.com/agardelakos/traceconomics/commit/2e7dd094fcac18eeb1c3a7fed447666d698cd16c)  | 1908 | 0 | 0 | 101 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/42908071307) |
 | 2026-11-10 21:46 | ✓ passed | [`dc0af94`](https://github.com/agardelakos/traceconomics/commit/dc0af94080b484644f3807505e20d90e2c5a221d)  | 1890 | 0 | 0 | 100 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/42906639486) |
 | 2026-11-10 17:32 | ✓ passed | [`ff19ac1`](https://github.com/agardelakos/traceconomics/commit/ff19ac17e8301b8bdbce3c019909b34524ada46f)  | 1887 | 0 | 0 | 100 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/42864694078) |
-| 2026-11-10 16:57 | ✓ passed | [`bd9bab0`](https://github.com/agardelakos/traceconomics/commit/bd9bab0d7aeffe8f2cbc8feae06b8f88b6d9afa6)  | 1884 | 0 | 0 | 98 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/42858658589) |
 
 ## Release: full browser suite, before upload
 

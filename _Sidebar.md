@@ -3,12 +3,11 @@
 - [Home](Home)
 - [Price index methods](Price-index-methods)
 - [Household group methods](Household-group-methods)
-- [Future](Future)
+- [Consistency checks methods](Consistency-checks-methods)
 - [The site](https://traceconomics.com)
 
 **Engineering**
 
-- [CONTRIBUTING.md](https://github.com/agardelakos/traceconomics/blob/main/CONTRIBUTING.md)
 - [Architecture](Architecture)
 - [Design principles](Design-principles)
 - [Site patterns](Site-patterns)
@@ -33,7 +32,7 @@
 **Harness engineering**
 
 - [Harness engineering](Harness-engineering)
-- [Rules and their guards](Rules-and-their-guards)
+- [Rules: guides and sensors](Rules-guides-and-sensors)
 - [Checks](Checks)
 - [Ratchets and docs as code](Ratchets-and-docs-as-code)
 
@@ -59,7 +58,18 @@
 - [Mutation testing](Tests-Mutation)
   <!-- showcase:end -->
   <!-- codemap:start -->
-- [Code map](Code#the-map)
-  - [Overview](Code#the-map)
-  - [Front end (site)](Code-site)
+- [Code map](Code-map)
+  - [Top-level modules](Code-map-top-level)
+  - [archive](Code-map-archive)
+  - [data](Code-map-data)
+  - [engine](Code-map-engine)
+  - [export](Code-map-export)
+  - [local](Code-map-local)
+  - [module1](Code-map-module1)
+  - [module5](Code-map-module5)
+  - [references](Code-map-references)
+  - [sources](Code-map-sources)
+  - [store](Code-map-store)
+  - [validate](Code-map-validate)
+  - [Front end (site)](Code-map-site)
   <!-- codemap:end -->
