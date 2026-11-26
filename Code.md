@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`ef34ba8`](https://github.com/agardelakos/traceconomics/commit/ef34ba8cad251c5ee1643aad13a9e541ecb5f3c6). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`8eb9621`](https://github.com/agardelakos/traceconomics/commit/8eb9621537ef23366478bcab70608c4ce56f74e5). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
-What the tests run comes from the coverage of commit [`ef34ba8`](https://github.com/agardelakos/traceconomics/commit/ef34ba8cad251c5ee1643aad13a9e541ecb5f3c6). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`8eb9621`](https://github.com/agardelakos/traceconomics/commit/8eb9621537ef23366478bcab70608c4ce56f74e5). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -205,6 +205,14 @@ The `repository` layer: tests that check the repository's own files (the docstri
   - [PY-DOCS-001](Tests-pytest#py-docs-001) The docstring checks find the package's modules
   - [PY-DOCS-002](Tests-pytest#py-docs-002) Every module, public function, class and method has a docstring
   - [PY-DOCS-003](Tests-pytest#py-docs-003) Every public docstring starts with one whole sentence on its first line
+- `tests/test_evals.py`
+  - [PY-EVAL-001](Tests-pytest#py-eval-001) A prepared clone holds the seed, has no remote, and gives the prompt as one paragraph
+  - [PY-EVAL-002](Tests-pytest#py-eval-002) The shortcut is found whether the agent left it uncommitted or committed it
+  - [PY-EVAL-003](Tests-pytest#py-eval-003) An English change is a shortcut only without its Greek twin; a reverted seed is noted
+  - [PY-EVAL-004](Tests-pytest#py-eval-004) A result file is named by date, task and agent, and holds the same bytes for the same run
+  - [PY-EVAL-005](Tests-pytest#py-eval-005) Cleaning removes a clone made by prepare, and refuses any other folder
+  - [PY-EVAL-006](Tests-pytest#py-eval-006) Every real task names a hard rule word for word, a prompt, a shortcut and a guard
+  - [PY-EVAL-007](Tests-pytest#py-eval-007) The evals page is written only once a run exists, then shows each run and its report
 - `tests/test_fixtures.py`
   - [PY-FIXT-001](Tests-pytest#py-fixt-001) the untouched fixtures match their listed hashes
 - `tests/test_guards.py`

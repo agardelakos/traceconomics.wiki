@@ -52,6 +52,7 @@
 **Testing showcase**
 
 - [Testing showcase](Testing-showcase)
+- [Agent evals](Agent-evals)
   <!-- showcase:start -->
 - [Selenium cases](Tests-Selenium)
 - [Runs](Tests-Runs)
