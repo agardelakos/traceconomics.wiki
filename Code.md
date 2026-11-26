@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`e0ba57c`](https://github.com/agardelakos/traceconomics/commit/e0ba57c03878204ef928e25e789a493ddcbe70ca). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
-What the tests run comes from the coverage of commit [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`e0ba57c`](https://github.com/agardelakos/traceconomics/commit/e0ba57c03878204ef928e25e789a493ddcbe70ca). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 

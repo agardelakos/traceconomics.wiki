@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28).
+Made from commit [`e0ba57c`](https://github.com/agardelakos/traceconomics/commit/e0ba57c03878204ef928e25e789a493ddcbe70ca).
 
-What the tests run comes from the coverage of commit [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`e0ba57c`](https://github.com/agardelakos/traceconomics/commit/e0ba57c03878204ef928e25e789a493ddcbe70ca). A test that runs a line doesn't always check it.
 
 [Code reference](Code) · [`traceconomics.module1`](#traceconomicsmodule1) · [`traceconomics.module1.attribution`](#traceconomicsmodule1attribution) · [`traceconomics.module1.availability`](#traceconomicsmodule1availability) · [`traceconomics.module1.benchmarks`](#traceconomicsmodule1benchmarks) · [`traceconomics.module1.checks`](#traceconomicsmodule1checks) · [`traceconomics.module1.combinations`](#traceconomicsmodule1combinations) · [`traceconomics.module1.combos_check`](#traceconomicsmodule1combos_check) · [`traceconomics.module1.contributions`](#traceconomicsmodule1contributions) · [`traceconomics.module1.index`](#traceconomicsmodule1index) · [`traceconomics.module1.originals`](#traceconomicsmodule1originals) · [`traceconomics.module1.output`](#traceconomicsmodule1output) · [`traceconomics.module1.prices`](#traceconomicsmodule1prices) · [`traceconomics.module1.schedule`](#traceconomicsmodule1schedule) · [`traceconomics.module1.weights_check`](#traceconomicsmodule1weights_check) · [`traceconomics.module1.weights_used`](#traceconomicsmodule1weights_used)
 
@@ -29,7 +29,7 @@ What the tests run comes from the coverage of commit [`49697ab`](https://github.
 
 ## `traceconomics.module1`
 
-[src/traceconomics/module1/__init__.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/__init__.py)
+[src/traceconomics/module1/__init__.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/__init__.py)
 
 Module 1: inflation by household group, built from the store and the local weights.
 
@@ -37,7 +37,7 @@ _No lines with code._
 
 ## `traceconomics.module1.attribution`
 
-[src/traceconomics/module1/attribution.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/attribution.py)
+[src/traceconomics/module1/attribution.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/attribution.py)
 
 V5: our default series against Bruegel's, one setting at a time (tier C: report and explain).
 
@@ -56,12 +56,12 @@ B1 -&gt; O3 is the weights themselves: Eurostat's published quintile structure a
 shares for the same survey (and the classification's change from ECOICOP v1 to COICOP 2018,
 which can't be separated from it). Each other step changes one setting.
 
-- `at_level(baskets, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/attribution.py#L37)): The same baskets keeping only the codes with `digits` digits (shares and reliability), not rescaled. · tests: unit 2
-- `gap(q1, q5)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/attribution.py#L48)): Q1's annual-average rate minus Q5's, for each year in YEARS both series cover. · tests: unit 1
-- `v5_bruegel(con, archive)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/attribution.py#L54)): Bruegel's Q1-Q5 gap against ours, one setting at a time: {rung: {year: gap in pp}}. · tests: unit 2
-- `v5_kepe(con, archive)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/attribution.py#L113)): Our default against KEPE (P20 - R20 gap), one setting at a time. · tests: unit 1
+- `at_level(baskets, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/attribution.py#L37)): The same baskets keeping only the codes with `digits` digits (shares and reliability), not rescaled. · tests: unit 2
+- `gap(q1, q5)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/attribution.py#L48)): Q1's annual-average rate minus Q5's, for each year in YEARS both series cover. · tests: unit 1
+- `v5_bruegel(con, archive)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/attribution.py#L54)): Bruegel's Q1-Q5 gap against ours, one setting at a time: {rung: {year: gap in pp}}. · tests: unit 2
+- `v5_kepe(con, archive)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/attribution.py#L113)): Our default against KEPE (P20 - R20 gap), one setting at a time. · tests: unit 1
 
-**Tests:** 68 lines with code: run by unit tests 52, by integration tests only 0, imported only 15, no test 1 (lines [34](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/attribution.py#L34)).
+**Tests:** 68 lines with code: run by unit tests 52, by integration tests only 0, imported only 15, no test 1 (lines [34](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/attribution.py#L34)).
 
 <details><summary>Test cases that run it: unit 4</summary>
 
@@ -76,7 +76,7 @@ Unit:
 
 ## `traceconomics.module1.availability`
 
-[src/traceconomics/module1/availability.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/availability.py)
+[src/traceconomics/module1/availability.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/availability.py)
 
 Which periods each option covers, what is greyed out and why: built from the series themselves.
 
@@ -92,12 +92,12 @@ series      per combination and group: periods, the survey behind each year's we
             the periods that carry a footnote
 ```
 
-- class `Summary` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/availability.py#L66)): What the table needs from one series (the series itself isn't kept). · tests: unit 2, integration 7
-  - `of(s)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/availability.py#L79)): The summary of one series: its setting, periods, surveys and footnotes. · tests: unit 2, integration 7
-- `footnotes(m)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/availability.py#L96)): The footnotes a series carries: hospital services left out, the lockdown survey, first estimates. · tests: unit 2, integration 7
-- `build(summaries)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/availability.py#L136)): The availability table from every series' summary: periods, options, fixed values, identical pairs, series. · tests: unit 2, integration 7
-- `identical(summaries)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/availability.py#L218)): The pairs of combinations that must agree by construction. · tests: unit 2, integration 7
-- `write(folder, table)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/availability.py#L239)): Write the table to `availability.json` and its options to `availability.csv` in `folder`; returns both. · tests: unit 1, integration 7
+- class `Summary` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/availability.py#L66)): What the table needs from one series (the series itself isn't kept). · tests: unit 2, integration 7
+  - `of(s)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/availability.py#L79)): The summary of one series: its setting, periods, surveys and footnotes. · tests: unit 2, integration 7
+- `footnotes(m)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/availability.py#L96)): The footnotes a series carries: hospital services left out, the lockdown survey, first estimates. · tests: unit 2, integration 7
+- `build(summaries)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/availability.py#L136)): The availability table from every series' summary: periods, options, fixed values, identical pairs, series. · tests: unit 2, integration 7
+- `identical(summaries)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/availability.py#L218)): The pairs of combinations that must agree by construction. · tests: unit 2, integration 7
+- `write(folder, table)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/availability.py#L239)): Write the table to `availability.json` and its options to `availability.csv` in `folder`; returns both. · tests: unit 1, integration 7
 
 **Tests:** 108 lines with code: run by unit tests 75, by integration tests only 2, imported only 31, no test 0.
 
@@ -122,7 +122,7 @@ Integration:
 
 ## `traceconomics.module1.benchmarks`
 
-[src/traceconomics/module1/benchmarks.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py)
+[src/traceconomics/module1/benchmarks.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py)
 
 Other studies' Greek series, rebuilt with their own settings (V4).
 
@@ -140,20 +140,20 @@ Margins (tier B): monthly rates within 0.2 percentage points; annual averages 0.
 rate was built on provisional data: it is listed, not compared (September 2024, Bruegel's last
 month, used the flash estimate).
 
-- `hbs_structure(archive, wave, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L38)): {quintile: {3-digit code: per mille}} from the archived hbs\_str\_t223. · tests: unit 5
-- `bruegel_published(archive, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L57)): {"QU1"|"QU5"|"TOTAL"|"HICP": {"YYYY-MM": rate}} from Bruegel's figure 1 data. · tests: unit 4
-- class `V4Result` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L77)): One V4 comparison: months compared, the worst monthly gap, and the annual averages, ours and theirs. · tests: unit 2
-  - `worst_month_gap()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L87)): The largest monthly gap in percentage points; 0 when no month was compared. · tests: unit 2
-  - `worst_annual_gap()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L92)): The largest annual-average gap in percentage points; 0 when no year was complete. · tests: unit 2
-  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L97)): True when both the monthly and the annual-average gaps are within their limits. · tests: unit 2
-- `bruegel_rebuild(con, archive, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L102)): {"QU1"|"QU5": {period: rate}}: Bruegel's method with Bruegel's inputs. · tests: unit 2
-- `v4_bruegel(con, archive, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L133)): Our rebuild of Bruegel's Q1 and Q5 against its published rates, one V4Result per quintile. · tests: unit 1
-- `kepe_published()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L172)): KEPE's 2025 study's published figures, read from the package data file `benchmarks_gr.toml`. · tests: unit 3
-- `kepe_rule(years, surveys, release_dates)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L183)): KEPE's timing: the same year's survey for 2016-2022, ELSTAT's rule (survey y-2) after. · tests: unit 1
-- `divisions_only(baskets)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L196)): The same baskets cut to the 2-digit divisions (KEPE prices the 12 divisions). · tests: unit 3
-- `v4_kepe(con)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L208)): KEPE's settings, with the two it doesn't state tested both ways. · tests: unit 1
+- `hbs_structure(archive, wave, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L38)): {quintile: {3-digit code: per mille}} from the archived hbs\_str\_t223. · tests: unit 5
+- `bruegel_published(archive, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L57)): {"QU1"|"QU5"|"TOTAL"|"HICP": {"YYYY-MM": rate}} from Bruegel's figure 1 data. · tests: unit 4
+- class `V4Result` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L77)): One V4 comparison: months compared, the worst monthly gap, and the annual averages, ours and theirs. · tests: unit 2
+  - `worst_month_gap()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L87)): The largest monthly gap in percentage points; 0 when no month was compared. · tests: unit 2
+  - `worst_annual_gap()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L92)): The largest annual-average gap in percentage points; 0 when no year was complete. · tests: unit 2
+  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L97)): True when both the monthly and the annual-average gaps are within their limits. · tests: unit 2
+- `bruegel_rebuild(con, archive, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L102)): {"QU1"|"QU5": {period: rate}}: Bruegel's method with Bruegel's inputs. · tests: unit 2
+- `v4_bruegel(con, archive, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L133)): Our rebuild of Bruegel's Q1 and Q5 against its published rates, one V4Result per quintile. · tests: unit 1
+- `kepe_published()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L172)): KEPE's 2025 study's published figures, read from the package data file `benchmarks_gr.toml`. · tests: unit 3
+- `kepe_rule(years, surveys, release_dates)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L183)): KEPE's timing: the same year's survey for 2016-2022, ELSTAT's rule (survey y-2) after. · tests: unit 1
+- `divisions_only(baskets)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L196)): The same baskets cut to the 2-digit divisions (KEPE prices the 12 divisions). · tests: unit 3
+- `v4_kepe(con)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L208)): KEPE's settings, with the two it doesn't state tested both ways. · tests: unit 1
 
-**Tests:** 137 lines with code: run by unit tests 103, by integration tests only 0, imported only 33, no test 1 (lines [191](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/benchmarks.py#L191)).
+**Tests:** 137 lines with code: run by unit tests 103, by integration tests only 0, imported only 33, no test 1 (lines [191](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/benchmarks.py#L191)).
 
 <details><summary>Test cases that run it: unit 12</summary>
 
@@ -176,7 +176,7 @@ Unit:
 
 ## `traceconomics.module1.checks`
 
-[src/traceconomics/module1/checks.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py)
+[src/traceconomics/module1/checks.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py)
 
 Checks of module 1 against the official CPI (V3).
 
@@ -193,14 +193,14 @@ L2  the same with our timing rule (Rule N: survey y-1): L2 - L1 is the timing ru
 Annual-average rates; a year where L1 differs from L0 by more than REPORT\_PP is listed for an
 explanation. Report only: no pass or fail (the margin is tier C).
 
-- class `V3Row` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py#L53)): One year of the V3 ladder: the official CPI's annual-average rate and our L1 and L2 rates. · tests: unit 1
-  - `weights_effect()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py#L62)): L1 minus the official rate: the effect of the weights data, in percentage points. · tests: unit 1
-  - `timing_effect()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py#L67)): L2 minus L1: the effect of the timing rule, in percentage points. · tests: unit 1
-- `v3(con, archive, spending)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py#L72)): The V3 ladder, one row for each year after FIRST\_L1 that has the official, L1 and L2 rates. · tests: unit 1
-- class `V6Result` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py#L99)): The V6 result: contributions compared, how many are equal at two decimals, and the largest gap.
-- `v6(con, archive, first_year, last_year)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py#L107)): Rebuild Eurostat's euro-area division contributions to the annual HICP rate with our `ribe` code. · tests: unit 2
-- `v_prices(con, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py#L184)): Per year: how far apart the CPI's and the HICP's annual rates are for the same item code. · tests: unit 1
-- `seam(con, archive)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/checks.py#L232)): {group: (Jan-to-Dec 2010 movement with the original prices, with the re-issued ones)}, in %. · tests: unit 1
+- class `V3Row` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py#L53)): One year of the V3 ladder: the official CPI's annual-average rate and our L1 and L2 rates. · tests: unit 1
+  - `weights_effect()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py#L62)): L1 minus the official rate: the effect of the weights data, in percentage points. · tests: unit 1
+  - `timing_effect()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py#L67)): L2 minus L1: the effect of the timing rule, in percentage points. · tests: unit 1
+- `v3(con, archive, spending)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py#L72)): The V3 ladder, one row for each year after FIRST\_L1 that has the official, L1 and L2 rates. · tests: unit 1
+- class `V6Result` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py#L99)): The V6 result: contributions compared, how many are equal at two decimals, and the largest gap.
+- `v6(con, archive, first_year, last_year)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py#L107)): Rebuild Eurostat's euro-area division contributions to the annual HICP rate with our `ribe` code. · tests: unit 2
+- `v_prices(con, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py#L184)): Per year: how far apart the CPI's and the HICP's annual rates are for the same item code. · tests: unit 1
+- `seam(con, archive)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/checks.py#L232)): {group: (Jan-to-Dec 2010 movement with the original prices, with the re-issued ones)}, in %. · tests: unit 1
 
 **Tests:** 133 lines with code: run by unit tests 103, by integration tests only 0, imported only 30, no test 0.
 
@@ -218,7 +218,7 @@ Unit:
 
 ## `traceconomics.module1.combinations`
 
-[src/traceconomics/module1/combinations.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combinations.py)
+[src/traceconomics/module1/combinations.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combinations.py)
 
 Every combination of module 1's user options, and the table saying which are available when.
 
@@ -239,11 +239,11 @@ Every combination is computed on its own, even where two must come out the same 
 tutoring options before 2026): the checks then confirm that they do, which catches an option
 passed to the wrong place.
 
-- `settings()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combinations.py#L42)): All 48 settings, the default first. · tests: unit 3, integration 3
-- `label(setting)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combinations.py#L50)): The setting's option values joined with "/", in the order of OPTIONS (e.g. "purchases/excluded/cpi/N/priced"). · tests: unit 5, integration 1
-- `iterate(con, archive, *, when, only, groups, blocks, baskets)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combinations.py#L55)): (setting, its series, {price source: blocks}) for every setting in `only`, one at a time. · tests: unit 1, integration 3
+- `settings()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combinations.py#L42)): All 48 settings, the default first. · tests: unit 3, integration 3
+- `label(setting)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combinations.py#L50)): The setting's option values joined with "/", in the order of OPTIONS (e.g. "purchases/excluded/cpi/N/priced"). · tests: unit 5, integration 1
+- `iterate(con, archive, *, when, only, groups, blocks, baskets)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combinations.py#L55)): (setting, its series, {price source: blocks}) for every setting in `only`, one at a time. · tests: unit 1, integration 3
 
-**Tests:** 30 lines with code: run by unit tests 20, by integration tests only 8, imported only 0, no test 2 (lines [65](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combinations.py#L65), [70](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combinations.py#L70)).
+**Tests:** 30 lines with code: run by unit tests 20, by integration tests only 8, imported only 0, no test 2 (lines [65](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combinations.py#L65), [70](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combinations.py#L70)).
 
 <details><summary>Test cases that run it: unit 5, integration 4</summary>
 
@@ -266,7 +266,7 @@ Integration:
 
 ## `traceconomics.module1.combos_check`
 
-[src/traceconomics/module1/combos_check.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py)
+[src/traceconomics/module1/combos_check.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py)
 
 Checks on every combination of the options, read from the written files.
 
@@ -283,16 +283,16 @@ Reports (no pass or fail): what each option changes, for the method's explanatio
   - imputed rent: its weight and what keeping it changes (`rent`);
   - tutoring: 2026 under both options, and each group's 2024 split (`tutoring`).
 
-- `tutoring_identity(con)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L54)): Whether the two tutoring options give the same rows in every table before 2026, as (passed, message). · tests: integration 3
-- `baseline_identity(con, baseline)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L67)): The default combination against an earlier build of it (which may hold fewer groups). · tests: integration 2
-- `contribution_identity(con)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L87)): Whether each series' division contributions add up to its annual rate, as (passed, message). · tests: integration 3
-- `availability_identity(con, folder)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L103)): Whether the series written and the series in `availability.json` are the same, as (passed, message). · tests: integration 4
-- `identities(folder, baseline)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L130)): Every strict identity on the written files, as (name, passed, message). · tests: integration 3
-- `where(**changes)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L171)): A SQL condition selecting the default combination, with the options in `changes` replaced. · tests: integration 7
-- `source(folder)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L176)): All households and the B gap, annual averages: CPI against HICP prices, same weights. · tests: integration 1
-- `timing(folder, grouping)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L191)): The Q1-Q5 annual-average gap of one grouping under rules N, F and U: {year: {rule: gap}}. · tests: integration 1
-- `rent(folder)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L205)): Per group: the imputed-rent weight (2025, option kept) and the change in annual-average rates. · tests: integration 3
-- `tutoring(folder, period)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/combos_check.py#L233)): Per group (grouping B and all households): the annual rate in the newest month under both options. · tests: integration 1
+- `tutoring_identity(con)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L54)): Whether the two tutoring options give the same rows in every table before 2026, as (passed, message). · tests: integration 3
+- `baseline_identity(con, baseline)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L67)): The default combination against an earlier build of it (which may hold fewer groups). · tests: integration 2
+- `contribution_identity(con)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L87)): Whether each series' division contributions add up to its annual rate, as (passed, message). · tests: integration 3
+- `availability_identity(con, folder)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L103)): Whether the series written and the series in `availability.json` are the same, as (passed, message). · tests: integration 4
+- `identities(folder, baseline)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L130)): Every strict identity on the written files, as (name, passed, message). · tests: integration 3
+- `where(**changes)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L171)): A SQL condition selecting the default combination, with the options in `changes` replaced. · tests: integration 7
+- `source(folder)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L176)): All households and the B gap, annual averages: CPI against HICP prices, same weights. · tests: integration 1
+- `timing(folder, grouping)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L191)): The Q1-Q5 annual-average gap of one grouping under rules N, F and U: {year: {rule: gap}}. · tests: integration 1
+- `rent(folder)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L205)): Per group: the imputed-rent weight (2025, option kept) and the change in annual-average rates. · tests: integration 3
+- `tutoring(folder, period)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/combos_check.py#L233)): Per group (grouping B and all households): the annual rate in the newest month under both options. · tests: integration 1
 
 **Tests:** 98 lines with code: run by unit tests 0, by integration tests only 75, imported only 23, no test 0.
 
@@ -315,7 +315,7 @@ Integration:
 
 ## `traceconomics.module1.contributions`
 
-[src/traceconomics/module1/contributions.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/contributions.py)
+[src/traceconomics/module1/contributions.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/contributions.py)
 
 How much each division adds to a group's annual rate: Eurostat's additive (Ribe) contributions.
 
@@ -334,8 +334,8 @@ they are computed from unrounded data and shown with two decimals, as Eurostat d
 Sub-indices are the group's own, not the CPI's published division indices: only the group's own
 weights and leaves make the parts add up to the group's rate.
 
-- `division_links(series, blocks, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/contributions.py#L23)): {year: {division: {"w": weight, "links": {period: link to Dec of year-1}}}}. · tests: unit 3, integration 7
-- `ribe(series, blocks, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/contributions.py#L44)): {period: {division: contribution in percentage points}} for every month with an annual rate. · tests: unit 3, integration 7
+- `division_links(series, blocks, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/contributions.py#L23)): {year: {division: {"w": weight, "links": {period: link to Dec of year-1}}}}. · tests: unit 3, integration 7
+- `ribe(series, blocks, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/contributions.py#L44)): {period: {division: contribution in percentage points}} for every month with an annual rate. · tests: unit 3, integration 7
 
 **Tests:** 48 lines with code: run by unit tests 43, by integration tests only 0, imported only 5, no test 0.
 
@@ -361,7 +361,7 @@ Integration:
 
 ## `traceconomics.module1.index`
 
-[src/traceconomics/module1/index.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/index.py)
+[src/traceconomics/module1/index.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/index.py)
 
 Module 1: each group's inflation, from the weights it uses and the CPI's item indices.
 
@@ -374,13 +374,13 @@ shown with one decimal, as Eurostat does (HICP Methodological Manual 2024, secti
 Every item must be priced in every month: a group whose coverage falls below 1 fails the run,
 rather than quietly rescaling.
 
-- class `Series` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/index.py#L51)): One group's series under one setting: the weights schedule, the weights used, the chain and the index. · tests: unit 8, integration 7
-  - `index_unit()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/index.py#L67)): I25 for 2025 = 100; a series ending before 2025 is on its last complete year. · tests: unit 3, integration 7
-  - `rates()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/index.py#L71)): period -&gt; {"annual": ..., "monthly": ...}, from the published index (one decimal shown later). · tests: unit 6, integration 7
-  - `annual_average_rates()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/index.py#L79)): {year: rate}: the change in the published index's annual average, where both years are complete. · tests: unit 5, integration 7
-- `build(con, grouping, group, *, spending, when, blocks, baskets, rule, first_year, options)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/index.py#L85)): One group's series. · tests: unit 14, integration 10
-- `price_blocks(con, archive, when)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/index.py#L146)): The default prices: ELSTAT's re-issued table 07 from 2011, its original tables for 2008-2010. · tests: unit 1
-- `build_all(con, archive, *, spending, groups, when)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/index.py#L156)): The series of every published group (or `groups`) under the default options, for one spending definition. · tests: unit 1
+- class `Series` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/index.py#L51)): One group's series under one setting: the weights schedule, the weights used, the chain and the index. · tests: unit 8, integration 7
+  - `index_unit()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/index.py#L67)): I25 for 2025 = 100; a series ending before 2025 is on its last complete year. · tests: unit 3, integration 7
+  - `rates()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/index.py#L71)): period -&gt; {"annual": ..., "monthly": ...}, from the published index (one decimal shown later). · tests: unit 6, integration 7
+  - `annual_average_rates()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/index.py#L79)): {year: rate}: the change in the published index's annual average, where both years are complete. · tests: unit 5, integration 7
+- `build(con, grouping, group, *, spending, when, blocks, baskets, rule, first_year, options)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/index.py#L85)): One group's series. · tests: unit 14, integration 10
+- `price_blocks(con, archive, when)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/index.py#L146)): The default prices: ELSTAT's re-issued table 07 from 2011, its original tables for 2008-2010. · tests: unit 1
+- `build_all(con, archive, *, spending, groups, when)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/index.py#L156)): The series of every published group (or `groups`) under the default options, for one spending definition. · tests: unit 1
 
 **Tests:** 72 lines with code: run by unit tests 38, by integration tests only 0, imported only 34, no test 0.
 
@@ -424,7 +424,7 @@ Integration:
 
 ## `traceconomics.module1.originals`
 
-[src/traceconomics/module1/originals.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/originals.py)
+[src/traceconomics/module1/originals.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/originals.py)
 
 CPI prices for 2008-2010 from ELSTAT's original (pre-recode) tables, in COICOP 2018 codes.
 
@@ -454,12 +454,12 @@ items).
 These are an older version of ELSTAT's prices than the re-issued series used from 2011: the
 re-issue recomputed 2010 rather than re-coding it (`seam` measures the difference).
 
-- `read(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/originals.py#L41)): Each year's original table 07, parsed from the archive. · tests: unit 2
-- `on_base_2009(tables)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/originals.py#L54)): {year: {old code: {"YYYY-MM": index on 2009 = 100}}}. · tests: unit 2
-- `to_2018(t, levels, previous, year)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/originals.py#L89)): One year's block in COICOP 2018 codes (all levels), and the v1 subclasses that couldn't be priced. · tests: unit 2
-- `blocks(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/originals.py#L137)): ({2008: levels block, 2009: block, 2010: block}, {year: v1 subclasses not priced}). · tests: unit 1
+- `read(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/originals.py#L41)): Each year's original table 07, parsed from the archive. · tests: unit 2
+- `on_base_2009(tables)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/originals.py#L54)): {year: {old code: {"YYYY-MM": index on 2009 = 100}}}. · tests: unit 2
+- `to_2018(t, levels, previous, year)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/originals.py#L89)): One year's block in COICOP 2018 codes (all levels), and the v1 subclasses that couldn't be priced. · tests: unit 2
+- `blocks(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/originals.py#L137)): ({2008: levels block, 2009: block, 2010: block}, {year: v1 subclasses not priced}). · tests: unit 1
 
-**Tests:** 86 lines with code: run by unit tests 70, by integration tests only 0, imported only 13, no test 3 (lines [66](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/originals.py#L66), [117–118](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/originals.py#L117-L118)).
+**Tests:** 86 lines with code: run by unit tests 70, by integration tests only 0, imported only 13, no test 3 (lines [66](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/originals.py#L66), [117–118](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/originals.py#L117-L118)).
 
 <details><summary>Test cases that run it: unit 6</summary>
 
@@ -476,7 +476,7 @@ Unit:
 
 ## `traceconomics.module1.output`
 
-[src/traceconomics/module1/output.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py)
+[src/traceconomics/module1/output.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py)
 
 Write module 1's results: one folder, rebuildable from the store at any time.
 
@@ -500,25 +500,25 @@ Series are keyed by named dimensions in a fixed order (`KEY`): adding an option 
 value, never a new identity. The files hold no run date in their rows; the manifest records when
 they were built and from which input files.
 
-- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L77)): The first 16 hex digits of a SHA-256 over the code files in CODE, with line endings normalised. · tests: unit 2, integration 7
-- `quality(unit, period, price_source)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L99)): The flag for a value, or "" when its period is past the flag's reach. · tests: unit 5, integration 8
-- `is_default_row(r)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L126)): True for a row of the default combination, the one the CSV files hold. · tests: integration 8
-- `published_weights(u)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L143)): {code: (weight, priced with, cells)}, with small cells merged into one "rest of" row per parent. · tests: unit 4, integration 8
-- `series_rows(s, contrib)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L157)): (table, row) for one series. · tests: unit 3, integration 8
-- `gap_rows(lo, hi, clo, chi)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L192)): (table, row) for the Q1-Q5 gap of one grouping and setting. · tests: unit 1, integration 8
-- `setting_of(s)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L225)): A series' setting as a hashable key: its spending, then its options sorted by name. · tests: unit 2, integration 8
-- `iter_rows(series, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L230)): (table, row) for a list of series, then the Q1-Q5 gap of every quintile grouping and setting. · tests: unit 2, integration 8
-- `rows(series, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L251)): Every row of a list of series and of their Q1-Q5 gaps, by table name. · tests: unit 2, integration 6
-- class `Writer` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L259)): Streams rows to disk a batch of series at a time. · tests: integration 8
-  - `add(series, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L276)): Write the rows of a batch of series and widen the first and last period seen. · tests: integration 8
-  - `close()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L289)): Close the CSV files and turn each table's full CSV into Parquet, deleting the CSV. · tests: integration 8
-- `parquet_connection()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L310)): A DuckDB connection for writing Parquet files. · tests: unit 1, integration 13
-- `write_validation(folder, validation, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L336)): Write the validation series' tables under `validation/` in `folder`; empty tables are skipped. · tests: integration 6
-- `write_metadata(folder, *, first_period, last_period, manifest, notes)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L371)): Write `metadata.json`: dimensions, units, quality flags, sources, notes, attribution, manifest. · tests: unit 1, integration 7
-- `write(out_dir, series, validation, manifest, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L417)): Write a list of series in one go (a few series, or tests). · tests: integration 5
-- `manifest(con)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L427)): Which archived files the inputs came from, and how fresh they were. · tests: integration 3
+- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L77)): The first 16 hex digits of a SHA-256 over the code files in CODE, with line endings normalised. · tests: unit 2, integration 7
+- `quality(unit, period, price_source)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L99)): The flag for a value, or "" when its period is past the flag's reach. · tests: unit 5, integration 8
+- `is_default_row(r)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L126)): True for a row of the default combination, the one the CSV files hold. · tests: integration 8
+- `published_weights(u)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L143)): {code: (weight, priced with, cells)}, with small cells merged into one "rest of" row per parent. · tests: unit 4, integration 8
+- `series_rows(s, contrib)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L157)): (table, row) for one series. · tests: unit 3, integration 8
+- `gap_rows(lo, hi, clo, chi)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L192)): (table, row) for the Q1-Q5 gap of one grouping and setting. · tests: unit 1, integration 8
+- `setting_of(s)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L225)): A series' setting as a hashable key: its spending, then its options sorted by name. · tests: unit 2, integration 8
+- `iter_rows(series, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L230)): (table, row) for a list of series, then the Q1-Q5 gap of every quintile grouping and setting. · tests: unit 2, integration 8
+- `rows(series, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L251)): Every row of a list of series and of their Q1-Q5 gaps, by table name. · tests: unit 2, integration 6
+- class `Writer` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L259)): Streams rows to disk a batch of series at a time. · tests: integration 8
+  - `add(series, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L276)): Write the rows of a batch of series and widen the first and last period seen. · tests: integration 8
+  - `close()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L289)): Close the CSV files and turn each table's full CSV into Parquet, deleting the CSV. · tests: integration 8
+- `parquet_connection()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L310)): A DuckDB connection for writing Parquet files. · tests: unit 1, integration 13
+- `write_validation(folder, validation, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L336)): Write the validation series' tables under `validation/` in `folder`; empty tables are skipped. · tests: integration 6
+- `write_metadata(folder, *, first_period, last_period, manifest, notes)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L371)): Write `metadata.json`: dimensions, units, quality flags, sources, notes, attribution, manifest. · tests: unit 1, integration 7
+- `write(out_dir, series, validation, manifest, blocks)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L417)): Write a list of series in one go (a few series, or tests). · tests: integration 5
+- `manifest(con)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L427)): Which archived files the inputs came from, and how fresh they were. · tests: integration 3
 
-**Tests:** 192 lines with code: run by unit tests 77, by integration tests only 103, imported only 0, no test 12 (lines [321–329](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L321-L329), [333](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L333), [341](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L341), [379](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/output.py#L379)).
+**Tests:** 192 lines with code: run by unit tests 77, by integration tests only 103, imported only 0, no test 12 (lines [321–329](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L321-L329), [333](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L333), [341](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L341), [379](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/output.py#L379)).
 
 <details><summary>Test cases that run it: unit 9, integration 13</summary>
 
@@ -554,7 +554,7 @@ Integration:
 
 ## `traceconomics.module1.prices`
 
-[src/traceconomics/module1/prices.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/prices.py)
+[src/traceconomics/module1/prices.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/prices.py)
 
 CPI prices from the store, one block per year, and the price ratios built from them.
 
@@ -568,12 +568,12 @@ without that column (2010-2013), from the previous year's file.
 Ratios over several years (price-updating an older survey) are chained through each year's own
 block, never taken between two blocks' levels.
 
-- `cpi_blocks(con, when)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/prices.py#L25)): {year: {code: {"YYYY-MM": index}}}: each year's months plus its link month, as known at `when`. · tests: unit 3, integration 1
-- `year_ratio(blocks, code, year)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/prices.py#L74)): December of `year` over December of year-1, within year's block. · tests: unit 13, integration 10
-- `update_factor(blocks, code, survey, year)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/prices.py#L82)): P(December of year-1) / P(average of the survey year), chained through each year's block. · tests: unit 18, integration 10
-- `hicp_blocks(con, when, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/prices.py#L109)): {year: {code: {"YYYY-MM": index}}} from Eurostat's HICP item indices (2025=100), as known at `when`. · tests: unit 1
+- `cpi_blocks(con, when)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/prices.py#L25)): {year: {code: {"YYYY-MM": index}}}: each year's months plus its link month, as known at `when`. · tests: unit 3, integration 1
+- `year_ratio(blocks, code, year)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/prices.py#L74)): December of `year` over December of year-1, within year's block. · tests: unit 13, integration 10
+- `update_factor(blocks, code, survey, year)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/prices.py#L82)): P(December of year-1) / P(average of the survey year), chained through each year's block. · tests: unit 18, integration 10
+- `hicp_blocks(con, when, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/prices.py#L109)): {year: {code: {"YYYY-MM": index}}} from Eurostat's HICP item indices (2025=100), as known at `when`. · tests: unit 1
 
-**Tests:** 80 lines with code: run by unit tests 63, by integration tests only 0, imported only 12, no test 5 (lines [30–31](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/prices.py#L30-L31), [100](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/prices.py#L100), [118–119](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/prices.py#L118-L119)).
+**Tests:** 80 lines with code: run by unit tests 63, by integration tests only 0, imported only 12, no test 5 (lines [30–31](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/prices.py#L30-L31), [100](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/prices.py#L100), [118–119](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/prices.py#L118-L119)).
 
 <details><summary>Test cases that run it: unit 23, integration 10</summary>
 
@@ -620,7 +620,7 @@ Integration:
 
 ## `traceconomics.module1.schedule`
 
-[src/traceconomics/module1/schedule.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py)
+[src/traceconomics/module1/schedule.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py)
 
 Which survey's spending pattern each index year uses: the weights-timing rule.
 
@@ -632,16 +632,16 @@ survey y-1 arrives, year y is revised once, to the final weights.
 
 For years computed after the fact, the final weights apply directly whenever survey y-1 exists.
 
-- class `Entry` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L23)): Which survey one index year's weights come from, from which month, and whether they are final. · tests: unit 1
-  - `price_update_from()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L33)): Shares are moved from the survey year's average prices to December of y-1. · tests: unit 1
-- `releases()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L38)): {survey year: {"available": date, "basis": ..., "note": ...}} from the package data file. · tests: unit 16, integration 11
-- `rule_n(years, surveys, release_dates)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L46)): The weights schedule for `years`, given the surveys we hold. · tests: unit 17, integration 10
-- `elstat_rule(years, surveys, release_dates)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L74)): ELSTAT's own rule for the CPI, for comparison only: survey y-2, price-updated to December y-1. · tests: unit 1
-- `rule_f(years, surveys, release_dates, lag)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L86)): Rule F: weights fixed when the year begins and never revised. · tests: unit 6, integration 2
-- `rule_u(years, surveys, release_dates)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L107)): Rule U: the same year's survey, as in studies made after the fact (KEPE). · tests: unit 5, integration 6
-- `unusable(grouping, survey)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L135)): Whether the survey's groups for this grouping are left out (see UNUSABLE\_INCOMES). · tests: unit 27, integration 10
-- `held_for_rule(grouping, surveys)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L140)): The surveys a rule may pick for the grouping: those held, plus unusable ones with a held stand-in. · tests: unit 15, integration 10
-- `with_stand_ins(grouping, entries)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/schedule.py#L150)): The schedule with every unusable survey replaced by its stand-in. · tests: unit 15, integration 10
+- class `Entry` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L23)): Which survey one index year's weights come from, from which month, and whether they are final. · tests: unit 1
+  - `price_update_from()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L33)): Shares are moved from the survey year's average prices to December of y-1. · tests: unit 1
+- `releases()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L38)): {survey year: {"available": date, "basis": ..., "note": ...}} from the package data file. · tests: unit 16, integration 11
+- `rule_n(years, surveys, release_dates)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L46)): The weights schedule for `years`, given the surveys we hold. · tests: unit 17, integration 10
+- `elstat_rule(years, surveys, release_dates)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L74)): ELSTAT's own rule for the CPI, for comparison only: survey y-2, price-updated to December y-1. · tests: unit 1
+- `rule_f(years, surveys, release_dates, lag)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L86)): Rule F: weights fixed when the year begins and never revised. · tests: unit 6, integration 2
+- `rule_u(years, surveys, release_dates)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L107)): Rule U: the same year's survey, as in studies made after the fact (KEPE). · tests: unit 5, integration 6
+- `unusable(grouping, survey)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L135)): Whether the survey's groups for this grouping are left out (see UNUSABLE\_INCOMES). · tests: unit 27, integration 10
+- `held_for_rule(grouping, surveys)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L140)): The surveys a rule may pick for the grouping: those held, plus unusable ones with a held stand-in. · tests: unit 15, integration 10
+- `with_stand_ins(grouping, entries)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/schedule.py#L150)): The schedule with every unusable survey replaced by its stand-in. · tests: unit 15, integration 10
 
 **Tests:** 76 lines with code: run by unit tests 50, by integration tests only 0, imported only 26, no test 0.
 
@@ -703,7 +703,7 @@ Integration:
 
 ## `traceconomics.module1.weights_check`
 
-[src/traceconomics/module1/weights_check.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_check.py)
+[src/traceconomics/module1/weights_check.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_check.py)
 
 The newest year's weights follow rule N: checked in every release build, from the outputs.
 
@@ -720,9 +720,9 @@ Rule N for the newest year y, restated here rather than called, so a mistake in 
 The weights must also reach the series' last year: a schedule that stops early leaves the newest
 months without weights.
 
-- `expected(year, held, releases)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_check.py#L30)): (survey, status) rule N gives the index year `year`; None if no survey can be used. · tests: unit 3, integration 1
-- `held_surveys(con)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_check.py#L38)): The survey years whose weights the store holds. · tests: integration 1
-- `check(folder, held, releases)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_check.py#L46)): Problems with the newest year's weights in the module 1 outputs `folder` (gr/m1); none: ok. · tests: unit 2, integration 1
+- `expected(year, held, releases)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_check.py#L30)): (survey, status) rule N gives the index year `year`; None if no survey can be used. · tests: unit 3, integration 1
+- `held_surveys(con)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_check.py#L38)): The survey years whose weights the store holds. · tests: integration 1
+- `check(folder, held, releases)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_check.py#L46)): Problems with the newest year's weights in the module 1 outputs `folder` (gr/m1); none: ok. · tests: unit 2, integration 1
 
 **Tests:** 34 lines with code: run by unit tests 23, by integration tests only 2, imported only 9, no test 0.
 
@@ -742,7 +742,7 @@ Integration:
 
 ## `traceconomics.module1.weights_used`
 
-[src/traceconomics/module1/weights_used.py](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py)
+[src/traceconomics/module1/weights_used.py](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py)
 
 The weights each index year actually uses: survey shares, priced and price-updated.
 
@@ -772,15 +772,15 @@ holds tutoring in 10.5 alone. An older survey filed it under the school level it
 coded both ways is used (`tutoring_fraction`): that share of the group's 10.1 + 10.2 + 10.5 is
 removed, first all of 10.5, then the rest from 10.1 and 10.2 in proportion.
 
-- class `Basket` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L53)): One group's survey basket: code -&gt; share (every level) and code -&gt; reliability tier. · tests: unit 21, integration 10
-  - `leaves()` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L59)): The codes with a positive share and no positive-share code below them, in basket order. · tests: unit 21, integration 10
-- `has_index(block, code)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L70)): Whether the block holds an index for the code or anything below it. · tests: unit 9, integration 3
-- `pricing_map(basket, block)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L75)): leaf -&gt; the code whose index prices it, or DROP (see the module docstring). · tests: unit 20, integration 10
-- class `Used` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L93)): The weights one index year uses: price-updated leaf weights, what prices each leaf, and what was dropped.
-- `tutoring_fraction(basket)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L106)): 10.5's share of 10.1 + 10.2 + 10.5 in a survey coded in COICOP 2018. · tests: unit 13, integration 10
-- `exclude_tutoring(leaves, fraction)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L115)): (leaves without tutoring, {leaf: share removed}); see the module docstring. · tests: unit 6, integration 2
-- `weights_used(basket, entry, blocks, *, tutoring, tutoring_split)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L136)): The weights one index year uses, from a basket's shares, price-updated to December of the year before. · tests: unit 18, integration 10
-- `load_baskets(con, *, spending, imputed_rent, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/49697aba9855aa99fe8cc299cb064916943d7d28/src/traceconomics/module1/weights_used.py#L182)): {(survey year, grouping, group): Basket} from the store's weights tables. · tests: unit 1
+- class `Basket` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L53)): One group's survey basket: code -&gt; share (every level) and code -&gt; reliability tier. · tests: unit 21, integration 10
+  - `leaves()` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L59)): The codes with a positive share and no positive-share code below them, in basket order. · tests: unit 21, integration 10
+- `has_index(block, code)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L70)): Whether the block holds an index for the code or anything below it. · tests: unit 9, integration 3
+- `pricing_map(basket, block)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L75)): leaf -&gt; the code whose index prices it, or DROP (see the module docstring). · tests: unit 20, integration 10
+- class `Used` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L93)): The weights one index year uses: price-updated leaf weights, what prices each leaf, and what was dropped.
+- `tutoring_fraction(basket)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L106)): 10.5's share of 10.1 + 10.2 + 10.5 in a survey coded in COICOP 2018. · tests: unit 13, integration 10
+- `exclude_tutoring(leaves, fraction)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L115)): (leaves without tutoring, {leaf: share removed}); see the module docstring. · tests: unit 6, integration 2
+- `weights_used(basket, entry, blocks, *, tutoring, tutoring_split)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L136)): The weights one index year uses, from a basket's shares, price-updated to December of the year before. · tests: unit 18, integration 10
+- `load_baskets(con, *, spending, imputed_rent, geo)` ([source](https://github.com/agardelakos/traceconomics/blob/e0ba57c03878204ef928e25e789a493ddcbe70ca/src/traceconomics/module1/weights_used.py#L182)): {(survey year, grouping, group): Basket} from the store's weights tables. · tests: unit 1
 
 **Tests:** 103 lines with code: run by unit tests 68, by integration tests only 0, imported only 35, no test 0.
 
