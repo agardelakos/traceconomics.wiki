@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f).
+Made from commit [`d5740f4`](https://github.com/agardelakos/traceconomics/commit/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f).
 
-What the tests run comes from the coverage of commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`d5740f4`](https://github.com/agardelakos/traceconomics/commit/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.module5`](Code-module5) · [`traceconomics.module5`](#traceconomicsmodule5) · [`traceconomics.module5.cpi`](#traceconomicsmodule5cpi) · [`traceconomics.module5.hbs`](#traceconomicsmodule5hbs) · [`traceconomics.module5.questions`](#traceconomicsmodule5questions) · [`traceconomics.module5.rebuilds`](#traceconomicsmodule5rebuilds) · [`traceconomics.module5.record`](#traceconomicsmodule5record) · [`traceconomics.module5.run`](#traceconomicsmodule5run)
 
@@ -21,13 +21,13 @@ What the tests run comes from the coverage of commit [`135b78c`](https://github.
 
 ## `traceconomics.module5`
 
-[docs](Code-module5#traceconomicsmodule5) · [src/traceconomics/module5/__init__.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/module5/__init__.py)
+[docs](Code-module5#traceconomicsmodule5) · [src/traceconomics/module5/__init__.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/module5/__init__.py)
 
 _No lines with code._
 
 ## `traceconomics.module5.cpi`
 
-[docs](Code-module5#traceconomicsmodule5cpi) · [src/traceconomics/module5/cpi.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/module5/cpi.py)
+[docs](Code-module5#traceconomicsmodule5cpi) · [src/traceconomics/module5/cpi.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/module5/cpi.py)
 
 - `table05` · tests: unit 1
 - `own_index` · tests: unit 1
@@ -49,7 +49,7 @@ Unit:
 
 ## `traceconomics.module5.hbs`
 
-[docs](Code-module5#traceconomicsmodule5hbs) · [src/traceconomics/module5/hbs.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/module5/hbs.py)
+[docs](Code-module5#traceconomicsmodule5hbs) · [src/traceconomics/module5/hbs.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/module5/hbs.py)
 
 - class `Question` · tests: unit 6, integration 2
   - `summary` · tests: unit 6, integration 2
@@ -85,7 +85,7 @@ Integration:
 
 ## `traceconomics.module5.questions`
 
-[docs](Code-module5#traceconomicsmodule5questions) · [src/traceconomics/module5/questions.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/module5/questions.py)
+[docs](Code-module5#traceconomicsmodule5questions) · [src/traceconomics/module5/questions.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/module5/questions.py)
 
 - `renters` · tests: unit 1, integration 1
 - `rent_paid` · tests: integration 1
@@ -114,7 +114,7 @@ Integration:
 
 ## `traceconomics.module5.rebuilds`
 
-[docs](Code-module5#traceconomicsmodule5rebuilds) · [src/traceconomics/module5/rebuilds.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/module5/rebuilds.py)
+[docs](Code-module5#traceconomicsmodule5rebuilds) · [src/traceconomics/module5/rebuilds.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/module5/rebuilds.py)
 
 - `from_validation` · tests: unit 3, integration 1
 - `cpi` · tests: unit 1
@@ -138,7 +138,7 @@ Integration:
 
 ## `traceconomics.module5.record`
 
-[docs](Code-module5#traceconomicsmodule5record) · [src/traceconomics/module5/record.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/module5/record.py)
+[docs](Code-module5#traceconomicsmodule5record) · [src/traceconomics/module5/record.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/module5/record.py)
 
 - class `Explanation`
 - class `Comparison` · tests: unit 5, integration 4
@@ -176,13 +176,13 @@ Integration:
 
 ## `traceconomics.module5.run`
 
-[docs](Code-module5#traceconomicsmodule5run) · [src/traceconomics/module5/run.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/module5/run.py)
+[docs](Code-module5#traceconomicsmodule5run) · [src/traceconomics/module5/run.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/module5/run.py)
 
 - `all_checks` · tests: unit 1
 - `all_questions` · tests: integration 1
 - `write` · tests: unit 3, integration 3
 
-**Tests:** 60 lines with code: run by unit tests 42, by integration tests only 3, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/module5/run.py#L52)).
+**Tests:** 60 lines with code: run by unit tests 42, by integration tests only 3, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/module5/run.py#L52)).
 
 <details><summary>Test cases that run it: unit 4, integration 3</summary>
 

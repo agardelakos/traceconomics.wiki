@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f).
+Made from commit [`d5740f4`](https://github.com/agardelakos/traceconomics/commit/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f).
 
 What the tests run, module by module: [Code map: `traceconomics.local`](Code-map-local).
 
@@ -10,7 +10,7 @@ What the tests run, module by module: [Code map: `traceconomics.local`](Code-map
 
 ## `traceconomics.local`
 
-[src/traceconomics/local/__init__.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/__init__.py)
+[src/traceconomics/local/__init__.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/__init__.py)
 
 Code that reads microdata and therefore runs only on the owner's machine.
 
@@ -20,7 +20,7 @@ aggregated: group totals and shares, never a household's record.
 
 ## `traceconomics.local.bands`
 
-[src/traceconomics/local/bands.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bands.py)
+[src/traceconomics/local/bands.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bands.py)
 
 Error bands for the group series: how much the rates could move with another sample of households.
 
@@ -43,16 +43,16 @@ Leaving tutoring out (from 2026) is done within each replicate, with the group's
 The bands cover the sampling of households only: not the sampling error of the price indices
 themselves (unpublished), so they are a lower bound.
 
-- `replicate_leaf_shares(survey, groups, wanted, spending, replicates, seed, option, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bands.py#L51)): (design, leaves, {(grouping, group): leaves x replicates shares}); None shares without a design.
-- `without_tutoring(leaves, reps, fraction)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bands.py#L90)): The replicates' shares with tutoring left out, as `weights_used.exclude_tutoring` does for the estimate.
-- class `Bands` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bands.py#L110)): The standard errors of one setting's series, and the years each series has no band for.
-- `series_rates(index, start)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bands.py#L121)): An index's annual rates and annual-average rates, from `start` on.
-- `bands(series, blocks, replicate_sets, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bands.py#L144)): Standard errors of each series' annual and annual-average rates, and of every quintile Q1-Q5 gap.
-- `run(archive, con, replicates, only, log)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bands.py#L220)): Compute the bands for every combination in `only` (default: all) and archive them in one file.
+- `replicate_leaf_shares(survey, groups, wanted, spending, replicates, seed, option, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bands.py#L51)): (design, leaves, {(grouping, group): leaves x replicates shares}); None shares without a design.
+- `without_tutoring(leaves, reps, fraction)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bands.py#L90)): The replicates' shares with tutoring left out, as `weights_used.exclude_tutoring` does for the estimate.
+- class `Bands` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bands.py#L110)): The standard errors of one setting's series, and the years each series has no band for.
+- `series_rates(index, start)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bands.py#L121)): An index's annual rates and annual-average rates, from `start` on.
+- `bands(series, blocks, replicate_sets, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bands.py#L144)): Standard errors of each series' annual and annual-average rates, and of every quintile Q1-Q5 gap.
+- `run(archive, con, replicates, only, log)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bands.py#L220)): Compute the bands for every combination in `only` (default: all) and archive them in one file.
 
 ## `traceconomics.local.bootstrap`
 
-[src/traceconomics/local/bootstrap.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bootstrap.py)
+[src/traceconomics/local/bootstrap.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bootstrap.py)
 
 Standard errors of the spending shares: a rescaled bootstrap over the survey's primary sampling units.
 
@@ -85,17 +85,17 @@ Per year the design is what the files support:
 - no strata column (2008): the region `HA08` stands in for the strata, labelled an approximation;
 - no area column (2017-2019): no standard errors, with that reason. They are never invented.
 
-- class `Design` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bootstrap.py#L53)): The sampling design a survey's files support, why, and each household's stratum and area.
-- `design(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bootstrap.py#L62)): The survey's design for the bootstrap: full, approximate (the region as strata) or unavailable.
-- `replicate_factors(d, replicates, rng)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bootstrap.py#L89)): households x replicates: each household's weight factor, from its area's draws.
-- `replicate(w, factors, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bootstrap.py#L102)): Replicate weights: the survey's weights rescaled by each replicate's draws, then calibrated again.
-- `standard_errors(survey, groups, replicates, seed, spending, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bootstrap.py#L112)): The design used and the standard error of every share of the published groupings.
-- `limit_errors(survey, grouping, replicates, seed, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bootstrap.py#L182)): The design used and the standard error of each limit between the grouping's parts.
-- `with_errors(shares, errors, d)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/bootstrap.py#L215)): The shares table plus se, rse (se / share), high\_rse (rse of 25% or more) and the design status.
+- class `Design` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bootstrap.py#L53)): The sampling design a survey's files support, why, and each household's stratum and area.
+- `design(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bootstrap.py#L62)): The survey's design for the bootstrap: full, approximate (the region as strata) or unavailable.
+- `replicate_factors(d, replicates, rng)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bootstrap.py#L89)): households x replicates: each household's weight factor, from its area's draws.
+- `replicate(w, factors, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bootstrap.py#L102)): Replicate weights: the survey's weights rescaled by each replicate's draws, then calibrated again.
+- `standard_errors(survey, groups, replicates, seed, spending, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bootstrap.py#L112)): The design used and the standard error of every share of the published groupings.
+- `limit_errors(survey, grouping, replicates, seed, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bootstrap.py#L182)): The design used and the standard error of each limit between the grouping's parts.
+- `with_errors(shares, errors, d)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/bootstrap.py#L215)): The shares table plus se, rse (se / share), high\_rse (rse of 25% or more) and the design status.
 
 ## `traceconomics.local.calibration`
 
-[src/traceconomics/local/calibration.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/calibration.py)
+[src/traceconomics/local/calibration.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/calibration.py)
 
 Household weights calibrated to the census's tenure split: renters counted in full.
 
@@ -134,27 +134,27 @@ What it is and isn't:
 - In the bootstrap, each replicate's weights are calibrated again, as survey practice does for
   calibrated weights, so the standard errors include the calibration.
 
-- class `Target` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/calibration.py#L61)): One survey year's target: tenure -&gt; share of households, and how it was set.
-- `census_part(year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/calibration.py#L91)): How much of the step between the censuses a survey year carries, from 0 to 1.
-- `target(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/calibration.py#L99)): The tenure split a survey year's weights are calibrated to, from the archived EU-SILC tables.
-- `member(tenure, label)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/calibration.py#L122)): Which households have tenure `label` (households with no tenure are not members).
-- `calibrate(weights, tenure, shares)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/calibration.py#L127)): The weights scaled within each tenure class so the classes make up `shares` of the known tenures.
-- `calibrated(survey, tenure, t)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/calibration.py#L149)): (the survey with calibrated household weights, each tenure's weight factor).
+- class `Target` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/calibration.py#L61)): One survey year's target: tenure -&gt; share of households, and how it was set.
+- `census_part(year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/calibration.py#L91)): How much of the step between the censuses a survey year carries, from 0 to 1.
+- `target(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/calibration.py#L99)): The tenure split a survey year's weights are calibrated to, from the archived EU-SILC tables.
+- `member(tenure, label)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/calibration.py#L122)): Which households have tenure `label` (households with no tenure are not members).
+- `calibrate(weights, tenure, shares)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/calibration.py#L127)): The weights scaled within each tenure class so the classes make up `shares` of the known tenures.
+- `calibrated(survey, tenure, t)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/calibration.py#L149)): (the survey with calibrated household weights, each tenure's weight factor).
 
 ## `traceconomics.local.csv_table`
 
-[src/traceconomics/local/csv_table.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/csv_table.py)
+[src/traceconomics/local/csv_table.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/csv_table.py)
 
 Our survey tables as CSV: `#` lines first (what the table is, its provenance), then the rows.
 
 Shared by `weights run` and `silc run`, so both write numbers the same way; a change here changes
 both kinds of table, and both fingerprints cover this file.
 
-- `to_csv(table, header)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/csv_table.py#L20)): A table as UTF-8 CSV bytes: each header line as a `# ` line, then the columns and rows.
+- `to_csv(table, header)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/csv_table.py#L20)): A table as UTF-8 CSV bytes: each header line as a `# ` line, then the columns and rows.
 
 ## `traceconomics.local.groups`
 
-[src/traceconomics/local/groups.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py)
+[src/traceconomics/local/groups.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py)
 
 Assign each surveyed household to its groups.
 
@@ -195,20 +195,20 @@ cut point goes to the quintile holding the middle of its weight; ties in the
 ranking value are broken by household identifier, so the result is
 reproducible.
 
-- `household_size(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L50)): Each household's size and modified-OECD equivalence scale, by household id.
-- `quintile_matrix(value, weights, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L67)): Quintile 1-5 (or 1..parts: deciles with parts=10) per row and per column of weights.
-- `cut_points(value, weights, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L85)): (parts - 1) x R: where each part ends, per column of weights, in the units of `value`.
-- `quintiles(value, weight, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L110)): Quintile 1-5 (or 1..parts) per row; rows with a missing value or weight get NA.
-- `dependent_child(persons)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L120)): True for a dependent child (see the module docstring), per person.
-- `household_type(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L126)): Each household's type, aligned with survey.households.
-- `tenure(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L139)): Each household's tenure (renter, owner or rent\_free), from the main-residence rent columns.
-- `total_spending(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L158)): All-modes consumption spending: the sum of the finest codes, the same spending the shares describe.
-- `ranking(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L170)): (the value each quintile grouping ranks by, one column per grouping; household size).
-- `assign(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/groups.py#L204)): One row per household (aligned with survey.households): its group in each grouping.
+- `household_size(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L50)): Each household's size and modified-OECD equivalence scale, by household id.
+- `quintile_matrix(value, weights, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L67)): Quintile 1-5 (or 1..parts: deciles with parts=10) per row and per column of weights.
+- `cut_points(value, weights, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L85)): (parts - 1) x R: where each part ends, per column of weights, in the units of `value`.
+- `quintiles(value, weight, ids, parts)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L110)): Quintile 1-5 (or 1..parts) per row; rows with a missing value or weight get NA.
+- `dependent_child(persons)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L120)): True for a dependent child (see the module docstring), per person.
+- `household_type(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L126)): Each household's type, aligned with survey.households.
+- `tenure(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L139)): Each household's tenure (renter, owner or rent\_free), from the main-residence rent columns.
+- `total_spending(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L158)): All-modes consumption spending: the sum of the finest codes, the same spending the shares describe.
+- `ranking(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L170)): (the value each quintile grouping ranks by, one column per grouping; household size).
+- `assign(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/groups.py#L204)): One row per household (aligned with survey.households): its group in each grouping.
 
 ## `traceconomics.local.hospital_check`
 
-[src/traceconomics/local/hospital_check.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/hospital_check.py)
+[src/traceconomics/local/hospital_check.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/hospital_check.py)
 
 The hospital-services check: how much the series change with the hospital spending put back.
 
@@ -221,13 +221,13 @@ rebuilt for the years those surveys feed; the report is the change in each group
 rate and in the Q1-Q5 gap. Bands are rebuilt as in V2: exactly where the counts match (2010-2013),
 approximately otherwise (2008, 2009 and 2014: monthly money income rounded to the euro), and labelled.
 
-- `with_hospital(survey, table)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/hospital_check.py#L30)): Each household's yearly hospital spending, from its band's published monthly average.
-- `baskets_with_hospital(archive, year, groups_wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/hospital_check.py#L40)): One survey's group baskets with hospital spending put back, how its bands were drawn, and its share.
-- `run(archive, con, groups_wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/hospital_check.py#L64)): The change hospital spending makes to each group's annual-average rate and to the B grouping's Q1-Q5 gap.
+- `with_hospital(survey, table)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/hospital_check.py#L30)): Each household's yearly hospital spending, from its band's published monthly average.
+- `baskets_with_hospital(archive, year, groups_wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/hospital_check.py#L40)): One survey's group baskets with hospital spending put back, how its bands were drawn, and its share.
+- `run(archive, con, groups_wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/hospital_check.py#L64)): The change hospital spending makes to each group's annual-average rate and to the B grouping's Q1-Q5 gap.
 
 ## `traceconomics.local.inputs`
 
-[src/traceconomics/local/inputs.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/inputs.py)
+[src/traceconomics/local/inputs.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/inputs.py)
 
 Check that our survey tables still match what they were built from (`traceconomics check inputs`).
 
@@ -248,15 +248,15 @@ hash, so a table is stale when any of these moved since:
 Standard library only: the release build runs this before any step reads the tables, and CI
 runs its tests without pandas. A stale table fails the check; nothing here rebuilds anything.
 
-- class `Report` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/inputs.py#L37)): The result of `check`: the stale tables' problems, the table sets that match, and whether EU-SILC's are stale.
-  - `ok()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/inputs.py#L45)): True when no table is stale.
-  - `fix()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/inputs.py#L50)): What to run to rebuild the stale tables (EU-SILC's first when those are stale), or None.
-- `provenance(path)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/inputs.py#L57)): The table's provenance line (the JSON after `# provenance: `), as written.
-- `check(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/inputs.py#L97)): Check every archived survey table, EU-SILC's then the household budget survey's, against its inputs.
+- class `Report` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/inputs.py#L37)): The result of `check`: the stale tables' problems, the table sets that match, and whether EU-SILC's are stale.
+  - `ok()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/inputs.py#L45)): True when no table is stale.
+  - `fix()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/inputs.py#L50)): What to run to rebuild the stale tables (EU-SILC's first when those are stale), or None.
+- `provenance(path)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/inputs.py#L57)): The table's provenance line (the JSON after `# provenance: `), as written.
+- `check(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/inputs.py#L97)): Check every archived survey table, EU-SILC's then the household budget survey's, against its inputs.
 
 ## `traceconomics.local.mapping`
 
-[src/traceconomics/local/mapping.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py)
+[src/traceconomics/local/mapping.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py)
 
 Map survey spending to COICOP 2018.
 
@@ -289,21 +289,21 @@ source code's spending:
 store (the weights); `to_2018` applies them to a survey, household by household, so totals are
 kept and every grouping can be computed on the result.
 
-- `load(name)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L57)): One of the package's mapping tables as a DataFrame: from\_code, to\_code, share, method, note.
-- `with_parents(leaf_frame)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L75)): Add every parent code (2 to 4 digits) as the sum of its subclasses, as in the survey files.
-- `to_2018(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L85)): The same survey with spending and purchases in COICOP 2018 subclasses (and their parents).
-- `correspondence(path)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L109)): The official links at subclass level: columns v1, v2 (5 digits, no dots).
-- `subclass_weights(weights, subclasses)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L123)): Per mille per subclass.
-- `ras(links, rows, cols, tolerance, max_iter)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L146)): Fit a table on `links` (columns v1, v2) to row totals `rows` (v1) and column totals `cols` (v2).
-- `build_v1_to_2018(links, w1, w2)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L199)): Rows from\_code, to\_code, share, method, note for every v1 subclass in the correspondence.
-- class `OldList` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L236)): One code of the 2008-2014 list: its label per year and the years it appears in.
-- `build_old_to_v1(old_codes, v1_labels, v1_spending)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L247)): Rows from\_code, to\_code, share, method, note for every code of the 2008-2014 surveys.
-- `build(archive, store_root, out_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L296)): Write both tables into out\_dir from the archive and the store; return a report.
-- `write(table, path, header)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping.py#L378)): Write a mapping table to `path` as CSV: the header as `# ` lines, rows by from\_code and to\_code.
+- `load(name)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L57)): One of the package's mapping tables as a DataFrame: from\_code, to\_code, share, method, note.
+- `with_parents(leaf_frame)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L75)): Add every parent code (2 to 4 digits) as the sum of its subclasses, as in the survey files.
+- `to_2018(survey)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L85)): The same survey with spending and purchases in COICOP 2018 subclasses (and their parents).
+- `correspondence(path)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L109)): The official links at subclass level: columns v1, v2 (5 digits, no dots).
+- `subclass_weights(weights, subclasses)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L123)): Per mille per subclass.
+- `ras(links, rows, cols, tolerance, max_iter)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L146)): Fit a table on `links` (columns v1, v2) to row totals `rows` (v1) and column totals `cols` (v2).
+- `build_v1_to_2018(links, w1, w2)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L199)): Rows from\_code, to\_code, share, method, note for every v1 subclass in the correspondence.
+- class `OldList` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L236)): One code of the 2008-2014 list: its label per year and the years it appears in.
+- `build_old_to_v1(old_codes, v1_labels, v1_spending)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L247)): Rows from\_code, to\_code, share, method, note for every code of the 2008-2014 surveys.
+- `build(archive, store_root, out_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L296)): Write both tables into out\_dir from the archive and the store; return a report.
+- `write(table, path, header)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping.py#L378)): Write a mapping table to `path` as CSV: the header as `# ` lines, rows by from\_code and to\_code.
 
 ## `traceconomics.local.mapping_check`
 
-[src/traceconomics/local/mapping_check.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py)
+[src/traceconomics/local/mapping_check.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py)
 
 Checks of the mapping to COICOP 2018: a year mapped against the next year in the new codes.
 
@@ -328,21 +328,21 @@ A second, report-only comparison sets each year's mapped shares against ELSTAT's
 re-issued in COICOP 2018 (table 07): those come from the same surveys, but are price-updated and
 lag them, so they can't be held to a tolerance.
 
-- class `Flag` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L48)): A code whose share moved between the two years by more than the thresholds allow.
-  - `from_mapping()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L60)): True when a large enough part of the code's spending was decided by a split (`EXPOSURE`).
-- class `Comparison` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L66)): One older year mapped against the next year, all households, and the codes it flags.
-  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L75)): True when every flag is explained or can't come from the mapping.
-- `explained()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L80)): {"2023-2024": {code: reason}} from the package data file.
-- `all_households(survey, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L88)): code -&gt; share and se (%), all households, option 1, divisions and groups.
-- `effective_table(year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L101)): The survey's own codes mapped to COICOP 2018: from\_code, to\_code, share.
-- `exposure(survey, table)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L117)): Per COICOP 2018 division and group: the part of its mapped spending that a split decided.
-- `compare(archive, older_year, newer_year, usual, reasons, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L138)): Compare the older year's mapped shares with the newer year's and flag the differences.
-- `usual_change(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L169)): Median absolute year-to-year change per code (pp), over the mapped 2016-2023 surveys.
-- `cpi_report(archive, con, lags)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/mapping_check.py#L176)): Mean absolute difference (per mille) per division between ELSTAT's CPI weights and our shares.
+- class `Flag` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L48)): A code whose share moved between the two years by more than the thresholds allow.
+  - `from_mapping()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L60)): True when a large enough part of the code's spending was decided by a split (`EXPOSURE`).
+- class `Comparison` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L66)): One older year mapped against the next year, all households, and the codes it flags.
+  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L75)): True when every flag is explained or can't come from the mapping.
+- `explained()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L80)): {"2023-2024": {code: reason}} from the package data file.
+- `all_households(survey, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L88)): code -&gt; share and se (%), all households, option 1, divisions and groups.
+- `effective_table(year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L101)): The survey's own codes mapped to COICOP 2018: from\_code, to\_code, share.
+- `exposure(survey, table)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L117)): Per COICOP 2018 division and group: the part of its mapped spending that a split decided.
+- `compare(archive, older_year, newer_year, usual, reasons, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L138)): Compare the older year's mapped shares with the newer year's and flag the differences.
+- `usual_change(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L169)): Median absolute year-to-year change per code (pp), over the mapped 2016-2023 surveys.
+- `cpi_report(archive, con, lags)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/mapping_check.py#L176)): Mean absolute difference (per mille) per division between ELSTAT's CPI weights and our shares.
 
 ## `traceconomics.local.puf`
 
-[src/traceconomics/local/puf.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/puf.py)
+[src/traceconomics/local/puf.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/puf.py)
 
 Read one year of ELSTAT's household budget survey public use file (PUF), from the archived download.
 
@@ -381,14 +381,14 @@ The files differ by era, and this module hides that:
   dependent children; 9 other), kept only to compare with ours: in the 2023 file it doesn't match
   the households' own sizes.
 
-- `dataset(year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/puf.py#L59)): The archive's dataset name for a year's public use file, e.g. `puf-hbs-2024`.
-- `classification(year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/puf.py#L64)): The survey's code list: "hbs-gr-2008", "ecoicop1" or "coicop2018".
-- class `Survey` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/puf.py#L74)): One year of the household budget survey's public use file, as read: households, persons and spending.
-- `read(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/puf.py#L190)): Read one year's public use file from the archive, in memory, into a `Survey`.
+- `dataset(year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/puf.py#L59)): The archive's dataset name for a year's public use file, e.g. `puf-hbs-2024`.
+- `classification(year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/puf.py#L64)): The survey's code list: "hbs-gr-2008", "ecoicop1" or "coicop2018".
+- class `Survey` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/puf.py#L74)): One year of the household budget survey's public use file, as read: households, persons and spending.
+- `read(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/puf.py#L190)): Read one year's public use file from the archive, in memory, into a `Survey`.
 
 ## `traceconomics.local.sensitivity`
 
-[src/traceconomics/local/sensitivity.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/sensitivity.py)
+[src/traceconomics/local/sensitivity.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/sensitivity.py)
 
 What the sensitivity checks share: a survey's group baskets, built the way the weights run builds them.
 
@@ -400,11 +400,11 @@ Only the default basket is built: purchases, imputed rent excluded. The checks m
 the default series move (the headline figures always use the default setting); the other options
 are not measured.
 
-- `baskets_from(year, mapped, groups, wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/sensitivity.py#L25)): {(survey year, grouping, group): Basket} for the wanted (grouping, group) pairs.
+- `baskets_from(year, mapped, groups, wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/sensitivity.py#L25)): {(survey year, grouping, group): Basket} for the wanted (grouping, group) pairs.
 
 ## `traceconomics.local.shares`
 
-[src/traceconomics/local/shares.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py)
+[src/traceconomics/local/shares.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py)
 
 Spending shares per group and item: each group's basket.
 
@@ -434,18 +434,18 @@ Which spending (`SPENDING`, the user chooses):
 The sums are matrix products over households, so the same code serves one set of
 weights (the estimate) or many (bootstrap replicates, see `bootstrap`).
 
-- `leaves(codes)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py#L46)): The finest codes among `codes`, sorted: those no other code starts with (the total, `00`, left out).
-- `reliability(n)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py#L52)): The publication tier for a number of reporting households: suppressed, flagged or normal.
-- class `Tree` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py#L58)): The leaves in scope under one imputed-rent option, and every code above them.
-  - `build(all_leaves, option)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py#L67)): The tree for one imputed-rent option: imputed rent dropped under option 1, every parent code added.
-- `group_shares(x, weights, tree)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py#L76)): One group's shares, codes x R, from spending and weights already zero outside the group.
-- `basket(survey, spending, option)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py#L85)): The leaves in scope and households x leaves euros, for one spending concept and imputed-rent option.
-- `memberships(groups, groupings)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py#L104)): (grouping, group, member mask) for every group; households without a group are in none.
-- `shares(survey, groups, spending)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/shares.py#L114)): The groups' spending shares as a long table, one row per grouping, group, option and code.
+- `leaves(codes)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py#L46)): The finest codes among `codes`, sorted: those no other code starts with (the total, `00`, left out).
+- `reliability(n)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py#L52)): The publication tier for a number of reporting households: suppressed, flagged or normal.
+- class `Tree` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py#L58)): The leaves in scope under one imputed-rent option, and every code above them.
+  - `build(all_leaves, option)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py#L67)): The tree for one imputed-rent option: imputed rent dropped under option 1, every parent code added.
+- `group_shares(x, weights, tree)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py#L76)): One group's shares, codes x R, from spending and weights already zero outside the group.
+- `basket(survey, spending, option)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py#L85)): The leaves in scope and households x leaves euros, for one spending concept and imputed-rent option.
+- `memberships(groups, groupings)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py#L104)): (grouping, group, member mask) for every group; households without a group are in none.
+- `shares(survey, groups, spending)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/shares.py#L114)): The groups' spending shares as a long table, one row per grouping, group, option and code.
 
 ## `traceconomics.local.silc`
 
-[src/traceconomics/local/silc.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/silc.py)
+[src/traceconomics/local/silc.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/silc.py)
 
 EU-SILC public use files: tenure and rent paid, by household and by person.
 
@@ -476,15 +476,15 @@ ELSTAT's description of the 2008 and 2010 files gives as 1 owner, 2 tenant at ma
 data as .xlsb (Excel's binary workbook), read with `pyxlsb`.
 Anything else is refused, never guessed.
 
-- `years(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/silc.py#L70)): {survey year: archive dataset} for every SILC public use file in the archive.
-- `read(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/silc.py#L83)): The D, H and R sheets of a year's file, as text, read from the archived 7z in memory.
-- `table(sheets, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/silc.py#L129)): One survey year's tenure table from its D, H and R sheets: one row per tenure class.
-- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/silc.py#L177)): The hash of the code that shapes the table (the list: `survey_tables`).
-- `run(archive, only)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/silc.py#L185)): Build and archive each year's table (every archived SILC year unless `only`); one line of report each.
+- `years(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/silc.py#L70)): {survey year: archive dataset} for every SILC public use file in the archive.
+- `read(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/silc.py#L83)): The D, H and R sheets of a year's file, as text, read from the archived 7z in memory.
+- `table(sheets, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/silc.py#L129)): One survey year's tenure table from its D, H and R sheets: one row per tenure class.
+- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/silc.py#L177)): The hash of the code that shapes the table (the list: `survey_tables`).
+- `run(archive, only)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/silc.py#L185)): Build and archive each year's table (every archived SILC year unless `only`); one line of report each.
 
 ## `traceconomics.local.survey_tables`
 
-[src/traceconomics/local/survey_tables.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/survey_tables.py)
+[src/traceconomics/local/survey_tables.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/survey_tables.py)
 
 Our survey tables: their names, where their inputs are found, and the code that shapes them.
 
@@ -501,15 +501,15 @@ read as they are. `tests/test_survey_tables.py` walks the imports of `weights.py
 `silc.py` and fails if a file they reach is neither covered here nor exempted there with its
 reason, so the lists can't fall behind the code.
 
-- `code_text(source)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/survey_tables.py#L85)): A module as the fingerprint reads it: its code alone, without docstrings or comments, in one layout.
-- `weights_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/survey_tables.py#L115)): sha256 over the code and data files that shape the household budget survey's tables.
-- `silc_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/survey_tables.py#L120)): sha256 over the code that shapes the EU-SILC tables.
-- `mapping_hashes()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/survey_tables.py#L125)): The mapping tables' hashes as the provenance records them (raw bytes, 12 characters).
-- `archived_tables(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/survey_tables.py#L133)): The newest archived English table 1.03 per survey year.
+- `code_text(source)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/survey_tables.py#L85)): A module as the fingerprint reads it: its code alone, without docstrings or comments, in one layout.
+- `weights_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/survey_tables.py#L115)): sha256 over the code and data files that shape the household budget survey's tables.
+- `silc_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/survey_tables.py#L120)): sha256 over the code that shapes the EU-SILC tables.
+- `mapping_hashes()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/survey_tables.py#L125)): The mapping tables' hashes as the provenance records them (raw bytes, 12 characters).
+- `archived_tables(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/survey_tables.py#L133)): The newest archived English table 1.03 per survey year.
 
 ## `traceconomics.local.tenure_check`
 
-[src/traceconomics/local/tenure_check.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/tenure_check.py)
+[src/traceconomics/local/tenure_check.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/tenure_check.py)
 
 The tenure check: what calibrating the survey's weights to the census's tenure split changes.
 
@@ -527,13 +527,13 @@ the comparison would be with something else), and the tenure groups' own baskets
 (scaling all members of a group alike leaves its shares as they were). It reads the archive and
 the store and changes nothing.
 
-- `renter_share(weights, tenure)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/tenure_check.py#L38)): Renters' share of the weighted households whose tenure is known.
-- `survey_baskets(p, wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/tenure_check.py#L44)): (baskets on ELSTAT's weights, baskets calibrated, the year's note).
-- `run(archive, con, groups_wanted, years)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/tenure_check.py#L68)): The change calibrating to the census's tenure split makes to each group's series and baskets.
+- `renter_share(weights, tenure)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/tenure_check.py#L38)): Renters' share of the weighted households whose tenure is known.
+- `survey_baskets(p, wanted)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/tenure_check.py#L44)): (baskets on ELSTAT's weights, baskets calibrated, the year's note).
+- `run(archive, con, groups_wanted, years)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/tenure_check.py#L68)): The change calibrating to the census's tenure split makes to each group's series and baskets.
 
 ## `traceconomics.local.v2`
 
-[src/traceconomics/local/v2.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py)
+[src/traceconomics/local/v2.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py)
 
 V2: rebuild ELSTAT's published household spending from the survey microdata.
 
@@ -556,23 +556,23 @@ Where ELSTAT publishes coefficients of variation for mean purchases per division
 (`data/hbs_published_cvs.toml`), the bootstrap that gives our shares their standard
 errors is run on the same statistic and must give the same values (`cv_check`).
 
-- class `V2Result` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L58)): One year's V2 comparison for one group: the published spending against ours, item by item.
-  - `same_households()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L75)): True when the survey's weighted households match the table's, within rounding.
-  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L80)): True when the households match and no figure differs (excused items aside).
-- class `CVResult` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L86)): One year's coefficients of variation: ELSTAT's published ones against our bootstrap's.
-  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L95)): True when every division's CV is within its tolerance of ELSTAT's.
-- `published_cvs()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L100)): {year: entry} from the package data file of ELSTAT's published coefficients of variation.
-- `cv_check(survey, published, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L108)): Our bootstrap CV (%) of mean purchases per division against ELSTAT's.
-- `missing_items()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L129)): {code: [years]} of items the PUF lacks or cuts, from the package data file.
-- `uncovered(survey, table, missing)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L137)): The share of all households' purchases that the PUF lacks, and the euros a month per item.
-- `bands(survey, table, by)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L168)): Each household's band in the table (aligned with survey.households), from the band labels.
-- `compare(survey, table, missing, group, members)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L197)): Compare one column of the table: all households, or one band given its member households.
-- `compare_all(survey, table, missing)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L244)): The V2 comparisons for all households, then for each band the year's bands can be rebuilt for.
-- `run(archive, years)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/v2.py#L261)): All households for every year, then each band for the years in BANDED.
+- class `V2Result` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L58)): One year's V2 comparison for one group: the published spending against ours, item by item.
+  - `same_households()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L75)): True when the survey's weighted households match the table's, within rounding.
+  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L80)): True when the households match and no figure differs (excused items aside).
+- class `CVResult` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L86)): One year's coefficients of variation: ELSTAT's published ones against our bootstrap's.
+  - `passed()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L95)): True when every division's CV is within its tolerance of ELSTAT's.
+- `published_cvs()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L100)): {year: entry} from the package data file of ELSTAT's published coefficients of variation.
+- `cv_check(survey, published, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L108)): Our bootstrap CV (%) of mean purchases per division against ELSTAT's.
+- `missing_items()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L129)): {code: [years]} of items the PUF lacks or cuts, from the package data file.
+- `uncovered(survey, table, missing)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L137)): The share of all households' purchases that the PUF lacks, and the euros a month per item.
+- `bands(survey, table, by)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L168)): Each household's band in the table (aligned with survey.households), from the band labels.
+- `compare(survey, table, missing, group, members)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L197)): Compare one column of the table: all households, or one band given its member households.
+- `compare_all(survey, table, missing)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L244)): The V2 comparisons for all households, then for each band the year's bands can be rebuilt for.
+- `run(archive, years)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/v2.py#L261)): All households for every year, then each band for the years in BANDED.
 
 ## `traceconomics.local.weights`
 
-[src/traceconomics/local/weights.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py)
+[src/traceconomics/local/weights.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py)
 
 The whole run for one survey year: archived microdata -&gt; weights table -&gt; archive (source `oet-local`).
 
@@ -615,13 +615,13 @@ used for computation, priced at the parent level.
 The files hold no run date, so rerunning with the same inputs and code gives the same bytes and
 the archive keeps a single copy.
 
-- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L150)): sha256 over the code and data files that shape the result (the list: `survey_tables`).
-- class `Prepared` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L160)): One survey ready for the groups' shares: as read, and with its weights calibrated.
-  - `recalibrate(w)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L171)): The same calibration applied to other weights (bootstrap replicates).
-- `prepare(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L176)): One survey year read and calibrated to its tenure target, with its groups and its COICOP 2018 mapping.
-- `build(archive, year, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L186)): (weights, groups, limits, household types, rent, spending check, provenance) for one survey year.
-- `types_table(survey, groups, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L295)): Our household types next to ELSTAT's own.
-- `rent_table(survey, groups, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L337)): Rent paid for the main home, by tenure and for all households.
-- `spending_table(results, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L366)): V2's comparison as a table, with a row of household totals per column and every item compared.
-- `limits_table(survey, year, replicates, source_version, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L405)): The limits between the default grouping's parts, rounded to the euro (half to even).
-- `run(archive, years, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/local/weights.py#L441)): Build and archive each year; return one line of report per year.
+- `code_fingerprint()` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L150)): sha256 over the code and data files that shape the result (the list: `survey_tables`).
+- class `Prepared` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L160)): One survey ready for the groups' shares: as read, and with its weights calibrated.
+  - `recalibrate(w)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L171)): The same calibration applied to other weights (bootstrap replicates).
+- `prepare(archive, year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L176)): One survey year read and calibrated to its tenure target, with its groups and its COICOP 2018 mapping.
+- `build(archive, year, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L186)): (weights, groups, limits, household types, rent, spending check, provenance) for one survey year.
+- `types_table(survey, groups, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L295)): Our household types next to ELSTAT's own.
+- `rent_table(survey, groups, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L337)): Rent paid for the main home, by tenure and for all households.
+- `spending_table(results, year, source_version)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L366)): V2's comparison as a table, with a row of household totals per column and every item compared.
+- `limits_table(survey, year, replicates, source_version, calibrate)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L405)): The limits between the default grouping's parts, rounded to the euro (half to even).
+- `run(archive, years, replicates)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/local/weights.py#L441)): Build and archive each year; return one line of report per year.

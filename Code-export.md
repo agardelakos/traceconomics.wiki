@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f).
+Made from commit [`d5740f4`](https://github.com/agardelakos/traceconomics/commit/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f).
 
 What the tests run, module by module: [Code map: `traceconomics.export`](Code-map-export).
 
@@ -10,13 +10,13 @@ What the tests run, module by module: [Code map: `traceconomics.export`](Code-ma
 
 ## `traceconomics.export`
 
-[src/traceconomics/export/__init__.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/__init__.py)
+[src/traceconomics/export/__init__.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/__init__.py)
 
 Published files: what the website and downloads read.
 
 ## `traceconomics.export.bibliography`
 
-[src/traceconomics/export/bibliography.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/bibliography.py)
+[src/traceconomics/export/bibliography.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/bibliography.py)
 
 The bibliography as plain data for the website: every entry's fields, LaTeX markup taken off.
 
@@ -28,13 +28,13 @@ The bibliography as plain data for the website: every entry's fields, LaTeX mark
 The site formats a reference from these fields; it never parses BibTeX. Only the markup the
 bibliography uses is undone: braces that protect case, \\\_ and \\&amp;, and -- for an en dash.
 
-- `plain(value)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/bibliography.py#L38)): A field's value as plain text: escapes and case-protecting braces off, dashes as Unicode, spaces collapsed.
-- `parse(src)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/bibliography.py#L45)): {key: {field: value}} for every entry of a BibTeX text, with BibTeX's @type as `entrytype`.
-- `export(out)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/bibliography.py#L75)): Write the bibliography to `<out>/v1/references.json` and return the file's path.
+- `plain(value)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/bibliography.py#L38)): A field's value as plain text: escapes and case-protecting braces off, dashes as Unicode, spaces collapsed.
+- `parse(src)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/bibliography.py#L45)): {key: {field: value}} for every entry of a BibTeX text, with BibTeX's @type as `entrytype`.
+- `export(out)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/bibliography.py#L75)): Write the bibliography to `<out>/v1/references.json` and return the file's path.
 
 ## `traceconomics.export.calculator`
 
-[src/traceconomics/export/calculator.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/calculator.py)
+[src/traceconomics/export/calculator.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/calculator.py)
 
 The personal calculator's inputs: everything the browser needs to rebuild a preset's index.
 
@@ -56,16 +56,16 @@ A user's own basket keeps each year's mix inside a division and replaces the div
 so untouched sliders give back the preset exactly. `rebuild` is the reference for the browser
 engine: the export refuses to write a file it can't turn back into the published series.
 
-- `preset_weights(s, years)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/calculator.py#L40)): {year: {pricing code: weight}} for one series (the division is the code's first two digits).
-- `ratios(series, blocks, years)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/calculator.py#L56)): {year: {pricing code: monthly ratios to the link month}} for every code the presets use.
-- `rebuild(weights, ratio, first_year, base_year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/calculator.py#L79)): The index (base\_year = 100, unrounded) from calculator inputs: what the browser computes.
-- `compact(weights, ratio)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/calculator.py#L103)): The file layout: one list of pricing codes, then arrays that refer to it by position.
-- `build_checked(series, blocks, first_year)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/calculator.py#L123)): The smallest number of significant digits (from 8) whose file rebuilds every preset exactly.
-- `build(series, blocks, first_year, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/calculator.py#L134)): The calculator file, checked against its own published index.
+- `preset_weights(s, years)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/calculator.py#L40)): {year: {pricing code: weight}} for one series (the division is the code's first two digits).
+- `ratios(series, blocks, years)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/calculator.py#L56)): {year: {pricing code: monthly ratios to the link month}} for every code the presets use.
+- `rebuild(weights, ratio, first_year, base_year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/calculator.py#L79)): The index (base\_year = 100, unrounded) from calculator inputs: what the browser computes.
+- `compact(weights, ratio)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/calculator.py#L103)): The file layout: one list of pricing codes, then arrays that refer to it by position.
+- `build_checked(series, blocks, first_year)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/calculator.py#L123)): The smallest number of significant digits (from 8) whose file rebuilds every preset exactly.
+- `build(series, blocks, first_year, digits)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/calculator.py#L134)): The calculator file, checked against its own published index.
 
 ## `traceconomics.export.labels`
 
-[src/traceconomics/export/labels.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/labels.py)
+[src/traceconomics/export/labels.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/labels.py)
 
 Names of the spending categories (COICOP 2018 codes) in English and Greek, for the site.
 
@@ -84,14 +84,14 @@ Official wording only, never our own translation, from two sources in order:
 A code with no name from either source stops the export: a missing label is an error, not a
 blank on the page. ELSTAT's CPI files aren't used: their names are all in capitals.
 
-- `clean(label)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/labels.py#L43)): (name, kind) from a label: notation and marker taken off.
-- `eu_vocabularies(path)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/labels.py#L56)): {code: {en, el, kind, source}} from the EU Vocabularies ECOICOP version 2 labels CSV.
-- `hbs_table(path)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/labels.py#L73)): {code: label} from a table 1.03 in the 2024+ layout (code in column 3, name in column 4).
-- `build(codes, eu_path, hbs_en, hbs_el)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/labels.py#L94)): {code: {en, el, kind, source}} for every code in `codes`; fails on any without a name.
+- `clean(label)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/labels.py#L43)): (name, kind) from a label: notation and marker taken off.
+- `eu_vocabularies(path)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/labels.py#L56)): {code: {en, el, kind, source}} from the EU Vocabularies ECOICOP version 2 labels CSV.
+- `hbs_table(path)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/labels.py#L73)): {code: label} from a table 1.03 in the 2024+ layout (code in column 3, name in column 4).
+- `build(codes, eu_path, hbs_en, hbs_el)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/labels.py#L94)): {code: {en, el, kind, source}} for every code in `codes`; fails on any without a name.
 
 ## `traceconomics.export.site`
 
-[src/traceconomics/export/site.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py)
+[src/traceconomics/export/site.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py)
 
 The website's data files, from module 1's outputs: small, per option setting, ready to fetch.
 
@@ -128,26 +128,26 @@ A &lt;setting&gt; is `<spending>_<imputed rent>_<price source>_<weights timing>_
 Series arrays run over one month axis per file (`start` to `end`), with null where a value
 doesn't exist. Only aggregates are written: nothing here comes from a single household.
 
-- `slug(setting)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L59)): A setting's name in file names: its option values joined by underscores, in `OPTION_KEYS` order.
-- `bands(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L87)): {(setting slug, grouping, group, unit): {period: se}} from the newest error-band file.
-- `series_file(con, setting, se, footnotes)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L110)): One setting's series file: each group's index, rates and standard errors, and the Q1-Q5 gaps.
-- `contributions_file(con, setting)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L186)): One setting's contributions file: each division's contribution to each group's annual rate, by month.
-- `downloads(con, setting, folder)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L201)): Write one setting's tables to `folder` as Parquet, and as CSV for the index, the rates and the default setting.
-- `official_rate(blocks, published)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L233)): The official CPI's annual rate in its latest month: ours, and ELSTAT's published one.
-- `published_rates(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L279)): ELSTAT's twelve-month rates of the overall CPI (table 05), as published: "YYYY-MM" -&gt; fraction.
-- `official_file(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L294)): `official_rate` on the CPI in the store.
-- `pps_factor(eur, pps)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L312)): Euros per purchasing power standard, from one year of Eurostat's limits in both units.
-- `income_limits_file(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L326)): Each income fifth's upper limit, ours and Eurostat's, for the site's Groups page.
-- `household_types_file(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L411)): Each household type's share of households and its surveyed households, for the Groups page.
-- `checksums(root)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L442)): Write `SHA256SUMS` in `root`, one line per file below it in path order, and return its path.
-- `label_sources(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L455)): (EU Vocabularies labels, newest HBS table 1.03 in English, the same year in Greek).
-- `used_codes(con)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L473)): Every category code the site's files name.
-- `export(store_con, archive, outputs, out, *, with_downloads, log, blocks, baskets)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L489)): Write the site's data from module 1's outputs folder (`traceconomics module1 run`) and the store.
-- `export_m5(outputs, out, log)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/site.py#L575)): Copy the consistency checks (`traceconomics module5 run`) to the site's data, as written.
+- `slug(setting)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L59)): A setting's name in file names: its option values joined by underscores, in `OPTION_KEYS` order.
+- `bands(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L87)): {(setting slug, grouping, group, unit): {period: se}} from the newest error-band file.
+- `series_file(con, setting, se, footnotes)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L110)): One setting's series file: each group's index, rates and standard errors, and the Q1-Q5 gaps.
+- `contributions_file(con, setting)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L186)): One setting's contributions file: each division's contribution to each group's annual rate, by month.
+- `downloads(con, setting, folder)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L201)): Write one setting's tables to `folder` as Parquet, and as CSV for the index, the rates and the default setting.
+- `official_rate(blocks, published)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L233)): The official CPI's annual rate in its latest month: ours, and ELSTAT's published one.
+- `published_rates(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L279)): ELSTAT's twelve-month rates of the overall CPI (table 05), as published: "YYYY-MM" -&gt; fraction.
+- `official_file(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L294)): `official_rate` on the CPI in the store.
+- `pps_factor(eur, pps)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L312)): Euros per purchasing power standard, from one year of Eurostat's limits in both units.
+- `income_limits_file(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L326)): Each income fifth's upper limit, ours and Eurostat's, for the site's Groups page.
+- `household_types_file(store_con)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L411)): Each household type's share of households and its surveyed households, for the Groups page.
+- `checksums(root)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L442)): Write `SHA256SUMS` in `root`, one line per file below it in path order, and return its path.
+- `label_sources(archive)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L455)): (EU Vocabularies labels, newest HBS table 1.03 in English, the same year in Greek).
+- `used_codes(con)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L473)): Every category code the site's files name.
+- `export(store_con, archive, outputs, out, *, with_downloads, log, blocks, baskets)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L489)): Write the site's data from module 1's outputs folder (`traceconomics module1 run`) and the store.
+- `export_m5(outputs, out, log)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/site.py#L575)): Copy the consistency checks (`traceconomics module5 run`) to the site's data, as written.
 
 ## `traceconomics.export.skeleton`
 
-[src/traceconomics/export/skeleton.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/skeleton.py)
+[src/traceconomics/export/skeleton.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/skeleton.py)
 
 The first published series: Greece's all-households HICP, rebuilt by our engine.
 
@@ -163,4 +163,4 @@ Writes two files:
   gr\_hicp\_all\_households.json  what the numbers are, their sources
   (bibliography keys), licence and attribution
 
-- `export(con, out_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/export/skeleton.py#L65)): Write the rebuilt all-households HICP for Greece (CSV) and its metadata (JSON) to `out_dir`; return both paths.
+- `export(con, out_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/export/skeleton.py#L65)): Write the rebuilt all-households HICP for Greece (CSV) and its metadata (JSON) to `out_dir`; return both paths.

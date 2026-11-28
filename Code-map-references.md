@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f).
+Made from commit [`d5740f4`](https://github.com/agardelakos/traceconomics/commit/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f).
 
-What the tests run comes from the coverage of commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`d5740f4`](https://github.com/agardelakos/traceconomics/commit/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.references`](Code-references) · [`traceconomics.references`](#traceconomicsreferences)
 
@@ -16,14 +16,14 @@ What the tests run comes from the coverage of commit [`135b78c`](https://github.
 
 ## `traceconomics.references`
 
-[docs](Code-references#traceconomicsreferences) · [src/traceconomics/references/__init__.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/references/__init__.py)
+[docs](Code-references#traceconomicsreferences) · [src/traceconomics/references/__init__.py](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/references/__init__.py)
 
 - class `Entry` · tests: integration 1
 - `text` · tests: unit 2, integration 3
 - `entries` · tests: integration 2
 - `missing` · tests: unit 2, integration 8
 
-**Tests:** 29 lines with code: run by unit tests 3, by integration tests only 25, imported only 0, no test 1 (lines [45](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/references/__init__.py#L45)).
+**Tests:** 29 lines with code: run by unit tests 3, by integration tests only 25, imported only 0, no test 1 (lines [45](https://github.com/agardelakos/traceconomics/blob/d5740f42272f5b289fbe4f4bd1afb774bcd8da4f/src/traceconomics/references/__init__.py#L45)).
 
 <details><summary>Test cases that run it: unit 4, integration 8</summary>
 
