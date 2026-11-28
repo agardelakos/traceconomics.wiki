@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`c07fdcb`](https://github.com/agardelakos/traceconomics/commit/c07fdcb524e6f373486e720ac7e09f1e46f0ec72).
+Made from commit [`7d1690e`](https://github.com/agardelakos/traceconomics/commit/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5).
 
 What the tests run, module by module: [Code map: `traceconomics.sources`](Code-map-sources).
 
@@ -10,13 +10,13 @@ What the tests run, module by module: [Code map: `traceconomics.sources`](Code-m
 
 ## `traceconomics.sources`
 
-[src/traceconomics/sources/__init__.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/__init__.py)
+[src/traceconomics/sources/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/__init__.py)
 
 Source adapters: how each publisher's files are found and fetched.
 
 ## `traceconomics.sources.aade`
 
-[src/traceconomics/sources/aade/__init__.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/aade/__init__.py)
+[src/traceconomics/sources/aade/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/aade/__init__.py)
 
 AADE, Greece's Independent Authority for Public Revenue: its yearly statistics on personal income tax returns.
 
@@ -30,12 +30,12 @@ same question (household income; rent declared). AADE's terms allow reuse if the
 reproduced accurately and AADE is cited, and forbid modifying it: so we never re-add its regions
 or rescale its figures, we read its own all-regions total (see `parse`).
 
-- `workbook_links(page_html)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/aade/__init__.py#L26)): Every yearly workbook linked from the statistics page, as absolute addresses, in page order.
-- `dataset_for(url)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/aade/__init__.py#L37)): One archive dataset per workbook: `pit-<file name>`, e.g. pit-sd-fp-22f-3.
+- `workbook_links(page_html)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/aade/__init__.py#L26)): Every yearly workbook linked from the statistics page, as absolute addresses, in page order.
+- `dataset_for(url)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/aade/__init__.py#L37)): One archive dataset per workbook: `pit-<file name>`, e.g. pit-sd-fp-22f-3.
 
 ## `traceconomics.sources.aade.parse`
 
-[src/traceconomics/sources/aade/parse.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/aade/parse.py)
+[src/traceconomics/sources/aade/parse.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/aade/parse.py)
 
 AADE's yearly personal income tax statistics: table 1 (Π1), the all-regions totals.
 
@@ -48,11 +48,11 @@ each value is kept as the file holds it.
 The layout checked is that of tax years 2019 to 2022 (workbooks published 2021-2024); anything
 else is refused, never guessed.
 
-- `rows(path)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/aade/parse.py#L45)): (measure, unit, ref\_period, value\_text, value) for each kept row of table 1, all regions.
+- `rows(path)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/aade/parse.py#L45)): (measure, unit, ref\_period, value\_text, value) for each kept row of table 1, all regions.
 
 ## `traceconomics.sources.base`
 
-[src/traceconomics/sources/base.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py)
+[src/traceconomics/sources/base.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py)
 
 What every source adapter shares: a polite HTTP client and the run context.
 
@@ -60,20 +60,20 @@ Polite fetching means: one request at a time, a pause between requests, a
 User-Agent that names the project, retries with growing waits, and respect
 for each host's robots.txt.
 
-- class `FetchError` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L27)): A download that failed after its retries, or that the host's robots.txt doesn't allow.
-- class `Response` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L34)): One completed download: the URL asked for, the status, the headers worth keeping and when it ended.
-  - `filename()` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L43)): File name from Content-Disposition, if the server sent one.
-  - `manifest()` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L53)): The status and headers, as kept in a snapshot's manifest.
-- class `HttpClient` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L58)): A polite HTTP client: one request at a time, a pause between them, retries, robots.txt respected.
-  - `download(url, dest)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L69)): Stream a URL to a file.
-  - `get_bytes(url, tmp)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L90)): Download a URL through the file `tmp` and return the response and the bytes; `tmp` is deleted.
-- class `RunContext` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L141)): Everything an adapter needs for one run, plus what it reports back.
-  - `fetch_and_store(source, dataset, url, *, ext, content_of, extra)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L161)): Download a URL and store it.
-- `guess_ext(resp)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/base.py#L212)): A file extension for a download: from the server's file name, else from its content type, else empty.
+- class `FetchError` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L27)): A download that failed after its retries, or that the host's robots.txt doesn't allow.
+- class `Response` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L34)): One completed download: the URL asked for, the status, the headers worth keeping and when it ended.
+  - `filename()` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L43)): File name from Content-Disposition, if the server sent one.
+  - `manifest()` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L53)): The status and headers, as kept in a snapshot's manifest.
+- class `HttpClient` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L58)): A polite HTTP client: one request at a time, a pause between them, retries, robots.txt respected.
+  - `download(url, dest)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L69)): Stream a URL to a file.
+  - `get_bytes(url, tmp)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L90)): Download a URL through the file `tmp` and return the response and the bytes; `tmp` is deleted.
+- class `RunContext` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L141)): Everything an adapter needs for one run, plus what it reports back.
+  - `fetch_and_store(source, dataset, url, *, ext, content_of, extra)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L161)): Download a URL and store it.
+- `guess_ext(resp)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L212)): A file extension for a download: from the server's file name, else from its content type, else empty.
 
 ## `traceconomics.sources.ec_empl`
 
-[src/traceconomics/sources/ec_empl.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/ec_empl.py)
+[src/traceconomics/sources/ec_empl.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/ec_empl.py)
 
 The European Commission's labour market policy (LMP) database, run by DG EMPL.
 
@@ -88,11 +88,11 @@ DG EMPL serves the same API as Eurostat, so the file is fetched the same way: in
 its "last data update" changed. Its key dimensions are written in capitals; the parser compares
 them without regard to case.
 
-- `run(ctx)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/ec_empl.py#L25)): Fetch each LMP table in full, but only if its "last data update" changed since the archived copy.
+- `run(ctx)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/ec_empl.py#L25)): Fetch each LMP table in full, but only if its "last data update" changed since the archived copy.
 
 ## `traceconomics.sources.elstat`
 
-[src/traceconomics/sources/elstat/__init__.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py)
+[src/traceconomics/sources/elstat/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py)
 
 ELSTAT, the Hellenic Statistical Authority (statistics.gr).
 
@@ -108,24 +108,24 @@ What is fetched:
 - the catalogue of public use files (microdata), to notice a new survey year.
   The microdata themselves need a login and are added by hand (`traceconomics import`).
 
-- `doc_url(doc, locale)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L52)): Download URL for a document; locale "el" gives the Greek-language file under the same ID.
-- `document_links(page)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L65)): (document ID, title) for every document a publication page lists, in page order.
-- `page_content(page)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L75)): What counts as a change on a publication page: its documents and their titles.
-- `topic_of(name)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L80)): The topic (cpi, hicp, hbs) a calendar row's indicator name belongs to, or None.
-- class `CalendarPage` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L106)): The release calendar page's rows: those with a readable date, and those without one.
-- `read_calendar(page)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L128)): The calendar page's rows, and the rows whose date can't be read (never dropped silently).
-- `calendar_entries(page)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L138)): (release date, indicator, reference period) for each row of the release calendar.
-- `release_dates(page)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L152)): Release dates per topic (cpi, hicp, hbs) from the calendar page.
-- `calendar_content(page)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L157)): The calendar page's readable rows as text, one per line: what counts as a change of the page.
-- `calendar_pdf_links(page)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L163)): Year -&gt; URL of each yearly calendar PDF the calendar page links.
-- class `ReleaseDays` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L174)): Release days per topic (cpi, hicp, hbs), and the years they cover in full.
-- `puf_rows(page)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L183)): The catalogue's rows, e.g. 'Household Budget Survey (HBS) | 2008 - 2024'.
-- `new_documents(archive, http, topic)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L285)): Document IDs the topic's page lists that the archive doesn't hold.
-- `run(ctx, state)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/__init__.py#L299)): Fetch everything due today.
+- `doc_url(doc, locale)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L52)): Download URL for a document; locale "el" gives the Greek-language file under the same ID.
+- `document_links(page)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L65)): (document ID, title) for every document a publication page lists, in page order.
+- `page_content(page)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L75)): What counts as a change on a publication page: its documents and their titles.
+- `topic_of(name)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L80)): The topic (cpi, hicp, hbs) a calendar row's indicator name belongs to, or None.
+- class `CalendarPage` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L106)): The release calendar page's rows: those with a readable date, and those without one.
+- `read_calendar(page)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L128)): The calendar page's rows, and the rows whose date can't be read (never dropped silently).
+- `calendar_entries(page)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L138)): (release date, indicator, reference period) for each row of the release calendar.
+- `release_dates(page)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L152)): Release dates per topic (cpi, hicp, hbs) from the calendar page.
+- `calendar_content(page)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L157)): The calendar page's readable rows as text, one per line: what counts as a change of the page.
+- `calendar_pdf_links(page)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L163)): Year -&gt; URL of each yearly calendar PDF the calendar page links.
+- class `ReleaseDays` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L174)): Release days per topic (cpi, hicp, hbs), and the years they cover in full.
+- `puf_rows(page)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L183)): The catalogue's rows, e.g. 'Household Budget Survey (HBS) | 2008 - 2024'.
+- `new_documents(archive, http, topic)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L285)): Document IDs the topic's page lists that the archive doesn't hold.
+- `run(ctx, state)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L299)): Fetch everything due today.
 
 ## `traceconomics.sources.elstat.calendar_pdf`
 
-[src/traceconomics/sources/elstat/calendar_pdf.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/calendar_pdf.py)
+[src/traceconomics/sources/elstat/calendar_pdf.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/calendar_pdf.py)
 
 ELSTAT's yearly release calendar, published as a PDF.
 
@@ -140,13 +140,13 @@ HICP and the household budget survey are read. The checks below make the year pr
 CPI and HICP row names its reference month, which must be the month before its release, so a
 PDF read for the wrong year, or read wrongly, fails instead of giving wrong release days.
 
-- `text_lines(pdf)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/calendar_pdf.py#L44)): Every line of text in the PDF, page after page.
-- `release_dates(pdf, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/calendar_pdf.py#L55)): Release days per topic (cpi, hicp, hbs) in the calendar PDF for `year`.
-- `dates_from_lines(lines, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/calendar_pdf.py#L64)): Release days per topic (cpi, hicp, hbs) from the text lines of the calendar PDF for `year`.
+- `text_lines(pdf)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/calendar_pdf.py#L44)): Every line of text in the PDF, page after page.
+- `release_dates(pdf, year)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/calendar_pdf.py#L55)): Release days per topic (cpi, hicp, hbs) in the calendar PDF for `year`.
+- `dates_from_lines(lines, year)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/calendar_pdf.py#L64)): Release days per topic (cpi, hicp, hbs) from the text lines of the calendar PDF for `year`.
 
 ## `traceconomics.sources.elstat.hbs_tables`
 
-[src/traceconomics/sources/elstat/hbs_tables.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/hbs_tables.py)
+[src/traceconomics/sources/elstat/hbs_tables.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/hbs_tables.py)
 
 Read ELSTAT's household budget survey table 1.03: average monthly spending per household.
 
@@ -165,12 +165,12 @@ Two layouts:
 
 Only purchases are read: they are what the microdata's "A" columns hold.
 
-- class `Table103` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/hbs_tables.py#L36)): One year's table 1.03: households and monthly purchases per item, for all households and each income band.
-- `parse(path, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/hbs_tables.py#L77)): `year`: the survey year, from the file's original name (older titles don't state it).
+- class `Table103` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/hbs_tables.py#L36)): One year's table 1.03: households and monthly purchases per item, for all households and each income band.
+- `parse(path, year)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/hbs_tables.py#L77)): `year`: the survey year, from the file's original name (older titles don't state it).
 
 ## `traceconomics.sources.elstat.history`
 
-[src/traceconomics/sources/elstat/history.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/history.py)
+[src/traceconomics/sources/elstat/history.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/history.py)
 
 Past years of the CPI's table 07, fetched once from ELSTAT's archived month pages.
 
@@ -184,13 +184,13 @@ each fetched file is checked for that.
 This is a one-off, so it is deliberately slow: one request at a time with a
 long pause, and nothing already archived is fetched again.
 
-- `table07_doc(page, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/history.py#L27)): (document ID, title) of the given year's table 07 on an archived month page.
-- `check_table07(path, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/history.py#L41)): Problems that mean the file isn't the COICOP 2018, 2020=100 table for that year.
-- `fetch_years(ctx, years)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/history.py#L63)): Archive each year's month page and table 07 (English and Greek).
+- `table07_doc(page, year)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/history.py#L27)): (document ID, title) of the given year's table 07 on an archived month page.
+- `check_table07(path, year)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/history.py#L41)): Problems that mean the file isn't the COICOP 2018, 2020=100 table for that year.
+- `fetch_years(ctx, years)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/history.py#L63)): Archive each year's month page and table 07 (English and Greek).
 
 ## `traceconomics.sources.elstat.original07`
 
-[src/traceconomics/sources/elstat/original07.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/original07.py)
+[src/traceconomics/sources/elstat/original07.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/original07.py)
 
 Read ELSTAT's original (pre-recode) CPI table VII, as published for 2008-2010 (Greek files).
 
@@ -208,12 +208,12 @@ then    item rows; division headings without numbers; the overall index on a row
 The files survive in the Wayback Machine's copy of ELSTAT's old site; the archive keeps them as
 `elstat/cpi07-original-YYYY`.
 
-- class `Original07` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/original07.py#L32)): One year's original table VII: each item's weight (per mille), monthly index, annual average and label.
-- `parse(path, year)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/original07.py#L52)): Read one year's original table VII (`.xls`); its title must name `year` and the base year.
+- class `Original07` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/original07.py#L32)): One year's original table VII: each item's weight (per mille), monthly index, annual average and label.
+- `parse(path, year)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/original07.py#L52)): Read one year's original table VII (`.xls`); its title must name `year` and the base year.
 
 ## `traceconomics.sources.elstat.parse`
 
-[src/traceconomics/sources/elstat/parse.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/parse.py)
+[src/traceconomics/sources/elstat/parse.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/parse.py)
 
 Read ELSTAT's CPI table 07: one year's index for every item, with that year's weights.
 
@@ -233,13 +233,13 @@ the previous December is in the previous year's file, on the same base.
 Weights are per mille of the whole basket at every level; indices and weights
 are kept at the full precision of the file.
 
-- class `Table07` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/parse.py#L69)): One year's table 07: weights (per mille), monthly indices, annual averages and labels per COICOP 2018 code.
-  - `rows()` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/parse.py#L82)): Long form: (freq, unit, code, ref\_period, value).
-- `parse(path)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/parse.py#L126)): Read one year's table 07 (`.xls` or `.xlsx`, English or Greek); the year and language come from its title.
+- class `Table07` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/parse.py#L69)): One year's table 07: weights (per mille), monthly indices, annual averages and labels per COICOP 2018 code.
+  - `rows()` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/parse.py#L82)): Long form: (freq, unit, code, ref\_period, value).
+- `parse(path)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/parse.py#L126)): Read one year's table 07 (`.xls` or `.xlsx`, English or Greek); the year and language come from its title.
 
 ## `traceconomics.sources.elstat.table05`
 
-[src/traceconomics/sources/elstat/table05.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/table05.py)
+[src/traceconomics/sources/elstat/table05.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/table05.py)
 
 Read ELSTAT's CPI table 05: the overall index and its twelve-month rate of change, 1959 on.
 
@@ -261,13 +261,13 @@ Rates are fractions (0.05 is 5%), kept as the file holds them, at full precision
 latest are empty. Cells outside the blocks are ignored: the file has at least one stray number
 between two blocks.
 
-- class `Table05` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/table05.py#L58)): Table 05 as read: the overall CPI (2020=100) and its twelve-month rate, by month and as annual averages.
-  - `rows()` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/table05.py#L67)): Long form: (freq, unit, ref\_period, value).
-- `parse(path)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/elstat/table05.py#L104)): Read table 05 (`.xlsx`), every block of years, from 1959 to the latest month.
+- class `Table05` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/table05.py#L58)): Table 05 as read: the overall CPI (2020=100) and its twelve-month rate, by month and as annual averages.
+  - `rows()` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/table05.py#L67)): Long form: (freq, unit, ref\_period, value).
+- `parse(path)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/table05.py#L104)): Read table 05 (`.xlsx`), every block of years, from 1959 to the latest month.
 
 ## `traceconomics.sources.eurostat`
 
-[src/traceconomics/sources/eurostat/__init__.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py)
+[src/traceconomics/sources/eurostat/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py)
 
 Eurostat datasets, all countries: the HICP, the EU-SILC income limits and the consistency topic's tables.
 
@@ -288,19 +288,19 @@ national accounts; tenure (`ilc_lvho02`) and mean income (`ilc_di03`) from EU-SI
 from the labour force survey (`une_rt_m`, `une_rt_a`). The censuses' household tables by tenure
 (2011, 2021) never change and are copied once.
 
-- `bulk_url(dataset, api)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L59)): The URL of a dataset's whole bulk file: compressed TSV, all countries.
-- `dataflow_url(dataset, api, agency)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L64)): The URL of a dataset's dataflow description, which carries its "last data update" time.
-- `last_update(dataflow_xml)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L69)): Eurostat's "last data update" time from a dataflow description.
-- `calendar_url(today)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L75)): The URL of Eurostat's euro indicators release calendar, from 45 days before `today` to 400 days after.
-- `release_dates(calendar_json)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L84)): Days with an HICP release (flash or full), from Eurostat's release calendar.
-- `calendar_content(calendar_json)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L95)): What counts as a change of the release calendar: each event's start, title and period, sorted.
-- `run(ctx, state)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L102)): Fetch what changed.
-- `hicp_updated(archive, http)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L140)): The first HICP dataset whose "last data update" moved since our copy, as a one-item list.
-- `check_and_fetch(ctx, dataset, *, source, api, agency)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/__init__.py#L157)): Download `dataset` in full only if its "last data update" changed since our copy.
+- `bulk_url(dataset, api)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L59)): The URL of a dataset's whole bulk file: compressed TSV, all countries.
+- `dataflow_url(dataset, api, agency)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L64)): The URL of a dataset's dataflow description, which carries its "last data update" time.
+- `last_update(dataflow_xml)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L69)): Eurostat's "last data update" time from a dataflow description.
+- `calendar_url(today)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L75)): The URL of Eurostat's euro indicators release calendar, from 45 days before `today` to 400 days after.
+- `release_dates(calendar_json)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L84)): Days with an HICP release (flash or full), from Eurostat's release calendar.
+- `calendar_content(calendar_json)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L95)): What counts as a change of the release calendar: each event's start, title and period, sorted.
+- `run(ctx, state)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L102)): Fetch what changed.
+- `hicp_updated(archive, http)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L140)): The first HICP dataset whose "last data update" moved since our copy, as a one-item list.
+- `check_and_fetch(ctx, dataset, *, source, api, agency)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L157)): Download `dataset` in full only if its "last data update" changed since our copy.
 
 ## `traceconomics.sources.eurostat.parse`
 
-[src/traceconomics/sources/eurostat/parse.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/parse.py)
+[src/traceconomics/sources/eurostat/parse.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/parse.py)
 
 Read Eurostat's bulk TSV files (one per dataset, all countries) into long form.
 
@@ -317,13 +317,13 @@ number, and the flags as published. Two codes are translated on the way in:
 countries to ISO 3166 (Greece is EL at Eurostat, GR here), and spending
 categories without Eurostat's "CP" prefix, with all items as TOTAL.
 
-- class `Parsed` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/parse.py#L44)): One bulk file parsed into a DuckDB table: the table's name, its counts and its first and last period.
-- `header(path)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/parse.py#L54)): (key dimensions, periods) from the first line of a bulk file.
-- `parse(con, path, spec, table)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/eurostat/parse.py#L64)): Parse one bulk file into `table` (replaced if it exists).
+- class `Parsed` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/parse.py#L44)): One bulk file parsed into a DuckDB table: the table's name, its counts and its first and last period.
+- `header(path)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/parse.py#L54)): (key dimensions, periods) from the first line of a bulk file.
+- `parse(con, path, spec, table)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/parse.py#L64)): Parse one bulk file into `table` (replaced if it exists).
 
 ## `traceconomics.sources.oet_local`
 
-[src/traceconomics/sources/oet_local.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/oet_local.py)
+[src/traceconomics/sources/oet_local.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/oet_local.py)
 
 Read the weights tables that the local survey run writes (source `oet-local`) into the store.
 
@@ -336,11 +336,11 @@ and shares, the households both place alike (`agreement`) and `elstat_status`. T
 "suppressed") stay in `value_text` with no number. Standard library only: the store is built
 without the microdata tools installed.
 
-- `rows(path, fmt)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/oet_local.py#L94)): (\*dims, measure, ref\_period, value\_text, value) for every value in the file.
+- `rows(path, fmt)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/oet_local.py#L94)): (\*dims, measure, ref\_period, value\_text, value) for every value in the file.
 
 ## `traceconomics.sources.terms`
 
-[src/traceconomics/sources/terms.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/terms.py)
+[src/traceconomics/sources/terms.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/terms.py)
 
 The publishers' reuse terms, watched for changes.
 
@@ -351,5 +351,5 @@ terms: publishers' pages also carry menus and maintenance banners, and an alert
 for every banner trains the reader to skip the one that matters. A change outside
 the block is still reported, as a note.
 
-- `run(ctx)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/terms.py#L50)): Fetch every watched terms page; alert when a new copy's terms block changed or can't be found.
-- `compare(old, new, block)` ([source](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/sources/terms.py#L81)): Whether the new copy's terms block is 'same', 'changed' or 'missing'.
+- `run(ctx)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/terms.py#L50)): Fetch every watched terms page; alert when a new copy's terms block changed or can't be found.
+- `compare(old, new, block)` ([source](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/terms.py#L81)): Whether the new copy's terms block is 'same', 'changed' or 'missing'.

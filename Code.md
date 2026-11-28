@@ -2,13 +2,13 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`c07fdcb`](https://github.com/agardelakos/traceconomics/commit/c07fdcb524e6f373486e720ac7e09f1e46f0ec72). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`7d1690e`](https://github.com/agardelakos/traceconomics/commit/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
 Which tests run each part is the [code map](Code-map), part of the [testing showcase](Testing-showcase).
 
 | Package | What it is for | Modules | Public functions, classes and methods |
 |---|---|--:|--:|
-| [Top-level modules](Code-top-level) | The modules directly in the package: the command line, the job, releases. | 20 | 120 |
+| [Top-level modules](Code-top-level) | The modules directly in the package: the command line, the job, releases. | 20 | 121 |
 | [`traceconomics.archive`](Code-archive) | The raw archive: every source file exactly as received, kept for good. | 3 | 25 |
 | [`traceconomics.data`](Code-data) | The package's reference data files (TOML and CSV), read through `importlib.resources`. | 1 | 0 |
 | [`traceconomics.engine`](Code-engine) | The aggregation engine: weights and item price indices in, an aggregate index out. | 4 | 16 |

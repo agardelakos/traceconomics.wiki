@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`c07fdcb`](https://github.com/agardelakos/traceconomics/commit/c07fdcb524e6f373486e720ac7e09f1e46f0ec72).
+Made from commit [`7d1690e`](https://github.com/agardelakos/traceconomics/commit/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5).
 
-What the tests run comes from the coverage of commit [`c07fdcb`](https://github.com/agardelakos/traceconomics/commit/c07fdcb524e6f373486e720ac7e09f1e46f0ec72). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`7d1690e`](https://github.com/agardelakos/traceconomics/commit/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.archive`](Code-archive) · [`traceconomics.archive`](#traceconomicsarchive) · [`traceconomics.archive.local_only`](#traceconomicsarchivelocal_only) · [`traceconomics.archive.store`](#traceconomicsarchivestore)
 
@@ -18,13 +18,13 @@ What the tests run comes from the coverage of commit [`c07fdcb`](https://github.
 
 ## `traceconomics.archive`
 
-[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/archive/__init__.py)
+[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/archive/__init__.py)
 
 **Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 2, no test 0.
 
 ## `traceconomics.archive.local_only`
 
-[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/archive/local_only.py)
+[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/archive/local_only.py)
 
 - class `LocalOnlyError`
 - `is_local_only` · tests: unit 6
@@ -47,34 +47,34 @@ Unit:
 
 ## `traceconomics.archive.store`
 
-[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/archive/store.py)
+[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/archive/store.py)
 
-- `utc_now` · tests: unit 59, integration 106
-- `iso` · tests: unit 56, integration 101
-- `stamp` · tests: unit 59, integration 101
-- `sha256_file` · tests: unit 52, integration 104
-- `sha256_text` · tests: unit 1, integration 38
-- `read_jsonl` · tests: unit 55, integration 117
+- `utc_now` · tests: unit 65, integration 110
+- `iso` · tests: unit 62, integration 105
+- `stamp` · tests: unit 59, integration 103
+- `sha256_file` · tests: unit 52, integration 105
+- `sha256_text` · tests: unit 1, integration 39
+- `read_jsonl` · tests: unit 56, integration 120
 - class `StoreResult`
-- class `Archive` · tests: unit 47, integration 117
+- class `Archive` · tests: unit 48, integration 120
   - `datasets` · tests: unit 4, integration 42
-  - `snapshots` · tests: unit 29, integration 106
-  - `latest` · tests: unit 22, integration 77
+  - `snapshots` · tests: unit 29, integration 107
+  - `latest` · tests: unit 22, integration 78
   - `manifest` · tests: unit 4, integration 59
-  - `index` · tests: unit 3, integration 36
+  - `index` · tests: unit 3, integration 37
   - `runs` · tests: unit 1, integration 5
-  - `stored_since` · tests: unit 2, integration 34
-  - `new_tmp` · tests: unit 27, integration 90
-  - `store_file` · tests: unit 27, integration 101
+  - `stored_since` · tests: unit 2, integration 35
+  - `new_tmp` · tests: unit 27, integration 91
+  - `store_file` · tests: unit 27, integration 102
   - `store_bytes` · tests: unit 27, integration 52
   - `log_failure` · tests: integration 5
   - `log_unchanged_check` · tests: integration 19
-  - `append_run` · tests: integration 35
-  - `clean_tmp` · tests: integration 33
+  - `append_run` · tests: integration 36
+  - `clean_tmp` · tests: integration 34
 
-**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/c07fdcb524e6f373486e720ac7e09f1e46f0ec72/src/traceconomics/archive/store.py#L283)).
+**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/archive/store.py#L283)).
 
-<details><summary>Test cases that run it: unit 85, integration 121</summary>
+<details><summary>Test cases that run it: unit 90, integration 125</summary>
 
 Unit:
 
@@ -96,6 +96,7 @@ Unit:
 - [PY-CALIB-001](Tests-pytest#py-calib-001) the target is EU-SILC's split, plus the step to the 2021 census spread over 2012-2021
 - [PY-CALIB-002](Tests-pytest#py-calib-002) a missing EU-SILC table, or one with a tenure missing or not adding up, is refused
 - [PY-CLI-003](Tests-pytest#py-cli-003) the config file given on the command line is passed on to the steps a run starts
+- [PY-CLI-004](Tests-pytest#py-cli-004) a run that finds another run's lock is skipped, not failed
 - [PY-CLI-005](Tests-pytest#py-cli-005) a crash is reported through the alert channel and fails the run
 - [PY-CLI-012](Tests-pytest#py-cli-012) status on a new archive says what isn't known yet
 - [PY-CLI-013](Tests-pytest#py-cli-013) notify-test sends a test message through the configured channel
@@ -117,6 +118,10 @@ Unit:
 - [PY-CLI-043](Tests-pytest#py-cli-043) check hospital prints each survey's hospital share and the change it makes
 - [PY-CLI-045](Tests-pytest#py-cli-045) check tenure prints each survey's calibration and the change it makes
 - [PY-CLI-049](Tests-pytest#py-cli-049) check v1-cpi fails when the store holds a month the check didn't reach
+- [PY-CLI-053](Tests-pytest#py-cli-053) weights run and silc run refuse to start while another run holds the job's lock
+- [PY-CLI-054](Tests-pytest#py-cli-054) weights run refuses to start while a release build runs
+- [PY-CLI-055](Tests-pytest#py-cli-055) weights run and silc run hold the job's lock, under their own name, while they work
+- [PY-CPIHIST-011](Tests-pytest#py-cpihist-011) a lock left behind by a run that died is taken over once it is stale
 - [PY-DEC-006](Tests-pytest#py-dec-006) the inputs record lists every archived file the store has read, per dataset
 - [PY-HBEAT-003](Tests-pytest#py-hbeat-003) the backup sends the archive, never microdata, and only what changed
 - [PY-HBEAT-004](Tests-pytest#py-hbeat-004) the backup refuses microdata even if the filter misses it
@@ -263,6 +268,10 @@ Integration:
 - [PY-JOB-041](Tests-pytest#py-job-041) a late release: the poll asks at most 12 times an hour, ignores a page change without a new document, and the 13:00 run still alerts
 - [PY-JOB-042](Tests-pytest#py-job-042) Eurostat's HICP seen by the poll; ELSTAT's CPI, due the same day, isn't called late before the run time
 - [PY-JOB-043](Tests-pytest#py-job-043) the 13:00 run during a poll's build: its build is queued, not lost
+- [PY-JOB-044](Tests-pytest#py-job-044) the job's lock names what holds it; a lock from before holders were named, or a stale one, reads as such
+- [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
+- [PY-JOB-046](Tests-pytest#py-job-046) a due run gives up after waiting the whole wait for a survey run, alerts and stores nothing
+- [PY-JOB-047](Tests-pytest#py-job-047) a due run that finds another archive run holding the lock skips at once, without waiting or alerting
 - [PY-MAP-017](Tests-pytest#py-map-017) the mapping tables are rebuilt from the correspondence, the HICP weights and the surveys
 - [PY-OBS-001](Tests-pytest#py-obs-001) a first load, then a revision and a withdrawal
 - [PY-OBS-002](Tests-pytest#py-obs-002) observations carry their publication time, its quality and their status

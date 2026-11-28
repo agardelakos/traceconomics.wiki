@@ -2,15 +2,15 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`c07fdcb`](https://github.com/agardelakos/traceconomics/commit/c07fdcb524e6f373486e720ac7e09f1e46f0ec72). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
+Made from commit [`7d1690e`](https://github.com/agardelakos/traceconomics/commit/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
 
-What the tests run comes from the coverage of commit [`c07fdcb`](https://github.com/agardelakos/traceconomics/commit/c07fdcb524e6f373486e720ac7e09f1e46f0ec72). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`7d1690e`](https://github.com/agardelakos/traceconomics/commit/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
 | Package | What it is for | Lines with code | Run by a test | Imported only | No test |
 |---|---|--:|--:|--:|--:|
-| [Top-level modules](Code-map-top-level) | The modules directly in the package: the command line, the job, releases. | 2,679 | 2,085 (78%) | 522 (19%) | 72 (3%) |
+| [Top-level modules](Code-map-top-level) | The modules directly in the package: the command line, the job, releases. | 2,749 | 2,144 (78%) | 536 (19%) | 69 (3%) |
 | [`traceconomics.archive`](Code-map-archive) | The raw archive: every source file exactly as received, kept for good. | 171 | 110 (64%) | 59 (35%) | 2 (1%) |
 | [`traceconomics.data`](Code-map-data) | The package's reference data files (TOML and CSV), read through `importlib.resources`. | 0 | 0 | 0 | 0 |
 | [`traceconomics.engine`](Code-map-engine) | The aggregation engine: weights and item price indices in, an aggregate index out. | 123 | 82 (67%) | 41 (33%) | 0 (0%) |
@@ -45,7 +45,7 @@ The Selenium suite tests the same pages as Playwright with another tool, so it i
 
 | Back end | Lines | unit | integration | imported | none |
 |---|--:|--:|--:|--:|--:|
-| Top-level modules | 2,679 | 59% | 19% | 19% | 3% |
+| Top-level modules | 2,749 | 59% | 19% | 19% | 3% |
 | traceconomics.archive | 171 | 60% | 5% | 35% | 1% |
 | traceconomics.engine | 123 | 67% |  | 33% |  |
 | traceconomics.export | 518 | 14% | 64% | 19% | 2% |
@@ -74,7 +74,7 @@ A different count: each cell is the share of the area's lines that suite runs at
 
 | Back end | pytest unit | pytest integration |
 |---|--:|--:|
-| Top-level modules | 59% | 34% |
+| Top-level modules | 59% | 35% |
 | traceconomics.archive | 60% | 58% |
 | traceconomics.engine | 67% | 63% |
 | traceconomics.export | 14% | 76% |
