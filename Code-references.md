@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
+Made from commit [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83).
 
 What the tests run, module by module: [Code map: `traceconomics.references`](Code-map-references).
 
@@ -10,14 +10,14 @@ What the tests run, module by module: [Code map: `traceconomics.references`](Cod
 
 ## `traceconomics.references`
 
-[src/traceconomics/references/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/references/__init__.py)
+[src/traceconomics/references/__init__.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/references/__init__.py)
 
 The bibliography: every source the published numbers and their method rely on.
 
 `references.bib` is BibTeX (biblatex style, UTF-8). The build checks that
 every cited key exists here; reading the keys needs no BibTeX library.
 
-- class `Entry` ([source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/references/__init__.py#L19)): One bibliography entry: its type, key and the names of its fields.
-- `text()` ([source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/references/__init__.py#L27)): The bibliography file's text.
-- `entries()` ([source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/references/__init__.py#L33)): Every bibliography entry, by key.
-- `missing(cited)` ([source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/references/__init__.py#L50)): The cited keys that aren't in the bibliography, sorted.
+- class `Entry` ([source](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/references/__init__.py#L19)): One bibliography entry: its type, key and the names of its fields.
+- `text()` ([source](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/references/__init__.py#L27)): The bibliography file's text.
+- `entries()` ([source](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/references/__init__.py#L33)): Every bibliography entry, by key.
+- `missing(cited)` ([source](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/references/__init__.py#L50)): The cited keys that aren't in the bibliography, sorted.

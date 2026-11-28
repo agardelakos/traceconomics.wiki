@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
+Made from commit [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83).
 
-What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.archive`](Code-archive) · [`traceconomics.archive`](#traceconomicsarchive) · [`traceconomics.archive.local_only`](#traceconomicsarchivelocal_only) · [`traceconomics.archive.store`](#traceconomicsarchivestore)
 
@@ -18,13 +18,13 @@ What the tests run comes from the coverage of commit [`9033836`](https://github.
 
 ## `traceconomics.archive`
 
-[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/archive/__init__.py)
+[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/archive/__init__.py)
 
 **Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 2, no test 0.
 
 ## `traceconomics.archive.local_only`
 
-[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/archive/local_only.py)
+[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/archive/local_only.py)
 
 - class `LocalOnlyError`
 - `is_local_only` · tests: unit 6
@@ -47,34 +47,34 @@ Unit:
 
 ## `traceconomics.archive.store`
 
-[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/archive/store.py)
+[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/archive/store.py)
 
-- `utc_now` · tests: unit 65, integration 121
-- `iso` · tests: unit 62, integration 116
-- `stamp` · tests: unit 59, integration 114
-- `sha256_file` · tests: unit 52, integration 116
+- `utc_now` · tests: unit 66, integration 121
+- `iso` · tests: unit 63, integration 116
+- `stamp` · tests: unit 60, integration 114
+- `sha256_file` · tests: unit 53, integration 116
 - `sha256_text` · tests: unit 1, integration 50
-- `read_jsonl` · tests: unit 56, integration 131
+- `read_jsonl` · tests: unit 57, integration 131
 - class `StoreResult`
-- class `Archive` · tests: unit 48, integration 131
-  - `datasets` · tests: unit 4, integration 42
-  - `snapshots` · tests: unit 29, integration 118
-  - `latest` · tests: unit 22, integration 89
-  - `manifest` · tests: unit 4, integration 66
+- class `Archive` · tests: unit 49, integration 131
+  - `datasets` · tests: unit 5, integration 42
+  - `snapshots` · tests: unit 30, integration 118
+  - `latest` · tests: unit 23, integration 89
+  - `manifest` · tests: unit 5, integration 66
   - `index` · tests: unit 3, integration 48
   - `runs` · tests: unit 1, integration 5
   - `stored_since` · tests: unit 2, integration 46
-  - `new_tmp` · tests: unit 27, integration 102
-  - `store_file` · tests: unit 27, integration 113
-  - `store_bytes` · tests: unit 27, integration 52
+  - `new_tmp` · tests: unit 28, integration 102
+  - `store_file` · tests: unit 28, integration 113
+  - `store_bytes` · tests: unit 28, integration 52
   - `log_failure` · tests: integration 8
   - `log_unchanged_check` · tests: integration 24
   - `append_run` · tests: integration 47
   - `clean_tmp` · tests: integration 45
 
-**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/archive/store.py#L283)).
+**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/archive/store.py#L283)).
 
-<details><summary>Test cases that run it: unit 90, integration 136</summary>
+<details><summary>Test cases that run it: unit 91, integration 136</summary>
 
 Unit:
 
@@ -137,6 +137,7 @@ Unit:
 - [PY-OETLOCAL-009](Tests-pytest#py-oetlocal-009) a year whose household types disagree with ELSTAT's stops the weights run
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
+- [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
 - [PY-ORIG-005](Tests-pytest#py-orig-005) the archived 2008-2010 original tables become three linked blocks in COICOP 2018
 - [PY-ORIG-006](Tests-pytest#py-orig-006) a missing original table is named
 - [PY-REL-001](Tests-pytest#py-rel-001) a good release build keeps its files and reports the preview
@@ -200,9 +201,9 @@ Integration:
 - [PY-CLI-011](Tests-pytest#py-cli-011) status shows the last runs, the next release days and the files waiting for backup
 - [PY-CLI-025](Tests-pytest#py-cli-025) store update reads the chosen dataset's archived snapshot into the store
 - [PY-CLI-027](Tests-pytest#py-cli-027) check v1 rebuilds Greece's HICP from the archived Eurostat files
-- [PY-CLI-036](Tests-pytest#py-cli-036) module1 run computes the chosen settings and writes their files
+- [PY-CLI-036](Tests-pytest#py-cli-036) group-inflation run computes the chosen settings and writes their files
 - [PY-CLI-037](Tests-pytest#py-cli-037) seed as a dry run lists what it would store and stores nothing
-- [PY-CLI-044](Tests-pytest#py-cli-044) module5 run prints each check's count and writes the results
+- [PY-CLI-044](Tests-pytest#py-cli-044) consistency run prints each check's count and writes the results
 - [PY-CLI-050](Tests-pytest#py-cli-050) check v1 fails when the store holds a month beyond the archived HICP file
 - [PY-CLI-051](Tests-pytest#py-cli-051) check v1 reads the store's newest month and passes when it checked up to it
 - [PY-CLI-052](Tests-pytest#py-cli-052) check v1 measures the store's newest month on division 01, not on the flash's all-items index

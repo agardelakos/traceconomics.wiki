@@ -1,14 +1,14 @@
-# Code map: `traceconomics.module5`
+# Code map: `traceconomics.consistency`
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
+Made from commit [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83).
 
-What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83). A test that runs a line doesn't always check it.
 
-[Code map](Code-map) · [Code reference: `traceconomics.module5`](Code-module5) · [`traceconomics.module5`](#traceconomicsmodule5) · [`traceconomics.module5.cpi`](#traceconomicsmodule5cpi) · [`traceconomics.module5.hbs`](#traceconomicsmodule5hbs) · [`traceconomics.module5.questions`](#traceconomicsmodule5questions) · [`traceconomics.module5.rebuilds`](#traceconomicsmodule5rebuilds) · [`traceconomics.module5.record`](#traceconomicsmodule5record) · [`traceconomics.module5.run`](#traceconomicsmodule5run)
+[Code map](Code-map) · [Code reference: `traceconomics.consistency`](Code-consistency) · [`traceconomics.consistency`](#traceconomicsconsistency) · [`traceconomics.consistency.cpi`](#traceconomicsconsistencycpi) · [`traceconomics.consistency.hbs`](#traceconomicsconsistencyhbs) · [`traceconomics.consistency.questions`](#traceconomicsconsistencyquestions) · [`traceconomics.consistency.rebuilds`](#traceconomicsconsistencyrebuilds) · [`traceconomics.consistency.record`](#traceconomicsconsistencyrecord) · [`traceconomics.consistency.run`](#traceconomicsconsistencyrun)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="code-map-module5-dark.svg"><img src="code-map-module5-light.svg" alt="Stacked bars: the lines of each module of module5, by status" width="880"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="code-map-consistency-dark.svg"><img src="code-map-consistency-light.svg" alt="Stacked bars: the lines of each module of consistency, by status" width="880"></picture>
 
 | Module | Lines | unit | integration | imported | none |
 |---|--:|--:|--:|--:|--:|
@@ -19,15 +19,15 @@ What the tests run comes from the coverage of commit [`9033836`](https://github.
 | record.py | 63 | 40% |  | 60% |  |
 | run.py | 60 | 70% | 5% | 23% | 2% |
 
-## `traceconomics.module5`
+## `traceconomics.consistency`
 
-[docs](Code-module5#traceconomicsmodule5) · [src/traceconomics/module5/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/__init__.py)
+[docs](Code-consistency#traceconomicsconsistency) · [src/traceconomics/consistency/__init__.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/consistency/__init__.py)
 
 _No lines with code._
 
-## `traceconomics.module5.cpi`
+## `traceconomics.consistency.cpi`
 
-[docs](Code-module5#traceconomicsmodule5cpi) · [src/traceconomics/module5/cpi.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/cpi.py)
+[docs](Code-consistency#traceconomicsconsistencycpi) · [src/traceconomics/consistency/cpi.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/consistency/cpi.py)
 
 - `table05` · tests: unit 1
 - `own_index` · tests: unit 1
@@ -47,9 +47,9 @@ Unit:
 
 </details>
 
-## `traceconomics.module5.hbs`
+## `traceconomics.consistency.hbs`
 
-[docs](Code-module5#traceconomicsmodule5hbs) · [src/traceconomics/module5/hbs.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/hbs.py)
+[docs](Code-consistency#traceconomicsconsistencyhbs) · [src/traceconomics/consistency/hbs.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/consistency/hbs.py)
 
 - class `Question` · tests: unit 6, integration 2
   - `summary` · tests: unit 6, integration 2
@@ -83,9 +83,9 @@ Integration:
 
 </details>
 
-## `traceconomics.module5.questions`
+## `traceconomics.consistency.questions`
 
-[docs](Code-module5#traceconomicsmodule5questions) · [src/traceconomics/module5/questions.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/questions.py)
+[docs](Code-consistency#traceconomicsconsistencyquestions) · [src/traceconomics/consistency/questions.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/consistency/questions.py)
 
 - `renters` · tests: unit 1, integration 1
 - `rent_paid` · tests: integration 1
@@ -112,9 +112,9 @@ Integration:
 
 </details>
 
-## `traceconomics.module5.rebuilds`
+## `traceconomics.consistency.rebuilds`
 
-[docs](Code-module5#traceconomicsmodule5rebuilds) · [src/traceconomics/module5/rebuilds.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/rebuilds.py)
+[docs](Code-consistency#traceconomicsconsistencyrebuilds) · [src/traceconomics/consistency/rebuilds.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/consistency/rebuilds.py)
 
 - `from_validation` · tests: unit 3, integration 1
 - `cpi` · tests: unit 1
@@ -136,9 +136,9 @@ Integration:
 
 </details>
 
-## `traceconomics.module5.record`
+## `traceconomics.consistency.record`
 
-[docs](Code-module5#traceconomicsmodule5record) · [src/traceconomics/module5/record.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/record.py)
+[docs](Code-consistency#traceconomicsconsistencyrecord) · [src/traceconomics/consistency/record.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/consistency/record.py)
 
 - class `Explanation`
 - class `Comparison` · tests: unit 5, integration 4
@@ -167,22 +167,22 @@ Unit:
 
 Integration:
 
-- [PY-CLI-044](Tests-pytest#py-cli-044) module5 run prints each check's count and writes the results
+- [PY-CLI-044](Tests-pytest#py-cli-044) consistency run prints each check's count and writes the results
 - [PY-SITEDATA-001](Tests-pytest#py-sitedata-001) every setting gets its files, and the shared ones are there
 - [PY-SITEEXP-014](Tests-pytest#py-siteexp-014) the consistency checks reach the site's data as written, with their checksums
 - [PY-VONE-004](Tests-pytest#py-vone-004) the published HICP check counts the months that agree and labels the rest as rounding
 
 </details>
 
-## `traceconomics.module5.run`
+## `traceconomics.consistency.run`
 
-[docs](Code-module5#traceconomicsmodule5run) · [src/traceconomics/module5/run.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/run.py)
+[docs](Code-consistency#traceconomicsconsistencyrun) · [src/traceconomics/consistency/run.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/consistency/run.py)
 
 - `all_checks` · tests: unit 1
 - `all_questions` · tests: integration 1
 - `write` · tests: unit 3, integration 3
 
-**Tests:** 60 lines with code: run by unit tests 42, by integration tests only 3, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/run.py#L52)).
+**Tests:** 60 lines with code: run by unit tests 42, by integration tests only 3, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/consistency/run.py#L52)).
 
 <details><summary>Test cases that run it: unit 4, integration 3</summary>
 
@@ -195,7 +195,7 @@ Unit:
 
 Integration:
 
-- [PY-CLI-044](Tests-pytest#py-cli-044) module5 run prints each check's count and writes the results
+- [PY-CLI-044](Tests-pytest#py-cli-044) consistency run prints each check's count and writes the results
 - [PY-SITEDATA-001](Tests-pytest#py-sitedata-001) every setting gets its files, and the shared ones are there
 - [PY-SITEEXP-014](Tests-pytest#py-siteexp-014) the consistency checks reach the site's data as written, with their checksums
 

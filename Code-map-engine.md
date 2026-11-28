@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
+Made from commit [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83).
 
-What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.engine`](Code-engine) · [`traceconomics.engine`](#traceconomicsengine) · [`traceconomics.engine.chain`](#traceconomicsenginechain) · [`traceconomics.engine.rates`](#traceconomicsenginerates) · [`traceconomics.engine.tree`](#traceconomicsenginetree)
 
@@ -19,13 +19,13 @@ What the tests run comes from the coverage of commit [`9033836`](https://github.
 
 ## `traceconomics.engine`
 
-[docs](Code-engine#traceconomicsengine) · [src/traceconomics/engine/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/engine/__init__.py)
+[docs](Code-engine#traceconomicsengine) · [src/traceconomics/engine/__init__.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/engine/__init__.py)
 
 **Tests:** 3 lines with code: run by unit tests 0, by integration tests only 0, imported only 3, no test 0.
 
 ## `traceconomics.engine.chain`
 
-[docs](Code-engine#traceconomicsenginechain) · [src/traceconomics/engine/chain.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/engine/chain.py)
+[docs](Code-engine#traceconomicsenginechain) · [src/traceconomics/engine/chain.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/engine/chain.py)
 
 - class `Fallback`
 - class `ChainResult` · tests: unit 3, integration 15
@@ -93,7 +93,7 @@ Unit:
 Integration:
 
 - [PY-CLI-027](Tests-pytest#py-cli-027) check v1 rebuilds Greece's HICP from the archived Eurostat files
-- [PY-CLI-036](Tests-pytest#py-cli-036) module1 run computes the chosen settings and writes their files
+- [PY-CLI-036](Tests-pytest#py-cli-036) group-inflation run computes the chosen settings and writes their files
 - [PY-CLI-050](Tests-pytest#py-cli-050) check v1 fails when the store holds a month beyond the archived HICP file
 - [PY-CLI-051](Tests-pytest#py-cli-051) check v1 reads the store's newest month and passes when it checked up to it
 - [PY-COMBO-010](Tests-pytest#py-combo-010) every identity holds on outputs written by the real writer
@@ -123,7 +123,7 @@ Integration:
 
 ## `traceconomics.engine.rates`
 
-[docs](Code-engine#traceconomicsenginerates) · [src/traceconomics/engine/rates.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/engine/rates.py)
+[docs](Code-engine#traceconomicsenginerates) · [src/traceconomics/engine/rates.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/engine/rates.py)
 
 - `annual_rate` · tests: unit 17, integration 27
 - `monthly_rate` · tests: unit 7, integration 7
@@ -166,7 +166,7 @@ Unit:
 Integration:
 
 - [PY-CLI-027](Tests-pytest#py-cli-027) check v1 rebuilds Greece's HICP from the archived Eurostat files
-- [PY-CLI-036](Tests-pytest#py-cli-036) module1 run computes the chosen settings and writes their files
+- [PY-CLI-036](Tests-pytest#py-cli-036) group-inflation run computes the chosen settings and writes their files
 - [PY-CLI-050](Tests-pytest#py-cli-050) check v1 fails when the store holds a month beyond the archived HICP file
 - [PY-CLI-051](Tests-pytest#py-cli-051) check v1 reads the store's newest month and passes when it checked up to it
 - [PY-COMBO-010](Tests-pytest#py-combo-010) every identity holds on outputs written by the real writer
@@ -200,7 +200,7 @@ Integration:
 
 ## `traceconomics.engine.tree`
 
-[docs](Code-engine#traceconomicsenginetree) · [src/traceconomics/engine/tree.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/engine/tree.py)
+[docs](Code-engine#traceconomicsenginetree) · [src/traceconomics/engine/tree.py](https://github.com/agardelakos/traceconomics/blob/a1338cdcf7607be17106a707cacd9a98b059aa83/src/traceconomics/engine/tree.py)
 
 - `is_item` · tests: unit 40, integration 26
 - `ancestors` · tests: unit 46, integration 26
@@ -265,7 +265,7 @@ Unit:
 Integration:
 
 - [PY-CLI-027](Tests-pytest#py-cli-027) check v1 rebuilds Greece's HICP from the archived Eurostat files
-- [PY-CLI-036](Tests-pytest#py-cli-036) module1 run computes the chosen settings and writes their files
+- [PY-CLI-036](Tests-pytest#py-cli-036) group-inflation run computes the chosen settings and writes their files
 - [PY-CLI-050](Tests-pytest#py-cli-050) check v1 fails when the store holds a month beyond the archived HICP file
 - [PY-CLI-051](Tests-pytest#py-cli-051) check v1 reads the store's newest month and passes when it checked up to it
 - [PY-COMBO-010](Tests-pytest#py-combo-010) every identity holds on outputs written by the real writer
