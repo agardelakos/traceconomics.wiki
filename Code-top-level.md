@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`8b0b281`](https://github.com/agardelakos/traceconomics/commit/8b0b281c4658cd12a7ec01a7391719739468aaba).
+Made from commit [`53edc2b`](https://github.com/agardelakos/traceconomics/commit/53edc2b2f53ffb804b3f48a14269309d4105bd5d).
 
 What the tests run, module by module: [Code map: Top-level modules](Code-map-top-level).
 
@@ -10,19 +10,19 @@ What the tests run, module by module: [Code map: Top-level modules](Code-map-top
 
 ## `traceconomics`
 
-[src/traceconomics/__init__.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/__init__.py)
+[src/traceconomics/__init__.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/__init__.py)
 
 TracEconomics: an open, transparent economy tracker built only on public data.
 
 ## `traceconomics.__main__`
 
-[src/traceconomics/__main__.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/__main__.py)
+[src/traceconomics/__main__.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/__main__.py)
 
 Runs the command line as `python -m traceconomics`.
 
 ## `traceconomics.analytics`
 
-[src/traceconomics/analytics.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py)
+[src/traceconomics/analytics.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py)
 
 Copy daily counts from Cloudflare into the raw archive, one file per UTC day and feed.
 
@@ -37,18 +37,18 @@ Downloads are fetches, not people: one script can fetch a file many times, and m
 from crawlers. Cloudflare's label for known bots (`verifiedBotCategory`) is stored with each row;
 IP addresses and full user-agent strings are not.
 
-- class `Feed` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py#L69)): One daily export: which dataset, which bookmark, and which GraphQL node under which scope.
-- class `AnalyticsError` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py#L100)): A problem reported by the Cloudflare GraphQL endpoint or an unexpected response shape.
-- `default_post(url, body, headers, timeout)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py#L104)): POST \*body\* to \*url\* with \*headers\* and return the response body as bytes.
-- `fetch_day(day, *, token, account, zone, post, feed)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py#L120)): Fetch one feed's rows for one UTC day.
-- `payload(day, rows)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py#L173)): Serialize \*rows\* for a given day into the canonical stored format.
-- `days_to_fetch(state, today, key)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py#L183)): Return each day from the day after the last stored one (bookmark \*key\*) through yesterday.
-- `export(archive, state, today, *, token, account, zone, post, now, feed)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py#L221)): Fetch and archive every finished day of \*feed\* not yet stored.
-- `export_day(archive, day, *, token, account, zone, post, now, feed)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/analytics.py#L256)): Fetch and archive one day without touching any state (a manual fill or a test).
+- class `Feed` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py#L69)): One daily export: which dataset, which bookmark, and which GraphQL node under which scope.
+- class `AnalyticsError` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py#L100)): A problem reported by the Cloudflare GraphQL endpoint or an unexpected response shape.
+- `default_post(url, body, headers, timeout)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py#L104)): POST \*body\* to \*url\* with \*headers\* and return the response body as bytes.
+- `fetch_day(day, *, token, account, zone, post, feed)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py#L120)): Fetch one feed's rows for one UTC day.
+- `payload(day, rows)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py#L173)): Serialize \*rows\* for a given day into the canonical stored format.
+- `days_to_fetch(state, today, key)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py#L183)): Return each day from the day after the last stored one (bookmark \*key\*) through yesterday.
+- `export(archive, state, today, *, token, account, zone, post, now, feed)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py#L221)): Fetch and archive every finished day of \*feed\* not yet stored.
+- `export_day(archive, day, *, token, account, zone, post, now, feed)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/analytics.py#L256)): Fetch and archive one day without touching any state (a manual fill or a test).
 
 ## `traceconomics.backfill`
 
-[src/traceconomics/backfill.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py)
+[src/traceconomics/backfill.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py)
 
 Adding files that weren't fetched by the job: manual downloads and earlier copies.
 
@@ -63,18 +63,18 @@ source and date are recorded next to them:
   Content-Length.
 Files are copied, never moved or unpacked.
 
-- `slug(text)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py#L32)): The text as a lower-case, hyphen-separated name of at most 80 characters ("file" if nothing is left).
-- `dataset_for_url(url)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py#L37)): (source, dataset) for a URL we archive, or None for other publishers.
-- `import_file(archive, path, *, source, dataset, url, downloaded, note)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py#L66)): Add one file downloaded by hand to the archive, copied, never moved.
-- `import_wayback(archive, path, *, source, dataset, url, downloaded, note)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py#L110)): Add a publisher's past file as kept by the Internet Archive's Wayback Machine.
-- class `Candidate` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py#L152)): One earlier download that can be seeded: its file, where and when it came from, and its archive place.
-- class `SeedReport` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py#L167)): What a seed did: datasets stored, files unchanged, skipped, failing their checksum, or with no URL.
-- `find_candidates(research_root)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py#L235)): Seedable files, files listed but unusable, and the number of files nothing records.
-- `seed(archive, research_root, *, dry_run)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backfill.py#L326)): Copy the recorded earlier downloads under `research_root` into the archive, oldest first.
+- `slug(text)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py#L32)): The text as a lower-case, hyphen-separated name of at most 80 characters ("file" if nothing is left).
+- `dataset_for_url(url)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py#L37)): (source, dataset) for a URL we archive, or None for other publishers.
+- `import_file(archive, path, *, source, dataset, url, downloaded, note)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py#L66)): Add one file downloaded by hand to the archive, copied, never moved.
+- `import_wayback(archive, path, *, source, dataset, url, downloaded, note)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py#L110)): Add a publisher's past file as kept by the Internet Archive's Wayback Machine.
+- class `Candidate` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py#L152)): One earlier download that can be seeded: its file, where and when it came from, and its archive place.
+- class `SeedReport` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py#L167)): What a seed did: datasets stored, files unchanged, skipped, failing their checksum, or with no URL.
+- `find_candidates(research_root)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py#L235)): Seedable files, files listed but unusable, and the number of files nothing records.
+- `seed(archive, research_root, *, dry_run)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backfill.py#L326)): Copy the recorded earlier downloads under `research_root` into the archive, oldest first.
 
 ## `traceconomics.backup`
 
-[src/traceconomics/backup.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backup.py)
+[src/traceconomics/backup.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backup.py)
 
 Copy new archive files to private cloud storage, leaving the microdata out.
 
@@ -86,32 +86,32 @@ the archive remembers what was sent, by checksum, so a changed index is sent aga
 The address is a pre-authenticated upload URL for one bucket (objects are named by their path
 under the archive). It is a secret, so it comes only from the environment.
 
-- `plan(root)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backup.py#L34)): The files to send: (path under the archive, sha256), new or changed since the last sync.
-- `sync(root, *, url, timeout)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/backup.py#L54)): Send what `plan` lists.
+- `plan(root)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backup.py#L34)): The files to send: (path under the archive, sha256), new or changed since the last sync.
+- `sync(root, *, url, timeout)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/backup.py#L54)): Send what `plan` lists.
 
 ## `traceconomics.catalog`
 
-[src/traceconomics/catalog.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py)
+[src/traceconomics/catalog.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py)
 
 The package's reference data: which source datasets are parsed, and how codes are translated.
 
 Kept as TOML files in `traceconomics/data/` so they can be read and reviewed without
 reading code. Loaded once and cached.
 
-- class `CatalogError` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L16)): The reference data is inconsistent, or names an unknown dataset.
-- class `DatasetSpec` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L23)): One parsed store dataset as `datasets.toml` describes it: its archive sources, format and dimensions.
-  - `covers(source, dataset)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L41)): Whether an archived dataset is one this store dataset is built from (its `archive` list).
-  - `feeds(source, dataset, original_name)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L49)): Whether an archived dataset (and file) feeds this store dataset.
-- `datasets()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L61)): Every store dataset in `datasets.toml`, by id (`source:name`).
-- `dataset(dataset_id)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L93)): The store dataset with this id; raises `CatalogError` if there is none.
-- class `GeoMap` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L102)): How one source's geography codes are translated: renamed codes, codes kept as they are, aggregates.
-  - `is_aggregate(code)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L109)): Whether the code is a group of countries (it matches an aggregate pattern).
-  - `is_known(code)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L113)): A source code we can place: renamed, kept, an aggregate, or already two capital letters.
-- `geo(source)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/catalog.py#L124)): The geography code map for one source, from `geo.toml`.
+- class `CatalogError` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L16)): The reference data is inconsistent, or names an unknown dataset.
+- class `DatasetSpec` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L23)): One parsed store dataset as `datasets.toml` describes it: its archive sources, format and dimensions.
+  - `covers(source, dataset)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L41)): Whether an archived dataset is one this store dataset is built from (its `archive` list).
+  - `feeds(source, dataset, original_name)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L49)): Whether an archived dataset (and file) feeds this store dataset.
+- `datasets()` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L61)): Every store dataset in `datasets.toml`, by id (`source:name`).
+- `dataset(dataset_id)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L93)): The store dataset with this id; raises `CatalogError` if there is none.
+- class `GeoMap` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L102)): How one source's geography codes are translated: renamed codes, codes kept as they are, aggregates.
+  - `is_aggregate(code)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L109)): Whether the code is a group of countries (it matches an aggregate pattern).
+  - `is_known(code)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L113)): A source code we can place: renamed, kept, an aggregate, or already two capital letters.
+- `geo(source)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/catalog.py#L124)): The geography code map for one source, from `geo.toml`.
 
 ## `traceconomics.checks`
 
-[src/traceconomics/checks.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/checks.py)
+[src/traceconomics/checks.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/checks.py)
 
 Format checks shared by the parsers.
 
@@ -119,38 +119,38 @@ A source file that doesn't look as expected stops the pipeline with a clear
 message. Parsers never guess: a changed layout is a reason to look, not to
 carry on with numbers that may be wrong.
 
-- class `FormatError` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/checks.py#L11)): A source file isn't in the expected format.
-- `require(ok, message)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/checks.py#L15)): Raise `FormatError` with the message unless `ok` is true.
-- `examples(items, n)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/checks.py#L21)): A short, readable list of offending values for an error message.
+- class `FormatError` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/checks.py#L11)): A source file isn't in the expected format.
+- `require(ok, message)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/checks.py#L15)): Raise `FormatError` with the message unless `ok` is true.
+- `examples(items, n)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/checks.py#L21)): A short, readable list of offending values for an error message.
 
 ## `traceconomics.cli`
 
-[src/traceconomics/cli.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/cli.py)
+[src/traceconomics/cli.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/cli.py)
 
 Command line: `python -m traceconomics <command>` (or `traceconomics <command>` once installed).
 
-- `main(argv)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/cli.py#L17)): Parse the arguments, run the command and return its exit code.
+- `main(argv)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/cli.py#L17)): Parse the arguments, run the command and return its exit code.
 
 ## `traceconomics.config`
 
-[src/traceconomics/config.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/config.py)
+[src/traceconomics/config.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/config.py)
 
 User settings, read from a TOML file kept outside the repository.
 
 The file holds local paths and an email address, so it is never committed.
 `config.example.toml` in the repository root lists every field.
 
-- `default_config_path()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/config.py#L19)): Where the config file is by default: the user's config folder (APPDATA on Windows, XDG\_CONFIG\_HOME elsewhere).
-- class `EmailConfig` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/config.py#L29)): The mail server and addresses for reports; the password is never kept here.
-- class `ReleaseConfig` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/config.py#L42)): Building releases after the archive job (`traceconomics release`).
-- class `Config` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/config.py#L67)): The settings for one machine: archive, fetching, schedule, email, store and release builds.
-- class `ConfigError` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/config.py#L89)): The config file is missing, or a field is missing or invalid.
-- `load(path)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/config.py#L95)): Read the config from `path`, else the file named by the environment, else the default path.
-- `parse(raw, base_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/config.py#L115)): Build a `Config` from the TOML's contents; relative paths are taken from `base_dir`.
+- `default_config_path()` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/config.py#L19)): Where the config file is by default: the user's config folder (APPDATA on Windows, XDG\_CONFIG\_HOME elsewhere).
+- class `EmailConfig` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/config.py#L29)): The mail server and addresses for reports; the password is never kept here.
+- class `ReleaseConfig` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/config.py#L42)): Building releases after the archive job (`traceconomics release`).
+- class `Config` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/config.py#L67)): The settings for one machine: archive, fetching, schedule, email, store and release builds.
+- class `ConfigError` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/config.py#L89)): The config file is missing, or a field is missing or invalid.
+- `load(path)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/config.py#L95)): Read the config from `path`, else the file named by the environment, else the default path.
+- `parse(raw, base_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/config.py#L115)): Build a `Config` from the TOML's contents; relative paths are taken from `base_dir`.
 
 ## `traceconomics.heartbeat`
 
-[src/traceconomics/heartbeat.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/heartbeat.py)
+[src/traceconomics/heartbeat.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/heartbeat.py)
 
 After every run, report that it ran: a small JSON file uploaded to a fixed address.
 
@@ -162,12 +162,12 @@ The address is a pre-authenticated upload URL for one object in private storage.
 so it comes only from the environment. Without it, nothing is sent. The file holds no secrets:
 run time, result and counts.
 
-- `payload(record)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/heartbeat.py#L23)): The heartbeat's JSON body: the record's listed fields only, with failures as a count.
-- `send(record, *, url, timeout)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/heartbeat.py#L31)): Upload the heartbeat.
+- `payload(record)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/heartbeat.py#L23)): The heartbeat's JSON body: the record's listed fields only, with failures as a count.
+- `send(record, *, url, timeout)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/heartbeat.py#L31)): Upload the heartbeat.
 
 ## `traceconomics.htmltext`
 
-[src/traceconomics/htmltext.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/htmltext.py)
+[src/traceconomics/htmltext.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/htmltext.py)
 
 Small HTML readers built on the standard library.
 
@@ -175,16 +175,16 @@ Web pages change on every request (session IDs, scripts, timestamps), so
 change detection works on what a reader sees: the visible text, or the list
 of links. Tables are read as rows of cell text.
 
-- `decode(data)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/htmltext.py#L16)): The bytes as text: UTF-8, else the Greek Windows code page with undecodable bytes replaced.
-- `read(data)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/htmltext.py#L78)): Parse a page once; the reader holds its visible text pieces, its links and its table rows.
-- `visible_text(data)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/htmltext.py#L86)): The page's visible text, one non-empty line per block, whitespace squashed.
-- `block_text(data, cls)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/htmltext.py#L144)): The visible text and link targets inside every element with the class ``cls``, in page order.
-- `links(data)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/htmltext.py#L159)): (href, link text) pairs in page order.
-- `table_rows(data)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/htmltext.py#L164)): Table rows as lists of (cell class, cell text).
+- `decode(data)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/htmltext.py#L16)): The bytes as text: UTF-8, else the Greek Windows code page with undecodable bytes replaced.
+- `read(data)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/htmltext.py#L78)): Parse a page once; the reader holds its visible text pieces, its links and its table rows.
+- `visible_text(data)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/htmltext.py#L86)): The page's visible text, one non-empty line per block, whitespace squashed.
+- `block_text(data, cls)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/htmltext.py#L144)): The visible text and link targets inside every element with the class ``cls``, in page order.
+- `links(data)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/htmltext.py#L159)): (href, link text) pairs in page order.
+- `table_rows(data)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/htmltext.py#L164)): Table rows as lists of (cell class, cell text).
 
 ## `traceconomics.job`
 
-[src/traceconomics/job.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py)
+[src/traceconomics/job.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py)
 
 The archive job: decide whether a run is due, run the sources, report.
 
@@ -203,27 +203,27 @@ nothing for it raises an alert. Without this, a release published after the
 13:00 run passed as a quiet "0 new" day and the site kept last month's data
 until someone noticed.
 
-- `load_state(root)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L50)): The job's state saved under the archive root, or an empty dict if there is none yet.
-- `save_state(root, state)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L58)): Write the job's state under the archive root, atomically (a temporary file, then a rename).
-- class `Locked` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L67)): Another run holds the lock.
-- class `RunLock` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L73)): Stops two runs (say, a scheduled and a manual one) from writing at once.
-- class `Due` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L99)): Whether a run is due, the release days it covers, those missed on the day, and why.
-- `all_release_dates(state, config)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L108)): Every known release day: those read from the calendars and those added in the config.
-- `awaited(state, through)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L122)): Per topic, its release days up to `through` whose files haven't arrived yet.
-- `check_due(state, config, now, out_today)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L140)): Whether a run is due at `now` (timezone-aware, in the job's timezone).
-- `confirm_releases(state, ctx, through, now, floor, early)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L166)): Confirm each topic's awaited release days if this run brought its files, else alert.
-- `run(config, *, force, dry_run, now, out_today)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L198)): One archive run.
-- `released_at(due, tz)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L306)): When the newest release day this run covers was released.
-- `pollable(topic)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L329)): Whether the poll can tell that a topic's release is out (Eurostat's HICP, or an ELSTAT page it watches).
-- `poll(config, *, now)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L334)): Run the job at once if today's release is already out, instead of waiting for the run time.
-- `export_analytics(config, archive, state, now, feed)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L377)): Copy the finished days of one feed (visit or download counts) into the archive; alert if it falls behind.
-- `render_report(config, now, due, force, stored, unchanged, ctx, to_back_up)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L444)): The text of a run's report: why it ran, alerts, failures, notes, files stored and files to back up.
-- `fetch_history(config, years, *, pause_seconds, dry_run)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L470)): One-off: archive past years of ELSTAT's CPI table 07, slowly, and report like a run.
-- `mark_backup_done(config)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/job.py#L522)): Record now as the backup mark in the job's state, and return it as an ISO time.
+- `load_state(root)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L50)): The job's state saved under the archive root, or an empty dict if there is none yet.
+- `save_state(root, state)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L58)): Write the job's state under the archive root, atomically (a temporary file, then a rename).
+- class `Locked` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L67)): Another run holds the lock.
+- class `RunLock` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L73)): Stops two runs (say, a scheduled and a manual one) from writing at once.
+- class `Due` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L99)): Whether a run is due, the release days it covers, those missed on the day, and why.
+- `all_release_dates(state, config)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L108)): Every known release day: those read from the calendars and those added in the config.
+- `awaited(state, through)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L122)): Per topic, its release days up to `through` whose files haven't arrived yet.
+- `check_due(state, config, now, out_today)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L140)): Whether a run is due at `now` (timezone-aware, in the job's timezone).
+- `confirm_releases(state, ctx, through, now, floor, early)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L166)): Confirm each topic's awaited release days if this run brought its files, else alert.
+- `run(config, *, force, dry_run, now, out_today)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L198)): One archive run.
+- `released_at(due, tz)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L306)): When the newest release day this run covers was released.
+- `pollable(topic)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L329)): Whether the poll can tell that a topic's release is out (Eurostat's HICP, or an ELSTAT page it watches).
+- `poll(config, *, now)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L334)): Run the job at once if today's release is already out, instead of waiting for the run time.
+- `export_analytics(config, archive, state, now, feed)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L377)): Copy the finished days of one feed (visit or download counts) into the archive; alert if it falls behind.
+- `render_report(config, now, due, force, stored, unchanged, ctx, to_back_up)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L444)): The text of a run's report: why it ran, alerts, failures, notes, files stored and files to back up.
+- `fetch_history(config, years, *, pause_seconds, dry_run)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L470)): One-off: archive past years of ELSTAT's CPI table 07, slowly, and report like a run.
+- `mark_backup_done(config)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/job.py#L522)): Record now as the backup mark in the job's state, and return it as an ISO time.
 
 ## `traceconomics.mapping_tables`
 
-[src/traceconomics/mapping_tables.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/mapping_tables.py)
+[src/traceconomics/mapping_tables.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/mapping_tables.py)
 
 The versioned mapping tables (package data), read with the standard library.
 
@@ -231,11 +231,11 @@ The price pipeline needs them too (to bring the 2009-2010 CPI tables into COICOP
 must run without the optional microdata dependencies. How the tables are built is in
 `traceconomics.local.mapping`.
 
-- `read(name)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/mapping_tables.py#L21)): One table's rows, with `share` as a float.
+- `read(name)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/mapping_tables.py#L21)): One table's rows, with `share` as a float.
 
 ## `traceconomics.migrate`
 
-[src/traceconomics/migrate.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/migrate.py)
+[src/traceconomics/migrate.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/migrate.py)
 
 One-off: move a local setup from the project's earlier name to Traceconomics.
 
@@ -254,13 +254,13 @@ What moves:
 What stays: the archive's own records, including the "oet-local" label of datasets built
 locally, since archived data is never rewritten.
 
-- `rewrite_config(text)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/migrate.py#L51)): The config text with the old project's names, paths and variables changed to the new ones.
-- class `Plan` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/migrate.py#L59)): What a migration did or would do, step by step, and the problems that stopped a step.
-- `run(dry_run, home, config_base, keyring_module, schtasks)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/migrate.py#L71)): Move a local setup from the old name to the new one, and return the plan.
+- `rewrite_config(text)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/migrate.py#L51)): The config text with the old project's names, paths and variables changed to the new ones.
+- class `Plan` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/migrate.py#L59)): What a migration did or would do, step by step, and the problems that stopped a step.
+- `run(dry_run, home, config_base, keyring_module, schtasks)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/migrate.py#L71)): Move a local setup from the old name to the new one, and return the plan.
 
 ## `traceconomics.notify`
 
-[src/traceconomics/notify.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/notify.py)
+[src/traceconomics/notify.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/notify.py)
 
 One way to tell the maintainer something: email, or a file when email isn't set up.
 
@@ -269,12 +269,12 @@ the settings differ. The SMTP password is never stored in the config file:
 it comes from the TRACECONOMICS\_SMTP\_PASSWORD environment variable (for a hosted
 scheduler's secrets) or from the operating system's credential store.
 
-- `smtp_password(username)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/notify.py#L25)): The SMTP password from the environment, else from the system keyring; None if neither has one.
-- `notify(config, subject, body)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/notify.py#L37)): Send a message.
+- `smtp_password(username)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/notify.py#L25)): The SMTP password from the environment, else from the system keyring; None if neither has one.
+- `notify(config, subject, body)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/notify.py#L37)): Send a message.
 
 ## `traceconomics.quoted_figures`
 
-[src/traceconomics/quoted_figures.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py)
+[src/traceconomics/quoted_figures.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py)
 
 Figures typed into the site's text, checked against each build's data.
 
@@ -307,21 +307,21 @@ largest absolute value over every period (an "at most" sentence); `abs` compares
 (a list of such checks, without `figure`) takes the largest of their values: "up to 0.9 points
 between rules" is the largest over every pair of rules.
 
-- `written(figure)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L47)): The figure's number and its decimals, e.g. "−1.6 points" -&gt; (-1.6, 1).
-- `rounded(value, decimals)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L57)): Rounded half up, as figures are written (Python's round() rounds half to even).
-- class `Data` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L62)): The site's data files (the `data` folder an export writes), read as each check needs them.
-  - `default()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L69)): The default setting's slug, read from the site's `settings.json` once.
-  - `series(spec)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L76)): {period: value} of the series a spec names (its `period` aside).
-- `value(data, spec)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L101)): The value a check computes, and the period it is for (None for a largest-over-periods).
-- `check(data_dir, entries)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L126)): Problems with the `past` figures the data can recompute; none: the text still reads true.
-- `problems_in_list(entries)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L151)): What's wrong with the allow-list itself.
-- `sources(entries)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L175)): {entry id: the archived datasets its figures rest on} for figures the data can't recompute.
-- `changed_sources(quoted, changed)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L188)): For each entry whose sources include a changed dataset: which one, as a hold reason.
-- `load(allow_list)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/quoted_figures.py#L202)): The entries of the site's figures allow-list.
+- `written(figure)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L47)): The figure's number and its decimals, e.g. "−1.6 points" -&gt; (-1.6, 1).
+- `rounded(value, decimals)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L57)): Rounded half up, as figures are written (Python's round() rounds half to even).
+- class `Data` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L62)): The site's data files (the `data` folder an export writes), read as each check needs them.
+  - `default()` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L69)): The default setting's slug, read from the site's `settings.json` once.
+  - `series(spec)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L76)): {period: value} of the series a spec names (its `period` aside).
+- `value(data, spec)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L101)): The value a check computes, and the period it is for (None for a largest-over-periods).
+- `check(data_dir, entries)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L126)): Problems with the `past` figures the data can recompute; none: the text still reads true.
+- `problems_in_list(entries)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L151)): What's wrong with the allow-list itself.
+- `sources(entries)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L175)): {entry id: the archived datasets its figures rest on} for figures the data can't recompute.
+- `changed_sources(quoted, changed)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L188)): For each entry whose sources include a changed dataset: which one, as a hold reason.
+- `load(allow_list)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/quoted_figures.py#L202)): The entries of the site's figures allow-list.
 
 ## `traceconomics.release`
 
-[src/traceconomics/release.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py)
+[src/traceconomics/release.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py)
 
 Building a release: everything after the archive job, up to a private preview of the site.
 
@@ -352,31 +352,31 @@ Each browser step's results, and each promote's check, are also sent to the test
 (`testresults`), for the project's public run history. That is a report, not a gate: a failed
 upload is named in the email and changes nothing else.
 
-- class `Step` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L73)): One command of a release build: its name, arguments, working folder and extra environment.
-- `run_step(step, env, log)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L86)): Run a step with its output and errors written to the log file, and return its exit code.
-- `steps(cfg, folder, build_id, ui)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L101)): `ui`: where the browser tests keep their reports and traces (default `<build>/ui`).
-- `ui_failures(results)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L163)): The failed tests and outside errors in a Playwright results file, one line each.
-- `ui_fingerprint(site)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L201)): The browser tests as they are: their files, their config, and the lock file that pins Playwright.
-- `feeds_store(archive, results)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L249)): Which newly stored files feed the observation store (so a release is worth building).
-- `build(cfg, config_path, *, reason, runner, now, released)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L268)): Build, check and test a release.
-- `want(releases_dir, reason, released)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L350)): Queue a build for when the running one ends.
-- `take_wanted(releases_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L363)): The queued build's reason and release time, removing the wish; None if none is queued.
-- `email_subject(record)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L390)): The email's subject: what happened, and whether the owner has to act.
-- `decide_build(cfg, folder, record, *, fetch)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L409)): The decision for a passing build, against the build production serves (`release_decision`).
-- `retest(cfg, build_id, config_path, *, runner, now)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L547)): Run a held-back build's browser tests again on the files it built.
-- `changes(old, new)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L634)): What the default setting's annual rates gained or revised since the previous release.
-- `duration(seconds)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L670)): Like "2 h 05 min" or "47 min": a release's time to go live, as the email gives it.
-- `render(record)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L687)): The text of a release build's report: its steps, retests, changes and decision, or why it failed.
-- `promoted(releases_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L766)): What each target serves now: {target: {id, to, promoted, url}}.
-- `baseline(releases_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L776)): The build the next one is compared with.
-- `promote(cfg, build_id, to, *, runner, fetch, sleep)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L788)): Make a good build live on `to`, then check that the target serves it (`confirm`).
-- `confirm(url, expected, build_id, *, fetch, sleep, every, limit)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L846)): None once `url` serves the build's own `metadata.json` (byte for byte), else what was last seen.
-- `status(releases_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L889)): Every build, newest first, with the targets it is on.
-- `prune(releases_dir, keep)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release.py#L901)): Delete all but the newest `keep` builds.
+- class `Step` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L73)): One command of a release build: its name, arguments, working folder and extra environment.
+- `run_step(step, env, log)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L86)): Run a step with its output and errors written to the log file, and return its exit code.
+- `steps(cfg, folder, build_id, ui)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L101)): `ui`: where the browser tests keep their reports and traces (default `<build>/ui`).
+- `ui_failures(results)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L163)): The failed tests and outside errors in a Playwright results file, one line each.
+- `ui_fingerprint(site)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L201)): The browser tests as they are: their files, their config, and the lock file that pins Playwright.
+- `feeds_store(archive, results)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L249)): Which newly stored files feed the observation store (so a release is worth building).
+- `build(cfg, config_path, *, reason, runner, now, released)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L268)): Build, check and test a release.
+- `want(releases_dir, reason, released)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L350)): Queue a build for when the running one ends.
+- `take_wanted(releases_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L363)): The queued build's reason and release time, removing the wish; None if none is queued.
+- `email_subject(record)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L390)): The email's subject: what happened, and whether the owner has to act.
+- `decide_build(cfg, folder, record, *, fetch)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L409)): The decision for a passing build, against the build production serves (`release_decision`).
+- `retest(cfg, build_id, config_path, *, runner, now)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L547)): Run a held-back build's browser tests again on the files it built.
+- `changes(old, new)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L634)): What the default setting's annual rates gained or revised since the previous release.
+- `duration(seconds)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L670)): Like "2 h 05 min" or "47 min": a release's time to go live, as the email gives it.
+- `render(record)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L687)): The text of a release build's report: its steps, retests, changes and decision, or why it failed.
+- `promoted(releases_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L766)): What each target serves now: {target: {id, to, promoted, url}}.
+- `baseline(releases_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L776)): The build the next one is compared with.
+- `promote(cfg, build_id, to, *, runner, fetch, sleep)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L788)): Make a good build live on `to`, then check that the target serves it (`confirm`).
+- `confirm(url, expected, build_id, *, fetch, sleep, every, limit)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L846)): None once `url` serves the build's own `metadata.json` (byte for byte), else what was last seen.
+- `status(releases_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L889)): Every build, newest first, with the targets it is on.
+- `prune(releases_dir, keep)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release.py#L901)): Delete all but the newest `keep` builds.
 
 ## `traceconomics.release_decision`
 
-[src/traceconomics/release_decision.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release_decision.py)
+[src/traceconomics/release_decision.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release_decision.py)
 
 Whether a passing release build may go live by itself, and if not, why.
 
@@ -412,17 +412,17 @@ build did before, so a hold costs one promote by hand and nothing else.
 
 The default setting is the one headlines use: the limits apply to it only.
 
-- class `Decision` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release_decision.py#L63)): Whether a build is promoted or held, why, and the production build it was compared with.
-  - `as_dict()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release_decision.py#L70)): The decision as a plain dict.
-- `store_inputs(store_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release_decision.py#L75)): Every archived file the store has read: {archive dataset: [sha256, ...]}, sorted.
-- `input_changes(old, new)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release_decision.py#L86)): Files and datasets in one inputs record and not the other, as "dataset sha12" and names.
-- `beyond_records(old_rows, new_rows)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release_decision.py#L126)): Each new month in which a group's gap to all households goes beyond its published record.
-- `beyond_records_in(old_rates, new_rates)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release_decision.py#L158)): `beyond_records` for two module 1 rates files: production's (old) and this build's (new).
-- `decide(*, production, commit, production_commit, inputs, production_inputs, changes, beyond, served_problem, quoted)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/release_decision.py#L163)): Promote, or hold with every reason that applies (see the module's docstring).
+- class `Decision` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release_decision.py#L63)): Whether a build is promoted or held, why, and the production build it was compared with.
+  - `as_dict()` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release_decision.py#L70)): The decision as a plain dict.
+- `store_inputs(store_dir)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release_decision.py#L75)): Every archived file the store has read: {archive dataset: [sha256, ...]}, sorted.
+- `input_changes(old, new)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release_decision.py#L86)): Files and datasets in one inputs record and not the other, as "dataset sha12" and names.
+- `beyond_records(old_rows, new_rows)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release_decision.py#L126)): Each new month in which a group's gap to all households goes beyond its published record.
+- `beyond_records_in(old_rates, new_rates)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release_decision.py#L158)): `beyond_records` for two module 1 rates files: production's (old) and this build's (new).
+- `decide(*, production, commit, production_commit, inputs, production_inputs, changes, beyond, served_problem, quoted)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/release_decision.py#L163)): Promote, or hold with every reason that applies (see the module's docstring).
 
 ## `traceconomics.schedule`
 
-[src/traceconomics/schedule.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py)
+[src/traceconomics/schedule.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py)
 
 Registering the daily trigger: Windows Task Scheduler, or systemd on a Linux server.
 
@@ -437,18 +437,18 @@ inside and outside, and nothing runs as root. A machine that builds releases run
 built on that one with a browser added (`image` in the config): the release's browser tests need
 it, and every unit runs the same image, since the daily job starts releases itself.
 
-- `task_xml(config, python)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py#L117)): The Windows Task Scheduler definition that runs the archive job daily at the configured time.
-- `install(config)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py#L134)): Register the daily archive task with Windows Task Scheduler, replacing any old one; return its name.
-- `remove()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py#L152)): Delete the archive task from Windows Task Scheduler.
-- `show()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py#L157)): The archive task's details as Windows Task Scheduler lists them (or its error).
-- `container_command(*, uid, gid, home, repo, venv, node, env_file, image, args)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py#L163)): `docker run` for one traceconomics command inside the pinned image, as the given user.
-- `systemd_units(config, *, uid, gid, home, repo, venv, node, env_file, image)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py#L198)): The service and timer files, by file name.
-- `shell_command(*, uid, gid, home, repo, venv, node, env_file, image)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py#L226)): A `traceconomics` command for the server's shell, in the same container as the timer's.
-- `write_units(config, out, *, bin_dir, node, env_file)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/schedule.py#L245)): Write this machine's unit files into `out` and the `traceconomics` shell command into `bin_dir`.
+- `task_xml(config, python)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py#L120)): The Windows Task Scheduler definition that runs the archive job daily at the configured time.
+- `install(config)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py#L137)): Register the daily archive task with Windows Task Scheduler, replacing any old one; return its name.
+- `remove()` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py#L155)): Delete the archive task from Windows Task Scheduler.
+- `show()` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py#L160)): The archive task's details as Windows Task Scheduler lists them (or its error).
+- `container_command(*, uid, gid, home, repo, venv, node, env_file, image, args)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py#L166)): `docker run` for one traceconomics command inside the pinned image, as the given user.
+- `systemd_units(config, *, uid, gid, home, repo, venv, node, env_file, image)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py#L201)): The service and timer files, by file name.
+- `shell_command(*, uid, gid, home, repo, venv, node, env_file, image)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py#L229)): A `traceconomics` command for the server's shell, in the same container as the timer's.
+- `write_units(config, out, *, bin_dir, node, env_file)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/schedule.py#L248)): Write this machine's unit files into `out` and the `traceconomics` shell command into `bin_dir`.
 
 ## `traceconomics.testresults`
 
-[src/traceconomics/testresults.py](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/testresults.py)
+[src/traceconomics/testresults.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/testresults.py)
 
 Release builds' browser-test results, sent to the test-results bucket for the public run history.
 
@@ -467,6 +467,6 @@ returned to the caller, which puts it in the release email.
 
 Standard library only.
 
-- `source_commit(repo)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/testresults.py#L37)): The commit the code at `repo` is checked out at, read from `.git` itself.
-- `environment()` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/testresults.py#L71)): Where the results come from: this machine's platform, real data and a release build.
-- `send(*, build, commit, step, started, result, results, url, put, timeout)` ([source](https://github.com/agardelakos/traceconomics/blob/8b0b281c4658cd12a7ec01a7391719739468aaba/src/traceconomics/testresults.py#L86)): Upload one step run's results.
+- `source_commit(repo)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/testresults.py#L37)): The commit the code at `repo` is checked out at, read from `.git` itself.
+- `environment()` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/testresults.py#L71)): Where the results come from: this machine's platform, real data and a release build.
+- `send(*, build, commit, step, started, result, results, url, put, timeout)` ([source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/testresults.py#L86)): Upload one step run's results.

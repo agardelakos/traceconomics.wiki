@@ -78,7 +78,7 @@ pytest tests of the repository's own files (layer `repository`), in the `python`
 | [`tests/test_security_txt.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_security_txt.py) | The site's security.txt (site/public/.well-known/security.txt) follows RFC 9116 and agrees with SECURITY.md. |
 | [`tests/test_sensors.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_sensors.py) | The harness tested: each sensor behind a hard rule fires when the rule is broken. |
 | [`tests/test_skips.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_skips.py) | The skip ratchet: every skip, skipif, xfail, `test.skip` and `test.fixme` in the test code is on the reviewed list `tests/skips.toml`, with its reason, and the list holds nothing that is gone. |
-| [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_wiki_pages.py) | The wiki's hand-written pages (wiki/) stay true to the repository: every file or folder they name exists, every link to another wiki page has a page behind it, and every block they quote from the code still says what the code's docstring says. |
+| [`tests/test_wiki_pages.py`](https://github.com/agardelakos/traceconomics/blob/main/tests/test_wiki_pages.py) | The wiki's hand-written pages (wiki/) stay true to the repository: every path they name is tracked, every link and anchor resolves, every fact taken from the code is a generated block that matches it, and every number typed outside a block is listed with its reason. |
 
 ### Checks inside the runs
 
