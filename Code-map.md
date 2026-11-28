@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`53edc2b`](https://github.com/agardelakos/traceconomics/commit/53edc2b2f53ffb804b3f48a14269309d4105bd5d). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
+Made from commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
 
-What the tests run comes from the coverage of commit [`53edc2b`](https://github.com/agardelakos/traceconomics/commit/53edc2b2f53ffb804b3f48a14269309d4105bd5d). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 

@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`53edc2b`](https://github.com/agardelakos/traceconomics/commit/53edc2b2f53ffb804b3f48a14269309d4105bd5d).
+Made from commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f).
 
-What the tests run comes from the coverage of commit [`53edc2b`](https://github.com/agardelakos/traceconomics/commit/53edc2b2f53ffb804b3f48a14269309d4105bd5d). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.engine`](Code-engine) · [`traceconomics.engine`](#traceconomicsengine) · [`traceconomics.engine.chain`](#traceconomicsenginechain) · [`traceconomics.engine.rates`](#traceconomicsenginerates) · [`traceconomics.engine.tree`](#traceconomicsenginetree)
 
@@ -19,13 +19,13 @@ What the tests run comes from the coverage of commit [`53edc2b`](https://github.
 
 ## `traceconomics.engine`
 
-[docs](Code-engine#traceconomicsengine) · [src/traceconomics/engine/__init__.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/engine/__init__.py)
+[docs](Code-engine#traceconomicsengine) · [src/traceconomics/engine/__init__.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/engine/__init__.py)
 
 **Tests:** 3 lines with code: run by unit tests 0, by integration tests only 0, imported only 3, no test 0.
 
 ## `traceconomics.engine.chain`
 
-[docs](Code-engine#traceconomicsenginechain) · [src/traceconomics/engine/chain.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/engine/chain.py)
+[docs](Code-engine#traceconomicsenginechain) · [src/traceconomics/engine/chain.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/engine/chain.py)
 
 - class `Fallback`
 - class `ChainResult` · tests: unit 3, integration 15
@@ -123,7 +123,7 @@ Integration:
 
 ## `traceconomics.engine.rates`
 
-[docs](Code-engine#traceconomicsenginerates) · [src/traceconomics/engine/rates.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/engine/rates.py)
+[docs](Code-engine#traceconomicsenginerates) · [src/traceconomics/engine/rates.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/engine/rates.py)
 
 - `annual_rate` · tests: unit 17, integration 27
 - `monthly_rate` · tests: unit 7, integration 7
@@ -200,7 +200,7 @@ Integration:
 
 ## `traceconomics.engine.tree`
 
-[docs](Code-engine#traceconomicsenginetree) · [src/traceconomics/engine/tree.py](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/src/traceconomics/engine/tree.py)
+[docs](Code-engine#traceconomicsenginetree) · [src/traceconomics/engine/tree.py](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/src/traceconomics/engine/tree.py)
 
 - `is_item` · tests: unit 40, integration 26
 - `ancestors` · tests: unit 46, integration 26

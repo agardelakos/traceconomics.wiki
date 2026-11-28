@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-What the tests run comes from the coverage of commit [`53edc2b`](https://github.com/agardelakos/traceconomics/commit/53edc2b2f53ffb804b3f48a14269309d4105bd5d). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`135b78c`](https://github.com/agardelakos/traceconomics/commit/135b78ce3af35e9d78e53f9430030ec62ec7df6f). A test that runs a line doesn't always check it.
 
 The site's own code (`site/src`: the scripts, the build code in `lib`, the components' and pages' script blocks), as the front-end coverage badge counts it. Vitest is measured per test file, so a file's Vitest cases are all the cases of the test files that run it; Playwright per case; Selenium per test. Statuses as on [the code map](Code-map#the-map). An `.astro` file's script block is numbered as the build numbers it; its line numbers count from the block's start.
 
@@ -39,7 +39,7 @@ The site's own code (`site/src`: the scripts, the build code in `lib`, the compo
 
 ### `src/lib/glossary-terms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/glossary-terms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/glossary-terms.mjs)
 
 **Tests:** 89 lines with code: unit 89, integration 0, e2e 0, none 0.
 
@@ -56,7 +56,7 @@ Vitest unit:
 
 ### `src/lib/twin-terms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/twin-terms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/twin-terms.mjs)
 
 **Tests:** 83 lines with code: unit 83, integration 0, e2e 0, none 0.
 
@@ -72,7 +72,7 @@ Vitest unit:
 
 ### `src/lib/income.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/income.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/income.ts)
 
 **Tests:** 50 lines with code: unit 50, integration 0, e2e 0, none 0.
 
@@ -168,9 +168,9 @@ Selenium:
 
 ### `src/lib/m5.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/m5.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/m5.ts)
 
-**Tests:** 50 lines with code: unit 49, integration 0, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/m5.ts#L65)).
+**Tests:** 50 lines with code: unit 49, integration 0, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/m5.ts#L65)).
 
 <details><summary>Tests that run it: Vitest unit 2, Vitest integration 1</summary>
 
@@ -187,7 +187,7 @@ Vitest integration:
 
 ### `src/lib/topics.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/topics.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/topics.ts)
 
 **Tests:** 47 lines with code: unit 47, integration 0, e2e 0, none 0.
 
@@ -207,9 +207,9 @@ Vitest integration:
 
 ### `src/lib/headline.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/headline.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/headline.ts)
 
-**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/headline.ts#L60)).
+**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/headline.ts#L60)).
 
 <details><summary>Tests that run it: Vitest integration 1</summary>
 
@@ -221,7 +221,7 @@ Vitest integration:
 
 ### `src/lib/ui-rules.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/ui-rules.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/ui-rules.mjs)
 
 **Tests:** 33 lines with code: unit 33, integration 0, e2e 0, none 0.
 
@@ -235,7 +235,7 @@ Vitest unit:
 
 ### `src/lib/data.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/data.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/data.ts)
 
 **Tests:** 32 lines with code: unit 15, integration 17, e2e 0, none 0.
 
@@ -254,9 +254,9 @@ Vitest integration:
 
 ### `src/lib/strips.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/strips.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/strips.ts)
 
-**Tests:** 29 lines with code: unit 26, integration 0, e2e 0, none 3 (no test: lines [33–34](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/strips.ts#L33-L34), [38](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/strips.ts#L38)).
+**Tests:** 29 lines with code: unit 26, integration 0, e2e 0, none 3 (no test: lines [33–34](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/strips.ts#L33-L34), [38](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/strips.ts#L38)).
 
 <details><summary>Tests that run it: Vitest unit 1, Vitest integration 1</summary>
 
@@ -272,7 +272,7 @@ Vitest integration:
 
 ### `src/lib/references.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/references.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/references.ts)
 
 **Tests:** 28 lines with code: unit 0, integration 28, e2e 0, none 0.
 
@@ -286,7 +286,7 @@ Vitest integration:
 
 ### `src/lib/m5-labels.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/m5-labels.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/m5-labels.ts)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -300,7 +300,7 @@ Vitest unit:
 
 ### `src/lib/quoted-figures.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/quoted-figures.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/quoted-figures.mjs)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -315,7 +315,7 @@ Vitest unit:
 
 ### `src/lib/same-in-both.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/same-in-both.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/same-in-both.mjs)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -329,7 +329,7 @@ Vitest unit:
 
 ### `src/lib/final-n.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/final-n.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/final-n.mjs)
 
 **Tests:** 25 lines with code: unit 25, integration 0, e2e 0, none 0.
 
@@ -343,9 +343,9 @@ Vitest unit:
 
 ### `src/lib/i18n.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/i18n.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/i18n.ts)
 
-**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/i18n.ts#L22)).
+**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/i18n.ts#L22)).
 
 <details><summary>Tests that run it: Vitest unit 4, Vitest integration 1</summary>
 
@@ -364,7 +364,7 @@ Vitest integration:
 
 ### `src/lib/format.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/format.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/format.ts)
 
 **Tests:** 14 lines with code: unit 10, integration 0, e2e 3, none 1.
 
@@ -518,7 +518,7 @@ Selenium:
 
 ### `src/lib/sitemap.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/sitemap.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/sitemap.mjs)
 
 **Tests:** 14 lines with code: unit 14, integration 0, e2e 0, none 0.
 
@@ -532,7 +532,7 @@ Vitest unit:
 
 ### `src/lib/structured.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/structured.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/structured.ts)
 
 **Tests:** 13 lines with code: unit 13, integration 0, e2e 0, none 0.
 
@@ -546,7 +546,7 @@ Vitest unit:
 
 ### `src/lib/flags.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/flags.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/flags.ts)
 
 **Tests:** 5 lines with code: unit 5, integration 0, e2e 0, none 0.
 
@@ -560,7 +560,7 @@ Vitest unit:
 
 ### `src/lib/analytics.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/analytics.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/analytics.ts)
 
 **Tests:** 4 lines with code: unit 4, integration 0, e2e 0, none 0.
 
@@ -574,7 +574,7 @@ Vitest unit:
 
 ### `src/lib/context.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/context.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/context.ts)
 
 **Tests:** 3 lines with code: unit 0, integration 3, e2e 0, none 0.
 
@@ -588,7 +588,7 @@ Vitest integration:
 
 ### `src/lib/glossary.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/glossary.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/glossary.ts)
 
 **Tests:** 1 lines with code: unit 1, integration 0, e2e 0, none 0.
 
@@ -618,9 +618,9 @@ Vitest unit:
 
 ### `src/scripts/explore.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/explore.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/explore.ts)
 
-**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/explore.ts#L482-L483)).
+**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/explore.ts#L482-L483)).
 
 <details><summary>Tests that run it: Playwright 29, Selenium 32</summary>
 
@@ -695,7 +695,7 @@ Selenium:
 
 ### `src/scripts/calculator.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/calculator.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/calculator.ts)
 
 **Tests:** 106 lines with code: unit 0, integration 0, e2e 106, none 0.
 
@@ -748,7 +748,7 @@ Selenium:
 
 ### `src/scripts/chart.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/chart.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/chart.ts)
 
 **Tests:** 34 lines with code: unit 0, integration 0, e2e 34, none 0.
 
@@ -853,11 +853,11 @@ Selenium:
 
 ### `src/scripts/theme.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/theme.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/theme.ts)
 
 **Tests:** 19 lines with code: unit 0, integration 0, e2e 19, none 0.
 
-<details><summary>Tests that run it: Playwright 116, Selenium 118</summary>
+<details><summary>Tests that run it: Playwright 116, Selenium 119</summary>
 
 Playwright:
 
@@ -1069,6 +1069,7 @@ Selenium:
 - [SEL-NAV-014](Tests-Selenium#sel-nav-014) the root address sends the visitor to the browser's language if offered, else English
 - [SEL-NAV-004](Tests-Selenium#sel-nav-004) on a section's own page, its link alone is marked as the current page
 - [SEL-NAV-010](Tests-Selenium#sel-nav-010) the skip link moves to the content
+- [SEL-NAV-019](Tests-Selenium#sel-nav-019) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [SEL-NAV-016](Tests-Selenium#sel-nav-016) on a phone, each row of the topic bar opens scrolled to its current item
 - [SEL-NAV-018](Tests-Selenium#sel-nav-018) the Topics quick list names every live topic and leads to its page
 - [SEL-PRIV-002](Tests-Selenium#sel-priv-002) the calculator keeps the euros in the page
@@ -1103,7 +1104,7 @@ Selenium:
 
 ### `src/scripts/finder.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/finder.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/finder.ts)
 
 **Tests:** 18 lines with code: unit 0, integration 0, e2e 18, none 0.
 
@@ -1169,7 +1170,7 @@ Selenium:
 
 ### `src/scripts/income.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/income.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/income.ts)
 
 **Tests:** 17 lines with code: unit 0, integration 0, e2e 17, none 0.
 
@@ -1235,11 +1236,11 @@ Selenium:
 
 ### `src/scripts/m5-filter.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/m5-filter.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/m5-filter.ts)
 
 **Tests:** 15 lines with code: unit 0, integration 0, e2e 15, none 0.
 
-<details><summary>Tests that run it: Playwright 8, Selenium 8</summary>
+<details><summary>Tests that run it: Playwright 8, Selenium 9</summary>
 
 Playwright:
 
@@ -1261,17 +1262,18 @@ Selenium:
 - [SEL-M5-014](Tests-Selenium#sel-m5-014) the Checks page's status buttons show one status's checks at a time
 - [SEL-M5-013](Tests-Selenium#sel-m5-013) each status's chip has its own colour, and a consistent check's chip carries a tick
 - [SEL-LINK-001](Tests-Selenium#sel-link-001) each listed page loads with no console error
+- [SEL-NAV-019](Tests-Selenium#sel-nav-019) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [SEL-SMOKE-001](Tests-Selenium#sel-smoke-001) each main page loads
 
 </details>
 
 ### `src/scripts/terms.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/terms.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/terms.ts)
 
 **Tests:** 13 lines with code: unit 0, integration 0, e2e 13, none 0.
 
-<details><summary>Tests that run it: Playwright 116, Selenium 118</summary>
+<details><summary>Tests that run it: Playwright 116, Selenium 119</summary>
 
 Playwright:
 
@@ -1483,6 +1485,7 @@ Selenium:
 - [SEL-NAV-014](Tests-Selenium#sel-nav-014) the root address sends the visitor to the browser's language if offered, else English
 - [SEL-NAV-004](Tests-Selenium#sel-nav-004) on a section's own page, its link alone is marked as the current page
 - [SEL-NAV-010](Tests-Selenium#sel-nav-010) the skip link moves to the content
+- [SEL-NAV-019](Tests-Selenium#sel-nav-019) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [SEL-NAV-016](Tests-Selenium#sel-nav-016) on a phone, each row of the topic bar opens scrolled to its current item
 - [SEL-NAV-018](Tests-Selenium#sel-nav-018) the Topics quick list names every live topic and leads to its page
 - [SEL-PRIV-002](Tests-Selenium#sel-priv-002) the calculator keeps the euros in the page
@@ -1517,11 +1520,11 @@ Selenium:
 
 ### `src/scripts/topic-bar.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/topic-bar.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/topic-bar.ts)
 
 **Tests:** 13 lines with code: unit 0, integration 0, e2e 13, none 0.
 
-<details><summary>Tests that run it: Playwright 89, Selenium 91</summary>
+<details><summary>Tests that run it: Playwright 89, Selenium 92</summary>
 
 Playwright:
 
@@ -1695,6 +1698,7 @@ Selenium:
 - [SEL-NAV-017](Tests-Selenium#sel-nav-017) on a method option's page, the bar's third row lists every option and marks the one being read
 - [SEL-NAV-002](Tests-Selenium#sel-nav-002) a quick list entry goes to its page
 - [SEL-NAV-001](Tests-Selenium#sel-nav-001) a quick list opens, ticks the current entry and closes with Escape
+- [SEL-NAV-019](Tests-Selenium#sel-nav-019) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [SEL-NAV-016](Tests-Selenium#sel-nav-016) on a phone, each row of the topic bar opens scrolled to its current item
 - [SEL-NAV-018](Tests-Selenium#sel-nav-018) the Topics quick list names every live topic and leads to its page
 - [SEL-PRIV-002](Tests-Selenium#sel-priv-002) the calculator keeps the euros in the page
@@ -1722,7 +1726,7 @@ Selenium:
 
 ### `src/lib/engine/calculator.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/engine/calculator.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/engine/calculator.ts)
 
 **Tests:** 75 lines with code: unit 64, integration 11, e2e 0, none 0.
 
@@ -1783,7 +1787,7 @@ Selenium:
 
 ### `src/lib/engine/round.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/lib/engine/round.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/lib/engine/round.ts)
 
 **Tests:** 17 lines with code: unit 17, integration 0, e2e 0, none 0.
 
@@ -1853,7 +1857,7 @@ Selenium:
 
 ### `src/pages/[lang]/glossary/index.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/pages/[lang]/glossary/index.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/pages/[lang]/glossary/index.astro)
 
 **Tests:** 7 lines with code: unit 0, integration 0, e2e 7, none 0.
 
@@ -1892,7 +1896,7 @@ Selenium:
 
 ### `src/pages/[lang]/data/[country].astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/pages/[lang]/data/[country].astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/pages/[lang]/data/[country].astro)
 
 **Tests:** 6 lines with code: unit 0, integration 0, e2e 6, none 0.
 
@@ -1926,7 +1930,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/groups.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/pages/[lang]/[country]/inflation-by-group/groups.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/pages/[lang]/[country]/inflation-by-group/groups.astro)
 
 **Tests:** 4 lines with code: unit 0, integration 0, e2e 4, none 0.
 
@@ -1992,7 +1996,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/calculator.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/pages/[lang]/[country]/inflation-by-group/calculator.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/pages/[lang]/[country]/inflation-by-group/calculator.astro)
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
@@ -2045,7 +2049,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/explore.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/pages/[lang]/[country]/inflation-by-group/explore.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/pages/[lang]/[country]/inflation-by-group/explore.astro)
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
@@ -2133,11 +2137,11 @@ Selenium:
 
 ### `src/components/CountryBar.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/components/CountryBar.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/components/CountryBar.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
-<details><summary>Tests that run it: Playwright 88, Selenium 90</summary>
+<details><summary>Tests that run it: Playwright 88, Selenium 91</summary>
 
 Playwright:
 
@@ -2309,6 +2313,7 @@ Selenium:
 - [SEL-NAV-017](Tests-Selenium#sel-nav-017) on a method option's page, the bar's third row lists every option and marks the one being read
 - [SEL-NAV-002](Tests-Selenium#sel-nav-002) a quick list entry goes to its page
 - [SEL-NAV-001](Tests-Selenium#sel-nav-001) a quick list opens, ticks the current entry and closes with Escape
+- [SEL-NAV-019](Tests-Selenium#sel-nav-019) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [SEL-NAV-016](Tests-Selenium#sel-nav-016) on a phone, each row of the topic bar opens scrolled to its current item
 - [SEL-NAV-018](Tests-Selenium#sel-nav-018) the Topics quick list names every live topic and leads to its page
 - [SEL-PRIV-002](Tests-Selenium#sel-priv-002) the calculator keeps the euros in the page
@@ -2327,11 +2332,11 @@ Selenium:
 
 ### `src/components/SiteHeader.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/components/SiteHeader.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/components/SiteHeader.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
-<details><summary>Tests that run it: Playwright 116, Selenium 118</summary>
+<details><summary>Tests that run it: Playwright 116, Selenium 119</summary>
 
 Playwright:
 
@@ -2543,6 +2548,7 @@ Selenium:
 - [SEL-NAV-014](Tests-Selenium#sel-nav-014) the root address sends the visitor to the browser's language if offered, else English
 - [SEL-NAV-004](Tests-Selenium#sel-nav-004) on a section's own page, its link alone is marked as the current page
 - [SEL-NAV-010](Tests-Selenium#sel-nav-010) the skip link moves to the content
+- [SEL-NAV-019](Tests-Selenium#sel-nav-019) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [SEL-NAV-016](Tests-Selenium#sel-nav-016) on a phone, each row of the topic bar opens scrolled to its current item
 - [SEL-NAV-018](Tests-Selenium#sel-nav-018) the Topics quick list names every live topic and leads to its page
 - [SEL-PRIV-002](Tests-Selenium#sel-priv-002) the calculator keeps the euros in the page
@@ -2577,7 +2583,7 @@ Selenium:
 
 ### `src/components/TopicBar.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/components/TopicBar.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/components/TopicBar.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -2602,11 +2608,11 @@ Selenium:
 
 ### `src/components/topics/official-figures-consistency/M5CheckCards.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/components/topics/official-figures-consistency/M5CheckCards.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/components/topics/official-figures-consistency/M5CheckCards.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
-<details><summary>Tests that run it: Playwright 8, Selenium 8</summary>
+<details><summary>Tests that run it: Playwright 8, Selenium 9</summary>
 
 Playwright:
 
@@ -2628,6 +2634,7 @@ Selenium:
 - [SEL-M5-014](Tests-Selenium#sel-m5-014) the Checks page's status buttons show one status's checks at a time
 - [SEL-M5-013](Tests-Selenium#sel-m5-013) each status's chip has its own colour, and a consistent check's chip carries a tick
 - [SEL-LINK-001](Tests-Selenium#sel-link-001) each listed page loads with no console error
+- [SEL-NAV-019](Tests-Selenium#sel-nav-019) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [SEL-SMOKE-001](Tests-Selenium#sel-smoke-001) each main page loads
 
 </details>
@@ -2642,11 +2649,11 @@ Selenium:
 
 ### `src/layouts/Base.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/layouts/Base.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/layouts/Base.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
-<details><summary>Tests that run it: Playwright 116, Selenium 118</summary>
+<details><summary>Tests that run it: Playwright 116, Selenium 119</summary>
 
 Playwright:
 
@@ -2858,6 +2865,7 @@ Selenium:
 - [SEL-NAV-014](Tests-Selenium#sel-nav-014) the root address sends the visitor to the browser's language if offered, else English
 - [SEL-NAV-004](Tests-Selenium#sel-nav-004) on a section's own page, its link alone is marked as the current page
 - [SEL-NAV-010](Tests-Selenium#sel-nav-010) the skip link moves to the content
+- [SEL-NAV-019](Tests-Selenium#sel-nav-019) on a phone, each row of the topic bar is centred on its current item once the fonts arrive
 - [SEL-NAV-016](Tests-Selenium#sel-nav-016) on a phone, each row of the topic bar opens scrolled to its current item
 - [SEL-NAV-018](Tests-Selenium#sel-nav-018) the Topics quick list names every live topic and leads to its page
 - [SEL-PRIV-002](Tests-Selenium#sel-priv-002) the calculator keeps the euros in the page
@@ -2896,4 +2904,4 @@ Lines one browser suite runs and the other doesn't. Files where both run the sam
 
 | File | Playwright runs, Selenium doesn't | Selenium runs, Playwright doesn't |
 |---|---|---|
-| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/53edc2b2f53ffb804b3f48a14269309d4105bd5d/site/src/scripts/explore.ts#L232-L233) |  |
+| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/135b78ce3af35e9d78e53f9430030ec62ec7df6f/site/src/scripts/explore.ts#L232-L233) |  |
