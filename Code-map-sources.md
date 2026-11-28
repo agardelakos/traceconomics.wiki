@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65).
+Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.sources`](Code-sources) · [`traceconomics.sources`](#traceconomicssources) · [`traceconomics.sources.aade`](#traceconomicssourcesaade) · [`traceconomics.sources.aade.parse`](#traceconomicssourcesaadeparse) · [`traceconomics.sources.base`](#traceconomicssourcesbase) · [`traceconomics.sources.ec_empl`](#traceconomicssourcesec_empl) · [`traceconomics.sources.elstat`](#traceconomicssourceselstat) · [`traceconomics.sources.elstat.calendar_pdf`](#traceconomicssourceselstatcalendar_pdf) · [`traceconomics.sources.elstat.hbs_tables`](#traceconomicssourceselstathbs_tables) · [`traceconomics.sources.elstat.history`](#traceconomicssourceselstathistory) · [`traceconomics.sources.elstat.original07`](#traceconomicssourceselstatoriginal07) · [`traceconomics.sources.elstat.parse`](#traceconomicssourceselstatparse) · [`traceconomics.sources.elstat.table05`](#traceconomicssourceselstattable05) · [`traceconomics.sources.eurostat`](#traceconomicssourceseurostat) · [`traceconomics.sources.eurostat.parse`](#traceconomicssourceseurostatparse) · [`traceconomics.sources.oet_local`](#traceconomicssourcesoet_local) · [`traceconomics.sources.terms`](#traceconomicssourcesterms)
 
@@ -30,13 +30,13 @@ What the tests run comes from the coverage of commit [`fe512b5`](https://github.
 
 ## `traceconomics.sources`
 
-[docs](Code-sources#traceconomicssources) · [src/traceconomics/sources/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/__init__.py)
+[docs](Code-sources#traceconomicssources) · [src/traceconomics/sources/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/__init__.py)
 
 _No lines with code._
 
 ## `traceconomics.sources.aade`
 
-[docs](Code-sources#traceconomicssourcesaade) · [src/traceconomics/sources/aade/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/aade/__init__.py)
+[docs](Code-sources#traceconomicssourcesaade) · [src/traceconomics/sources/aade/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/aade/__init__.py)
 
 - `workbook_links` · tests: integration 1
 - `dataset_for` · tests: integration 2
@@ -54,7 +54,7 @@ Integration:
 
 ## `traceconomics.sources.aade.parse`
 
-[docs](Code-sources#traceconomicssourcesaadeparse) · [src/traceconomics/sources/aade/parse.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/aade/parse.py)
+[docs](Code-sources#traceconomicssourcesaadeparse) · [src/traceconomics/sources/aade/parse.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/aade/parse.py)
 
 - `rows` · tests: integration 3
 
@@ -72,7 +72,7 @@ Integration:
 
 ## `traceconomics.sources.base`
 
-[docs](Code-sources#traceconomicssourcesbase) · [src/traceconomics/sources/base.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/base.py)
+[docs](Code-sources#traceconomicssourcesbase) · [src/traceconomics/sources/base.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/base.py)
 
 - class `FetchError`
 - class `Response` · tests: integration 44
@@ -154,7 +154,7 @@ Integration:
 
 ## `traceconomics.sources.ec_empl`
 
-[docs](Code-sources#traceconomicssourcesec_empl) · [src/traceconomics/sources/ec_empl.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/ec_empl.py)
+[docs](Code-sources#traceconomicssourcesec_empl) · [src/traceconomics/sources/ec_empl.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/ec_empl.py)
 
 - `run` · tests: integration 36
 
@@ -205,7 +205,7 @@ Integration:
 
 ## `traceconomics.sources.elstat`
 
-[docs](Code-sources#traceconomicssourceselstat) · [src/traceconomics/sources/elstat/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py)
+[docs](Code-sources#traceconomicssourceselstat) · [src/traceconomics/sources/elstat/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/elstat/__init__.py)
 
 - `doc_url` · tests: integration 4
 - `document_links` · tests: unit 2, integration 40
@@ -220,7 +220,9 @@ Integration:
 - class `ReleaseDays`
 - `puf_rows` · tests: unit 1, integration 34
 - `new_documents` · tests: integration 3
+- class `PageRead`
 - `run` · tests: integration 36
+- `check`
 
 **Tests:** 195 lines with code: run by unit tests 54, by integration tests only 88, imported only 45, no test 8 (lines [208–210](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L208-L210), [221](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L221), [223](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L223), [277](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L277), [316–317](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L316-L317)).
 
@@ -292,7 +294,7 @@ Integration:
 
 ## `traceconomics.sources.elstat.calendar_pdf`
 
-[docs](Code-sources#traceconomicssourceselstatcalendar_pdf) · [src/traceconomics/sources/elstat/calendar_pdf.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/calendar_pdf.py)
+[docs](Code-sources#traceconomicssourceselstatcalendar_pdf) · [src/traceconomics/sources/elstat/calendar_pdf.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/elstat/calendar_pdf.py)
 
 - `text_lines` · tests: unit 5, integration 6
 - `release_dates` · tests: unit 5, integration 6
@@ -325,7 +327,7 @@ Integration:
 
 ## `traceconomics.sources.elstat.hbs_tables`
 
-[docs](Code-sources#traceconomicssourceselstathbs_tables) · [src/traceconomics/sources/elstat/hbs_tables.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/hbs_tables.py)
+[docs](Code-sources#traceconomicssourceselstathbs_tables) · [src/traceconomics/sources/elstat/hbs_tables.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/elstat/hbs_tables.py)
 
 - class `Table103`
 - `parse` · tests: unit 3
@@ -350,7 +352,7 @@ Integration:
 
 ## `traceconomics.sources.elstat.history`
 
-[docs](Code-sources#traceconomicssourceselstathistory) · [src/traceconomics/sources/elstat/history.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/history.py)
+[docs](Code-sources#traceconomicssourceselstathistory) · [src/traceconomics/sources/elstat/history.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/elstat/history.py)
 
 - `table07_doc` · tests: unit 1, integration 5
 - `check_table07` · tests: unit 3, integration 3
@@ -379,7 +381,7 @@ Integration:
 
 ## `traceconomics.sources.elstat.original07`
 
-[docs](Code-sources#traceconomicssourceselstatoriginal07) · [src/traceconomics/sources/elstat/original07.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/original07.py)
+[docs](Code-sources#traceconomicssourceselstatoriginal07) · [src/traceconomics/sources/elstat/original07.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/elstat/original07.py)
 
 - class `Original07`
 - `parse` · tests: unit 4
@@ -399,7 +401,7 @@ Unit:
 
 ## `traceconomics.sources.elstat.parse`
 
-[docs](Code-sources#traceconomicssourceselstatparse) · [src/traceconomics/sources/elstat/parse.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/parse.py)
+[docs](Code-sources#traceconomicssourceselstatparse) · [src/traceconomics/sources/elstat/parse.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/elstat/parse.py)
 
 - class `Table07` · tests: unit 1, integration 1
   - `rows` · tests: unit 1, integration 1
@@ -427,7 +429,7 @@ Integration:
 
 ## `traceconomics.sources.elstat.table05`
 
-[docs](Code-sources#traceconomicssourceselstattable05) · [src/traceconomics/sources/elstat/table05.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/table05.py)
+[docs](Code-sources#traceconomicssourceselstattable05) · [src/traceconomics/sources/elstat/table05.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/elstat/table05.py)
 
 - class `Table05` · tests: integration 1
   - `rows` · tests: integration 1
@@ -452,7 +454,7 @@ Integration:
 
 ## `traceconomics.sources.eurostat`
 
-[docs](Code-sources#traceconomicssourceseurostat) · [src/traceconomics/sources/eurostat/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/eurostat/__init__.py)
+[docs](Code-sources#traceconomicssourceseurostat) · [src/traceconomics/sources/eurostat/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/eurostat/__init__.py)
 
 - `bulk_url` · tests: unit 1, integration 36
 - `dataflow_url` · tests: unit 2, integration 36
@@ -519,7 +521,7 @@ Integration:
 
 ## `traceconomics.sources.eurostat.parse`
 
-[docs](Code-sources#traceconomicssourceseurostatparse) · [src/traceconomics/sources/eurostat/parse.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/eurostat/parse.py)
+[docs](Code-sources#traceconomicssourceseurostatparse) · [src/traceconomics/sources/eurostat/parse.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/eurostat/parse.py)
 
 - class `Parsed`
 - `header` · tests: unit 11, integration 20
@@ -570,7 +572,7 @@ Integration:
 
 ## `traceconomics.sources.oet_local`
 
-[docs](Code-sources#traceconomicssourcesoet_local) · [src/traceconomics/sources/oet_local.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/oet_local.py)
+[docs](Code-sources#traceconomicssourcesoet_local) · [src/traceconomics/sources/oet_local.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/oet_local.py)
 
 - `rows` · tests: unit 13, integration 2
 
@@ -603,7 +605,7 @@ Integration:
 
 ## `traceconomics.sources.terms`
 
-[docs](Code-sources#traceconomicssourcesterms) · [src/traceconomics/sources/terms.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/terms.py)
+[docs](Code-sources#traceconomicssourcesterms) · [src/traceconomics/sources/terms.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/sources/terms.py)
 
 - `run` · tests: integration 36
 - `compare` · tests: unit 6, integration 2

@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65).
+Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.store`](Code-store) · [`traceconomics.store`](#traceconomicsstore) · [`traceconomics.store.build`](#traceconomicsstorebuild) · [`traceconomics.store.db`](#traceconomicsstoredb) · [`traceconomics.store.query`](#traceconomicsstorequery) · [`traceconomics.store.registry`](#traceconomicsstoreregistry)
 
@@ -19,13 +19,13 @@ What the tests run comes from the coverage of commit [`fe512b5`](https://github.
 
 ## `traceconomics.store`
 
-[docs](Code-store#traceconomicsstore) · [src/traceconomics/store/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/__init__.py)
+[docs](Code-store#traceconomicsstore) · [src/traceconomics/store/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/__init__.py)
 
 _No lines with code._
 
 ## `traceconomics.store.build`
 
-[docs](Code-store#traceconomicsstorebuild) · [src/traceconomics/store/build.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/build.py)
+[docs](Code-store#traceconomicsstorebuild) · [src/traceconomics/store/build.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/build.py)
 
 - class `DatasetReport` · tests: integration 3
   - `line` · tests: integration 3
@@ -69,7 +69,7 @@ Integration:
 
 ## `traceconomics.store.db`
 
-[docs](Code-store#traceconomicsstoredb) · [src/traceconomics/store/db.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/db.py)
+[docs](Code-store#traceconomicsstoredb) · [src/traceconomics/store/db.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/db.py)
 
 - `connect` · tests: unit 3, integration 7
 
@@ -97,7 +97,7 @@ Integration:
 
 ## `traceconomics.store.query`
 
-[docs](Code-store#traceconomicsstorequery) · [src/traceconomics/store/query.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/query.py)
+[docs](Code-store#traceconomicsstorequery) · [src/traceconomics/store/query.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/query.py)
 
 - `open_views` · tests: unit 1, integration 18
 - `as_of` · tests: unit 8, integration 8
@@ -143,7 +143,7 @@ Integration:
 
 ## `traceconomics.store.registry`
 
-[docs](Code-store#traceconomicsstoreregistry) · [src/traceconomics/store/registry.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/registry.py)
+[docs](Code-store#traceconomicsstoreregistry) · [src/traceconomics/store/registry.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/registry.py)
 
 - class `Snapshot`
 - `snapshots` · tests: integration 17

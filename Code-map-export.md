@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65).
+Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.export`](Code-export) · [`traceconomics.export`](#traceconomicsexport) · [`traceconomics.export.bibliography`](#traceconomicsexportbibliography) · [`traceconomics.export.calculator`](#traceconomicsexportcalculator) · [`traceconomics.export.labels`](#traceconomicsexportlabels) · [`traceconomics.export.site`](#traceconomicsexportsite) · [`traceconomics.export.skeleton`](#traceconomicsexportskeleton)
 
@@ -20,13 +20,13 @@ What the tests run comes from the coverage of commit [`fe512b5`](https://github.
 
 ## `traceconomics.export`
 
-[docs](Code-export#traceconomicsexport) · [src/traceconomics/export/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/__init__.py)
+[docs](Code-export#traceconomicsexport) · [src/traceconomics/export/__init__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/__init__.py)
 
 _No lines with code._
 
 ## `traceconomics.export.bibliography`
 
-[docs](Code-export#traceconomicsexportbibliography) · [src/traceconomics/export/bibliography.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/bibliography.py)
+[docs](Code-export#traceconomicsexportbibliography) · [src/traceconomics/export/bibliography.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/bibliography.py)
 
 - `plain` · tests: unit 2, integration 1
 - `parse` · tests: unit 2, integration 1
@@ -49,7 +49,7 @@ Integration:
 
 ## `traceconomics.export.calculator`
 
-[docs](Code-export#traceconomicsexportcalculator) · [src/traceconomics/export/calculator.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/calculator.py)
+[docs](Code-export#traceconomicsexportcalculator) · [src/traceconomics/export/calculator.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/calculator.py)
 
 - `preset_weights` · tests: integration 4
 - `ratios` · tests: integration 3
@@ -73,7 +73,7 @@ Integration:
 
 ## `traceconomics.export.labels`
 
-[docs](Code-export#traceconomicsexportlabels) · [src/traceconomics/export/labels.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/labels.py)
+[docs](Code-export#traceconomicsexportlabels) · [src/traceconomics/export/labels.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/labels.py)
 
 - `clean` · tests: unit 3, integration 1
 - `eu_vocabularies` · tests: unit 2, integration 1
@@ -98,7 +98,7 @@ Integration:
 
 ## `traceconomics.export.site`
 
-[docs](Code-export#traceconomicsexportsite) · [src/traceconomics/export/site.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/site.py)
+[docs](Code-export#traceconomicsexportsite) · [src/traceconomics/export/site.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/site.py)
 
 - `slug` · tests: integration 3
 - `bands` · tests: integration 1
@@ -141,7 +141,7 @@ Integration:
 
 ## `traceconomics.export.skeleton`
 
-[docs](Code-export#traceconomicsexportskeleton) · [src/traceconomics/export/skeleton.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/skeleton.py)
+[docs](Code-export#traceconomicsexportskeleton) · [src/traceconomics/export/skeleton.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/skeleton.py)
 
 - `export` · tests: integration 1
 

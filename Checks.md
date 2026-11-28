@@ -118,7 +118,7 @@ Not a check: `wiki.yml` (The release runs' records and the wiki, after the daily
 | Check | When | What it checks | Where |
 | --- | --- | --- | --- |
 | Dependency updates | monthly | Monthly update proposals for the pinned dependencies (actions, Python, the site), at least 14 days old, no major versions; each one is a pull request that runs the pipeline. | [`.github/dependabot.yml`](https://github.com/agardelakos/traceconomics/blob/main/.github/dependabot.yml) |
-| Publishers' reuse terms | every daily run | The daily job reads each publisher's terms page and alerts when it changes. | [`src/traceconomics/sources/terms.py`](https://github.com/agardelakos/traceconomics/blob/main/src/traceconomics/sources/terms.py) |
+| Publishers' reuse terms | every due run | The archive job reads each publisher's terms page on every run it makes (a release day, a catch-up or a forced run), not on the days between, and alerts when it changes. | [`src/traceconomics/sources/terms.py`](https://github.com/agardelakos/traceconomics/blob/main/src/traceconomics/sources/terms.py) |
 
 ## Runtime
 
