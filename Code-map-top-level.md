@@ -4,7 +4,7 @@
 
 Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: Top-level modules](Code-top-level) · [`traceconomics`](#traceconomics) · [`traceconomics.__main__`](#traceconomics__main__) · [`traceconomics.analytics`](#traceconomicsanalytics) · [`traceconomics.backfill`](#traceconomicsbackfill) · [`traceconomics.backup`](#traceconomicsbackup) · [`traceconomics.catalog`](#traceconomicscatalog) · [`traceconomics.checks`](#traceconomicschecks) · [`traceconomics.cli`](#traceconomicscli) · [`traceconomics.config`](#traceconomicsconfig) · [`traceconomics.heartbeat`](#traceconomicsheartbeat) · [`traceconomics.htmltext`](#traceconomicshtmltext) · [`traceconomics.job`](#traceconomicsjob) · [`traceconomics.mapping_tables`](#traceconomicsmapping_tables) · [`traceconomics.migrate`](#traceconomicsmigrate) · [`traceconomics.notify`](#traceconomicsnotify) · [`traceconomics.quoted_figures`](#traceconomicsquoted_figures) · [`traceconomics.release`](#traceconomicsrelease) · [`traceconomics.release_decision`](#traceconomicsrelease_decision) · [`traceconomics.schedule`](#traceconomicsschedule) · [`traceconomics.testresults`](#traceconomicstestresults)
 
@@ -20,10 +20,10 @@ What the tests run comes from the coverage of commit [`fe512b5`](https://github.
 | catalog.py | 67 | 33% | 3% | 58% | 6% |
 | checks.py | 9 | 56% |  | 44% |  |
 | cli.py | 719 | 81% | 12% | 4% | 3% |
-| config.py | 83 | 47% |  | 53% |  |
+| config.py | 89 | 48% |  | 52% |  |
 | heartbeat.py | 23 | 61% |  | 39% |  |
 | htmltext.py | 115 | 79% |  | 19% | 2% |
-| job.py | 344 | 14% | 66% | 18% | 2% |
+| job.py | 384 | 12% | 69% | 17% | 2% |
 | mapping\_tables.py | 20 | 55% |  | 45% |  |
 | migrate.py | 71 | 72% |  | 28% |  |
 | notify.py | 57 | 74% |  | 26% |  |
@@ -43,7 +43,7 @@ What the tests run comes from the coverage of commit [`fe512b5`](https://github.
 
 [docs](Code-top-level#traceconomics__main__) · [src/traceconomics/__main__.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/__main__.py)
 
-**Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 0, no test 2 (lines [3](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/__main__.py#L3), [5](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/__main__.py#L5)).
+**Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 0, no test 2 (lines [3](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/__main__.py#L3), [5](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/__main__.py#L5)).
 
 ## `traceconomics.analytics`
 
@@ -55,12 +55,12 @@ What the tests run comes from the coverage of commit [`fe512b5`](https://github.
 - `fetch_day` · tests: unit 2, integration 11
 - `payload` · tests: integration 8
 - `days_to_fetch` · tests: integration 10
-- `export` · tests: integration 47
+- `export` · tests: integration 56
 - `export_day` · tests: integration 2
 
-**Tests:** 118 lines with code: run by unit tests 23, by integration tests only 46, imported only 46, no test 3 (lines [155](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/analytics.py#L155), [191–192](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/analytics.py#L191-L192)).
+**Tests:** 118 lines with code: run by unit tests 23, by integration tests only 46, imported only 46, no test 3 (lines [155](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/analytics.py#L155), [191–192](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/analytics.py#L191-L192)).
 
-<details><summary>Test cases that run it: unit 2, integration 50</summary>
+<details><summary>Test cases that run it: unit 2, integration 59</summary>
 
 Unit:
 
@@ -119,6 +119,15 @@ Integration:
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
 - [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-052](Tests-pytest#py-job-052) a daily check that finds nothing changed reads every release input, sends no email and starts no build
+- [PY-JOB-053](Tests-pytest#py-job-053) a file corrected in place between release days is archived the next day, and its build starts
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-057](Tests-pytest#py-job-057) a release input failing in the daily check sends an alert, starts no build and is tried again the next day
+- [PY-JOB-058](Tests-pytest#py-job-058) a build the daily check calls for while another build runs is queued, not lost
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 
 </details>
 
@@ -165,11 +174,11 @@ Integration:
 [docs](Code-top-level#traceconomicsbackup) · [src/traceconomics/backup.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/backup.py)
 
 - `plan` · tests: unit 2
-- `sync` · tests: unit 1, integration 29
+- `sync` · tests: unit 1, integration 34
 
-**Tests:** 59 lines with code: run by unit tests 39, by integration tests only 1, imported only 16, no test 3 (lines [73–75](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/backup.py#L73-L75)).
+**Tests:** 59 lines with code: run by unit tests 39, by integration tests only 1, imported only 16, no test 3 (lines [73–75](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/backup.py#L73-L75)).
 
-<details><summary>Test cases that run it: unit 2, integration 29</summary>
+<details><summary>Test cases that run it: unit 2, integration 34</summary>
 
 Unit:
 
@@ -207,6 +216,11 @@ Integration:
 - [PY-JOB-042](Tests-pytest#py-job-042) Eurostat's HICP seen by the poll; ELSTAT's CPI, due the same day, isn't called late before the run time
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 
 </details>
 
@@ -215,9 +229,9 @@ Integration:
 [docs](Code-top-level#traceconomicscatalog) · [src/traceconomics/catalog.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/catalog.py)
 
 - class `CatalogError`
-- class `DatasetSpec` · tests: unit 2, integration 27
-  - `covers` · tests: unit 2, integration 27
-  - `feeds` · tests: unit 1, integration 23
+- class `DatasetSpec` · tests: unit 2, integration 31
+  - `covers` · tests: unit 2, integration 31
+  - `feeds` · tests: unit 1, integration 27
 - `datasets` · tests: unit 1, integration 1
 - `dataset` · tests: integration 9
 - class `GeoMap` · tests: unit 9, integration 20
@@ -225,9 +239,9 @@ Integration:
   - `is_known` · tests: unit 9, integration 20
 - `geo` · tests: unit 1, integration 1
 
-**Tests:** 67 lines with code: run by unit tests 22, by integration tests only 2, imported only 39, no test 4 (lines [86](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/catalog.py#L86), [88](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/catalog.py#L88), [97–98](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/catalog.py#L97-L98)).
+**Tests:** 67 lines with code: run by unit tests 22, by integration tests only 2, imported only 39, no test 4 (lines [86](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/catalog.py#L86), [88](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/catalog.py#L88), [97–98](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/catalog.py#L97-L98)).
 
-<details><summary>Test cases that run it: unit 12, integration 34</summary>
+<details><summary>Test cases that run it: unit 12, integration 38</summary>
 
 Unit:
 
@@ -261,6 +275,10 @@ Integration:
 - [PY-JOB-043](Tests-pytest#py-job-043) the 13:00 run during a poll's build: its build is queued, not lost
 - [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-052](Tests-pytest#py-job-052) a daily check that finds nothing changed reads every release input, sends no email and starts no build
+- [PY-JOB-053](Tests-pytest#py-job-053) a file corrected in place between release days is archived the next day, and its build starts
+- [PY-JOB-057](Tests-pytest#py-job-057) a release input failing in the daily check sends an alert, starts no build and is tried again the next day
+- [PY-JOB-058](Tests-pytest#py-job-058) a build the daily check calls for while another build runs is queued, not lost
 - [PY-OBS-001](Tests-pytest#py-obs-001) a first load, then a revision and a withdrawal
 - [PY-OBS-002](Tests-pytest#py-obs-002) observations carry their publication time, its quality and their status
 - [PY-OBS-003](Tests-pytest#py-obs-003) an incremental store equals a full rebuild
@@ -288,12 +306,12 @@ Integration:
 [docs](Code-top-level#traceconomicschecks) · [src/traceconomics/checks.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/checks.py)
 
 - class `FormatError`
-- `require` · tests: unit 137, integration 94
+- `require` · tests: unit 137, integration 103
 - `examples` · tests: unit 20, integration 29
 
 **Tests:** 9 lines with code: run by unit tests 5, by integration tests only 0, imported only 4, no test 0.
 
-<details><summary>Test cases that run it: unit 137, integration 94</summary>
+<details><summary>Test cases that run it: unit 137, integration 103</summary>
 
 Unit:
 
@@ -488,6 +506,15 @@ Integration:
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
 - [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-052](Tests-pytest#py-job-052) a daily check that finds nothing changed reads every release input, sends no email and starts no build
+- [PY-JOB-053](Tests-pytest#py-job-053) a file corrected in place between release days is archived the next day, and its build starts
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-057](Tests-pytest#py-job-057) a release input failing in the daily check sends an alert, starts no build and is tried again the next day
+- [PY-JOB-058](Tests-pytest#py-job-058) a build the daily check calls for while another build runs is queued, not lost
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 - [PY-MAP-017](Tests-pytest#py-map-017) the mapping tables are rebuilt from the correspondence, the HICP weights and the surveys
 - [PY-OBS-001](Tests-pytest#py-obs-001) a first load, then a revision and a withdrawal
 - [PY-OBS-002](Tests-pytest#py-obs-002) observations carry their publication time, its quality and their status
@@ -540,7 +567,7 @@ Integration:
 
 - `main` · tests: unit 45, integration 13
 
-**Tests:** 719 lines with code: run by unit tests 585, by integration tests only 87, imported only 29, no test 18 (lines [424–426](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/cli.py#L424-L426), [428–436](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/cli.py#L428-L436), [512](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/cli.py#L512), [611](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/cli.py#L611), [620–621](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/cli.py#L620-L621), [684](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/cli.py#L684), [797](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/cli.py#L797)).
+**Tests:** 719 lines with code: run by unit tests 585, by integration tests only 87, imported only 29, no test 18 (lines [424–426](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/cli.py#L424-L426), [428–436](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/cli.py#L428-L436), [512](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/cli.py#L512), [611](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/cli.py#L611), [620–621](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/cli.py#L620-L621), [684](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/cli.py#L684), [797](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/cli.py#L797)).
 
 <details><summary>Test cases that run it: unit 46, integration 13</summary>
 
@@ -617,15 +644,15 @@ Integration:
 
 - `default_config_path` · tests: unit 2
 - class `EmailConfig`
-- class `ReleaseConfig` · tests: unit 10, integration 42
-- class `Config` · tests: unit 11, integration 48
+- class `ReleaseConfig` · tests: unit 10, integration 47
+- class `Config` · tests: unit 11, integration 57
 - class `ConfigError`
 - `load` · tests: unit 45, integration 13
 - `parse` · tests: unit 47, integration 13
 
-**Tests:** 83 lines with code: run by unit tests 39, by integration tests only 0, imported only 44, no test 0.
+**Tests:** 89 lines with code: run by unit tests 43, by integration tests only 0, imported only 46, no test 0.
 
-<details><summary>Test cases that run it: unit 60, integration 61</summary>
+<details><summary>Test cases that run it: unit 60, integration 70</summary>
 
 Unit:
 
@@ -753,6 +780,15 @@ Integration:
 - [PY-JOB-047](Tests-pytest#py-job-047) a due run that finds another archive run holding the lock skips at once, without waiting or alerting
 - [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-052](Tests-pytest#py-job-052) a daily check that finds nothing changed reads every release input, sends no email and starts no build
+- [PY-JOB-053](Tests-pytest#py-job-053) a file corrected in place between release days is archived the next day, and its build starts
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-057](Tests-pytest#py-job-057) a release input failing in the daily check sends an alert, starts no build and is tried again the next day
+- [PY-JOB-058](Tests-pytest#py-job-058) a build the daily check calls for while another build runs is queued, not lost
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 
 </details>
 
@@ -761,11 +797,11 @@ Integration:
 [docs](Code-top-level#traceconomicsheartbeat) · [src/traceconomics/heartbeat.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/heartbeat.py)
 
 - `payload` · tests: unit 2
-- `send` · tests: unit 3, integration 29
+- `send` · tests: unit 3, integration 34
 
 **Tests:** 23 lines with code: run by unit tests 14, by integration tests only 0, imported only 9, no test 0.
 
-<details><summary>Test cases that run it: unit 3, integration 29</summary>
+<details><summary>Test cases that run it: unit 3, integration 34</summary>
 
 Unit:
 
@@ -804,6 +840,11 @@ Integration:
 - [PY-JOB-042](Tests-pytest#py-job-042) Eurostat's HICP seen by the poll; ELSTAT's CPI, due the same day, isn't called late before the run time
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 
 </details>
 
@@ -811,16 +852,16 @@ Integration:
 
 [docs](Code-top-level#traceconomicshtmltext) · [src/traceconomics/htmltext.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/htmltext.py)
 
-- `decode` · tests: unit 17, integration 40
-- `read` · tests: unit 13, integration 40
-- `visible_text` · tests: unit 3, integration 35
+- `decode` · tests: unit 17, integration 49
+- `read` · tests: unit 13, integration 49
+- `visible_text` · tests: unit 3, integration 44
 - `block_text` · tests: unit 7, integration 2
-- `links` · tests: unit 3, integration 40
-- `table_rows` · tests: unit 7, integration 35
+- `links` · tests: unit 3, integration 49
+- `table_rows` · tests: unit 7, integration 44
 
-**Tests:** 115 lines with code: run by unit tests 91, by integration tests only 0, imported only 22, no test 2 (lines [20–21](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/htmltext.py#L20-L21)).
+**Tests:** 115 lines with code: run by unit tests 91, by integration tests only 0, imported only 22, no test 2 (lines [20–21](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/htmltext.py#L20-L21)).
 
-<details><summary>Test cases that run it: unit 18, integration 40</summary>
+<details><summary>Test cases that run it: unit 18, integration 49</summary>
 
 Unit:
 
@@ -885,6 +926,15 @@ Integration:
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
 - [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-052](Tests-pytest#py-job-052) a daily check that finds nothing changed reads every release input, sends no email and starts no build
+- [PY-JOB-053](Tests-pytest#py-job-053) a file corrected in place between release days is archived the next day, and its build starts
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-057](Tests-pytest#py-job-057) a release input failing in the daily check sends an alert, starts no build and is tried again the next day
+- [PY-JOB-058](Tests-pytest#py-job-058) a build the daily check calls for while another build runs is queued, not lost
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 
 </details>
 
@@ -892,28 +942,28 @@ Integration:
 
 [docs](Code-top-level#traceconomicsjob) · [src/traceconomics/job.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/job.py)
 
-- `load_state` · tests: unit 3, integration 41
-- `save_state` · tests: unit 2, integration 37
-- class `Locked` · tests: unit 4, integration 3
-- `lock_holder` · tests: unit 35, integration 43
-- class `RunLock` · tests: unit 35, integration 43
+- `load_state` · tests: unit 3, integration 50
+- `save_state` · tests: unit 2, integration 46
+- class `Locked` · tests: unit 4, integration 4
+- `lock_holder` · tests: unit 35, integration 52
+- class `RunLock` · tests: unit 35, integration 52
 - class `Due`
-- `all_release_dates` · tests: unit 1, integration 28
-- `awaited` · tests: integration 40
-- `check_due` · tests: integration 44
-- `confirm_releases` · tests: integration 35
-- `run` · tests: integration 39
-- `released_at` · tests: integration 7
-- `pollable` · tests: integration 3
-- `poll` · tests: integration 4
-- `export_analytics` · tests: integration 39
-- `render_report` · tests: integration 36
+- `all_release_dates` · tests: unit 1, integration 37
+- `awaited` · tests: integration 49
+- `check_due` · tests: integration 53
+- `confirm_releases` · tests: integration 44
+- `run` · tests: integration 48
+- `released_at` · tests: integration 11
+- `pollable` · tests: integration 4
+- `poll` · tests: integration 5
+- `export_analytics` · tests: integration 48
+- `render_report` · tests: integration 45
 - `fetch_history` · tests: integration 1
 - `mark_backup_done` · tests: unit 1, integration 2
 
-**Tests:** 344 lines with code: run by unit tests 48, by integration tests only 227, imported only 61, no test 8 (lines [116](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/job.py#L116), [222](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/job.py#L222), [469–470](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/job.py#L469-L470), [474](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/job.py#L474), [588](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/job.py#L588), [606–607](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/job.py#L606-L607)).
+**Tests:** 384 lines with code: run by unit tests 48, by integration tests only 264, imported only 64, no test 8 (lines [122](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/job.py#L122), [228](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/job.py#L228), [553–554](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/job.py#L553-L554), [558](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/job.py#L558), [672](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/job.py#L672), [690–691](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/job.py#L690-L691)).
 
-<details><summary>Test cases that run it: unit 38, integration 54</summary>
+<details><summary>Test cases that run it: unit 38, integration 63</summary>
 
 Unit:
 
@@ -1012,6 +1062,15 @@ Integration:
 - [PY-JOB-047](Tests-pytest#py-job-047) a due run that finds another archive run holding the lock skips at once, without waiting or alerting
 - [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-052](Tests-pytest#py-job-052) a daily check that finds nothing changed reads every release input, sends no email and starts no build
+- [PY-JOB-053](Tests-pytest#py-job-053) a file corrected in place between release days is archived the next day, and its build starts
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-057](Tests-pytest#py-job-057) a release input failing in the daily check sends an alert, starts no build and is tried again the next day
+- [PY-JOB-058](Tests-pytest#py-job-058) a build the daily check calls for while another build runs is queued, not lost
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 
 </details>
 
@@ -1082,11 +1141,11 @@ Unit:
 [docs](Code-top-level#traceconomicsnotify) · [src/traceconomics/notify.py](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/notify.py)
 
 - `smtp_password` · tests: unit 2
-- `notify` · tests: unit 6, integration 37
+- `notify` · tests: unit 6, integration 46
 
 **Tests:** 57 lines with code: run by unit tests 42, by integration tests only 0, imported only 15, no test 0.
 
-<details><summary>Test cases that run it: unit 7, integration 37</summary>
+<details><summary>Test cases that run it: unit 7, integration 46</summary>
 
 Unit:
 
@@ -1137,6 +1196,15 @@ Integration:
 - [PY-JOB-046](Tests-pytest#py-job-046) a due run gives up after waiting the whole wait for a survey run, alerts and stores nothing
 - [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-052](Tests-pytest#py-job-052) a daily check that finds nothing changed reads every release input, sends no email and starts no build
+- [PY-JOB-053](Tests-pytest#py-job-053) a file corrected in place between release days is archived the next day, and its build starts
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-057](Tests-pytest#py-job-057) a release input failing in the daily check sends an alert, starts no build and is tried again the next day
+- [PY-JOB-058](Tests-pytest#py-job-058) a build the daily check calls for while another build runs is queued, not lost
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 
 </details>
 
@@ -1156,7 +1224,7 @@ Integration:
 - `changed_sources` · tests: unit 10
 - `load` · tests: unit 2
 
-**Tests:** 124 lines with code: run by unit tests 97, by integration tests only 0, imported only 23, no test 4 (lines [98](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/quoted_figures.py#L98), [111](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/quoted_figures.py#L111), [132](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/quoted_figures.py#L132), [135](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/quoted_figures.py#L135)).
+**Tests:** 124 lines with code: run by unit tests 97, by integration tests only 0, imported only 23, no test 4 (lines [98](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/quoted_figures.py#L98), [111](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/quoted_figures.py#L111), [132](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/quoted_figures.py#L132), [135](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/quoted_figures.py#L135)).
 
 <details><summary>Test cases that run it: unit 18</summary>
 
@@ -1192,11 +1260,11 @@ Unit:
 - `steps` · tests: unit 29
 - `ui_failures` · tests: unit 7
 - `ui_fingerprint` · tests: unit 28
-- `feeds_store` · tests: unit 1, integration 6
-- `blocking` · tests: unit 1, integration 35
-- `build` · tests: unit 28, integration 1
-- `want` · tests: unit 2, integration 1
-- `take_wanted` · tests: unit 29, integration 1
+- `feeds_store` · tests: unit 1, integration 10
+- `blocking` · tests: unit 1, integration 44
+- `build` · tests: unit 28, integration 2
+- `want` · tests: unit 2, integration 2
+- `take_wanted` · tests: unit 29, integration 2
 - `email_subject` · tests: unit 28
 - `decide_build` · tests: unit 6
 - `retest` · tests: unit 4
@@ -1210,9 +1278,9 @@ Unit:
 - `status` · tests: unit 28
 - `prune` · tests: unit 29
 
-**Tests:** 491 lines with code: run by unit tests 392, by integration tests only 0, imported only 82, no test 17 (lines [242](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L242), [309](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L309), [436](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L436), [448](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L448), [502–503](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L502-L503), [543](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L543), [584](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L584), [619–621](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L619-L621), [880](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L880), [890–891](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L890-L891), [897–899](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/release.py#L897-L899)).
+**Tests:** 491 lines with code: run by unit tests 392, by integration tests only 0, imported only 82, no test 17 (lines [242](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L242), [309](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L309), [436](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L436), [448](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L448), [502–503](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L502-L503), [543](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L543), [584](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L584), [619–621](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L619-L621), [880](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L880), [890–891](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L890-L891), [897–899](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/release.py#L897-L899)).
 
-<details><summary>Test cases that run it: unit 41, integration 35</summary>
+<details><summary>Test cases that run it: unit 41, integration 44</summary>
 
 Unit:
 
@@ -1295,6 +1363,15 @@ Integration:
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
 - [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
 - [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
+- [PY-JOB-051](Tests-pytest#py-job-051) with the daily check off, a day with no run due sends no request to a publisher
+- [PY-JOB-052](Tests-pytest#py-job-052) a daily check that finds nothing changed reads every release input, sends no email and starts no build
+- [PY-JOB-053](Tests-pytest#py-job-053) a file corrected in place between release days is archived the next day, and its build starts
+- [PY-JOB-054](Tests-pytest#py-job-054) the daily check reads the survey's page once a week, the CPI's every day
+- [PY-JOB-055](Tests-pytest#py-job-055) a new document the check archives the day before its release day counts as that release
+- [PY-JOB-056](Tests-pytest#py-job-056) a file corrected in place the day before a release day doesn't count as that release
+- [PY-JOB-057](Tests-pytest#py-job-057) a release input failing in the daily check sends an alert, starts no build and is tried again the next day
+- [PY-JOB-058](Tests-pytest#py-job-058) a build the daily check calls for while another build runs is queued, not lost
+- [PY-JOB-059](Tests-pytest#py-job-059) a dry run on a day with no run due lists the daily check's requests and sends none
 
 </details>
 
@@ -1389,7 +1466,7 @@ Unit:
 - `environment` · tests: unit 4
 - `send` · tests: unit 20
 
-**Tests:** 73 lines with code: run by unit tests 47, by integration tests only 0, imported only 18, no test 8 (lines [48](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/testresults.py#L48), [68](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/testresults.py#L68), [81–83](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/testresults.py#L81-L83), [108](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/testresults.py#L108), [125](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/testresults.py#L125), [134](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/testresults.py#L134)).
+**Tests:** 73 lines with code: run by unit tests 47, by integration tests only 0, imported only 18, no test 8 (lines [48](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/testresults.py#L48), [68](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/testresults.py#L68), [81–83](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/testresults.py#L81-L83), [108](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/testresults.py#L108), [125](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/testresults.py#L125), [134](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/testresults.py#L134)).
 
 <details><summary>Test cases that run it: unit 34</summary>
 

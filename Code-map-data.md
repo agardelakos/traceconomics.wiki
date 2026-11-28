@@ -4,7 +4,7 @@
 
 Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.data`](Code-data) · [`traceconomics.data`](#traceconomicsdata)
 

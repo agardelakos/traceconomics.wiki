@@ -4,7 +4,7 @@
 
 Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.module5`](Code-module5) · [`traceconomics.module5`](#traceconomicsmodule5) · [`traceconomics.module5.cpi`](#traceconomicsmodule5cpi) · [`traceconomics.module5.hbs`](#traceconomicsmodule5hbs) · [`traceconomics.module5.questions`](#traceconomicsmodule5questions) · [`traceconomics.module5.rebuilds`](#traceconomicsmodule5rebuilds) · [`traceconomics.module5.record`](#traceconomicsmodule5record) · [`traceconomics.module5.run`](#traceconomicsmodule5run)
 
@@ -182,7 +182,7 @@ Integration:
 - `all_questions` · tests: integration 1
 - `write` · tests: unit 3, integration 3
 
-**Tests:** 60 lines with code: run by unit tests 42, by integration tests only 3, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/module5/run.py#L52)).
+**Tests:** 60 lines with code: run by unit tests 42, by integration tests only 3, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/module5/run.py#L52)).
 
 <details><summary>Test cases that run it: unit 4, integration 3</summary>
 

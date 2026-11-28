@@ -4,7 +4,7 @@
 
 Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.store`](Code-store) · [`traceconomics.store`](#traceconomicsstore) · [`traceconomics.store.build`](#traceconomicsstorebuild) · [`traceconomics.store.db`](#traceconomicsstoredb) · [`traceconomics.store.query`](#traceconomicsstorequery) · [`traceconomics.store.registry`](#traceconomicsstoreregistry)
 
@@ -35,7 +35,7 @@ _No lines with code._
   - `forget` · tests: unit 1, integration 4
 - `update` · tests: integration 17
 
-**Tests:** 191 lines with code: run by unit tests 20, by integration tests only 125, imported only 43, no test 3 (lines [267](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/build.py#L267), [284](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/build.py#L284), [368](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/build.py#L368)).
+**Tests:** 191 lines with code: run by unit tests 20, by integration tests only 125, imported only 43, no test 3 (lines [267](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/build.py#L267), [284](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/build.py#L284), [368](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/build.py#L368)).
 
 <details><summary>Test cases that run it: unit 1, integration 19</summary>
 
@@ -102,7 +102,7 @@ Integration:
 - `open_views` · tests: unit 1, integration 18
 - `as_of` · tests: unit 8, integration 8
 
-**Tests:** 24 lines with code: run by unit tests 11, by integration tests only 6, imported only 6, no test 1 (lines [45](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/query.py#L45)).
+**Tests:** 24 lines with code: run by unit tests 11, by integration tests only 6, imported only 6, no test 1 (lines [45](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/query.py#L45)).
 
 <details><summary>Test cases that run it: unit 9, integration 18</summary>
 
@@ -149,7 +149,7 @@ Integration:
 - `snapshots` · tests: integration 17
 - `label_files` · tests: integration 3
 
-**Tests:** 33 lines with code: run by unit tests 0, by integration tests only 18, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/store/registry.py#L52)).
+**Tests:** 33 lines with code: run by unit tests 0, by integration tests only 18, imported only 14, no test 1 (lines [52](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/store/registry.py#L52)).
 
 <details><summary>Test cases that run it: integration 18</summary>
 

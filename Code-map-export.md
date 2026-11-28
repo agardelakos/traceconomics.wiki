@@ -4,7 +4,7 @@
 
 Made from commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6).
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.export`](Code-export) · [`traceconomics.export`](#traceconomicsexport) · [`traceconomics.export.bibliography`](#traceconomicsexportbibliography) · [`traceconomics.export.calculator`](#traceconomicsexportcalculator) · [`traceconomics.export.labels`](#traceconomicsexportlabels) · [`traceconomics.export.site`](#traceconomicsexportsite) · [`traceconomics.export.skeleton`](#traceconomicsexportskeleton)
 
@@ -32,7 +32,7 @@ _No lines with code._
 - `parse` · tests: unit 2, integration 1
 - `export` · tests: integration 1
 
-**Tests:** 54 lines with code: run by unit tests 32, by integration tests only 6, imported only 12, no test 4 (lines [35](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/bibliography.py#L35), [64–65](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/bibliography.py#L64-L65), [69](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/bibliography.py#L69)).
+**Tests:** 54 lines with code: run by unit tests 32, by integration tests only 6, imported only 12, no test 4 (lines [35](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/bibliography.py#L35), [64–65](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/bibliography.py#L64-L65), [69](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/bibliography.py#L69)).
 
 <details><summary>Test cases that run it: unit 2, integration 1</summary>
 
@@ -58,7 +58,7 @@ Integration:
 - `build_checked` · tests: integration 1
 - `build` · tests: integration 3
 
-**Tests:** 84 lines with code: run by unit tests 0, by integration tests only 66, imported only 14, no test 4 (lines [94](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/calculator.py#L94), [129–131](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/calculator.py#L129-L131)).
+**Tests:** 84 lines with code: run by unit tests 0, by integration tests only 66, imported only 14, no test 4 (lines [94](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/calculator.py#L94), [129–131](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/calculator.py#L129-L131)).
 
 <details><summary>Test cases that run it: integration 4</summary>
 
@@ -117,7 +117,7 @@ Integration:
 - `export` · tests: integration 1
 - `export_m5` · tests: integration 2
 
-**Tests:** 269 lines with code: run by unit tests 0, by integration tests only 226, imported only 42, no test 1 (lines [502](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/site.py#L502)).
+**Tests:** 269 lines with code: run by unit tests 0, by integration tests only 226, imported only 42, no test 1 (lines [502](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/site.py#L502)).
 
 <details><summary>Test cases that run it: integration 13</summary>
 
@@ -145,7 +145,7 @@ Integration:
 
 - `export` · tests: integration 1
 
-**Tests:** 52 lines with code: run by unit tests 0, by integration tests only 34, imported only 16, no test 2 (lines [74](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/skeleton.py#L74), [77](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/export/skeleton.py#L77)).
+**Tests:** 52 lines with code: run by unit tests 0, by integration tests only 34, imported only 16, no test 2 (lines [74](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/skeleton.py#L74), [77](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/src/traceconomics/export/skeleton.py#L77)).
 
 <details><summary>Test cases that run it: integration 1</summary>
 

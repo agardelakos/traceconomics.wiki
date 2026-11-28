@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65), an earlier commit than this page's: the code may have moved since. A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6). A test that runs a line doesn't always check it.
 
 The site's own code (`site/src`: the scripts, the build code in `lib`, the components' and pages' script blocks), as the front-end coverage badge counts it. Vitest is measured per test file, so a file's Vitest cases are all the cases of the test files that run it; Playwright per case; Selenium per test. Statuses as on [the code map](Code-map#the-map). An `.astro` file's script block is numbered as the build numbers it; its line numbers count from the block's start.
 
@@ -170,7 +170,7 @@ Selenium:
 
 [source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/m5.ts)
 
-**Tests:** 50 lines with code: unit 49, integration 0, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/lib/m5.ts#L65)).
+**Tests:** 50 lines with code: unit 49, integration 0, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/m5.ts#L65)).
 
 <details><summary>Tests that run it: Vitest unit 2, Vitest integration 1</summary>
 
@@ -209,7 +209,7 @@ Vitest integration:
 
 [source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/headline.ts)
 
-**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/lib/headline.ts#L60)).
+**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/headline.ts#L60)).
 
 <details><summary>Tests that run it: Vitest integration 1</summary>
 
@@ -256,7 +256,7 @@ Vitest integration:
 
 [source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/strips.ts)
 
-**Tests:** 29 lines with code: unit 26, integration 0, e2e 0, none 3 (no test: lines [33–34](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/lib/strips.ts#L33-L34), [38](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/lib/strips.ts#L38)).
+**Tests:** 29 lines with code: unit 26, integration 0, e2e 0, none 3 (no test: lines [33–34](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/strips.ts#L33-L34), [38](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/strips.ts#L38)).
 
 <details><summary>Tests that run it: Vitest unit 1, Vitest integration 1</summary>
 
@@ -345,7 +345,7 @@ Vitest unit:
 
 [source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/i18n.ts)
 
-**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/lib/i18n.ts#L22)).
+**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/lib/i18n.ts#L22)).
 
 <details><summary>Tests that run it: Vitest unit 4, Vitest integration 1</summary>
 
@@ -620,7 +620,7 @@ Vitest unit:
 
 [source](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/scripts/explore.ts)
 
-**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/scripts/explore.ts#L482-L483)).
+**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/scripts/explore.ts#L482-L483)).
 
 <details><summary>Tests that run it: Playwright 29, Selenium 32</summary>
 
@@ -699,7 +699,7 @@ Selenium:
 
 **Tests:** 106 lines with code: unit 0, integration 0, e2e 106, none 0.
 
-<details><summary>Tests that run it: Playwright 16, Selenium 20</summary>
+<details><summary>Tests that run it: Playwright 17, Selenium 20</summary>
 
 Playwright:
 
@@ -714,6 +714,7 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
+- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -751,7 +752,7 @@ Selenium:
 
 **Tests:** 34 lines with code: unit 0, integration 0, e2e 34, none 0.
 
-<details><summary>Tests that run it: Playwright 41, Selenium 47</summary>
+<details><summary>Tests that run it: Playwright 42, Selenium 47</summary>
 
 Playwright:
 
@@ -789,6 +790,7 @@ Playwright:
 - [PW-EXPL-021](Tests-Playwright#pw-expl-021) the last group can't be unpicked
 - [PW-EXPL-022](Tests-Playwright#pw-expl-022) each of the six household types is offered as a group
 - [PW-EXPL-023](Tests-Playwright#pw-expl-023) a price source that publishes later says which month it doesn't have yet
+- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-NAV-002](Tests-Playwright#pw-nav-002) the Countries quick list ticks the current country and links to the same page there
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
@@ -1728,7 +1730,7 @@ Selenium:
 
 **Tests:** 75 lines with code: unit 64, integration 11, e2e 0, none 0.
 
-<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1, Playwright 16, Selenium 20</summary>
+<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1, Playwright 17, Selenium 20</summary>
 
 Vitest unit:
 
@@ -1751,6 +1753,7 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
+- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -1997,7 +2000,7 @@ Selenium:
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
-<details><summary>Tests that run it: Playwright 16, Selenium 20</summary>
+<details><summary>Tests that run it: Playwright 17, Selenium 20</summary>
 
 Playwright:
 
@@ -2012,6 +2015,7 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
+- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -2900,4 +2904,4 @@ Lines one browser suite runs and the other doesn't. Files where both run the sam
 
 | File | Playwright runs, Selenium doesn't | Selenium runs, Playwright doesn't |
 |---|---|---|
-| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/site/src/scripts/explore.ts#L232-L233) |  |
+| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/9033836dd3863687364b72415d480463a479d1e6/site/src/scripts/explore.ts#L232-L233) |  |
