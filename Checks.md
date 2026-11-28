@@ -111,7 +111,7 @@ Sensors on a timer, outside any change: they catch what drifts while nobody touc
 | --- | --- | --- |
 | [`.github/workflows/tests.yml`](https://github.com/agardelakos/traceconomics/blob/main/.github/workflows/tests.yml) | `17 4 * * 1` | The whole pipeline, weekly, so the code scan meets CodeQL's new queries even in a quiet week. |
 | [`.github/workflows/showcase.yml`](https://github.com/agardelakos/traceconomics/blob/main/.github/workflows/showcase.yml) | `41 5 * * 1` | The Selenium suite on main, so a change outside the repository (a new Chrome for Testing, a dependency) shows in a quiet week. |
-| [`.github/workflows/watchdog.yml`](https://github.com/agardelakos/traceconomics/blob/main/.github/workflows/watchdog.yml) | `0 13 * * *` | The release server's heartbeat must be recent and report no failure; otherwise the workflow fails and its failure email is the alert. GitHub starts it hours late at times. |
+| [`.github/workflows/watchdog.yml`](https://github.com/agardelakos/traceconomics/blob/main/.github/workflows/watchdog.yml) | `0 13 * * *` | The release server's heartbeat must be recent and report no failed run (a run where only sources feeding no release input failed counts as good); otherwise the workflow fails and its failure email is the alert. GitHub starts it hours late at times. |
 
 Not a check: `wiki.yml` (The release runs' records and the wiki, after the daily release window.)
 

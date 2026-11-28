@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`7d1690e`](https://github.com/agardelakos/traceconomics/commit/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5).
+Made from commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65).
 
-What the tests run comes from the coverage of commit [`7d1690e`](https://github.com/agardelakos/traceconomics/commit/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`fe512b5`](https://github.com/agardelakos/traceconomics/commit/fe512b51e201161d517e4e7e0ce91e5b4fb32c65). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.sources`](Code-sources) · [`traceconomics.sources`](#traceconomicssources) · [`traceconomics.sources.aade`](#traceconomicssourcesaade) · [`traceconomics.sources.aade.parse`](#traceconomicssourcesaadeparse) · [`traceconomics.sources.base`](#traceconomicssourcesbase) · [`traceconomics.sources.ec_empl`](#traceconomicssourcesec_empl) · [`traceconomics.sources.elstat`](#traceconomicssourceselstat) · [`traceconomics.sources.elstat.calendar_pdf`](#traceconomicssourceselstatcalendar_pdf) · [`traceconomics.sources.elstat.hbs_tables`](#traceconomicssourceselstathbs_tables) · [`traceconomics.sources.elstat.history`](#traceconomicssourceselstathistory) · [`traceconomics.sources.elstat.original07`](#traceconomicssourceselstatoriginal07) · [`traceconomics.sources.elstat.parse`](#traceconomicssourceselstatparse) · [`traceconomics.sources.elstat.table05`](#traceconomicssourceselstattable05) · [`traceconomics.sources.eurostat`](#traceconomicssourceseurostat) · [`traceconomics.sources.eurostat.parse`](#traceconomicssourceseurostatparse) · [`traceconomics.sources.oet_local`](#traceconomicssourcesoet_local) · [`traceconomics.sources.terms`](#traceconomicssourcesterms)
 
@@ -14,7 +14,7 @@ What the tests run comes from the coverage of commit [`7d1690e`](https://github.
 |---|--:|--:|--:|--:|--:|
 | aade/\_\_init\_\_.py | 17 |  | 47% | 53% |  |
 | aade/parse.py | 42 |  | 67% | 33% |  |
-| base.py | 137 |  | 66% | 33% | 1% |
+| base.py | 141 | 1% | 64% | 33% | 1% |
 | ec\_empl.py | 9 |  | 22% | 78% |  |
 | elstat/\_\_init\_\_.py | 195 | 28% | 45% | 23% | 4% |
 | elstat/calendar\_pdf.py | 54 | 76% |  | 24% |  |
@@ -30,13 +30,13 @@ What the tests run comes from the coverage of commit [`7d1690e`](https://github.
 
 ## `traceconomics.sources`
 
-[docs](Code-sources#traceconomicssources) · [src/traceconomics/sources/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/__init__.py)
+[docs](Code-sources#traceconomicssources) · [src/traceconomics/sources/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/__init__.py)
 
 _No lines with code._
 
 ## `traceconomics.sources.aade`
 
-[docs](Code-sources#traceconomicssourcesaade) · [src/traceconomics/sources/aade/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/aade/__init__.py)
+[docs](Code-sources#traceconomicssourcesaade) · [src/traceconomics/sources/aade/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/aade/__init__.py)
 
 - `workbook_links` · tests: integration 1
 - `dataset_for` · tests: integration 2
@@ -54,7 +54,7 @@ Integration:
 
 ## `traceconomics.sources.aade.parse`
 
-[docs](Code-sources#traceconomicssourcesaadeparse) · [src/traceconomics/sources/aade/parse.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/aade/parse.py)
+[docs](Code-sources#traceconomicssourcesaadeparse) · [src/traceconomics/sources/aade/parse.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/aade/parse.py)
 
 - `rows` · tests: integration 3
 
@@ -72,22 +72,28 @@ Integration:
 
 ## `traceconomics.sources.base`
 
-[docs](Code-sources#traceconomicssourcesbase) · [src/traceconomics/sources/base.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py)
+[docs](Code-sources#traceconomicssourcesbase) · [src/traceconomics/sources/base.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/base.py)
 
 - class `FetchError`
-- class `Response` · tests: integration 42
-  - `filename` · tests: integration 42
-  - `manifest` · tests: integration 40
+- class `Response` · tests: integration 44
+  - `filename` · tests: integration 44
+  - `manifest` · tests: integration 42
 - class `HttpClient` · tests: integration 9
   - `download` · tests: integration 9
   - `get_bytes` · tests: integration 1
-- class `RunContext` · tests: integration 40
-  - `fetch_and_store` · tests: integration 40
-- `guess_ext` · tests: integration 38
+- class `RunContext` · tests: unit 2, integration 42
+  - `fail` · tests: unit 2, integration 8
+  - `fetch_and_store` · tests: integration 42
+- `guess_ext` · tests: integration 40
 
-**Tests:** 137 lines with code: run by unit tests 0, by integration tests only 90, imported only 45, no test 2 (lines [85–86](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/base.py#L85-L86)).
+**Tests:** 141 lines with code: run by unit tests 2, by integration tests only 90, imported only 47, no test 2 (lines [85–86](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/base.py#L85-L86)).
 
-<details><summary>Test cases that run it: integration 50</summary>
+<details><summary>Test cases that run it: unit 2, integration 52</summary>
+
+Unit:
+
+- [PY-EUROSTAT-012](Tests-pytest#py-eurostat-012) a dataflow that can't be fetched is logged as a failure and nothing is downloaded
+- [PY-EUROSTAT-013](Tests-pytest#py-eurostat-013) a dataflow without its "last data update" is reported, not guessed
 
 Integration:
 
@@ -110,7 +116,7 @@ Integration:
 - [PY-JOB-006](Tests-pytest#py-job-006) a full run stores the sources, and a second run stores nothing new
 - [PY-JOB-007](Tests-pytest#py-job-007) changed reuse terms raise an alert
 - [PY-JOB-008](Tests-pytest#py-job-008) a new year in ELSTAT's microdata catalogue is reported
-- [PY-JOB-009](Tests-pytest#py-job-009) a run with failures doesn't count as a good run
+- [PY-JOB-009](Tests-pytest#py-job-009) a run where a release input failed doesn't count as a good run
 - [PY-JOB-010](Tests-pytest#py-job-010) a dry run plans but fetches and stores nothing
 - [PY-JOB-011](Tests-pytest#py-job-011) a morning run doesn't cover that day's release
 - [PY-JOB-012](Tests-pytest#py-job-012) marking the backup done leaves nothing stored since the mark
@@ -126,7 +132,7 @@ Integration:
 - [PY-JOB-026](Tests-pytest#py-job-026) a changed publication page with unchanged documents doesn't count as the release
 - [PY-JOB-027](Tests-pytest#py-job-027) Eurostat's HICP release days alert while the datasets' last data update stays the same
 - [PY-JOB-028](Tests-pytest#py-job-028) a job state written before this rule counts every past release day as arrived
-- [PY-JOB-029](Tests-pytest#py-job-029) a run with failures on a release day reports the failure, not a late release
+- [PY-JOB-029](Tests-pytest#py-job-029) a run where a release input failed reports the failure, not a late release
 - [PY-JOB-030](Tests-pytest#py-job-030) the run's line in runs.jsonl names the release build it starts
 - [PY-JOB-031](Tests-pytest#py-job-031) Eurostat's HICP release is confirmed once its last data update moves and its files change
 - [PY-JOB-032](Tests-pytest#py-job-032) in December the job knows next year's release days from ELSTAT's calendar PDF
@@ -141,25 +147,27 @@ Integration:
 - [PY-JOB-042](Tests-pytest#py-job-042) Eurostat's HICP seen by the poll; ELSTAT's CPI, due the same day, isn't called late before the run time
 - [PY-JOB-043](Tests-pytest#py-job-043) the 13:00 run during a poll's build: its build is queued, not lost
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
+- [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
+- [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
 
 </details>
 
 ## `traceconomics.sources.ec_empl`
 
-[docs](Code-sources#traceconomicssourcesec_empl) · [src/traceconomics/sources/ec_empl.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/ec_empl.py)
+[docs](Code-sources#traceconomicssourcesec_empl) · [src/traceconomics/sources/ec_empl.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/ec_empl.py)
 
-- `run` · tests: integration 34
+- `run` · tests: integration 36
 
 **Tests:** 9 lines with code: run by unit tests 0, by integration tests only 2, imported only 7, no test 0.
 
-<details><summary>Test cases that run it: integration 34</summary>
+<details><summary>Test cases that run it: integration 36</summary>
 
 Integration:
 
 - [PY-JOB-006](Tests-pytest#py-job-006) a full run stores the sources, and a second run stores nothing new
 - [PY-JOB-007](Tests-pytest#py-job-007) changed reuse terms raise an alert
 - [PY-JOB-008](Tests-pytest#py-job-008) a new year in ELSTAT's microdata catalogue is reported
-- [PY-JOB-009](Tests-pytest#py-job-009) a run with failures doesn't count as a good run
+- [PY-JOB-009](Tests-pytest#py-job-009) a run where a release input failed doesn't count as a good run
 - [PY-JOB-010](Tests-pytest#py-job-010) a dry run plans but fetches and stores nothing
 - [PY-JOB-011](Tests-pytest#py-job-011) a morning run doesn't cover that day's release
 - [PY-JOB-012](Tests-pytest#py-job-012) marking the backup done leaves nothing stored since the mark
@@ -175,7 +183,7 @@ Integration:
 - [PY-JOB-026](Tests-pytest#py-job-026) a changed publication page with unchanged documents doesn't count as the release
 - [PY-JOB-027](Tests-pytest#py-job-027) Eurostat's HICP release days alert while the datasets' last data update stays the same
 - [PY-JOB-028](Tests-pytest#py-job-028) a job state written before this rule counts every past release day as arrived
-- [PY-JOB-029](Tests-pytest#py-job-029) a run with failures on a release day reports the failure, not a late release
+- [PY-JOB-029](Tests-pytest#py-job-029) a run where a release input failed reports the failure, not a late release
 - [PY-JOB-030](Tests-pytest#py-job-030) the run's line in runs.jsonl names the release build it starts
 - [PY-JOB-031](Tests-pytest#py-job-031) Eurostat's HICP release is confirmed once its last data update moves and its files change
 - [PY-JOB-032](Tests-pytest#py-job-032) in December the job knows next year's release days from ELSTAT's calendar PDF
@@ -190,31 +198,33 @@ Integration:
 - [PY-JOB-042](Tests-pytest#py-job-042) Eurostat's HICP seen by the poll; ELSTAT's CPI, due the same day, isn't called late before the run time
 - [PY-JOB-043](Tests-pytest#py-job-043) the 13:00 run during a poll's build: its build is queued, not lost
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
+- [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
+- [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
 
 </details>
 
 ## `traceconomics.sources.elstat`
 
-[docs](Code-sources#traceconomicssourceselstat) · [src/traceconomics/sources/elstat/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py)
+[docs](Code-sources#traceconomicssourceselstat) · [src/traceconomics/sources/elstat/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py)
 
 - `doc_url` · tests: integration 4
-- `document_links` · tests: unit 2, integration 38
-- `page_content` · tests: integration 38
-- `topic_of` · tests: unit 8, integration 33
+- `document_links` · tests: unit 2, integration 40
+- `page_content` · tests: integration 40
+- `topic_of` · tests: unit 8, integration 35
 - class `CalendarPage`
-- `read_calendar` · tests: unit 6, integration 33
+- `read_calendar` · tests: unit 6, integration 35
 - `calendar_entries` · tests: unit 3
 - `release_dates` · tests: unit 3
-- `calendar_content` · tests: unit 1, integration 33
-- `calendar_pdf_links` · tests: unit 1, integration 33
+- `calendar_content` · tests: unit 1, integration 35
+- `calendar_pdf_links` · tests: unit 1, integration 35
 - class `ReleaseDays`
-- `puf_rows` · tests: unit 1, integration 32
+- `puf_rows` · tests: unit 1, integration 34
 - `new_documents` · tests: integration 3
-- `run` · tests: integration 34
+- `run` · tests: integration 36
 
-**Tests:** 195 lines with code: run by unit tests 54, by integration tests only 88, imported only 45, no test 8 (lines [208–210](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L208-L210), [221](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L221), [223](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L223), [277](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L277), [316–317](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/__init__.py#L316-L317)).
+**Tests:** 195 lines with code: run by unit tests 54, by integration tests only 88, imported only 45, no test 8 (lines [208–210](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L208-L210), [221](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L221), [223](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L223), [277](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L277), [316–317](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/__init__.py#L316-L317)).
 
-<details><summary>Test cases that run it: unit 15, integration 39</summary>
+<details><summary>Test cases that run it: unit 15, integration 41</summary>
 
 Unit:
 
@@ -244,7 +254,7 @@ Integration:
 - [PY-JOB-006](Tests-pytest#py-job-006) a full run stores the sources, and a second run stores nothing new
 - [PY-JOB-007](Tests-pytest#py-job-007) changed reuse terms raise an alert
 - [PY-JOB-008](Tests-pytest#py-job-008) a new year in ELSTAT's microdata catalogue is reported
-- [PY-JOB-009](Tests-pytest#py-job-009) a run with failures doesn't count as a good run
+- [PY-JOB-009](Tests-pytest#py-job-009) a run where a release input failed doesn't count as a good run
 - [PY-JOB-010](Tests-pytest#py-job-010) a dry run plans but fetches and stores nothing
 - [PY-JOB-011](Tests-pytest#py-job-011) a morning run doesn't cover that day's release
 - [PY-JOB-012](Tests-pytest#py-job-012) marking the backup done leaves nothing stored since the mark
@@ -260,7 +270,7 @@ Integration:
 - [PY-JOB-026](Tests-pytest#py-job-026) a changed publication page with unchanged documents doesn't count as the release
 - [PY-JOB-027](Tests-pytest#py-job-027) Eurostat's HICP release days alert while the datasets' last data update stays the same
 - [PY-JOB-028](Tests-pytest#py-job-028) a job state written before this rule counts every past release day as arrived
-- [PY-JOB-029](Tests-pytest#py-job-029) a run with failures on a release day reports the failure, not a late release
+- [PY-JOB-029](Tests-pytest#py-job-029) a run where a release input failed reports the failure, not a late release
 - [PY-JOB-030](Tests-pytest#py-job-030) the run's line in runs.jsonl names the release build it starts
 - [PY-JOB-031](Tests-pytest#py-job-031) Eurostat's HICP release is confirmed once its last data update moves and its files change
 - [PY-JOB-032](Tests-pytest#py-job-032) in December the job knows next year's release days from ELSTAT's calendar PDF
@@ -275,12 +285,14 @@ Integration:
 - [PY-JOB-042](Tests-pytest#py-job-042) Eurostat's HICP seen by the poll; ELSTAT's CPI, due the same day, isn't called late before the run time
 - [PY-JOB-043](Tests-pytest#py-job-043) the 13:00 run during a poll's build: its build is queued, not lost
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
+- [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
+- [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
 
 </details>
 
 ## `traceconomics.sources.elstat.calendar_pdf`
 
-[docs](Code-sources#traceconomicssourceselstatcalendar_pdf) · [src/traceconomics/sources/elstat/calendar_pdf.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/calendar_pdf.py)
+[docs](Code-sources#traceconomicssourceselstatcalendar_pdf) · [src/traceconomics/sources/elstat/calendar_pdf.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/calendar_pdf.py)
 
 - `text_lines` · tests: unit 5, integration 6
 - `release_dates` · tests: unit 5, integration 6
@@ -313,12 +325,12 @@ Integration:
 
 ## `traceconomics.sources.elstat.hbs_tables`
 
-[docs](Code-sources#traceconomicssourceselstathbs_tables) · [src/traceconomics/sources/elstat/hbs_tables.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/hbs_tables.py)
+[docs](Code-sources#traceconomicssourceselstathbs_tables) · [src/traceconomics/sources/elstat/hbs_tables.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/hbs_tables.py)
 
 - class `Table103`
 - `parse` · tests: unit 3
 
-**Tests:** 92 lines with code: run by unit tests 63, by integration tests only 0, imported only 22, no test 7 (lines [57](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/hbs_tables.py#L57), [70](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/hbs_tables.py#L70), [73–74](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/hbs_tables.py#L73-L74), [135–137](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/hbs_tables.py#L135-L137)).
+**Tests:** 92 lines with code: run by unit tests 63, by integration tests only 0, imported only 22, no test 7 (lines [57](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/hbs_tables.py#L57), [70](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/hbs_tables.py#L70), [73–74](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/hbs_tables.py#L73-L74), [135–137](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/hbs_tables.py#L135-L137)).
 
 <details><summary>Test cases that run it: unit 5, integration 1</summary>
 
@@ -338,7 +350,7 @@ Integration:
 
 ## `traceconomics.sources.elstat.history`
 
-[docs](Code-sources#traceconomicssourceselstathistory) · [src/traceconomics/sources/elstat/history.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/history.py)
+[docs](Code-sources#traceconomicssourceselstathistory) · [src/traceconomics/sources/elstat/history.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/history.py)
 
 - `table07_doc` · tests: unit 1, integration 5
 - `check_table07` · tests: unit 3, integration 3
@@ -367,12 +379,12 @@ Integration:
 
 ## `traceconomics.sources.elstat.original07`
 
-[docs](Code-sources#traceconomicssourceselstatoriginal07) · [src/traceconomics/sources/elstat/original07.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/original07.py)
+[docs](Code-sources#traceconomicssourceselstatoriginal07) · [src/traceconomics/sources/elstat/original07.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/original07.py)
 
 - class `Original07`
 - `parse` · tests: unit 4
 
-**Tests:** 49 lines with code: run by unit tests 29, by integration tests only 0, imported only 19, no test 1 (lines [73](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/original07.py#L73)).
+**Tests:** 49 lines with code: run by unit tests 29, by integration tests only 0, imported only 19, no test 1 (lines [73](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/original07.py#L73)).
 
 <details><summary>Test cases that run it: unit 4</summary>
 
@@ -387,13 +399,13 @@ Unit:
 
 ## `traceconomics.sources.elstat.parse`
 
-[docs](Code-sources#traceconomicssourceselstatparse) · [src/traceconomics/sources/elstat/parse.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/parse.py)
+[docs](Code-sources#traceconomicssourceselstatparse) · [src/traceconomics/sources/elstat/parse.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/parse.py)
 
 - class `Table07` · tests: unit 1, integration 1
   - `rows` · tests: unit 1, integration 1
 - `parse` · tests: unit 5, integration 3
 
-**Tests:** 109 lines with code: run by unit tests 78, by integration tests only 0, imported only 28, no test 3 (lines [123](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/parse.py#L123), [150](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/parse.py#L150), [159](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/parse.py#L159)).
+**Tests:** 109 lines with code: run by unit tests 78, by integration tests only 0, imported only 28, no test 3 (lines [123](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/parse.py#L123), [150](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/parse.py#L150), [159](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/parse.py#L159)).
 
 <details><summary>Test cases that run it: unit 5, integration 3</summary>
 
@@ -415,13 +427,13 @@ Integration:
 
 ## `traceconomics.sources.elstat.table05`
 
-[docs](Code-sources#traceconomicssourceselstattable05) · [src/traceconomics/sources/elstat/table05.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/table05.py)
+[docs](Code-sources#traceconomicssourceselstattable05) · [src/traceconomics/sources/elstat/table05.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/table05.py)
 
 - class `Table05` · tests: integration 1
   - `rows` · tests: integration 1
 - `parse` · tests: unit 4, integration 1
 
-**Tests:** 90 lines with code: run by unit tests 62, by integration tests only 5, imported only 22, no test 1 (lines [91](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/elstat/table05.py#L91)).
+**Tests:** 90 lines with code: run by unit tests 62, by integration tests only 5, imported only 22, no test 1 (lines [91](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/elstat/table05.py#L91)).
 
 <details><summary>Test cases that run it: unit 4, integration 1</summary>
 
@@ -440,21 +452,21 @@ Integration:
 
 ## `traceconomics.sources.eurostat`
 
-[docs](Code-sources#traceconomicssourceseurostat) · [src/traceconomics/sources/eurostat/__init__.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py)
+[docs](Code-sources#traceconomicssourceseurostat) · [src/traceconomics/sources/eurostat/__init__.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/eurostat/__init__.py)
 
-- `bulk_url` · tests: unit 1, integration 34
-- `dataflow_url` · tests: unit 2, integration 34
-- `last_update` · tests: unit 2, integration 33
-- `calendar_url` · tests: integration 34
-- `release_dates` · tests: unit 1, integration 33
-- `calendar_content` · tests: integration 33
-- `run` · tests: integration 34
+- `bulk_url` · tests: unit 1, integration 36
+- `dataflow_url` · tests: unit 2, integration 36
+- `last_update` · tests: unit 2, integration 34
+- `calendar_url` · tests: integration 36
+- `release_dates` · tests: unit 1, integration 35
+- `calendar_content` · tests: integration 35
+- `run` · tests: integration 36
 - `hicp_updated` · tests: integration 1
-- `check_and_fetch` · tests: unit 2, integration 34
+- `check_and_fetch` · tests: unit 2, integration 36
 
-**Tests:** 88 lines with code: run by unit tests 23, by integration tests only 37, imported only 24, no test 4 (lines [112–113](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L112-L113), [150](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L150), [154](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/__init__.py#L154)).
+**Tests:** 88 lines with code: run by unit tests 23, by integration tests only 37, imported only 24, no test 4 (lines [112–113](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/eurostat/__init__.py#L112-L113), [150](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/eurostat/__init__.py#L150), [154](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/eurostat/__init__.py#L154)).
 
-<details><summary>Test cases that run it: unit 5, integration 34</summary>
+<details><summary>Test cases that run it: unit 5, integration 36</summary>
 
 Unit:
 
@@ -469,7 +481,7 @@ Integration:
 - [PY-JOB-006](Tests-pytest#py-job-006) a full run stores the sources, and a second run stores nothing new
 - [PY-JOB-007](Tests-pytest#py-job-007) changed reuse terms raise an alert
 - [PY-JOB-008](Tests-pytest#py-job-008) a new year in ELSTAT's microdata catalogue is reported
-- [PY-JOB-009](Tests-pytest#py-job-009) a run with failures doesn't count as a good run
+- [PY-JOB-009](Tests-pytest#py-job-009) a run where a release input failed doesn't count as a good run
 - [PY-JOB-010](Tests-pytest#py-job-010) a dry run plans but fetches and stores nothing
 - [PY-JOB-011](Tests-pytest#py-job-011) a morning run doesn't cover that day's release
 - [PY-JOB-012](Tests-pytest#py-job-012) marking the backup done leaves nothing stored since the mark
@@ -485,7 +497,7 @@ Integration:
 - [PY-JOB-026](Tests-pytest#py-job-026) a changed publication page with unchanged documents doesn't count as the release
 - [PY-JOB-027](Tests-pytest#py-job-027) Eurostat's HICP release days alert while the datasets' last data update stays the same
 - [PY-JOB-028](Tests-pytest#py-job-028) a job state written before this rule counts every past release day as arrived
-- [PY-JOB-029](Tests-pytest#py-job-029) a run with failures on a release day reports the failure, not a late release
+- [PY-JOB-029](Tests-pytest#py-job-029) a run where a release input failed reports the failure, not a late release
 - [PY-JOB-030](Tests-pytest#py-job-030) the run's line in runs.jsonl names the release build it starts
 - [PY-JOB-031](Tests-pytest#py-job-031) Eurostat's HICP release is confirmed once its last data update moves and its files change
 - [PY-JOB-032](Tests-pytest#py-job-032) in December the job knows next year's release days from ELSTAT's calendar PDF
@@ -500,18 +512,20 @@ Integration:
 - [PY-JOB-042](Tests-pytest#py-job-042) Eurostat's HICP seen by the poll; ELSTAT's CPI, due the same day, isn't called late before the run time
 - [PY-JOB-043](Tests-pytest#py-job-043) the 13:00 run during a poll's build: its build is queued, not lost
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
+- [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
+- [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
 
 </details>
 
 ## `traceconomics.sources.eurostat.parse`
 
-[docs](Code-sources#traceconomicssourceseurostatparse) · [src/traceconomics/sources/eurostat/parse.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/parse.py)
+[docs](Code-sources#traceconomicssourceseurostatparse) · [src/traceconomics/sources/eurostat/parse.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/eurostat/parse.py)
 
 - class `Parsed`
 - `header` · tests: unit 11, integration 20
 - `parse` · tests: unit 11, integration 20
 
-**Tests:** 81 lines with code: run by unit tests 56, by integration tests only 0, imported only 24, no test 1 (lines [139](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/eurostat/parse.py#L139)).
+**Tests:** 81 lines with code: run by unit tests 56, by integration tests only 0, imported only 24, no test 1 (lines [139](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/eurostat/parse.py#L139)).
 
 <details><summary>Test cases that run it: unit 11, integration 20</summary>
 
@@ -556,11 +570,11 @@ Integration:
 
 ## `traceconomics.sources.oet_local`
 
-[docs](Code-sources#traceconomicssourcesoet_local) · [src/traceconomics/sources/oet_local.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/oet_local.py)
+[docs](Code-sources#traceconomicssourcesoet_local) · [src/traceconomics/sources/oet_local.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/oet_local.py)
 
 - `rows` · tests: unit 13, integration 2
 
-**Tests:** 36 lines with code: run by unit tests 25, by integration tests only 0, imported only 10, no test 1 (lines [112](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/oet_local.py#L112)).
+**Tests:** 36 lines with code: run by unit tests 25, by integration tests only 0, imported only 10, no test 1 (lines [112](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/oet_local.py#L112)).
 
 <details><summary>Test cases that run it: unit 13, integration 2</summary>
 
@@ -589,14 +603,14 @@ Integration:
 
 ## `traceconomics.sources.terms`
 
-[docs](Code-sources#traceconomicssourcesterms) · [src/traceconomics/sources/terms.py](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/terms.py)
+[docs](Code-sources#traceconomicssourcesterms) · [src/traceconomics/sources/terms.py](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/terms.py)
 
-- `run` · tests: integration 34
+- `run` · tests: integration 36
 - `compare` · tests: unit 6, integration 2
 
-**Tests:** 25 lines with code: run by unit tests 6, by integration tests only 12, imported only 6, no test 1 (lines [69](https://github.com/agardelakos/traceconomics/blob/7d1690e8b7f7aef120412cee7375dfd11f1d6eb5/src/traceconomics/sources/terms.py#L69)).
+**Tests:** 25 lines with code: run by unit tests 6, by integration tests only 12, imported only 6, no test 1 (lines [69](https://github.com/agardelakos/traceconomics/blob/fe512b51e201161d517e4e7e0ce91e5b4fb32c65/src/traceconomics/sources/terms.py#L69)).
 
-<details><summary>Test cases that run it: unit 6, integration 34</summary>
+<details><summary>Test cases that run it: unit 6, integration 36</summary>
 
 Unit:
 
@@ -612,7 +626,7 @@ Integration:
 - [PY-JOB-006](Tests-pytest#py-job-006) a full run stores the sources, and a second run stores nothing new
 - [PY-JOB-007](Tests-pytest#py-job-007) changed reuse terms raise an alert
 - [PY-JOB-008](Tests-pytest#py-job-008) a new year in ELSTAT's microdata catalogue is reported
-- [PY-JOB-009](Tests-pytest#py-job-009) a run with failures doesn't count as a good run
+- [PY-JOB-009](Tests-pytest#py-job-009) a run where a release input failed doesn't count as a good run
 - [PY-JOB-010](Tests-pytest#py-job-010) a dry run plans but fetches and stores nothing
 - [PY-JOB-011](Tests-pytest#py-job-011) a morning run doesn't cover that day's release
 - [PY-JOB-012](Tests-pytest#py-job-012) marking the backup done leaves nothing stored since the mark
@@ -628,7 +642,7 @@ Integration:
 - [PY-JOB-026](Tests-pytest#py-job-026) a changed publication page with unchanged documents doesn't count as the release
 - [PY-JOB-027](Tests-pytest#py-job-027) Eurostat's HICP release days alert while the datasets' last data update stays the same
 - [PY-JOB-028](Tests-pytest#py-job-028) a job state written before this rule counts every past release day as arrived
-- [PY-JOB-029](Tests-pytest#py-job-029) a run with failures on a release day reports the failure, not a late release
+- [PY-JOB-029](Tests-pytest#py-job-029) a run where a release input failed reports the failure, not a late release
 - [PY-JOB-030](Tests-pytest#py-job-030) the run's line in runs.jsonl names the release build it starts
 - [PY-JOB-031](Tests-pytest#py-job-031) Eurostat's HICP release is confirmed once its last data update moves and its files change
 - [PY-JOB-032](Tests-pytest#py-job-032) in December the job knows next year's release days from ELSTAT's calendar PDF
@@ -643,5 +657,7 @@ Integration:
 - [PY-JOB-042](Tests-pytest#py-job-042) Eurostat's HICP seen by the poll; ELSTAT's CPI, due the same day, isn't called late before the run time
 - [PY-JOB-043](Tests-pytest#py-job-043) the 13:00 run during a poll's build: its build is queued, not lost
 - [PY-JOB-045](Tests-pytest#py-job-045) a due run that finds a weights run holding the lock waits for it, then runs
+- [PY-JOB-048](Tests-pytest#py-job-048) a failed source that feeds no release input leaves the run good, and the build goes ahead
+- [PY-JOB-049](Tests-pytest#py-job-049) a terms page failing on a release day doesn't hide that the release is late
 
 </details>
