@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`0316e8f`](https://github.com/agardelakos/traceconomics/commit/0316e8f2cda2cff4e9874e9c543f2044d369a294). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
 Which tests run each part is the [code map](Code-map), part of the [testing showcase](Testing-showcase).
 
