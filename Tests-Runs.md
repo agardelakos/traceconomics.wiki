@@ -6,6 +6,7 @@
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-29 09:37 | ✓ passed | [`c95ddf2`](https://github.com/agardelakos/traceconomics/commit/c95ddf22863b169d6059c07be9babee55ae8c1d3)  | 2504 | 0 | 0 | 168 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/46246926309) |
 | 2026-11-28 22:30 | ✓ passed | [`0316e8f`](https://github.com/agardelakos/traceconomics/commit/0316e8f2cda2cff4e9874e9c543f2044d369a294)  | 2489 | 0 | 0 | 168 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/46195834644) |
 | 2026-11-28 22:09 | ✓ passed | [`a1338cd`](https://github.com/agardelakos/traceconomics/commit/a1338cdcf7607be17106a707cacd9a98b059aa83)  | 2483 | 0 | 0 | 168 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/46193938095) |
 | 2026-11-28 21:21 | ✓ passed | [`9033836`](https://github.com/agardelakos/traceconomics/commit/9033836dd3863687364b72415d480463a479d1e6)  | 2474 | 0 | 0 | 168 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/46189823675) |
@@ -35,12 +36,12 @@
 | 2026-11-18 17:36 | ✓ passed | [`f75836a`](https://github.com/agardelakos/traceconomics/commit/f75836aabbaac926c401f1c5d057a5d9aef38e69)  | 2040 | 0 | 0 | 176 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/44357533086) |
 | 2026-11-18 17:00 | ✓ passed | [`2212f1b`](https://github.com/agardelakos/traceconomics/commit/2212f1b358320523123fad634d0e4572f963fb9b)  | 2020 | 0 | 0 | 176 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/44350169458) |
 | 2026-11-18 16:15 | ✓ passed | [`88febfb`](https://github.com/agardelakos/traceconomics/commit/88febfb7781db47d4bf20fb1504c833ec17af11a)  | 2009 | 0 | 0 | 176 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/44342425076) |
-| 2026-11-18 16:02 | ✓ passed | [`454fba7`](https://github.com/agardelakos/traceconomics/commit/454fba783d987e3ccac0ed170b3bbc809ab00cda)  | 2009 | 0 | 0 | 176 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/44339986253) |
 
 ## Release: full browser suite, before upload
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-29 08:49 | ✓ passed | [`0316e8f`](https://github.com/agardelakos/traceconomics/commit/0316e8f2cda2cff4e9874e9c543f2044d369a294) build `20261129T080854Z` | 550 | 0 | 0 | 10 | linux-aarch64, real data |  |
 | 2026-11-25 21:59 | ✓ passed | [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28) build `20261125T212919Z` | 547 | 0 | 0 | 10 | linux-aarch64, real data |  |
 | 2026-11-24 22:26 | ✓ passed | [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4) build `20261124T215648Z` | 546 | 0 | 0 | 10 | linux-aarch64, real data |  |
 | 2026-11-24 19:31 | ✓ passed | [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f) build `20261124T190003Z` | 546 | 0 | 0 | 10 | linux-aarch64, real data |  |
@@ -60,6 +61,7 @@
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-29 08:56 | ✓ passed | [`0316e8f`](https://github.com/agardelakos/traceconomics/commit/0316e8f2cda2cff4e9874e9c543f2044d369a294) build `20261129T080854Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | 2026-11-25 22:05 | ✓ passed | [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28) build `20261125T212919Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | 2026-11-24 22:33 | ✓ passed | [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4) build `20261124T215648Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | 2026-11-24 19:38 | ✓ passed | [`3940e8c`](https://github.com/agardelakos/traceconomics/commit/3940e8ceff1d3b0a8ffb0f825d89ef7f1b0a3b5f) build `20261124T190003Z` | 34 | 0 | 0 | 0 | linux-aarch64, real data |  |
@@ -77,6 +79,8 @@
 
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
+| 2026-11-29 09:01 | ✓ passed | [`0316e8f`](https://github.com/agardelakos/traceconomics/commit/0316e8f2cda2cff4e9874e9c543f2044d369a294) build `20261129T080854Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
+| 2026-11-29 09:00 | ✓ passed | [`0316e8f`](https://github.com/agardelakos/traceconomics/commit/0316e8f2cda2cff4e9874e9c543f2044d369a294) build `20261129T080854Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | 2026-11-26 07:11 | ✓ passed | [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28) build `20261125T212919Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | 2026-11-26 07:11 | ✓ passed | [`49697ab`](https://github.com/agardelakos/traceconomics/commit/49697aba9855aa99fe8cc299cb064916943d7d28) build `20261125T212919Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | 2026-11-25 07:50 | ✓ passed | [`c8d8ae7`](https://github.com/agardelakos/traceconomics/commit/c8d8ae7e99d25bf0592cf52a091d12dbd50aedb4) build `20261124T215648Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
