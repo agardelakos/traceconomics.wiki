@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`c95ddf2`](https://github.com/agardelakos/traceconomics/commit/c95ddf22863b169d6059c07be9babee55ae8c1d3).
+Made from commit [`363c5b7`](https://github.com/agardelakos/traceconomics/commit/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e).
 
-What the tests run comes from the coverage of commit [`c95ddf2`](https://github.com/agardelakos/traceconomics/commit/c95ddf22863b169d6059c07be9babee55ae8c1d3). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`363c5b7`](https://github.com/agardelakos/traceconomics/commit/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.group_inflation`](Code-group_inflation) · [`traceconomics.group_inflation`](#traceconomicsgroup_inflation) · [`traceconomics.group_inflation.attribution`](#traceconomicsgroup_inflationattribution) · [`traceconomics.group_inflation.availability`](#traceconomicsgroup_inflationavailability) · [`traceconomics.group_inflation.benchmarks`](#traceconomicsgroup_inflationbenchmarks) · [`traceconomics.group_inflation.checks`](#traceconomicsgroup_inflationchecks) · [`traceconomics.group_inflation.combinations`](#traceconomicsgroup_inflationcombinations) · [`traceconomics.group_inflation.combos_check`](#traceconomicsgroup_inflationcombos_check) · [`traceconomics.group_inflation.contributions`](#traceconomicsgroup_inflationcontributions) · [`traceconomics.group_inflation.index`](#traceconomicsgroup_inflationindex) · [`traceconomics.group_inflation.originals`](#traceconomicsgroup_inflationoriginals) · [`traceconomics.group_inflation.output`](#traceconomicsgroup_inflationoutput) · [`traceconomics.group_inflation.prices`](#traceconomicsgroup_inflationprices) · [`traceconomics.group_inflation.schedule`](#traceconomicsgroup_inflationschedule) · [`traceconomics.group_inflation.weights_check`](#traceconomicsgroup_inflationweights_check) · [`traceconomics.group_inflation.weights_used`](#traceconomicsgroup_inflationweights_used)
 
@@ -29,20 +29,20 @@ What the tests run comes from the coverage of commit [`c95ddf2`](https://github.
 
 ## `traceconomics.group_inflation`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflation) · [src/traceconomics/group_inflation/__init__.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/__init__.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflation) · [src/traceconomics/group_inflation/__init__.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/__init__.py)
 
 _No lines with code._
 
 ## `traceconomics.group_inflation.attribution`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationattribution) · [src/traceconomics/group_inflation/attribution.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/attribution.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationattribution) · [src/traceconomics/group_inflation/attribution.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/attribution.py)
 
 - `at_level` · tests: unit 2
 - `gap` · tests: unit 1
 - `v5_bruegel` · tests: unit 2
 - `v5_kepe` · tests: unit 1
 
-**Tests:** 68 lines with code: run by unit tests 52, by integration tests only 0, imported only 15, no test 1 (lines [34](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/attribution.py#L34)).
+**Tests:** 68 lines with code: run by unit tests 52, by integration tests only 0, imported only 15, no test 1 (lines [34](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/attribution.py#L34)).
 
 <details><summary>Test cases that run it: unit 4</summary>
 
@@ -57,7 +57,7 @@ Unit:
 
 ## `traceconomics.group_inflation.availability`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationavailability) · [src/traceconomics/group_inflation/availability.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/availability.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationavailability) · [src/traceconomics/group_inflation/availability.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/availability.py)
 
 - class `Summary` · tests: unit 2, integration 7
   - `of` · tests: unit 2, integration 7
@@ -89,7 +89,7 @@ Integration:
 
 ## `traceconomics.group_inflation.benchmarks`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationbenchmarks) · [src/traceconomics/group_inflation/benchmarks.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/benchmarks.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationbenchmarks) · [src/traceconomics/group_inflation/benchmarks.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/benchmarks.py)
 
 - `hbs_structure` · tests: unit 5
 - `bruegel_published` · tests: unit 4
@@ -104,7 +104,7 @@ Integration:
 - `divisions_only` · tests: unit 3
 - `v4_kepe` · tests: unit 1
 
-**Tests:** 137 lines with code: run by unit tests 103, by integration tests only 0, imported only 33, no test 1 (lines [191](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/benchmarks.py#L191)).
+**Tests:** 137 lines with code: run by unit tests 103, by integration tests only 0, imported only 33, no test 1 (lines [191](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/benchmarks.py#L191)).
 
 <details><summary>Test cases that run it: unit 12</summary>
 
@@ -127,7 +127,7 @@ Unit:
 
 ## `traceconomics.group_inflation.checks`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationchecks) · [src/traceconomics/group_inflation/checks.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/checks.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationchecks) · [src/traceconomics/group_inflation/checks.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/checks.py)
 
 - class `V3Row` · tests: unit 1
   - `weights_effect` · tests: unit 1
@@ -154,13 +154,13 @@ Unit:
 
 ## `traceconomics.group_inflation.combinations`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationcombinations) · [src/traceconomics/group_inflation/combinations.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/combinations.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationcombinations) · [src/traceconomics/group_inflation/combinations.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/combinations.py)
 
 - `settings` · tests: unit 3, integration 3
 - `label` · tests: unit 5, integration 1
 - `iterate` · tests: unit 1, integration 3
 
-**Tests:** 30 lines with code: run by unit tests 20, by integration tests only 8, imported only 0, no test 2 (lines [65](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/combinations.py#L65), [70](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/combinations.py#L70)).
+**Tests:** 30 lines with code: run by unit tests 20, by integration tests only 8, imported only 0, no test 2 (lines [65](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/combinations.py#L65), [70](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/combinations.py#L70)).
 
 <details><summary>Test cases that run it: unit 5, integration 4</summary>
 
@@ -183,7 +183,7 @@ Integration:
 
 ## `traceconomics.group_inflation.combos_check`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationcombos_check) · [src/traceconomics/group_inflation/combos_check.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/combos_check.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationcombos_check) · [src/traceconomics/group_inflation/combos_check.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/combos_check.py)
 
 - `tutoring_identity` · tests: integration 3
 - `baseline_identity` · tests: integration 2
@@ -217,7 +217,7 @@ Integration:
 
 ## `traceconomics.group_inflation.contributions`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationcontributions) · [src/traceconomics/group_inflation/contributions.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/contributions.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationcontributions) · [src/traceconomics/group_inflation/contributions.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/contributions.py)
 
 - `division_links` · tests: unit 3, integration 7
 - `ribe` · tests: unit 3, integration 7
@@ -246,7 +246,7 @@ Integration:
 
 ## `traceconomics.group_inflation.index`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationindex) · [src/traceconomics/group_inflation/index.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/index.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationindex) · [src/traceconomics/group_inflation/index.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/index.py)
 
 - class `Series` · tests: unit 8, integration 7
   - `index_unit` · tests: unit 3, integration 7
@@ -298,14 +298,14 @@ Integration:
 
 ## `traceconomics.group_inflation.originals`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationoriginals) · [src/traceconomics/group_inflation/originals.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/originals.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationoriginals) · [src/traceconomics/group_inflation/originals.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/originals.py)
 
 - `read` · tests: unit 2
 - `on_base_2009` · tests: unit 2
 - `to_2018` · tests: unit 2
 - `blocks` · tests: unit 1
 
-**Tests:** 86 lines with code: run by unit tests 70, by integration tests only 0, imported only 13, no test 3 (lines [66](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/originals.py#L66), [117–118](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/originals.py#L117-L118)).
+**Tests:** 86 lines with code: run by unit tests 70, by integration tests only 0, imported only 13, no test 3 (lines [66](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/originals.py#L66), [117–118](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/originals.py#L117-L118)).
 
 <details><summary>Test cases that run it: unit 6</summary>
 
@@ -322,7 +322,7 @@ Unit:
 
 ## `traceconomics.group_inflation.output`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationoutput) · [src/traceconomics/group_inflation/output.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/output.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationoutput) · [src/traceconomics/group_inflation/output.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/output.py)
 
 - `code_fingerprint` · tests: unit 2, integration 7
 - `quality` · tests: unit 5, integration 8
@@ -342,7 +342,7 @@ Unit:
 - `write` · tests: integration 5
 - `manifest` · tests: integration 3
 
-**Tests:** 192 lines with code: run by unit tests 77, by integration tests only 103, imported only 0, no test 12 (lines [321–329](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/output.py#L321-L329), [333](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/output.py#L333), [341](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/output.py#L341), [379](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/output.py#L379)).
+**Tests:** 192 lines with code: run by unit tests 77, by integration tests only 103, imported only 0, no test 12 (lines [321–329](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/output.py#L321-L329), [333](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/output.py#L333), [341](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/output.py#L341), [379](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/output.py#L379)).
 
 <details><summary>Test cases that run it: unit 9, integration 13</summary>
 
@@ -378,14 +378,14 @@ Integration:
 
 ## `traceconomics.group_inflation.prices`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationprices) · [src/traceconomics/group_inflation/prices.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/prices.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationprices) · [src/traceconomics/group_inflation/prices.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/prices.py)
 
 - `cpi_blocks` · tests: unit 3, integration 1
 - `year_ratio` · tests: unit 13, integration 10
 - `update_factor` · tests: unit 18, integration 10
 - `hicp_blocks` · tests: unit 1
 
-**Tests:** 80 lines with code: run by unit tests 63, by integration tests only 0, imported only 12, no test 5 (lines [30–31](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/prices.py#L30-L31), [100](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/prices.py#L100), [118–119](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/prices.py#L118-L119)).
+**Tests:** 80 lines with code: run by unit tests 63, by integration tests only 0, imported only 12, no test 5 (lines [30–31](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/prices.py#L30-L31), [100](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/prices.py#L100), [118–119](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/prices.py#L118-L119)).
 
 <details><summary>Test cases that run it: unit 23, integration 10</summary>
 
@@ -432,7 +432,7 @@ Integration:
 
 ## `traceconomics.group_inflation.schedule`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationschedule) · [src/traceconomics/group_inflation/schedule.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/schedule.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationschedule) · [src/traceconomics/group_inflation/schedule.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/schedule.py)
 
 - class `Entry` · tests: unit 1
   - `price_update_from` · tests: unit 1
@@ -506,7 +506,7 @@ Integration:
 
 ## `traceconomics.group_inflation.weights_check`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationweights_check) · [src/traceconomics/group_inflation/weights_check.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/weights_check.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationweights_check) · [src/traceconomics/group_inflation/weights_check.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/weights_check.py)
 
 - `expected` · tests: unit 3, integration 1
 - `held_surveys` · tests: integration 1
@@ -530,7 +530,7 @@ Integration:
 
 ## `traceconomics.group_inflation.weights_used`
 
-[docs](Code-group_inflation#traceconomicsgroup_inflationweights_used) · [src/traceconomics/group_inflation/weights_used.py](https://github.com/agardelakos/traceconomics/blob/c95ddf22863b169d6059c07be9babee55ae8c1d3/src/traceconomics/group_inflation/weights_used.py)
+[docs](Code-group_inflation#traceconomicsgroup_inflationweights_used) · [src/traceconomics/group_inflation/weights_used.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/group_inflation/weights_used.py)
 
 - class `Basket` · tests: unit 21, integration 10
   - `leaves` · tests: unit 21, integration 10
