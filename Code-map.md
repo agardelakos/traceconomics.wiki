@@ -2,26 +2,26 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`da384a8`](https://github.com/agardelakos/traceconomics/commit/da384a8c9ee5904e33d1e3a8779204efb7f7d877). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
+Made from commit [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
 
-What the tests run comes from the coverage of commit [`da384a8`](https://github.com/agardelakos/traceconomics/commit/da384a8c9ee5904e33d1e3a8779204efb7f7d877). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
 | Package | What it is for | Lines with code | Run by a test | Imported only | No test |
 |---|---|--:|--:|--:|--:|
-| [Top-level modules](Code-map-top-level) | The modules directly in the package: the command line, the job, releases. | 2,952 | 2,333 (79%) | 550 (19%) | 69 (2%) |
+| [Top-level modules](Code-map-top-level) | The modules directly in the package: the command line, the job, releases. | 2,979 | 2,347 (79%) | 563 (19%) | 69 (2%) |
 | [`traceconomics.archive`](Code-map-archive) | The raw archive: every source file exactly as received, kept for good. | 171 | 110 (64%) | 59 (35%) | 2 (1%) |
-| [`traceconomics.consistency`](Code-map-consistency) | Consistency of official figures: checks whether the official figures add up. | 362 | 241 (67%) | 120 (33%) | 1 (<1%) |
+| [`traceconomics.consistency`](Code-map-consistency) | Consistency of official figures: checks whether the official figures add up. | 366 | 243 (66%) | 122 (33%) | 1 (<1%) |
 | [`traceconomics.data`](Code-map-data) | The package's reference data files (TOML and CSV), read through `importlib.resources`. | 0 | 0 | 0 | 0 |
-| [`traceconomics.engine`](Code-map-engine) | The aggregation engine: weights and item price indices in, an aggregate index out. | 123 | 82 (67%) | 41 (33%) | 0 (0%) |
-| [`traceconomics.export`](Code-map-export) | Published files: what the website and downloads read. | 516 | 405 (78%) | 100 (19%) | 11 (2%) |
-| [`traceconomics.group_inflation`](Code-map-group_inflation) | Inflation by household group, built from the store and the local weights. | 1,260 | 970 (77%) | 266 (21%) | 24 (2%) |
-| [`traceconomics.local`](Code-map-local) | Code that reads microdata and therefore runs only on the owner's machine. | 1,749 | 1,223 (70%) | 503 (29%) | 23 (1%) |
-| [`traceconomics.references`](Code-map-references) | The bibliography: every source the published numbers and their method rely on. | 29 | 28 (97%) | 0 (0%) | 1 (3%) |
-| [`traceconomics.sources`](Code-map-sources) | Source adapters: how each publisher's files are found and fetched. | 1,154 | 808 (70%) | 317 (27%) | 29 (3%) |
-| [`traceconomics.store`](Code-map-store) | The observation store: a cache of every parsed value, rebuilt from the raw archive. | 258 | 190 (74%) | 63 (24%) | 5 (2%) |
-| [`traceconomics.validate`](Code-map-validate) | Checks of our arithmetic against official figures. | 159 | 98 (62%) | 55 (35%) | 6 (4%) |
+| [`traceconomics.engine`](Code-map-engine) | The aggregation engine: weights and item price indices in, an aggregate index out. | 125 | 82 (66%) | 43 (34%) | 0 (0%) |
+| [`traceconomics.export`](Code-map-export) | Published files: what the website and downloads read. | 516 | 404 (78%) | 101 (20%) | 11 (2%) |
+| [`traceconomics.group_inflation`](Code-map-group_inflation) | Inflation by household group, built from the store and the local weights. | 1,271 | 974 (77%) | 273 (21%) | 24 (2%) |
+| [`traceconomics.local`](Code-map-local) | Code that reads microdata and therefore runs only on the owner's machine. | 1,767 | 1,224 (69%) | 520 (29%) | 23 (1%) |
+| [`traceconomics.references`](Code-map-references) | The bibliography: every source the published numbers and their method rely on. | 30 | 29 (97%) | 0 (0%) | 1 (3%) |
+| [`traceconomics.sources`](Code-map-sources) | Source adapters: how each publisher's files are found and fetched. | 1,153 | 804 (70%) | 320 (28%) | 29 (3%) |
+| [`traceconomics.store`](Code-map-store) | The observation store: a cache of every parsed value, rebuilt from the raw archive. | 260 | 190 (73%) | 65 (25%) | 5 (2%) |
+| [`traceconomics.validate`](Code-map-validate) | Checks of our arithmetic against official figures. | 162 | 100 (62%) | 56 (35%) | 6 (4%) |
 
 The site's own code, file by file: [Front end (site)](Code-map-site).
 
@@ -45,17 +45,17 @@ The Selenium suite tests the same pages as Playwright with another tool, so it i
 
 | Back end | Lines | unit | integration | imported | none |
 |---|--:|--:|--:|--:|--:|
-| Top-level modules | 2,952 | 60% | 19% | 19% | 2% |
+| Top-level modules | 2,979 | 60% | 19% | 19% | 2% |
 | traceconomics.archive | 171 | 60% | 5% | 35% | 1% |
-| traceconomics.consistency | 362 | 62% | 4% | 33% | <1% |
-| traceconomics.engine | 123 | 67% |  | 33% |  |
-| traceconomics.export | 516 | 15% | 64% | 19% | 2% |
-| traceconomics.group\_inflation | 1,260 | 62% | 15% | 21% | 2% |
-| traceconomics.local | 1,749 | 53% | 17% | 29% | 1% |
-| traceconomics.references | 29 | 10% | 86% |  | 3% |
-| traceconomics.sources | 1,154 | 40% | 30% | 27% | 3% |
-| traceconomics.store | 258 | 16% | 58% | 24% | 2% |
-| traceconomics.validate | 159 | 7% | 55% | 35% | 4% |
+| traceconomics.consistency | 366 | 62% | 4% | 33% | <1% |
+| traceconomics.engine | 125 | 66% |  | 34% |  |
+| traceconomics.export | 516 | 15% | 64% | 20% | 2% |
+| traceconomics.group\_inflation | 1,271 | 62% | 15% | 21% | 2% |
+| traceconomics.local | 1,767 | 53% | 17% | 29% | 1% |
+| traceconomics.references | 30 | 10% | 87% |  | 3% |
+| traceconomics.sources | 1,153 | 40% | 30% | 28% | 3% |
+| traceconomics.store | 260 | 16% | 57% | 25% | 2% |
+| traceconomics.validate | 162 | 7% | 55% | 35% | 4% |
 
 | Front end | Lines | unit | integration | e2e | none |
 |---|--:|--:|--:|--:|--:|
@@ -76,14 +76,14 @@ A different count: each cell is the share of the area's lines that suite runs at
 |---|--:|--:|
 | Top-level modules | 60% | 35% |
 | traceconomics.archive | 60% | 58% |
-| traceconomics.consistency | 62% | 44% |
-| traceconomics.engine | 67% | 63% |
-| traceconomics.export | 15% | 76% |
+| traceconomics.consistency | 62% | 45% |
+| traceconomics.engine | 66% | 62% |
+| traceconomics.export | 15% | 75% |
 | traceconomics.group\_inflation | 62% | 46% |
 | traceconomics.local | 53% | 25% |
 | traceconomics.references | 10% | 97% |
 | traceconomics.sources | 40% | 61% |
-| traceconomics.store | 16% | 72% |
+| traceconomics.store | 16% | 71% |
 | traceconomics.validate | 7% | 62% |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="code-map-heat-front-dark.svg"><img src="code-map-heat-front-light.svg" alt="Heatmap: the share of each front-end area&#x27;s lines each suite runs" width="880"></picture>

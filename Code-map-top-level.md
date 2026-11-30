@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`da384a8`](https://github.com/agardelakos/traceconomics/commit/da384a8c9ee5904e33d1e3a8779204efb7f7d877).
+Made from commit [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c).
 
-What the tests run comes from the coverage of commit [`da384a8`](https://github.com/agardelakos/traceconomics/commit/da384a8c9ee5904e33d1e3a8779204efb7f7d877). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: Top-level modules](Code-top-level) · [`traceconomics`](#traceconomics) · [`traceconomics.__main__`](#traceconomics__main__) · [`traceconomics.analytics`](#traceconomicsanalytics) · [`traceconomics.backfill`](#traceconomicsbackfill) · [`traceconomics.backup`](#traceconomicsbackup) · [`traceconomics.catalog`](#traceconomicscatalog) · [`traceconomics.checks`](#traceconomicschecks) · [`traceconomics.cli`](#traceconomicscli) · [`traceconomics.config`](#traceconomicsconfig) · [`traceconomics.heartbeat`](#traceconomicsheartbeat) · [`traceconomics.htmltext`](#traceconomicshtmltext) · [`traceconomics.job`](#traceconomicsjob) · [`traceconomics.mapping_tables`](#traceconomicsmapping_tables) · [`traceconomics.migrate`](#traceconomicsmigrate) · [`traceconomics.notify`](#traceconomicsnotify) · [`traceconomics.quoted_figures`](#traceconomicsquoted_figures) · [`traceconomics.release`](#traceconomicsrelease) · [`traceconomics.release_decision`](#traceconomicsrelease_decision) · [`traceconomics.schedule`](#traceconomicsschedule) · [`traceconomics.surveys`](#traceconomicssurveys) · [`traceconomics.testresults`](#traceconomicstestresults) · [`traceconomics.unpack`](#traceconomicsunpack)
 
@@ -15,41 +15,41 @@ What the tests run comes from the coverage of commit [`da384a8`](https://github.
 | \_\_init\_\_.py | 1 |  |  | 100% |  |
 | \_\_main\_\_.py | 2 |  |  |  | 100% |
 | analytics.py | 118 | 19% | 39% | 39% | 3% |
-| backfill.py | 215 |  | 79% | 21% |  |
-| backup.py | 59 | 66% | 2% | 27% | 5% |
-| catalog.py | 66 | 33% | 3% | 58% | 6% |
-| checks.py | 9 | 56% |  | 44% |  |
-| cli.py | 730 | 82% | 12% | 4% | 2% |
+| backfill.py | 218 |  | 79% | 21% |  |
+| backup.py | 60 | 65% | 2% | 28% | 5% |
+| catalog.py | 67 | 33% | 3% | 58% | 6% |
+| checks.py | 14 | 57% |  | 43% |  |
+| cli.py | 739 | 82% | 12% | 4% | 2% |
 | config.py | 88 | 49% |  | 51% |  |
 | heartbeat.py | 23 | 61% |  | 39% |  |
 | htmltext.py | 115 | 79% |  | 19% | 2% |
-| job.py | 384 | 12% | 69% | 17% | 2% |
-| mapping\_tables.py | 20 | 55% |  | 45% |  |
+| job.py | 385 | 12% | 69% | 17% | 2% |
+| mapping\_tables.py | 21 | 52% |  | 48% |  |
 | migrate.py | 71 | 72% |  | 28% |  |
-| notify.py | 57 | 74% |  | 26% |  |
-| quoted\_figures.py | 124 | 78% |  | 19% | 3% |
-| release.py | 489 | 80% |  | 17% | 3% |
+| notify.py | 58 | 72% |  | 28% |  |
+| quoted\_figures.py | 125 | 78% |  | 19% | 3% |
+| release.py | 491 | 80% |  | 17% | 3% |
 | release\_decision.py | 107 | 73% |  | 27% |  |
-| schedule.py | 71 | 63% |  | 37% |  |
+| schedule.py | 72 | 62% |  | 38% |  |
 | surveys.py | 86 | 100% |  |  |  |
-| testresults.py | 73 | 64% |  | 25% | 11% |
+| testresults.py | 74 | 64% |  | 26% | 11% |
 | unpack.py | 44 | 82% |  | 18% |  |
 
 ## `traceconomics`
 
-[docs](Code-top-level#traceconomics) · [src/traceconomics/__init__.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/__init__.py)
+[docs](Code-top-level#traceconomics) · [src/traceconomics/__init__.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/__init__.py)
 
 **Tests:** 1 lines with code: run by unit tests 0, by integration tests only 0, imported only 1, no test 0.
 
 ## `traceconomics.__main__`
 
-[docs](Code-top-level#traceconomics__main__) · [src/traceconomics/__main__.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/__main__.py)
+[docs](Code-top-level#traceconomics__main__) · [src/traceconomics/__main__.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/__main__.py)
 
-**Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 0, no test 2 (lines [3](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/__main__.py#L3), [5](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/__main__.py#L5)).
+**Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 0, no test 2 (lines [3](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/__main__.py#L3), [5](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/__main__.py#L5)).
 
 ## `traceconomics.analytics`
 
-[docs](Code-top-level#traceconomicsanalytics) · [src/traceconomics/analytics.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/analytics.py)
+[docs](Code-top-level#traceconomicsanalytics) · [src/traceconomics/analytics.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/analytics.py)
 
 - class `Feed`
 - class `AnalyticsError`
@@ -60,7 +60,7 @@ What the tests run comes from the coverage of commit [`da384a8`](https://github.
 - `export` · tests: integration 57
 - `export_day` · tests: integration 2
 
-**Tests:** 118 lines with code: run by unit tests 23, by integration tests only 46, imported only 46, no test 3 (lines [155](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/analytics.py#L155), [191–192](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/analytics.py#L191-L192)).
+**Tests:** 118 lines with code: run by unit tests 23, by integration tests only 46, imported only 46, no test 3 (lines [155](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/analytics.py#L155), [191–192](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/analytics.py#L191-L192)).
 
 <details><summary>Test cases that run it: unit 2, integration 60</summary>
 
@@ -136,7 +136,7 @@ Integration:
 
 ## `traceconomics.backfill`
 
-[docs](Code-top-level#traceconomicsbackfill) · [src/traceconomics/backfill.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/backfill.py)
+[docs](Code-top-level#traceconomicsbackfill) · [src/traceconomics/backfill.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/backfill.py)
 
 - `slug` · tests: integration 8
 - `dataset_for_url` · tests: integration 8
@@ -147,7 +147,7 @@ Integration:
 - `find_candidates` · tests: integration 8
 - `seed` · tests: integration 8
 
-**Tests:** 215 lines with code: run by unit tests 0, by integration tests only 170, imported only 45, no test 0.
+**Tests:** 218 lines with code: run by unit tests 0, by integration tests only 172, imported only 46, no test 0.
 
 <details><summary>Test cases that run it: integration 16</summary>
 
@@ -174,12 +174,12 @@ Integration:
 
 ## `traceconomics.backup`
 
-[docs](Code-top-level#traceconomicsbackup) · [src/traceconomics/backup.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/backup.py)
+[docs](Code-top-level#traceconomicsbackup) · [src/traceconomics/backup.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/backup.py)
 
 - `plan` · tests: unit 2
 - `sync` · tests: unit 1, integration 35
 
-**Tests:** 59 lines with code: run by unit tests 39, by integration tests only 1, imported only 16, no test 3 (lines [73–75](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/backup.py#L73-L75)).
+**Tests:** 60 lines with code: run by unit tests 39, by integration tests only 1, imported only 17, no test 3 (lines [74–76](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/backup.py#L74-L76)).
 
 <details><summary>Test cases that run it: unit 2, integration 35</summary>
 
@@ -230,7 +230,7 @@ Integration:
 
 ## `traceconomics.catalog`
 
-[docs](Code-top-level#traceconomicscatalog) · [src/traceconomics/catalog.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/catalog.py)
+[docs](Code-top-level#traceconomicscatalog) · [src/traceconomics/catalog.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/catalog.py)
 
 - class `CatalogError`
 - class `DatasetSpec` · tests: unit 2, integration 31
@@ -243,7 +243,7 @@ Integration:
   - `is_known` · tests: unit 9, integration 20
 - `geo` · tests: unit 1, integration 1
 
-**Tests:** 66 lines with code: run by unit tests 22, by integration tests only 2, imported only 38, no test 4 (lines [84](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/catalog.py#L84), [86](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/catalog.py#L86), [95–96](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/catalog.py#L95-L96)).
+**Tests:** 67 lines with code: run by unit tests 22, by integration tests only 2, imported only 39, no test 4 (lines [85](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/catalog.py#L85), [87](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/catalog.py#L87), [96–97](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/catalog.py#L96-L97)).
 
 <details><summary>Test cases that run it: unit 12, integration 38</summary>
 
@@ -307,15 +307,16 @@ Integration:
 
 ## `traceconomics.checks`
 
-[docs](Code-top-level#traceconomicschecks) · [src/traceconomics/checks.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/checks.py)
+[docs](Code-top-level#traceconomicschecks) · [src/traceconomics/checks.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/checks.py)
 
 - class `FormatError`
-- `require` · tests: unit 145, integration 105
+- `require` · tests: unit 145, integration 103
+- `require_not_none` · tests: unit 34, integration 26
 - `examples` · tests: unit 20, integration 29
 
-**Tests:** 9 lines with code: run by unit tests 5, by integration tests only 0, imported only 4, no test 0.
+**Tests:** 14 lines with code: run by unit tests 8, by integration tests only 0, imported only 6, no test 0.
 
-<details><summary>Test cases that run it: unit 145, integration 105</summary>
+<details><summary>Test cases that run it: unit 148, integration 105</summary>
 
 Unit:
 
@@ -456,6 +457,9 @@ Unit:
 - [PY-PRICES-006](Tests-pytest#py-prices-006) an item that can't be price-updated is refused
 - [PY-PRICES-011](Tests-pytest#py-prices-011) tutoring is left out only from 2026
 - [PY-PRICES-016](Tests-pytest#py-prices-016) leaving tutoring out of an older survey needs its split
+- [PY-REQ-001](Tests-pytest#py-req-001) require\_not\_none hands back every value that isn't None, falsy ones too
+- [PY-REQ-002](Tests-pytest#py-req-002) require\_not\_none raises FormatError with the message given, on None
+- [PY-REQ-003](Tests-pytest#py-req-003) require\_not\_none fails where require(value is not None) fails, the same way
 - [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
 - [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
 - [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
@@ -577,13 +581,13 @@ Integration:
 
 ## `traceconomics.cli`
 
-[docs](Code-top-level#traceconomicscli) · [src/traceconomics/cli.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/cli.py)
+[docs](Code-top-level#traceconomicscli) · [src/traceconomics/cli.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/cli.py)
 
-- `main` · tests: unit 47, integration 13
+- `main` · tests: unit 49, integration 13
 
-**Tests:** 730 lines with code: run by unit tests 595, by integration tests only 87, imported only 30, no test 18 (lines [434–436](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/cli.py#L434-L436), [438–446](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/cli.py#L438-L446), [522](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/cli.py#L522), [621](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/cli.py#L621), [630–631](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/cli.py#L630-L631), [694](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/cli.py#L694), [815](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/cli.py#L815)).
+**Tests:** 739 lines with code: run by unit tests 603, by integration tests only 87, imported only 31, no test 18 (lines [436–438](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/cli.py#L436-L438), [440–448](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/cli.py#L440-L448), [529](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/cli.py#L529), [628](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/cli.py#L628), [637–638](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/cli.py#L637-L638), [701](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/cli.py#L701), [822](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/cli.py#L822)).
 
-<details><summary>Test cases that run it: unit 48, integration 13</summary>
+<details><summary>Test cases that run it: unit 50, integration 13</summary>
 
 Unit:
 
@@ -633,6 +637,8 @@ Unit:
 - [PY-CLI-055](Tests-pytest#py-cli-055) weights run and silc run hold the job's lock, under their own name, while they work
 - [PY-CLI-056](Tests-pytest#py-cli-056) a run that waited for the lock, gave up and alerted fails; a plain skip passes
 - [PY-CLI-057](Tests-pytest#py-cli-057) status counts release days in the job's time zone, not the machine's
+- [PY-CLI-058](Tests-pytest#py-cli-058) check v6 reports a failure, not a crash, when no contribution was compared
+- [PY-CLI-059](Tests-pytest#py-cli-059) check v4 reports a failure, not a crash, for a quintile with no month compared
 - [PY-CPIHIST-001](Tests-pytest#py-cpihist-001) the years argument takes ranges and single years
 - [PY-SURVEYS-011](Tests-pytest#py-surveys-011) `surveys run --silc --years 2023-2024 --build` passes its options to the run and returns its code
 
@@ -656,19 +662,19 @@ Integration:
 
 ## `traceconomics.config`
 
-[docs](Code-top-level#traceconomicsconfig) · [src/traceconomics/config.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/config.py)
+[docs](Code-top-level#traceconomicsconfig) · [src/traceconomics/config.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/config.py)
 
 - `default_config_path` · tests: unit 2
 - class `EmailConfig`
 - class `ReleaseConfig` · tests: unit 10, integration 48
 - class `Config` · tests: unit 11, integration 58
 - class `ConfigError`
-- `load` · tests: unit 57, integration 13
-- `parse` · tests: unit 59, integration 13
+- `load` · tests: unit 59, integration 13
+- `parse` · tests: unit 61, integration 13
 
 **Tests:** 88 lines with code: run by unit tests 43, by integration tests only 0, imported only 45, no test 0.
 
-<details><summary>Test cases that run it: unit 72, integration 71</summary>
+<details><summary>Test cases that run it: unit 74, integration 71</summary>
 
 Unit:
 
@@ -716,6 +722,8 @@ Unit:
 - [PY-CLI-055](Tests-pytest#py-cli-055) weights run and silc run hold the job's lock, under their own name, while they work
 - [PY-CLI-056](Tests-pytest#py-cli-056) a run that waited for the lock, gave up and alerted fails; a plain skip passes
 - [PY-CLI-057](Tests-pytest#py-cli-057) status counts release days in the job's time zone, not the machine's
+- [PY-CLI-058](Tests-pytest#py-cli-058) check v6 reports a failure, not a crash, when no contribution was compared
+- [PY-CLI-059](Tests-pytest#py-cli-059) check v4 reports a failure, not a crash, for a quintile with no month compared
 - [PY-CONF-001](Tests-pytest#py-conf-001) every setting in the file is read, with paths relative to the file
 - [PY-CONF-002](Tests-pytest#py-conf-002) a settings file that can't work is refused with the reason
 - [PY-CONF-003](Tests-pytest#py-conf-003) without a path, the settings file is the one TRACECONOMICS\_CONFIG names
@@ -823,7 +831,7 @@ Integration:
 
 ## `traceconomics.heartbeat`
 
-[docs](Code-top-level#traceconomicsheartbeat) · [src/traceconomics/heartbeat.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/heartbeat.py)
+[docs](Code-top-level#traceconomicsheartbeat) · [src/traceconomics/heartbeat.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/heartbeat.py)
 
 - `payload` · tests: unit 2
 - `send` · tests: unit 3, integration 35
@@ -880,7 +888,7 @@ Integration:
 
 ## `traceconomics.htmltext`
 
-[docs](Code-top-level#traceconomicshtmltext) · [src/traceconomics/htmltext.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/htmltext.py)
+[docs](Code-top-level#traceconomicshtmltext) · [src/traceconomics/htmltext.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/htmltext.py)
 
 - `decode` · tests: unit 17, integration 50
 - `read` · tests: unit 13, integration 50
@@ -889,7 +897,7 @@ Integration:
 - `links` · tests: unit 3, integration 50
 - `table_rows` · tests: unit 7, integration 45
 
-**Tests:** 115 lines with code: run by unit tests 91, by integration tests only 0, imported only 22, no test 2 (lines [20–21](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/htmltext.py#L20-L21)).
+**Tests:** 115 lines with code: run by unit tests 91, by integration tests only 0, imported only 22, no test 2 (lines [20–21](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/htmltext.py#L20-L21)).
 
 <details><summary>Test cases that run it: unit 18, integration 50</summary>
 
@@ -971,7 +979,7 @@ Integration:
 
 ## `traceconomics.job`
 
-[docs](Code-top-level#traceconomicsjob) · [src/traceconomics/job.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/job.py)
+[docs](Code-top-level#traceconomicsjob) · [src/traceconomics/job.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/job.py)
 
 - `load_state` · tests: unit 4, integration 51
 - `save_state` · tests: unit 3, integration 47
@@ -992,7 +1000,7 @@ Integration:
 - `fetch_history` · tests: integration 1
 - `mark_backup_done` · tests: unit 1, integration 2
 
-**Tests:** 384 lines with code: run by unit tests 48, by integration tests only 264, imported only 64, no test 8 (lines [123](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/job.py#L123), [229](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/job.py#L229), [554–555](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/job.py#L554-L555), [559](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/job.py#L559), [673](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/job.py#L673), [691–692](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/job.py#L691-L692)).
+**Tests:** 385 lines with code: run by unit tests 48, by integration tests only 264, imported only 65, no test 8 (lines [124](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/job.py#L124), [230](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/job.py#L230), [555–556](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/job.py#L555-L556), [560](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/job.py#L560), [674](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/job.py#L674), [692–693](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/job.py#L692-L693)).
 
 <details><summary>Test cases that run it: unit 48, integration 64</summary>
 
@@ -1118,11 +1126,11 @@ Integration:
 
 ## `traceconomics.mapping_tables`
 
-[docs](Code-top-level#traceconomicsmapping_tables) · [src/traceconomics/mapping_tables.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/mapping_tables.py)
+[docs](Code-top-level#traceconomicsmapping_tables) · [src/traceconomics/mapping_tables.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/mapping_tables.py)
 
 - `read` · tests: unit 19, integration 1
 
-**Tests:** 20 lines with code: run by unit tests 11, by integration tests only 0, imported only 9, no test 0.
+**Tests:** 21 lines with code: run by unit tests 11, by integration tests only 0, imported only 10, no test 0.
 
 <details><summary>Test cases that run it: unit 19, integration 1</summary>
 
@@ -1156,7 +1164,7 @@ Integration:
 
 ## `traceconomics.migrate`
 
-[docs](Code-top-level#traceconomicsmigrate) · [src/traceconomics/migrate.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/migrate.py)
+[docs](Code-top-level#traceconomicsmigrate) · [src/traceconomics/migrate.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/migrate.py)
 
 - `rewrite_config` · tests: unit 2
 - class `Plan`
@@ -1181,12 +1189,12 @@ Unit:
 
 ## `traceconomics.notify`
 
-[docs](Code-top-level#traceconomicsnotify) · [src/traceconomics/notify.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/notify.py)
+[docs](Code-top-level#traceconomicsnotify) · [src/traceconomics/notify.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/notify.py)
 
 - `smtp_password` · tests: unit 2
 - `notify` · tests: unit 13, integration 47
 
-**Tests:** 57 lines with code: run by unit tests 42, by integration tests only 0, imported only 15, no test 0.
+**Tests:** 58 lines with code: run by unit tests 42, by integration tests only 0, imported only 16, no test 0.
 
 <details><summary>Test cases that run it: unit 14, integration 47</summary>
 
@@ -1261,7 +1269,7 @@ Integration:
 
 ## `traceconomics.quoted_figures`
 
-[docs](Code-top-level#traceconomicsquoted_figures) · [src/traceconomics/quoted_figures.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/quoted_figures.py)
+[docs](Code-top-level#traceconomicsquoted_figures) · [src/traceconomics/quoted_figures.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/quoted_figures.py)
 
 - `written` · tests: unit 6
 - `rounded` · tests: unit 3
@@ -1275,7 +1283,7 @@ Integration:
 - `changed_sources` · tests: unit 10
 - `load` · tests: unit 2
 
-**Tests:** 124 lines with code: run by unit tests 97, by integration tests only 0, imported only 23, no test 4 (lines [98](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/quoted_figures.py#L98), [111](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/quoted_figures.py#L111), [132](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/quoted_figures.py#L132), [135](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/quoted_figures.py#L135)).
+**Tests:** 125 lines with code: run by unit tests 97, by integration tests only 0, imported only 24, no test 4 (lines [99](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/quoted_figures.py#L99), [112](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/quoted_figures.py#L112), [133](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/quoted_figures.py#L133), [136](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/quoted_figures.py#L136)).
 
 <details><summary>Test cases that run it: unit 18</summary>
 
@@ -1304,7 +1312,7 @@ Unit:
 
 ## `traceconomics.release`
 
-[docs](Code-top-level#traceconomicsrelease) · [src/traceconomics/release.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py)
+[docs](Code-top-level#traceconomicsrelease) · [src/traceconomics/release.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py)
 
 - class `Step`
 - `run_step` · tests: unit 1
@@ -1329,7 +1337,7 @@ Unit:
 - `status` · tests: unit 28
 - `prune` · tests: unit 29
 
-**Tests:** 489 lines with code: run by unit tests 390, by integration tests only 0, imported only 82, no test 17 (lines [242](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L242), [309](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L309), [436](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L436), [448](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L448), [502–503](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L502-L503), [543](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L543), [584](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L584), [619–621](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L619-L621), [882](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L882), [892–893](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L892-L893), [899–901](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release.py#L899-L901)).
+**Tests:** 491 lines with code: run by unit tests 391, by integration tests only 0, imported only 83, no test 17 (lines [244](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L244), [311](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L311), [439](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L439), [451](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L451), [506–507](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L506-L507), [548](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L548), [589](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L589), [624–626](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L624-L626), [894](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L894), [904–905](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L904-L905), [911–913](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release.py#L911-L913)).
 
 <details><summary>Test cases that run it: unit 41, integration 45</summary>
 
@@ -1429,7 +1437,7 @@ Integration:
 
 ## `traceconomics.release_decision`
 
-[docs](Code-top-level#traceconomicsrelease_decision) · [src/traceconomics/release_decision.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/release_decision.py)
+[docs](Code-top-level#traceconomicsrelease_decision) · [src/traceconomics/release_decision.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/release_decision.py)
 
 - class `Decision` · tests: unit 6
   - `as_dict` · tests: unit 6
@@ -1481,7 +1489,7 @@ Unit:
 
 ## `traceconomics.schedule`
 
-[docs](Code-top-level#traceconomicsschedule) · [src/traceconomics/schedule.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/schedule.py)
+[docs](Code-top-level#traceconomicsschedule) · [src/traceconomics/schedule.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/schedule.py)
 
 - `task_xml` · tests: unit 2
 - `install` · tests: unit 2
@@ -1492,7 +1500,7 @@ Unit:
 - `shell_command` · tests: unit 3
 - `write_units` · tests: unit 2
 
-**Tests:** 71 lines with code: run by unit tests 45, by integration tests only 0, imported only 26, no test 0.
+**Tests:** 72 lines with code: run by unit tests 45, by integration tests only 0, imported only 27, no test 0.
 
 <details><summary>Test cases that run it: unit 9</summary>
 
@@ -1512,7 +1520,7 @@ Unit:
 
 ## `traceconomics.surveys`
 
-[docs](Code-top-level#traceconomicssurveys) · [src/traceconomics/surveys.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/surveys.py)
+[docs](Code-top-level#traceconomicssurveys) · [src/traceconomics/surveys.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/surveys.py)
 
 - `survey_years` · tests: unit 8
 - `run` · tests: unit 11
@@ -1539,13 +1547,13 @@ Unit:
 
 ## `traceconomics.testresults`
 
-[docs](Code-top-level#traceconomicstestresults) · [src/traceconomics/testresults.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/testresults.py)
+[docs](Code-top-level#traceconomicstestresults) · [src/traceconomics/testresults.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/testresults.py)
 
 - `source_commit` · tests: unit 23
 - `environment` · tests: unit 4
 - `send` · tests: unit 20
 
-**Tests:** 73 lines with code: run by unit tests 47, by integration tests only 0, imported only 18, no test 8 (lines [48](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/testresults.py#L48), [68](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/testresults.py#L68), [81–83](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/testresults.py#L81-L83), [108](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/testresults.py#L108), [125](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/testresults.py#L125), [134](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/testresults.py#L134)).
+**Tests:** 74 lines with code: run by unit tests 47, by integration tests only 0, imported only 19, no test 8 (lines [49](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/testresults.py#L49), [69](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/testresults.py#L69), [82–84](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/testresults.py#L82-L84), [109](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/testresults.py#L109), [126](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/testresults.py#L126), [135](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/testresults.py#L135)).
 
 <details><summary>Test cases that run it: unit 34</summary>
 
@@ -1590,7 +1598,7 @@ Unit:
 
 ## `traceconomics.unpack`
 
-[docs](Code-top-level#traceconomicsunpack) · [src/traceconomics/unpack.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/unpack.py)
+[docs](Code-top-level#traceconomicsunpack) · [src/traceconomics/unpack.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/unpack.py)
 
 - `zip_member` · tests: unit 5, integration 1
 - `gunzip` · tests: unit 8

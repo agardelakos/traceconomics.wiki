@@ -15,7 +15,7 @@ The pipeline ([`.github/workflows/tests.yml`](https://github.com/agardelakos/tra
 | Job | Required | What it checks | Run it first |
 | --- | --- | --- | --- |
 | `python`: Python tests | yes | The pytest suite, offline, on saved publisher files and synthetic data, without the optional `local` extra. | `.venv/bin/python -I -m pytest` |
-| `lint`: Code style | yes | Ruff, Prettier, ESLint and Stylelint in check mode (settings below): nothing to reformat, no likely bug, no style value outside the tokens. | `.venv/bin/ruff format --check && .venv/bin/ruff check`, then `cd site && npm run format:check && npm run lint` |
+| `lint`: Code style | yes | Ruff, mypy, Prettier, ESLint and Stylelint in check mode (settings below): nothing to reformat, no likely bug, no type error, no style value outside the tokens. | `.venv/bin/ruff format --check && .venv/bin/ruff check`, then `.venv/bin/mypy`, then `cd site && npm run format:check && npm run lint` |
 | `python-local`: Microdata code | no | The tests that need the optional `local` extra (pandas), on synthetic surveys. | `.venv/bin/python -m pip install --require-hashes --no-deps -r requirements-local.txt`, then `.venv/bin/python -I -m pytest` |
 | `site`: Site | yes | On made-up data: type check, Vitest, build, the site checks (below), the Playwright suite, and the site's coverage floor. | `cd site && npm run check && npm run test:ui` |
 | `coverage`: Coverage by layer | no | Joins the Python runs and fails below the Python coverage floor or when a covered line has a wrong or missing layer. | `.venv/bin/python -I -m coverage run -m pytest`, then `.venv/bin/python -I -m coverage html` |
@@ -30,13 +30,36 @@ Not a check: `badges` (On main only: writes the README's coverage badges to thei
 
 | Tool | Settings | Configuration |
 | --- | --- | --- |
-| Ruff (Python) | formatter, width 120; linter, rule sets `E4`, `E7`, `E9`, `F`, `I`, `B`, `UP`, `TID251`, `C4`, `PIE`, `SIM`, `PERF`, `RUF`, `A`, `PTH`, `BLE`, `DTZ`; target `py314` | [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml) |
-| Prettier | width 100; plugins `prettier-plugin-astro`; file types `.astro`, `.cff`, `.css`, `.js`, `.json`, `.jsonc`, `.md`, `.mjs`, `.ts`, `.yml` | [`site/.prettierrc.json`](https://github.com/agardelakos/traceconomics/blob/main/site/.prettierrc.json) |
-| ESLint (the site's code) | rule sets `@eslint/js` recommended, `typescript-eslint` recommendedTypeChecked, `eslint-plugin-astro` recommended | [`site/eslint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/eslint.config.mjs) |
-| Stylelint (the site's CSS) | extends `stylelint-config-recommended`. The recommended rules (likely mistakes only, like ESLint's; formatting is Prettier's job), then the site's own rules: spacing, control heights, font sizes, font weights and colours come only from src/styles/tokens.css, and the breakpoints are an agreed list. | [`site/stylelint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/stylelint.config.mjs) |
-| Astro (types) | `astro check`, in `npm run check` | [`site/tsconfig.json`](https://github.com/agardelakos/traceconomics/blob/main/site/tsconfig.json) |
+| [Ruff](https://docs.astral.sh/ruff/) (Python) | formatter, width 120; linter, the rule sets in [Ruff's rule sets](#ruffs-rule-sets) below; target `py314` | [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml) |
+| [mypy](https://mypy.readthedocs.io/) (Python types) | type checker over `src`; Python 3.14; [strict](https://mypy.readthedocs.io/en/stable/config_file.html#confval-strict) in 25 modules and packages (the list only grows): <details><summary>The strict modules</summary>`archive.local_only`, `backfill`, `backup`, `catalog`, `checks`, `engine.*`, `export.bibliography`, `local.bootstrap`, `local.calibration`, `local.groups`, `mapping_tables`, `notify`, `references`, `schedule`, `sources.aade.*`, `sources.ec_empl`, `sources.elstat.calendar_pdf`, `sources.elstat.history`, `sources.elstat.original07`, `sources.oet_local`, `sources.terms`, `store.db`, `store.query`, `testresults`, `validate.compare`</details> | [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml) |
+| [Prettier](https://prettier.io/docs/options) | width 100; plugins `prettier-plugin-astro`; file types `.astro`, `.cff`, `.css`, `.js`, `.json`, `.jsonc`, `.md`, `.mjs`, `.ts`, `.yml` | [`site/.prettierrc.json`](https://github.com/agardelakos/traceconomics/blob/main/site/.prettierrc.json) |
+| [ESLint](https://eslint.org/docs/latest/) (the site's code) | rule sets [`@eslint/js` recommended](https://eslint.org/docs/latest/rules/), [`typescript-eslint` recommendedTypeChecked (with type information)](https://typescript-eslint.io/users/configs/), [`eslint-plugin-astro` recommended](https://ota-meshi.github.io/eslint-plugin-astro/rules/) | [`site/eslint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/eslint.config.mjs) |
+| [Stylelint](https://stylelint.io/user-guide/rules/) (the site's CSS) | extends `stylelint-config-recommended`. The recommended rules (likely mistakes only, like ESLint's; formatting is Prettier's job), then the site's own rules: spacing, control heights, font sizes, font weights and colours come only from src/styles/tokens.css, and the breakpoints are an agreed list. | [`site/stylelint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/stylelint.config.mjs) |
+| [Astro](https://docs.astro.build/en/reference/cli-reference/#astro-check) (types) | `astro check`, in `npm run check` | [`site/tsconfig.json`](https://github.com/agardelakos/traceconomics/blob/main/site/tsconfig.json) |
 
 Nobody formats by hand; a rule switched off for one line names its reason on that line.
+
+### Ruff's rule sets
+
+Each set Ruff checks, with what it catches (the comment on its line in [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml)).
+
+| Set | Name | What it catches |
+| --- | --- | --- |
+| [`E4`, `E7`, `E9`](https://docs.astral.sh/ruff/rules/#pycodestyle-e-w) | pycodestyle, errors only | imports out of place, comparisons like `== None`, code that can't be parsed |
+| [`F`](https://docs.astral.sh/ruff/rules/#pyflakes-f) | Pyflakes | unused imports and variables, undefined names |
+| [`I`](https://docs.astral.sh/ruff/rules/#isort-i) | isort | imports in one sorted order |
+| [`B`](https://docs.astral.sh/ruff/rules/#flake8-bugbear-b) | flake8-bugbear | likely bugs: mutable default arguments, `zip()` without `strict=`, loop variables caught in closures |
+| [`UP`](https://docs.astral.sh/ruff/rules/#pyupgrade-up) | pyupgrade | older syntax where Python 3.14 has a plainer form |
+| [`TID251`](https://docs.astral.sh/ruff/rules/banned-api/) | banned imports | pandas or numpy outside the microdata code (the banned-api list in this file) |
+| [`C4`](https://docs.astral.sh/ruff/rules/#flake8-comprehensions-c4) | flake8-comprehensions | comprehensions and collection calls not written the plain way |
+| [`PIE`](https://docs.astral.sh/ruff/rules/#flake8-pie-pie) | flake8-pie | needless `pass`, duplicate keys, redundant prefixes and spreads |
+| [`SIM`](https://docs.astral.sh/ruff/rules/#flake8-simplify-sim) | flake8-simplify | conditions and blocks that have a simpler form |
+| [`PERF`](https://docs.astral.sh/ruff/rules/#perflint-perf) | Perflint | loops that build a list item by item, needless `list()` and `.items()` calls |
+| [`RUF`](https://docs.astral.sh/ruff/rules/#ruff-specific-rules-ruf) | Ruff's own | mutable class defaults, implicit `Optional`, unused `noqa`; look-alike letters allowed: Greek text is intended |
+| [`A`](https://docs.astral.sh/ruff/rules/#flake8-builtins-a) | flake8-builtins | names that hide a builtin (`id`, `type`, `input`, ...) |
+| [`PTH`](https://docs.astral.sh/ruff/rules/#flake8-use-pathlib-pth) | flake8-use-pathlib | `os.path` and `open()` where `pathlib` does the job |
+| [`BLE`](https://docs.astral.sh/ruff/rules/#flake8-blind-except-ble) | flake8-blind-except | `except Exception` where any failure is caught without the reason on the line |
+| [`DTZ`](https://docs.astral.sh/ruff/rules/#flake8-datetimez-dtz) | flake8-datetimez | datetimes without a time zone, unless the line says why naive is meant |
 
 ### Site checks
 
