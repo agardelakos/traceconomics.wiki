@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`363c5b7`](https://github.com/agardelakos/traceconomics/commit/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e).
+Made from commit [`da384a8`](https://github.com/agardelakos/traceconomics/commit/da384a8c9ee5904e33d1e3a8779204efb7f7d877).
 
-What the tests run comes from the coverage of commit [`363c5b7`](https://github.com/agardelakos/traceconomics/commit/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`da384a8`](https://github.com/agardelakos/traceconomics/commit/da384a8c9ee5904e33d1e3a8779204efb7f7d877). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.archive`](Code-archive) · [`traceconomics.archive`](#traceconomicsarchive) · [`traceconomics.archive.local_only`](#traceconomicsarchivelocal_only) · [`traceconomics.archive.store`](#traceconomicsarchivestore)
 
@@ -18,13 +18,13 @@ What the tests run comes from the coverage of commit [`363c5b7`](https://github.
 
 ## `traceconomics.archive`
 
-[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/archive/__init__.py)
+[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/archive/__init__.py)
 
 **Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 2, no test 0.
 
 ## `traceconomics.archive.local_only`
 
-[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/archive/local_only.py)
+[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/archive/local_only.py)
 
 - class `LocalOnlyError`
 - `is_local_only` · tests: unit 6
@@ -47,23 +47,23 @@ Unit:
 
 ## `traceconomics.archive.store`
 
-[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/archive/store.py)
+[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/archive/store.py)
 
 - `utc_now` · tests: unit 76, integration 123
 - `iso` · tests: unit 72, integration 117
 - `stamp` · tests: unit 67, integration 115
 - `sha256_file` · tests: unit 53, integration 117
 - `sha256_text` · tests: unit 1, integration 51
-- `read_jsonl` · tests: unit 64, integration 132
+- `read_jsonl` · tests: unit 65, integration 132
 - class `StoreResult`
-- class `Archive` · tests: unit 56, integration 132
+- class `Archive` · tests: unit 57, integration 132
   - `datasets` · tests: unit 5, integration 42
   - `snapshots` · tests: unit 37, integration 119
   - `latest` · tests: unit 30, integration 90
   - `manifest` · tests: unit 5, integration 66
-  - `index` · tests: unit 3, integration 49
-  - `runs` · tests: unit 1, integration 5
-  - `stored_since` · tests: unit 2, integration 47
+  - `index` · tests: unit 4, integration 49
+  - `runs` · tests: unit 2, integration 5
+  - `stored_since` · tests: unit 3, integration 47
   - `new_tmp` · tests: unit 28, integration 103
   - `store_file` · tests: unit 28, integration 114
   - `store_bytes` · tests: unit 28, integration 52
@@ -72,9 +72,9 @@ Unit:
   - `append_run` · tests: integration 48
   - `clean_tmp` · tests: integration 46
 
-**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e/src/traceconomics/archive/store.py#L283)).
+**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/da384a8c9ee5904e33d1e3a8779204efb7f7d877/src/traceconomics/archive/store.py#L283)).
 
-<details><summary>Test cases that run it: unit 101, integration 138</summary>
+<details><summary>Test cases that run it: unit 102, integration 138</summary>
 
 Unit:
 
@@ -121,6 +121,7 @@ Unit:
 - [PY-CLI-053](Tests-pytest#py-cli-053) weights run and silc run refuse to start while another run holds the job's lock
 - [PY-CLI-054](Tests-pytest#py-cli-054) weights run refuses to start while a release build runs
 - [PY-CLI-055](Tests-pytest#py-cli-055) weights run and silc run hold the job's lock, under their own name, while they work
+- [PY-CLI-057](Tests-pytest#py-cli-057) status counts release days in the job's time zone, not the machine's
 - [PY-CPIHIST-011](Tests-pytest#py-cpihist-011) a lock left behind by a run that died is taken over once it is stale
 - [PY-DEC-006](Tests-pytest#py-dec-006) the inputs record lists every archived file the store has read, per dataset
 - [PY-HBEAT-003](Tests-pytest#py-hbeat-003) the backup sends the archive, never microdata, and only what changed

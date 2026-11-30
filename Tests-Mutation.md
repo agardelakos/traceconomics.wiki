@@ -8,6 +8,8 @@ Coverage says which lines a test runs; mutation testing says whether the tests w
 
 **Score: 100.0%** of 269 changes killed (killed or timed out, of those tested), from commit [`47261f9`](https://github.com/agardelakos/traceconomics/commit/47261f9c635cdd71ff7a6081179ac4013ff39db0). Results: killed 269.
 
+> The engine's code has changed since this run: the result may no longer hold.
+
 ## Score over time
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="tests-mutation-score-dark.svg"><img src="tests-mutation-score-light.svg" alt="Line chart: the mutation score of each run" width="880"></picture>

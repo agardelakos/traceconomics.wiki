@@ -30,9 +30,9 @@ Not a check: `badges` (On main only: writes the README's coverage badges to thei
 
 | Tool | Settings | Configuration |
 | --- | --- | --- |
-| Ruff (Python) | formatter, width 120; linter, rule sets `E4`, `E7`, `E9`, `F`, `I`, `B`, `UP`, `TID251`; target `py314` | [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml) |
+| Ruff (Python) | formatter, width 120; linter, rule sets `E4`, `E7`, `E9`, `F`, `I`, `B`, `UP`, `TID251`, `C4`, `PIE`, `SIM`, `PERF`, `RUF`, `A`, `PTH`, `BLE`, `DTZ`; target `py314` | [`pyproject.toml`](https://github.com/agardelakos/traceconomics/blob/main/pyproject.toml) |
 | Prettier | width 100; plugins `prettier-plugin-astro`; file types `.astro`, `.cff`, `.css`, `.js`, `.json`, `.jsonc`, `.md`, `.mjs`, `.ts`, `.yml` | [`site/.prettierrc.json`](https://github.com/agardelakos/traceconomics/blob/main/site/.prettierrc.json) |
-| ESLint (the site's code) | rule sets `@eslint/js` recommended, `typescript-eslint` recommended, `eslint-plugin-astro` recommended | [`site/eslint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/eslint.config.mjs) |
+| ESLint (the site's code) | rule sets `@eslint/js` recommended, `typescript-eslint` recommendedTypeChecked, `eslint-plugin-astro` recommended | [`site/eslint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/eslint.config.mjs) |
 | Stylelint (the site's CSS) | extends `stylelint-config-recommended`. The recommended rules (likely mistakes only, like ESLint's; formatting is Prettier's job), then the site's own rules: spacing, control heights, font sizes, font weights and colours come only from src/styles/tokens.css, and the breakpoints are an agreed list. | [`site/stylelint.config.mjs`](https://github.com/agardelakos/traceconomics/blob/main/site/stylelint.config.mjs) |
 | Astro (types) | `astro check`, in `npm run check` | [`site/tsconfig.json`](https://github.com/agardelakos/traceconomics/blob/main/site/tsconfig.json) |
 
