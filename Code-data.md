@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c).
+Made from commit [`c7b9899`](https://github.com/agardelakos/traceconomics/commit/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8).
 
 What the tests run, module by module: [Code map: `traceconomics.data`](Code-map-data).
 
@@ -10,6 +10,6 @@ What the tests run, module by module: [Code map: `traceconomics.data`](Code-map-
 
 ## `traceconomics.data`
 
-[src/traceconomics/data/__init__.py](https://github.com/agardelakos/traceconomics/blob/db7073340e4e72757f7a4a0f727dc355f0b6715c/src/traceconomics/data/__init__.py)
+[src/traceconomics/data/__init__.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/data/__init__.py)
 
 The package's reference data files (TOML and CSV), read through `importlib.resources`.
