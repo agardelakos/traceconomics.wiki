@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`c7b9899`](https://github.com/agardelakos/traceconomics/commit/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8).
+Made from commit [`a620eae`](https://github.com/agardelakos/traceconomics/commit/a620eae11757c5d75b63929d4df959c74b90f074).
 
-What the tests run comes from the coverage of commit [`c7b9899`](https://github.com/agardelakos/traceconomics/commit/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`a620eae`](https://github.com/agardelakos/traceconomics/commit/a620eae11757c5d75b63929d4df959c74b90f074). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.local`](Code-local) · [`traceconomics.local`](#traceconomicslocal) · [`traceconomics.local.bands`](#traceconomicslocalbands) · [`traceconomics.local.bootstrap`](#traceconomicslocalbootstrap) · [`traceconomics.local.calibration`](#traceconomicslocalcalibration) · [`traceconomics.local.csv_table`](#traceconomicslocalcsv_table) · [`traceconomics.local.fixed_sums`](#traceconomicslocalfixed_sums) · [`traceconomics.local.groups`](#traceconomicslocalgroups) · [`traceconomics.local.hospital_check`](#traceconomicslocalhospital_check) · [`traceconomics.local.inputs`](#traceconomicslocalinputs) · [`traceconomics.local.mapping`](#traceconomicslocalmapping) · [`traceconomics.local.mapping_check`](#traceconomicslocalmapping_check) · [`traceconomics.local.puf`](#traceconomicslocalpuf) · [`traceconomics.local.sensitivity`](#traceconomicslocalsensitivity) · [`traceconomics.local.shares`](#traceconomicslocalshares) · [`traceconomics.local.silc`](#traceconomicslocalsilc) · [`traceconomics.local.survey_tables`](#traceconomicslocalsurvey_tables) · [`traceconomics.local.tenure_check`](#traceconomicslocaltenure_check) · [`traceconomics.local.v2`](#traceconomicslocalv2) · [`traceconomics.local.weights`](#traceconomicslocalweights)
 
@@ -16,30 +16,30 @@ What the tests run comes from the coverage of commit [`c7b9899`](https://github.
 | bootstrap.py | 112 | 74% |  | 25% | 1% |
 | calibration.py | 71 | 62% |  | 38% |  |
 | csv\_table.py | 16 | 56% |  | 44% |  |
-| fixed\_sums.py | 38 | 76% |  | 24% |  |
-| groups.py | 85 | 75% |  | 24% | 1% |
+| fixed\_sums.py | 55 | 78% |  | 22% |  |
+| groups.py | 86 | 74% |  | 24% | 1% |
 | hospital\_check.py | 57 | 70% |  | 30% |  |
 | inputs.py | 128 | 2% | 68% | 23% | 7% |
-| mapping.py | 214 | 66% | 19% | 15% |  |
+| mapping.py | 215 | 66% | 19% | 15% |  |
 | mapping\_check.py | 113 | 60% |  | 39% | 1% |
 | puf.py | 145 | 6% | 63% | 29% | 2% |
 | sensitivity.py | 19 | 42% |  | 58% |  |
 | shares.py | 67 | 61% |  | 37% | 1% |
-| silc.py | 104 |  | 69% | 31% |  |
+| silc.py | 106 | 31% | 38% | 31% |  |
 | survey\_tables.py | 60 | 38% | 2% | 58% | 2% |
 | tenure\_check.py | 60 | 72% |  | 28% |  |
-| v2.py | 152 | 62% |  | 37% | 1% |
-| weights.py | 159 | 65% |  | 35% |  |
+| v2.py | 153 | 62% |  | 37% | 1% |
+| weights.py | 162 | 65% |  | 35% |  |
 
 ## `traceconomics.local`
 
-[docs](Code-local#traceconomicslocal) · [src/traceconomics/local/__init__.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/__init__.py)
+[docs](Code-local#traceconomicslocal) · [src/traceconomics/local/__init__.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/__init__.py)
 
 _No lines with code._
 
 ## `traceconomics.local.bands`
 
-[docs](Code-local#traceconomicslocalbands) · [src/traceconomics/local/bands.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/bands.py)
+[docs](Code-local#traceconomicslocalbands) · [src/traceconomics/local/bands.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/bands.py)
 
 - `replicate_leaf_shares` · tests: unit 2
 - `without_tutoring` · tests: unit 1
@@ -48,7 +48,7 @@ _No lines with code._
 - `bands` · tests: unit 5
 - `run` · tests: unit 3
 
-**Tests:** 167 lines with code: run by unit tests 129, by integration tests only 0, imported only 33, no test 5 (lines [111–114](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/bands.py#L111-L114), [202](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/bands.py#L202)).
+**Tests:** 167 lines with code: run by unit tests 129, by integration tests only 0, imported only 33, no test 5 (lines [111–114](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/bands.py#L111-L114), [202](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/bands.py#L202)).
 
 <details><summary>Test cases that run it: unit 6</summary>
 
@@ -65,19 +65,19 @@ Unit:
 
 ## `traceconomics.local.bootstrap`
 
-[docs](Code-local#traceconomicslocalbootstrap) · [src/traceconomics/local/bootstrap.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/bootstrap.py)
+[docs](Code-local#traceconomicslocalbootstrap) · [src/traceconomics/local/bootstrap.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/bootstrap.py)
 
 - class `Design`
-- `design` · tests: unit 20
-- `replicate_factors` · tests: unit 15
-- `replicate` · tests: unit 13
-- `standard_errors` · tests: unit 9
-- `limit_errors` · tests: unit 6
-- `with_errors` · tests: unit 8
+- `design` · tests: unit 21
+- `replicate_factors` · tests: unit 16
+- `replicate` · tests: unit 14
+- `standard_errors` · tests: unit 10
+- `limit_errors` · tests: unit 7
+- `with_errors` · tests: unit 9
 
-**Tests:** 112 lines with code: run by unit tests 83, by integration tests only 0, imported only 28, no test 1 (lines [165](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/bootstrap.py#L165)).
+**Tests:** 112 lines with code: run by unit tests 83, by integration tests only 0, imported only 28, no test 1 (lines [165](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/bootstrap.py#L165)).
 
-<details><summary>Test cases that run it: unit 21</summary>
+<details><summary>Test cases that run it: unit 22</summary>
 
 Unit:
 
@@ -102,23 +102,24 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
 
 </details>
 
 ## `traceconomics.local.calibration`
 
-[docs](Code-local#traceconomicslocalcalibration) · [src/traceconomics/local/calibration.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/calibration.py)
+[docs](Code-local#traceconomicslocalcalibration) · [src/traceconomics/local/calibration.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/calibration.py)
 
 - class `Target`
 - `census_part` · tests: unit 1
-- `target` · tests: unit 6
-- `member` · tests: unit 16
-- `calibrate` · tests: unit 16
-- `calibrated` · tests: unit 14
+- `target` · tests: unit 7
+- `member` · tests: unit 17
+- `calibrate` · tests: unit 17
+- `calibrated` · tests: unit 15
 
 **Tests:** 71 lines with code: run by unit tests 44, by integration tests only 0, imported only 27, no test 0.
 
-<details><summary>Test cases that run it: unit 18</summary>
+<details><summary>Test cases that run it: unit 19</summary>
 
 Unit:
 
@@ -136,6 +137,7 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
 - [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
 - [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
 - [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
@@ -145,13 +147,13 @@ Unit:
 
 ## `traceconomics.local.csv_table`
 
-[docs](Code-local#traceconomicslocalcsv_table) · [src/traceconomics/local/csv_table.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/csv_table.py)
+[docs](Code-local#traceconomicslocalcsv_table) · [src/traceconomics/local/csv_table.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/csv_table.py)
 
-- `to_csv` · tests: unit 8, integration 1
+- `to_csv` · tests: unit 9, integration 1
 
 **Tests:** 16 lines with code: run by unit tests 9, by integration tests only 0, imported only 7, no test 0.
 
-<details><summary>Test cases that run it: unit 8, integration 1</summary>
+<details><summary>Test cases that run it: unit 9, integration 1</summary>
 
 Unit:
 
@@ -163,6 +165,7 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
 
 Integration:
 
@@ -172,16 +175,19 @@ Integration:
 
 ## `traceconomics.local.fixed_sums`
 
-[docs](Code-local#traceconomicslocalfixed_sums) · [src/traceconomics/local/fixed_sums.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/fixed_sums.py)
+[docs](Code-local#traceconomicslocalfixed_sums) · [src/traceconomics/local/fixed_sums.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/fixed_sums.py)
 
-- `running_sum` · tests: unit 31
-- class `Columns` · tests: unit 30
-- `weighted_sums` · tests: unit 30
-- `subset_sums` · tests: unit 25
+- `running_sum` · tests: unit 64, integration 1
+- class `Columns` · tests: unit 31
+- `weighted_sums` · tests: unit 31
+- `subset_sums` · tests: unit 26
+- `total` · tests: unit 16
+- `row_totals` · tests: unit 51, integration 1
+- `group_totals` · tests: unit 3, integration 3
 
-**Tests:** 38 lines with code: run by unit tests 29, by integration tests only 0, imported only 9, no test 0.
+**Tests:** 55 lines with code: run by unit tests 43, by integration tests only 0, imported only 12, no test 0.
 
-<details><summary>Test cases that run it: unit 32</summary>
+<details><summary>Test cases that run it: unit 68, integration 4</summary>
 
 Unit:
 
@@ -193,51 +199,94 @@ Unit:
 - [PY-BOOT-002](Tests-pytest#py-boot-002) the bootstrap agrees with the linearised variance of a share
 - [PY-BOOT-003](Tests-pytest#py-boot-003) errors cover every published share and flag high relative errors
 - [PY-BOOT-004](Tests-pytest#py-boot-004) without areas there are no errors
+- [PY-BOOT-006](Tests-pytest#py-boot-006) the CV check passes on our own values
+- [PY-BOOT-007](Tests-pytest#py-boot-007) income-limit errors are reproducible and shrink with more areas
+- [PY-CALIB-003](Tests-pytest#py-calib-003) calibration gives each tenure its share, keeps the total, and works column by column
+- [PY-CALIB-004](Tests-pytest#py-calib-004) each bootstrap replicate's weights are calibrated again, as the survey's were
 - [PY-FSUM-001](Tests-pytest#py-fsum-001) weighted sums equal plain Python adding the terms one by one, to the last bit
 - [PY-FSUM-002](Tests-pytest#py-fsum-002) A running sum adds its rows first to last, and gives zeros for none
 - [PY-FSUM-003](Tests-pytest#py-fsum-003) Subset sums add each subset's rows in row order, and an empty subset gives zeros
 - [PY-FSUM-004](Tests-pytest#py-fsum-004) A value that isn't a finite number is refused, not summed
+- [PY-FSUM-005](Tests-pytest#py-fsum-005) A total adds a column first to last, bit for bit, and is 0.0 for none
+- [PY-FSUM-006](Tests-pytest#py-fsum-006) Row totals add each row's columns left to right, bit for bit
+- [PY-FSUM-007](Tests-pytest#py-fsum-007) Group totals add each key's values in row order, keys in order of first appearance
+- [PY-FSUM-008](Tests-pytest#py-fsum-008) Totals, row totals and group totals refuse a value that isn't a finite number
+- [PY-GROUPS-006](Tests-pytest#py-groups-006) a household that can't be placed is left out of that grouping only
 - [PY-GROUPS-008](Tests-pytest#py-groups-008) spending shares are plutocratic and add up
 - [PY-GROUPS-009](Tests-pytest#py-groups-009) shares per group count the households that report spending
+- [PY-GROUPS-011](Tests-pytest#py-groups-011) income bands include their top, after rounding to the euro
+- [PY-GROUPS-013](Tests-pytest#py-groups-013) a band whose household count differs fails
+- [PY-GROUPS-014](Tests-pytest#py-groups-014) the uncovered share counts absent items whole and cut items in part
 - [PY-GROUPS-015](Tests-pytest#py-groups-015) shares leave a household that can't be placed out of that grouping only
 - [PY-GROUPS-017](Tests-pytest#py-groups-017) purchases leave out own production; imputed rent comes from all modes
+- [PY-GROUPS-022](Tests-pytest#py-groups-022) the limits table rounds the midpoints to the euro
+- [PY-GROUPS-024](Tests-pytest#py-groups-024) household types are a grouping, and households without persons are left out
+- [PY-GROUPS-025](Tests-pytest#py-groups-025) the types table compares with ELSTAT's type
+- [PY-GROUPS-026](Tests-pytest#py-groups-026) a wrong band figure fails that band only
+- [PY-GROUPS-027](Tests-pytest#py-groups-027) ranking households instead of persons
+- [PY-GROUPS-028](Tests-pytest#py-groups-028) the types table stops when far from ELSTAT's type
+- [PY-GROUPS-029](Tests-pytest#py-groups-029) in 2023, ELSTAT's type is marked unusable, not compared
+- [PY-GROUPS-030](Tests-pytest#py-groups-030) every household lies between its fifth's income limits
+- [PY-GROUPS-031](Tests-pytest#py-groups-031) the rent table gives rent paid in euros a year, by tenure and for all households
+- [PY-HBS-004](Tests-pytest#py-hbs-004) the V2 comparison excuses what a known missing item explains
+- [PY-HBS-005](Tests-pytest#py-hbs-005) the V2 comparison excuses a missing item only in the years it is listed for
+- [PY-HBS-007](Tests-pytest#py-hbs-007) V2 compares all households every year, and each band where the bands can be rebuilt
+- [PY-HBS-008](Tests-pytest#py-hbs-008) households are banded by size in 2013, and bands that don't fit are refused
+- [PY-HBS-010](Tests-pytest#py-hbs-010) V2 keeps every figure it compares, with ELSTAT's value, ours and the result
+- [PY-HOSP-001](Tests-pytest#py-hosp-001) each household gets its income band's published hospital spending
 - [PY-HOSP-002](Tests-pytest#py-hosp-002) the hospital spending is put back into each requested group's basket
 - [PY-HOSP-003](Tests-pytest#py-hosp-003) the hospital check reports each survey's share and each group's change in rates
 - [PY-HOSP-004](Tests-pytest#py-hosp-004) the gap's change leaves out a year that one of the four series lacks, instead of failing
 - [PY-MAP-007](Tests-pytest#py-map-007) moving a survey to COICOP 2018 keeps each household's total and adds parents
+- [PY-MAP-008](Tests-pytest#py-map-008) a code with no mapping is refused
+- [PY-MAP-010](Tests-pytest#py-map-010) exposure counts only what a split decided
 - [PY-MAP-013](Tests-pytest#py-map-013) all households' shares come with standard errors only when replicates are asked for
 - [PY-MAP-014](Tests-pytest#py-map-014) the last year in the old codes, mapped, is compared with the next, and unexplained mapping effects fail it
 - [PY-MAP-015](Tests-pytest#py-map-015) a code's usual yearly change is its median change over the 2016-2023 surveys
 - [PY-MAP-016](Tests-pytest#py-map-016) ELSTAT's CPI weights are compared with our mapped shares of the survey one and two years before
 - [PY-OETLOCAL-008](Tests-pytest#py-oetlocal-008) the weights run archives a year's weights, groups, limits, household types, rent and spending check, once
+- [PY-OETLOCAL-009](Tests-pytest#py-oetlocal-009) a year whose household types disagree with ELSTAT's stops the weights run
+- [PY-OETLOCAL-010](Tests-pytest#py-oetlocal-010) the income limits get standard errors from the bootstrap when replicates are asked for
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
+- [PY-SUMORDER-001](Tests-pytest#py-sumorder-001) A household's total spending adds its finest codes left to right, in sorted code order
+- [PY-SUMORDER-002](Tests-pytest#py-sumorder-002) A parent code's spending adds its subclasses left to right, in sorted code order
+- [PY-SUMORDER-003](Tests-pytest#py-sumorder-003) The spending check adds weights and weighted spending household by household, first to last
+- [PY-SUMORDER-004](Tests-pytest#py-sumorder-004) EU-SILC's people are added per household in the file's row order
 - [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
 - [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
 - [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
 - [PY-TENURE-004](Tests-pytest#py-tenure-004) the tenure check refuses stored baskets that differ from the ones it rebuilds
 
+Integration:
+
+- [PY-MAP-017](Tests-pytest#py-map-017) the mapping tables are rebuilt from the correspondence, the HICP weights and the surveys
+- [PY-SILC-001](Tests-pytest#py-silc-001) the SILC table gives tenure and rent paid by household and person, from the archived file read in memory
+- [PY-SILC-002](Tests-pytest#py-silc-002) the SILC run archives each year's table once, as oet-local
+- [PY-SILC-003](Tests-pytest#py-silc-003) a 2003-2009 file's tenure is read from HH020 with its own codes; an unknown code is refused
+
 </details>
 
 ## `traceconomics.local.groups`
 
-[docs](Code-local#traceconomicslocalgroups) · [src/traceconomics/local/groups.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/groups.py)
+[docs](Code-local#traceconomicslocalgroups) · [src/traceconomics/local/groups.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/groups.py)
 
-- `household_size` · tests: unit 42
-- `quintile_matrix` · tests: unit 46
-- `cut_points` · tests: unit 10
-- `quintiles` · tests: unit 39
-- `dependent_child` · tests: unit 36
-- `household_type` · tests: unit 36
-- `tenure` · tests: unit 36
-- `total_spending` · tests: unit 38
-- `ranking` · tests: unit 38
-- `assign` · tests: unit 35
+- `household_size` · tests: unit 43
+- `quintile_matrix` · tests: unit 47
+- `cut_points` · tests: unit 11
+- `quintiles` · tests: unit 40
+- `dependent_child` · tests: unit 37
+- `household_type` · tests: unit 37
+- `tenure` · tests: unit 37
+- `total_spending` · tests: unit 40
+- `ranking` · tests: unit 39
+- `assign` · tests: unit 36
 
-**Tests:** 85 lines with code: run by unit tests 64, by integration tests only 0, imported only 20, no test 1 (lines [152](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/groups.py#L152)).
+**Tests:** 86 lines with code: run by unit tests 64, by integration tests only 0, imported only 21, no test 1 (lines [153](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/groups.py#L153)).
 
-<details><summary>Test cases that run it: unit 52</summary>
+<details><summary>Test cases that run it: unit 54</summary>
 
 Unit:
 
@@ -289,6 +338,8 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
+- [PY-SUMORDER-001](Tests-pytest#py-sumorder-001) A household's total spending adds its finest codes left to right, in sorted code order
 - [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
 - [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
 - [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
@@ -298,7 +349,7 @@ Unit:
 
 ## `traceconomics.local.hospital_check`
 
-[docs](Code-local#traceconomicslocalhospital_check) · [src/traceconomics/local/hospital_check.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/hospital_check.py)
+[docs](Code-local#traceconomicslocalhospital_check) · [src/traceconomics/local/hospital_check.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/hospital_check.py)
 
 - `with_hospital` · tests: unit 4
 - `baskets_with_hospital` · tests: unit 3
@@ -319,7 +370,7 @@ Unit:
 
 ## `traceconomics.local.inputs`
 
-[docs](Code-local#traceconomicslocalinputs) · [src/traceconomics/local/inputs.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py)
+[docs](Code-local#traceconomicslocalinputs) · [src/traceconomics/local/inputs.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py)
 
 - class `Report` · tests: unit 6, integration 9
   - `ok` · tests: unit 6, integration 9
@@ -327,7 +378,7 @@ Unit:
 - `provenance` · tests: integration 11
 - `check` · tests: integration 13
 
-**Tests:** 128 lines with code: run by unit tests 3, by integration tests only 87, imported only 29, no test 9 (lines [63](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py#L63), [66](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py#L66), [88–89](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py#L88-L89), [92](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py#L92), [126](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py#L126), [132](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py#L132), [174](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py#L174), [180](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/inputs.py#L180)).
+**Tests:** 128 lines with code: run by unit tests 3, by integration tests only 87, imported only 29, no test 9 (lines [63](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py#L63), [66](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py#L66), [88–89](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py#L88-L89), [92](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py#L92), [126](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py#L126), [132](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py#L132), [174](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py#L174), [180](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/inputs.py#L180)).
 
 <details><summary>Test cases that run it: unit 6, integration 13</summary>
 
@@ -360,11 +411,11 @@ Integration:
 
 ## `traceconomics.local.mapping`
 
-[docs](Code-local#traceconomicslocalmapping) · [src/traceconomics/local/mapping.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/mapping.py)
+[docs](Code-local#traceconomicslocalmapping) · [src/traceconomics/local/mapping.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/mapping.py)
 
-- `load` · tests: unit 17, integration 1
-- `with_parents` · tests: unit 28, integration 1
-- `to_2018` · tests: unit 19
+- `load` · tests: unit 18, integration 1
+- `with_parents` · tests: unit 30, integration 1
+- `to_2018` · tests: unit 20
 - `correspondence` · tests: unit 1, integration 1
 - `subclass_weights` · tests: unit 2, integration 1
 - `ras` · tests: unit 4, integration 1
@@ -374,9 +425,9 @@ Integration:
 - `build` · tests: unit 1, integration 1
 - `write` · tests: integration 1
 
-**Tests:** 214 lines with code: run by unit tests 141, by integration tests only 40, imported only 33, no test 0.
+**Tests:** 215 lines with code: run by unit tests 142, by integration tests only 40, imported only 33, no test 0.
 
-<details><summary>Test cases that run it: unit 37, integration 1</summary>
+<details><summary>Test cases that run it: unit 39, integration 1</summary>
 
 Unit:
 
@@ -413,6 +464,8 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
+- [PY-SUMORDER-002](Tests-pytest#py-sumorder-002) A parent code's spending adds its subclasses left to right, in sorted code order
 - [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
 - [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
 - [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
@@ -426,7 +479,7 @@ Integration:
 
 ## `traceconomics.local.mapping_check`
 
-[docs](Code-local#traceconomicslocalmapping_check) · [src/traceconomics/local/mapping_check.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/mapping_check.py)
+[docs](Code-local#traceconomicslocalmapping_check) · [src/traceconomics/local/mapping_check.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/mapping_check.py)
 
 - class `Flag` · tests: unit 1
   - `from_mapping` · tests: unit 1
@@ -440,7 +493,7 @@ Integration:
 - `usual_change` · tests: unit 1
 - `cpi_report` · tests: unit 1
 
-**Tests:** 113 lines with code: run by unit tests 68, by integration tests only 0, imported only 44, no test 1 (lines [196](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/mapping_check.py#L196)).
+**Tests:** 113 lines with code: run by unit tests 68, by integration tests only 0, imported only 44, no test 1 (lines [196](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/mapping_check.py#L196)).
 
 <details><summary>Test cases that run it: unit 7</summary>
 
@@ -458,17 +511,17 @@ Unit:
 
 ## `traceconomics.local.puf`
 
-[docs](Code-local#traceconomicslocalpuf) · [src/traceconomics/local/puf.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/puf.py)
+[docs](Code-local#traceconomicslocalpuf) · [src/traceconomics/local/puf.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/puf.py)
 
-- `dataset` · tests: unit 5, integration 5
-- `classification` · tests: unit 28, integration 2
+- `dataset` · tests: unit 6, integration 5
+- `classification` · tests: unit 29, integration 2
 - class `Survey`
-- `in_household_order` · tests: unit 13
+- `in_household_order` · tests: unit 14
 - `read` · tests: integration 5
 
-**Tests:** 145 lines with code: run by unit tests 8, by integration tests only 92, imported only 42, no test 3 (lines [151](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/puf.py#L151), [264](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/puf.py#L264), [266](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/puf.py#L266)).
+**Tests:** 145 lines with code: run by unit tests 8, by integration tests only 92, imported only 42, no test 3 (lines [151](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/puf.py#L151), [264](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/puf.py#L264), [266](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/puf.py#L266)).
 
-<details><summary>Test cases that run it: unit 28, integration 6</summary>
+<details><summary>Test cases that run it: unit 29, integration 6</summary>
 
 Unit:
 
@@ -496,6 +549,7 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
 - [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
 - [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
 - [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
@@ -514,7 +568,7 @@ Integration:
 
 ## `traceconomics.local.sensitivity`
 
-[docs](Code-local#traceconomicslocalsensitivity) · [src/traceconomics/local/sensitivity.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/sensitivity.py)
+[docs](Code-local#traceconomicslocalsensitivity) · [src/traceconomics/local/sensitivity.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/sensitivity.py)
 
 - `baskets_from` · tests: unit 7
 
@@ -536,20 +590,20 @@ Unit:
 
 ## `traceconomics.local.shares`
 
-[docs](Code-local#traceconomicslocalshares) · [src/traceconomics/local/shares.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/shares.py)
+[docs](Code-local#traceconomicslocalshares) · [src/traceconomics/local/shares.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/shares.py)
 
-- `leaves` · tests: unit 45, integration 1
-- `reliability` · tests: unit 24
-- class `Tree` · tests: unit 24
-  - `build` · tests: unit 24
-- `group_shares` · tests: unit 24
-- `basket` · tests: unit 24
-- `memberships` · tests: unit 24
-- `shares` · tests: unit 23
+- `leaves` · tests: unit 48, integration 1
+- `reliability` · tests: unit 25
+- class `Tree` · tests: unit 25
+  - `build` · tests: unit 25
+- `group_shares` · tests: unit 25
+- `basket` · tests: unit 25
+- `memberships` · tests: unit 25
+- `shares` · tests: unit 24
 
-**Tests:** 67 lines with code: run by unit tests 41, by integration tests only 0, imported only 25, no test 1 (lines [103](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/shares.py#L103)).
+**Tests:** 67 lines with code: run by unit tests 41, by integration tests only 0, imported only 25, no test 1 (lines [103](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/shares.py#L103)).
 
-<details><summary>Test cases that run it: unit 46, integration 1</summary>
+<details><summary>Test cases that run it: unit 49, integration 1</summary>
 
 Unit:
 
@@ -595,6 +649,9 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
+- [PY-SUMORDER-001](Tests-pytest#py-sumorder-001) A household's total spending adds its finest codes left to right, in sorted code order
+- [PY-SUMORDER-003](Tests-pytest#py-sumorder-003) The spending check adds weights and weighted spending household by household, first to last
 - [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
 - [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
 - [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds
@@ -608,17 +665,21 @@ Integration:
 
 ## `traceconomics.local.silc`
 
-[docs](Code-local#traceconomicslocalsilc) · [src/traceconomics/local/silc.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/silc.py)
+[docs](Code-local#traceconomicslocalsilc) · [src/traceconomics/local/silc.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/silc.py)
 
 - `years` · tests: integration 3
 - `read` · tests: integration 3
-- `table` · tests: integration 3
+- `table` · tests: unit 1, integration 3
 - `code_fingerprint` · tests: integration 1
 - `run` · tests: integration 1
 
-**Tests:** 104 lines with code: run by unit tests 0, by integration tests only 72, imported only 32, no test 0.
+**Tests:** 106 lines with code: run by unit tests 33, by integration tests only 40, imported only 33, no test 0.
 
-<details><summary>Test cases that run it: integration 3</summary>
+<details><summary>Test cases that run it: unit 1, integration 3</summary>
+
+Unit:
+
+- [PY-SUMORDER-004](Tests-pytest#py-sumorder-004) EU-SILC's people are added per household in the file's row order
 
 Integration:
 
@@ -630,17 +691,17 @@ Integration:
 
 ## `traceconomics.local.survey_tables`
 
-[docs](Code-local#traceconomicslocalsurvey_tables) · [src/traceconomics/local/survey_tables.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/survey_tables.py)
+[docs](Code-local#traceconomicslocalsurvey_tables) · [src/traceconomics/local/survey_tables.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/survey_tables.py)
 
-- `code_text` · tests: unit 6, integration 14
-- `weights_fingerprint` · tests: unit 4, integration 13
+- `code_text` · tests: unit 7, integration 14
+- `weights_fingerprint` · tests: unit 5, integration 13
 - `silc_fingerprint` · tests: integration 14
-- `mapping_hashes` · tests: unit 4, integration 13
-- `archived_tables` · tests: unit 5, integration 12
+- `mapping_hashes` · tests: unit 5, integration 13
+- `archived_tables` · tests: unit 6, integration 12
 
-**Tests:** 60 lines with code: run by unit tests 23, by integration tests only 1, imported only 35, no test 1 (lines [103](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/survey_tables.py#L103)).
+**Tests:** 60 lines with code: run by unit tests 23, by integration tests only 1, imported only 35, no test 1 (lines [105](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/survey_tables.py#L105)).
 
-<details><summary>Test cases that run it: unit 7, integration 14</summary>
+<details><summary>Test cases that run it: unit 8, integration 14</summary>
 
 Unit:
 
@@ -649,6 +710,7 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
 - [PY-TABLES-003](Tests-pytest#py-tables-003) a file checked out with Windows line endings gives the same fingerprint
 - [PY-TABLES-004](Tests-pytest#py-tables-004) a code fingerprint changes with the code, not with its docstrings, comments or layout
 
@@ -673,7 +735,7 @@ Integration:
 
 ## `traceconomics.local.tenure_check`
 
-[docs](Code-local#traceconomicslocaltenure_check) · [src/traceconomics/local/tenure_check.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/tenure_check.py)
+[docs](Code-local#traceconomicslocaltenure_check) · [src/traceconomics/local/tenure_check.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/tenure_check.py)
 
 - `renter_share` · tests: unit 6
 - `survey_baskets` · tests: unit 4
@@ -696,25 +758,25 @@ Unit:
 
 ## `traceconomics.local.v2`
 
-[docs](Code-local#traceconomicslocalv2) · [src/traceconomics/local/v2.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/v2.py)
+[docs](Code-local#traceconomicslocalv2) · [src/traceconomics/local/v2.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/v2.py)
 
-- class `V2Result` · tests: unit 10
-  - `same_households` · tests: unit 10
+- class `V2Result` · tests: unit 11
+  - `same_households` · tests: unit 11
   - `passed` · tests: unit 5
 - class `CVResult` · tests: unit 3
   - `passed` · tests: unit 3
 - `published_cvs` · tests: unit 1
 - `cv_check` · tests: unit 2
 - `missing_items` · tests: unit 1
-- `uncovered` · tests: unit 7
+- `uncovered` · tests: unit 9
 - `bands` · tests: unit 12
-- `compare` · tests: unit 11
-- `compare_all` · tests: unit 6
+- `compare` · tests: unit 13
+- `compare_all` · tests: unit 7
 - `run` · tests: unit 2
 
-**Tests:** 152 lines with code: run by unit tests 95, by integration tests only 0, imported only 56, no test 1 (lines [221](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/v2.py#L221)).
+**Tests:** 153 lines with code: run by unit tests 95, by integration tests only 0, imported only 57, no test 1 (lines [233](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/v2.py#L233)).
 
-<details><summary>Test cases that run it: unit 22</summary>
+<details><summary>Test cases that run it: unit 24</summary>
 
 Unit:
 
@@ -740,27 +802,29 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
+- [PY-SUMORDER-003](Tests-pytest#py-sumorder-003) The spending check adds weights and weighted spending household by household, first to last
 
 </details>
 
 ## `traceconomics.local.weights`
 
-[docs](Code-local#traceconomicslocalweights) · [src/traceconomics/local/weights.py](https://github.com/agardelakos/traceconomics/blob/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8/src/traceconomics/local/weights.py)
+[docs](Code-local#traceconomicslocalweights) · [src/traceconomics/local/weights.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/local/weights.py)
 
-- `code_fingerprint` · tests: unit 4
-- class `Prepared` · tests: unit 4
-  - `recalibrate` · tests: unit 4
-- `prepare` · tests: unit 13
-- `build` · tests: unit 4
-- `types_table` · tests: unit 8
-- `rent_table` · tests: unit 5
-- `spending_table` · tests: unit 5
-- `limits_table` · tests: unit 6
+- `code_fingerprint` · tests: unit 5
+- class `Prepared` · tests: unit 5
+  - `recalibrate` · tests: unit 5
+- `prepare` · tests: unit 14
+- `build` · tests: unit 5
+- `types_table` · tests: unit 9
+- `rent_table` · tests: unit 6
+- `spending_table` · tests: unit 6
+- `limits_table` · tests: unit 7
 - `run` · tests: unit 4
 
-**Tests:** 159 lines with code: run by unit tests 104, by integration tests only 0, imported only 55, no test 0.
+**Tests:** 162 lines with code: run by unit tests 105, by integration tests only 0, imported only 57, no test 0.
 
-<details><summary>Test cases that run it: unit 22</summary>
+<details><summary>Test cases that run it: unit 23</summary>
 
 Unit:
 
@@ -782,6 +846,7 @@ Unit:
 - [PY-OETLOCAL-014](Tests-pytest#py-oetlocal-014) the weights run calibrates the households' weights to EU-SILC's tenure split, except in the comparison tables
 - [PY-OETLOCAL-015](Tests-pytest#py-oetlocal-015) the weights run builds no income-ranked groups and no income limits from the 2010 survey
 - [PY-OETLOCAL-017](Tests-pytest#py-oetlocal-017) the weights run gives the same numbers, to the last bit, whatever order the survey file lists its households in
+- [PY-OETLOCAL-018](Tests-pytest#py-oetlocal-018) the groups table adds weights and people weights household by household, first to last
 - [PY-TENURE-001](Tests-pytest#py-tenure-001) calibrating to more renters raises rent's share in mixed groups and leaves each tenure's own basket
 - [PY-TENURE-002](Tests-pytest#py-tenure-002) the tenure check reports each survey's calibration and the change it makes to each group
 - [PY-TENURE-003](Tests-pytest#py-tenure-003) the tenure check refuses a store that lacks groups the weights run builds

@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`c7b9899`](https://github.com/agardelakos/traceconomics/commit/c7b98995a18f7a8cb70d673e7bd003b769a9a5a8). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`a620eae`](https://github.com/agardelakos/traceconomics/commit/a620eae11757c5d75b63929d4df959c74b90f074). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
 Which tests run each part is the [code map](Code-map), part of the [testing showcase](Testing-showcase).
 
@@ -15,7 +15,7 @@ Which tests run each part is the [code map](Code-map), part of the [testing show
 | [`traceconomics.engine`](Code-engine) | The aggregation engine: weights and item price indices in, an aggregate index out. | 4 | 16 |
 | [`traceconomics.export`](Code-export) | Published files: what the website and downloads read. | 6 | 30 |
 | [`traceconomics.group_inflation`](Code-group_inflation) | Inflation by household group, built from the store and the local weights. | 15 | 99 |
-| [`traceconomics.local`](Code-local) | Code that reads microdata and therefore runs only on the owner's machine. | 19 | 114 |
+| [`traceconomics.local`](Code-local) | Code that reads microdata and therefore runs only on the owner's machine. | 19 | 117 |
 | [`traceconomics.references`](Code-references) | The bibliography: every source the published numbers and their method rely on. | 1 | 4 |
 | [`traceconomics.sources`](Code-sources) | Source adapters: how each publisher's files are found and fetched. | 16 | 62 |
 | [`traceconomics.store`](Code-store) | The observation store: a cache of every parsed value, rebuilt from the raw archive. | 5 | 13 |
