@@ -9,9 +9,9 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
 | Push to main (CI, made-up data): 2026-11-30 13:49 | ✓ passed | [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c)  | 2542 | 0 | 0 | 173 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/46429780880) |
-| Release: full browser suite, before upload: 2026-11-30 07:28 | ✓ passed | [`363c5b7`](https://github.com/agardelakos/traceconomics/commit/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e) build `20261130T064827Z` | 550 | 0 | 0 | 11 | linux-aarch64, real data |  |
-| Release: smoke set on the preview: 2026-11-30 07:35 | ✓ passed | [`363c5b7`](https://github.com/agardelakos/traceconomics/commit/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e) build `20261130T064827Z` | 35 | 0 | 0 | 0 | linux-aarch64, real data |  |
-| Release: check after a promote: 2026-11-30 07:42 | ✓ passed | [`363c5b7`](https://github.com/agardelakos/traceconomics/commit/363c5b784dcf3c945cf6ee9caa7d472e67ffb53e) build `20261130T064827Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
+| Release: full browser suite, before upload: 2026-11-30 15:05 | ✓ passed | [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c) build `20261130T142422Z` | 550 | 0 | 0 | 11 | linux-aarch64, real data |  |
+| Release: smoke set on the preview: 2026-11-30 15:11 | ✓ passed | [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c) build `20261130T142422Z` | 35 | 0 | 0 | 0 | linux-aarch64, real data |  |
+| Release: check after a promote: 2026-11-30 15:25 | ✓ passed | [`db70733`](https://github.com/agardelakos/traceconomics/commit/db7073340e4e72757f7a4a0f727dc355f0b6715c) build `20261130T142422Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
 
 ## Cases per suite
 

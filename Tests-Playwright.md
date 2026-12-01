@@ -897,7 +897,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 - **And** the CSV file is CSV
 - **And** the Parquet file has Parquet's registered type, application/vnd.apache.parquet
 
-Release runs: ui-test ·········–; smoke ·········✓
+Release runs: ui-test ········––; smoke ········✓✓
 
 
 ## LINK
@@ -1403,7 +1403,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** each is opened and the fonts have arrived
 - **Then** in every row wider than the screen, the current item sits in the row's middle (to a pixel, or as near as the row can scroll), measured in the site's own font
 
-Release runs: ui-test ······✓✓✓✓
+Release runs: ui-test ·····✓✓✓✓✓
 
 
 ## NOJS
@@ -1540,7 +1540,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** the site checks run on the copy
 - **Then** they pass, so each failure below comes from what was planted
 
-Release runs: ui-test ·······✓✓✓
+Release runs: ui-test ······✓✓✓✓
 
 ### PW-SENSOR-002
 
@@ -1550,7 +1550,7 @@ Release runs: ui-test ·······✓✓✓
 - **When** the site checks run on the copy
 - **Then** they fail, naming the key as English only
 
-Release runs: ui-test ·······✓✓✓
+Release runs: ui-test ······✓✓✓✓
 
 ### PW-SENSOR-003
 
@@ -1560,7 +1560,7 @@ Release runs: ui-test ·······✓✓✓
 - **When** the site checks run on the copy
 - **Then** they fail, naming the page for each
 
-Release runs: ui-test ·······✓✓✓
+Release runs: ui-test ······✓✓✓✓
 
 
 ## SMOKE
