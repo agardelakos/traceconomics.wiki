@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`a620eae`](https://github.com/agardelakos/traceconomics/commit/a620eae11757c5d75b63929d4df959c74b90f074).
+Made from commit [`32e82ec`](https://github.com/agardelakos/traceconomics/commit/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70).
 
-What the tests run comes from the coverage of commit [`a620eae`](https://github.com/agardelakos/traceconomics/commit/a620eae11757c5d75b63929d4df959c74b90f074). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`32e82ec`](https://github.com/agardelakos/traceconomics/commit/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.archive`](Code-archive) · [`traceconomics.archive`](#traceconomicsarchive) · [`traceconomics.archive.local_only`](#traceconomicsarchivelocal_only) · [`traceconomics.archive.store`](#traceconomicsarchivestore)
 
@@ -18,13 +18,13 @@ What the tests run comes from the coverage of commit [`a620eae`](https://github.
 
 ## `traceconomics.archive`
 
-[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/archive/__init__.py)
+[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/archive/__init__.py)
 
 **Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 2, no test 0.
 
 ## `traceconomics.archive.local_only`
 
-[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/archive/local_only.py)
+[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/archive/local_only.py)
 
 - class `LocalOnlyError`
 - `is_local_only` · tests: unit 6
@@ -47,34 +47,34 @@ Unit:
 
 ## `traceconomics.archive.store`
 
-[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/archive/store.py)
+[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/archive/store.py)
 
-- `utc_now` · tests: unit 77, integration 123
-- `iso` · tests: unit 73, integration 117
-- `stamp` · tests: unit 68, integration 115
-- `sha256_file` · tests: unit 54, integration 117
+- `utc_now` · tests: unit 78, integration 123
+- `iso` · tests: unit 74, integration 117
+- `stamp` · tests: unit 69, integration 115
+- `sha256_file` · tests: unit 55, integration 117
 - `sha256_text` · tests: unit 1, integration 51
-- `read_jsonl` · tests: unit 68, integration 132
+- `read_jsonl` · tests: unit 69, integration 132
 - class `StoreResult`
-- class `Archive` · tests: unit 60, integration 132
+- class `Archive` · tests: unit 61, integration 132
   - `datasets` · tests: unit 6, integration 42
-  - `snapshots` · tests: unit 38, integration 119
+  - `snapshots` · tests: unit 39, integration 119
   - `latest` · tests: unit 31, integration 90
   - `manifest` · tests: unit 6, integration 66
   - `index` · tests: unit 4, integration 49
   - `runs` · tests: unit 2, integration 5
   - `stored_since` · tests: unit 3, integration 47
-  - `new_tmp` · tests: unit 29, integration 103
-  - `store_file` · tests: unit 29, integration 114
-  - `store_bytes` · tests: unit 29, integration 52
+  - `new_tmp` · tests: unit 30, integration 103
+  - `store_file` · tests: unit 30, integration 114
+  - `store_bytes` · tests: unit 30, integration 52
   - `log_failure` · tests: integration 8
   - `log_unchanged_check` · tests: integration 24
   - `append_run` · tests: integration 48
   - `clean_tmp` · tests: integration 46
 
-**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/archive/store.py#L283)).
+**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/archive/store.py#L283)).
 
-<details><summary>Test cases that run it: unit 105, integration 138</summary>
+<details><summary>Test cases that run it: unit 106, integration 138</summary>
 
 Unit:
 
@@ -171,6 +171,7 @@ Unit:
 - [PY-REL-033](Tests-pytest#py-rel-033) a release build promoted by hand records its time to live on production, not on staging
 - [PY-REL-035](Tests-pytest#py-rel-035) a poll during a build: the second build is queued, and the running build starts it when it ends
 - [PY-REL-036](Tests-pytest#py-rel-036) several builds queued while one runs make one build, with every reason, timed from the earliest release
+- [PY-REL-039](Tests-pytest#py-rel-039) the decision compares the two builds' site data and their newest bands files from the archive
 - [PY-SURVEYS-001](Tests-pytest#py-surveys-001) with --silc and --build, the steps run in order and the build's own report is the only message
 - [PY-SURVEYS-002](Tests-pytest#py-surveys-002) without --build, a passing run sends one summary and starts no build
 - [PY-SURVEYS-003](Tests-pytest#py-surveys-003) a step that raises stops the chain, sends one alert naming the step, and frees the job's lock

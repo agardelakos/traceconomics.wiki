@@ -2,13 +2,13 @@
 
 > Generated, do not edit. Made from the code's docstrings on every update of the wiki; a correction goes into the docstring, and this page follows.
 
-Made from commit [`a620eae`](https://github.com/agardelakos/traceconomics/commit/a620eae11757c5d75b63929d4df959c74b90f074). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
+Made from commit [`32e82ec`](https://github.com/agardelakos/traceconomics/commit/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70). Every module of the `traceconomics` package, with what its docstrings say. A page per package lists each module's docstring and its public functions and classes, each linked to its source line at that commit. Only what has no leading underscore is listed; the tests require a docstring on all of it.
 
 Which tests run each part is the [code map](Code-map), part of the [testing showcase](Testing-showcase).
 
 | Package | What it is for | Modules | Public functions, classes and methods |
 |---|---|--:|--:|
-| [Top-level modules](Code-top-level) | The modules directly in the package: the command line, the job, releases. | 22 | 128 |
+| [Top-level modules](Code-top-level) | The modules directly in the package: the command line, the job, releases. | 22 | 130 |
 | [`traceconomics.archive`](Code-archive) | The raw archive: every source file exactly as received, kept for good. | 3 | 25 |
 | [`traceconomics.consistency`](Code-consistency) | Consistency of official figures: checks whether the official figures add up. | 7 | 33 |
 | [`traceconomics.data`](Code-data) | The package's reference data files (TOML and CSV), read through `importlib.resources`. | 1 | 0 |

@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`a620eae`](https://github.com/agardelakos/traceconomics/commit/a620eae11757c5d75b63929d4df959c74b90f074).
+Made from commit [`32e82ec`](https://github.com/agardelakos/traceconomics/commit/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70).
 
-What the tests run comes from the coverage of commit [`a620eae`](https://github.com/agardelakos/traceconomics/commit/a620eae11757c5d75b63929d4df959c74b90f074). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`32e82ec`](https://github.com/agardelakos/traceconomics/commit/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.validate`](Code-validate) · [`traceconomics.validate`](#traceconomicsvalidate) · [`traceconomics.validate.compare`](#traceconomicsvalidatecompare) · [`traceconomics.validate.v1`](#traceconomicsvalidatev1) · [`traceconomics.validate.v1_cpi`](#traceconomicsvalidatev1_cpi)
 
@@ -18,13 +18,13 @@ What the tests run comes from the coverage of commit [`a620eae`](https://github.
 
 ## `traceconomics.validate`
 
-[docs](Code-validate#traceconomicsvalidate) · [src/traceconomics/validate/__init__.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/__init__.py)
+[docs](Code-validate#traceconomicsvalidate) · [src/traceconomics/validate/__init__.py](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/__init__.py)
 
 _No lines with code._
 
 ## `traceconomics.validate.compare`
 
-[docs](Code-validate#traceconomicsvalidatecompare) · [src/traceconomics/validate/compare.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/compare.py)
+[docs](Code-validate#traceconomicsvalidatecompare) · [src/traceconomics/validate/compare.py](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/compare.py)
 
 - class `Comparison` · tests: unit 1, integration 10
   - `passed` · tests: unit 1, integration 10
@@ -33,7 +33,7 @@ _No lines with code._
 - `repeated_baskets` · tests: unit 1, integration 14
 - `behind` · tests: unit 2, integration 3
 
-**Tests:** 73 lines with code: run by unit tests 11, by integration tests only 28, imported only 29, no test 5 (lines [54](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/compare.py#L54), [69–70](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/compare.py#L69-L70), [77](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/compare.py#L77), [95](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/compare.py#L95)).
+**Tests:** 73 lines with code: run by unit tests 11, by integration tests only 28, imported only 29, no test 5 (lines [54](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/compare.py#L54), [69–70](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/compare.py#L69-L70), [77](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/compare.py#L77), [95](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/compare.py#L95)).
 
 <details><summary>Test cases that run it: unit 3, integration 16</summary>
 
@@ -66,7 +66,7 @@ Integration:
 
 ## `traceconomics.validate.v1`
 
-[docs](Code-validate#traceconomicsvalidatev1) · [src/traceconomics/validate/v1.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/v1.py)
+[docs](Code-validate#traceconomicsvalidatev1) · [src/traceconomics/validate/v1.py](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/v1.py)
 
 - `load` · tests: integration 8
 - `run` · tests: integration 7
@@ -90,14 +90,14 @@ Integration:
 
 ## `traceconomics.validate.v1_cpi`
 
-[docs](Code-validate#traceconomicsvalidatev1_cpi) · [src/traceconomics/validate/v1_cpi.py](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/v1_cpi.py)
+[docs](Code-validate#traceconomicsvalidatev1_cpi) · [src/traceconomics/validate/v1_cpi.py](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/v1_cpi.py)
 
 - `archived_files` · tests: integration 1
 - `assemble` · tests: integration 7
 - `run` · tests: integration 7
 - `run_archive` · tests: integration 1
 
-**Tests:** 55 lines with code: run by unit tests 0, by integration tests only 39, imported only 15, no test 1 (lines [33](https://github.com/agardelakos/traceconomics/blob/a620eae11757c5d75b63929d4df959c74b90f074/src/traceconomics/validate/v1_cpi.py#L33)).
+**Tests:** 55 lines with code: run by unit tests 0, by integration tests only 39, imported only 15, no test 1 (lines [33](https://github.com/agardelakos/traceconomics/blob/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70/src/traceconomics/validate/v1_cpi.py#L33)).
 
 <details><summary>Test cases that run it: integration 7</summary>
 
