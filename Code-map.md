@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`32e82ec`](https://github.com/agardelakos/traceconomics/commit/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
+Made from commit [`d000f83`](https://github.com/agardelakos/traceconomics/commit/d000f83ea5eaf78688d44a4d43057743fd65e56c). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
 
-What the tests run comes from the coverage of commit [`32e82ec`](https://github.com/agardelakos/traceconomics/commit/32e82ec1dc4a45b7392447eb65eef73cd7f0bc70). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`d000f83`](https://github.com/agardelakos/traceconomics/commit/d000f83ea5eaf78688d44a4d43057743fd65e56c). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -118,6 +118,38 @@ They test helpers under `tests/` (the made-up site data, the bibliography's read
 - [PY-HBEAT-006](Tests-pytest#py-hbeat-006) the watchdog's verdict on a heartbeat (unit)
 - [PY-JOB-050](Tests-pytest#py-job-050) no adapter appends to a run's failures directly (integration)
 - [PY-PAGECOV-001](Tests-pytest#py-pagecov-001) Each Selenium test's coverage is taken before every navigation and click, and written per test (unit)
+- [PY-PF-001](Tests-pytest#py-pf-001) The catalog lists every sitemap page by its path without language, with Explore's and the calculator's settings (unit)
+- [PY-PF-002](Tests-pytest#py-pf-002) Building the catalog twice from one build gives the same text (unit)
+- [PY-PF-003](Tests-pytest#py-pf-003) A build missing a language of a page, or with an unclear default, is refused (unit)
+- [PY-PF-004](Tests-pytest#py-pf-004) Comparing two catalogs lists added pages and changed settings, not titles (unit)
+- [PY-PF-006](Tests-pytest#py-pf-006) An answer's shape is checked: statuses, pages from the catalog, reasons from the list, settings' types (unit)
+- [PY-PF-007](Tests-pytest#py-pf-007) Two answers are the same when only the order of their groups differs, and not otherwise (unit)
+- [PY-PF-008](Tests-pytest#py-pf-008) A set of well-formed cases, with an invariance and a directional pair, passes (unit)
+- [PY-PF-009](Tests-pytest#py-pf-009) Each kind of broken case is reported with its ID and what is wrong (unit)
+- [PY-PF-010](Tests-pytest#py-pf-010) Broken pairs, reused or retired IDs and repeated questions are reported (unit)
+- [PY-PF-011](Tests-pytest#py-pf-011) A case's split comes from its ID, about a third go to dev, and both cases of a pair share one split (unit)
+- [PY-PF-013](Tests-pytest#py-pf-013) Greek with or without accents and the common Greeklish spellings reduce to one skeleton (unit)
+- [PY-PF-014](Tests-pytest#py-pf-014) Two words match when equal, a Greek ending apart, plural, or one typo apart, and not otherwise (unit)
+- [PY-PF-015](Tests-pytest#py-pf-015) A phrase matches its words in order, at most three words apart, never across a negator, and "=" words exactly (unit)
+- [PY-PF-016](Tests-pytest#py-pf-016) The lexicon takes group names, glossary terms, method titles and topic titles from the site (unit)
+- [PY-PF-017](Tests-pytest#py-pf-017) Another country, the future, an uncovered subject, a missing group, a region and an early year get their status and reason (unit)
+- [PY-PF-018](Tests-pytest#py-pf-018) My own goes to the calculator, which group to the groups page, what is to the glossary, how/why to the method, a title to its page (unit)
+- [PY-PF-019](Tests-pytest#py-pf-019) Explore's answer has exactly the groups and settings named, defaults left out (unit)
+- [PY-PF-020](Tests-pytest#py-pf-020) Chatter, noise and numbers are not questions; a real question with instructions gets the real question's answer (unit)
+- [PY-PF-022](Tests-pytest#py-pf-022) An answer is checked field by field: an exact match, a wrong page, a wrong setting, a wrong refusal (unit)
+- [PY-PF-023](Tests-pytest#py-pf-023) The Wilson interval equals a hand calculation and never leaves 0–100% (unit)
+- [PY-PF-024](Tests-pytest#py-pf-024) The score splits accuracy by slice and language, counts consistent pairs apart from right ones, and tabulates statuses (unit)
+- [PY-PF-025](Tests-pytest#py-pf-025) Running a finder over one split twice gives the same bytes, with only that split's cases, in ID order (unit)
+- [PY-PF-026](Tests-pytest#py-pf-026) A run on the test split is refused unless it names the review gate it is for (unit)
+- [PY-PF-027](Tests-pytest#py-pf-027) The heads' outputs come from the catalog: every page found, the stand-in pages closest, every reason, every group, setting and start (unit)
+- [PY-PF-028](Tests-pytest#py-pf-028) Every answer the catalog allows survives encoding and decoding unchanged, and is well formed (unit)
+- [PY-PF-029](Tests-pytest#py-pf-029) Whatever the heads output, the decoded answer keeps only what its page reads, within the limits (unit)
+- [PY-PF-031](Tests-pytest#py-pf-031) Greeklish uses the readers' spellings, one style per question, and a typo changes one word by one letter (unit)
+- [PY-PF-032](Tests-pytest#py-pf-032) A question generated twice keeps one copy; one generated with two answers is dropped entirely (unit)
+- [PY-PF-033](Tests-pytest#py-pf-033) The leakage test flags a training question equal to or near an evaluation question, by skeleton, and nothing else (unit)
+- [PY-PF-036](Tests-pytest#py-pf-036) The JSON schema for a generative model admits every answer the catalog allows and refuses impossible ones (unit)
+- [PY-PF-038](Tests-pytest#py-pf-038) McNemar's exact test counts the questions only one finder gets right and gives the binomial p-value (unit)
+- [PY-PF-039](Tests-pytest#py-pf-039) The cascade takes the first finder's answer when it refuses and the second's otherwise, rescored (unit)
 - [PY-REFS-001](Tests-pytest#py-refs-001) the bibliography's keys are many and tidy (unit)
 - [PY-REFS-002](Tests-pytest#py-refs-002) every entry has a title, an author and a way to find it (unit)
 - [PY-SELSRV-001](Tests-pytest#py-selsrv-001) the server's blank page runs nothing and names an empty icon; the build is served as it is (unit)
