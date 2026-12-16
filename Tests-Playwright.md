@@ -590,7 +590,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** the chart's summary is written, for the HICP's own last month
 - **And** the page logs no error
 
-Release runs: ui-test ––––––✓✓✓✓
+Release runs: ui-test –––––✓✓✓✓✓
 
 ### PW-EXPL-024
 
@@ -602,7 +602,7 @@ Release runs: ui-test ––––––✓✓✓✓
 - **And** the chart's summary is written, for the CPI's last month
 - **And** the page logs no error
 
-Release runs: ui-test ✓✓✓✓✓✓––––
+Release runs: ui-test ✓✓✓✓✓–––––
 
 
 ## GRP
@@ -897,7 +897,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 - **And** the CSV file is CSV
 - **And** the Parquet file has Parquet's registered type, application/vnd.apache.parquet
 
-Release runs: ui-test ·–––––––––; smoke ·✓✓✓✓✓✓✓✓✓
+Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓✓✓✓✓
 
 
 ## LINK
