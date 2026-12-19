@@ -36,19 +36,19 @@
 | [VT-FINALN-003](#vt-finaln-003) | checks the article «τη(ν)» and «στη(ν)» both ways | ✓✓✓✓✓✓✓✓✓✓ | 0% |  |
 | [VT-FINALN-004](#vt-finaln-004) | judges «μη(ν)» and «αυτή(ν)» only where a ν is too many | ✓✓✓✓✓✓✓✓✓✓ | 0% |  |
 | [VT-FINALN-005](#vt-finaln-005) | leaves the contrast particle and words in other scripts alone | ✓✓✓✓✓✓✓✓✓✓ | 0% |  |
-| [VT-FINDER-001](#vt-finder-001) | reduce a question to the same simplified words as the Python rules | ·········✓ | too few runs |  |
-| [VT-FINDER-002](#vt-finder-002) | match the same pairs of words as the Python rules | ·········✓ | too few runs |  |
-| [VT-FINDER-003](#vt-finder-003) | answer every saved question as the Python rules do | ·········✓ | too few runs |  |
-| [VT-FINDER-004](#vt-finder-004) | completes the word being typed | ·········✓ | too few runs |  |
-| [VT-FINDER-005](#vt-finder-005) | never takes a whole small word for the start of another | ·········✓ | too few runs |  |
-| [VT-FINDER-006](#vt-finder-006) | says which year it didn't use | ·········✓ | too few runs |  |
-| [VT-FINDER-007](#vt-finder-007) | gives the reason when there is no page, or only one that comes near | ·········✓ | too few runs |  |
-| [VT-FINDER-008](#vt-finder-008) | links a page in the reader's language, with its settings in the address and in the name | ·········✓ | too few runs |  |
-| [VT-FINDER-009](#vt-finder-009) | names only pages the build has | ·········✓ | too few runs |  |
-| [VT-FINDER-010](#vt-finder-010) | is refused by the site check when it leads to a page that wasn't built | ·········✓ | too few runs |  |
-| [VT-FINDER-011](#vt-finder-011) | says which country a page is about when two pages share a title | ·········✓ | too few runs |  |
-| [VT-FINDER-012](#vt-finder-012) | has synonyms only for pages the site's sources can build | ·········✓ | too few runs |  |
-| [VT-FINDER-013](#vt-finder-013) | knows the same Explore settings as Explore's own script | ·········✓ | too few runs |  |
+| [VT-FINDER-001](#vt-finder-001) | reduce a question to the same simplified words as the Python rules | ········✓✓ | too few runs |  |
+| [VT-FINDER-002](#vt-finder-002) | match the same pairs of words as the Python rules | ········✓✓ | too few runs |  |
+| [VT-FINDER-003](#vt-finder-003) | answer every saved question as the Python rules do | ········✓✓ | too few runs |  |
+| [VT-FINDER-004](#vt-finder-004) | completes the word being typed | ········✓✓ | too few runs |  |
+| [VT-FINDER-005](#vt-finder-005) | never takes a whole small word for the start of another | ········✓✓ | too few runs |  |
+| [VT-FINDER-006](#vt-finder-006) | says which year it didn't use | ········✓✓ | too few runs |  |
+| [VT-FINDER-007](#vt-finder-007) | gives the reason when there is no page, or only one that comes near | ········✓✓ | too few runs |  |
+| [VT-FINDER-008](#vt-finder-008) | links a page in the reader's language, with its settings in the address and in the name | ········✓✓ | too few runs |  |
+| [VT-FINDER-009](#vt-finder-009) | names only pages the build has | ········✓✓ | too few runs |  |
+| [VT-FINDER-010](#vt-finder-010) | is refused by the site check when it leads to a page that wasn't built | ········✓✓ | too few runs |  |
+| [VT-FINDER-011](#vt-finder-011) | says which country a page is about when two pages share a title | ········✓✓ | too few runs |  |
+| [VT-FINDER-012](#vt-finder-012) | has synonyms only for pages the site's sources can build | ········✓✓ | too few runs |  |
+| [VT-FINDER-013](#vt-finder-013) | knows the same Explore settings as Explore's own script | ········✓✓ | too few runs |  |
 | [VT-FMT-001](#vt-fmt-001) | keeps each language's decimal mark | ✓✓✓✓✓✓✓✓✓✓ | 0% |  |
 | [VT-FMT-002](#vt-fmt-002) | splits thousands with a narrow space in both languages | ✓✓✓✓✓✓✓✓✓✓ | 0% |  |
 | [VT-GLOSS-001](#vt-gloss-001) | finds an inflected Greek form, whatever its case, and only the first mention | ✓✓✓✓✓✓✓✓✓✓ | 0% |  |
@@ -143,7 +143,7 @@
 
 ### VT-CALCENG-001
 
-**rounds an exact halfway case to the even digit, like the pipeline** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/calculator.test.ts#L13)
+**rounds an exact halfway case to the even digit, like the pipeline** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/calculator.test.ts#L13)
 
 - **Given** numbers exactly halfway between two rounded values
 - **When** they are rounded half to even
@@ -152,7 +152,7 @@
 
 ### VT-CALCENG-002
 
-**rounds everything else to the nearest** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/calculator.test.ts#L34)
+**rounds everything else to the nearest** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/calculator.test.ts#L34)
 
 - **Given** numbers stored just below a halfway case
 - **When** they are rounded and written with fixed decimals
@@ -161,7 +161,7 @@
 
 ### VT-CALCENG-003
 
-**averages ratios with the weights and chains at December** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/calculator.test.ts#L91)
+**averages ratios with the weights and chains at December** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/calculator.test.ts#L91)
 
 - **Given** two years of price ratios for three codes and a preset's weights
 - **When** the preset's index is chained
@@ -171,7 +171,7 @@
 
 ### VT-CALCENG-004
 
-**untouched shares give back the preset exactly** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/calculator.test.ts#L122)
+**untouched shares give back the preset exactly** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/calculator.test.ts#L122)
 
 - **Given** the preset's weights
 - **When** their division shares are taken and the index is chained with them
@@ -180,7 +180,7 @@
 
 ### VT-CALCENG-005
 
-**new shares keep each year's mix inside a division** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/calculator.test.ts#L148)
+**new shares keep each year's mix inside a division** · [`site/src/lib/engine/calculator.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/calculator.test.ts#L148)
 
 - **Given** the preset's weights and new division shares of 0.8 and 0.2
 - **When** the weights are rescaled and the index chained with the new shares
@@ -192,7 +192,7 @@
 
 ### VT-CODEMAP-001
 
-**reads a source map's mappings as source and line** · [`site/scripts/code-map-read.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/scripts/code-map-read.test.ts#L8)
+**reads a source map's mappings as source and line** · [`site/scripts/code-map-read.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/scripts/code-map-read.test.ts#L8)
 
 - **Given** a source map's mappings with segments naming two sources, a segment naming none, and a line that steps back
 - **When** the mappings are read
@@ -202,7 +202,7 @@
 
 ### VT-CODEMAP-002
 
-**reads an lcov file's lines and a codecov count, and sorts what it writes** · [`site/scripts/code-map-read.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/scripts/code-map-read.test.ts#L39)
+**reads an lcov file's lines and a codecov count, and sorts what it writes** · [`site/scripts/code-map-read.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/scripts/code-map-read.test.ts#L39)
 
 - **Given** an lcov file of two files, with lines run and not run, and codecov counts of each kind
 - **When** its lines are read, all of them and those that ran, and the counts are read
@@ -216,7 +216,7 @@
 
 ### VT-DATA-001
 
-**name a default setting that exists** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L15)
+**name a default setting that exists** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L15)
 
 - **Given** Greece's settings file
 - **When** its settings are read
@@ -225,7 +225,7 @@
 
 ### VT-DATA-002
 
-**say what is missing when a file isn't there** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L35)
+**say what is missing when a file isn't there** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L35)
 
 - **Given** a data path with no file behind it
 - **When** the file is read
@@ -233,7 +233,7 @@
 
 ### VT-DATA-003
 
-**give a series' month axis, one entry per value** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L50)
+**give a series' month axis, one entry per value** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L50)
 
 - **Given** the series file of Greece's default setting
 - **When** its month axis is built
@@ -242,7 +242,7 @@
 
 ### VT-DATA-004
 
-**find the last month with a value** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L92)
+**find the last month with a value** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L92)
 
 - **Given** lists of values, some missing, with their months
 - **When** the last value is looked up
@@ -251,7 +251,7 @@
 
 ### VT-DATA-005
 
-**carry both the published rate and ours, each with its month** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L113)
+**carry both the published rate and ours, each with its month** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L113)
 
 - **Given** Greece's facts for the home page
 - **When** the official annual rates are read
@@ -260,7 +260,7 @@
 
 ### VT-DATA-006
 
-**price the base month's shopping for the poorest and richest fifth, as the index says** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L135)
+**price the base month's shopping for the poorest and richest fifth, as the index says** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L135)
 
 - **Given** Greece's headline and the series of its default setting
 - **When** the headline is built
@@ -269,7 +269,7 @@
 
 ### VT-DATA-007
 
-**draw the faint line inside its 330×112 box** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L226)
+**draw the faint line inside its 330×112 box** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L226)
 
 - **Given** Greece's band line for the home page
 - **When** its points are read
@@ -279,7 +279,7 @@
 
 ### VT-DATA-008
 
-**formats every entry, with a link where it has a DOI or address** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L256)
+**formats every entry, with a link where it has a DOI or address** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L256)
 
 - **Given** every entry in the bibliography
 - **When** each is formatted in Greek and in English
@@ -291,7 +291,7 @@
 
 ### VT-DATA-009
 
-**refuses an unknown key** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L289)
+**refuses an unknown key** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L289)
 
 - **Given** a key that isn't in the bibliography
 - **When** its entry is looked up
@@ -299,7 +299,7 @@
 
 ### VT-DATA-010
 
-**name the peak's year from the peak month** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L163)
+**name the peak's year from the peak month** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L163)
 
 - **Given** Greece's headline
 - **When** its peak is read
@@ -307,7 +307,7 @@
 
 ### VT-DATA-011
 
-**show the poorest fifth's average rate above the richest fifth's** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L179)
+**show the poorest fifth's average rate above the richest fifth's** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L179)
 
 - **Given** Greece's headline
 - **When** the two fifths' average rates are read
@@ -315,7 +315,7 @@
 
 ### VT-DATA-012
 
-**give both fifths a food share above zero** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L195)
+**give both fifths a food share above zero** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L195)
 
 - **Given** Greece's headline
 - **When** the two fifths' food shares are read
@@ -323,7 +323,7 @@
 
 ### VT-DATA-013
 
-**offer the poorest fifth as a calculator preset** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L211)
+**offer the poorest fifth as a calculator preset** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L211)
 
 - **Given** Greece's calculator file
 - **When** its presets are read
@@ -331,7 +331,7 @@
 
 ### VT-DATA-014
 
-**list every month across a year boundary** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L72)
+**list every month across a year boundary** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L72)
 
 - **Given** a start and an end month across a year boundary
 - **When** the month axis is built
@@ -339,7 +339,7 @@
 
 ### VT-DATA-015
 
-**list the consistency topic's checks and questions in the bar's third row, the one being read marked** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data-files.test.ts#L304)
+**list the consistency topic's checks and questions in the bar's third row, the one being read marked** · [`site/src/lib/data-files.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data-files.test.ts#L304)
 
 - **Given** Greece's consistency results, read by the build
 - **When** the third row of the bar is built for a check's page and for a question's page, in each language
@@ -352,7 +352,7 @@
 
 ### VT-FIGS-001
 
-**finds numbers with a unit in both languages' ways of writing them** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/quoted-figures.test.ts#L17)
+**finds numbers with a unit in both languages' ways of writing them** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/quoted-figures.test.ts#L17)
 
 - **Given** English and Greek sentences with percentages, points, euros, PPS, a range, a signed change and thousands grouped by a space
 - **When** their figures are read
@@ -360,7 +360,7 @@
 
 ### VT-FIGS-002
 
-**leaves out numbers without a unit and what a reader never sees** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/quoted-figures.test.ts#L41)
+**leaves out numbers without a unit and what a reader never sees** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/quoted-figures.test.ts#L41)
 
 - **Given** a text with years, a count of months, a ratio, a placeholder filled from the data and a link whose address holds a percentage
 - **When** its figures are read
@@ -368,7 +368,7 @@
 
 ### VT-FIGS-003
 
-**accepts only the figures listed for each pair, exactly as written** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/quoted-figures.test.ts#L61)
+**accepts only the figures listed for each pair, exactly as written** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/quoted-figures.test.ts#L61)
 
 - **Given** an allow-list with one pair's figures, a pair that quotes them unchanged, a pair whose figure was edited and a pair not on the list
 - **When** the pairs are compared with the list
@@ -376,7 +376,7 @@
 
 ### VT-FIGS-004
 
-**fails an entry that no longer matches any text and one without a known kind** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/quoted-figures.test.ts#L89)
+**fails an entry that no longer matches any text and one without a known kind** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/quoted-figures.test.ts#L89)
 
 - **Given** an allow-list with an entry whose text no longer quotes a figure and an entry of an unknown kind
 - **When** today's figures are compared with the list
@@ -384,7 +384,7 @@
 
 ### VT-FIGS-005
 
-**finds the site's own text matching its list** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/quoted-figures.test.ts#L112)
+**finds the site's own text matching its list** · [`site/src/lib/quoted-figures.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/quoted-figures.test.ts#L112)
 
 - **Given** the site's interface strings, content pages and src/i18n/figures-allow.json
 - **When** every figure typed into the text is compared with the list
@@ -395,7 +395,7 @@
 
 ### VT-FINALN-001
 
-**knows which sounds keep the ν** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/final-n.test.ts#L6)
+**knows which sounds keep the ν** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/final-n.test.ts#L6)
 
 - **Given** words starting with a vowel, an accented vowel, κ π τ ξ ψ, μπ ντ γκ, and other consonants
 - **When** each is asked whether a ν stays before it
@@ -404,7 +404,7 @@
 
 ### VT-FINALN-002
 
-**accepts the rule's own examples and finds the breaks of «δε(ν)» both ways** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/final-n.test.ts#L40)
+**accepts the rule's own examples and finds the breaks of «δε(ν)» both ways** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/final-n.test.ts#L40)
 
 - **Given** «δεν κάνει τίποτα» and «δε θέλω», then «δεν θέλω» and «δε κάνει», one capitalised
 - **When** the text is checked
@@ -413,7 +413,7 @@
 
 ### VT-FINALN-003
 
-**checks the article «τη(ν)» and «στη(ν)» both ways** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/final-n.test.ts#L63)
+**checks the article «τη(ν)» and «στη(ν)» both ways** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/final-n.test.ts#L63)
 
 - **Given** «την πόλη», «τη μέρα», «στην αρχή», «στη Θεσσαλονίκη», then «την μέρα» and «στη αρχή»
 - **When** the text is checked
@@ -421,7 +421,7 @@
 
 ### VT-FINALN-004
 
-**judges «μη(ν)» and «αυτή(ν)» only where a ν is too many** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/final-n.test.ts#L81)
+**judges «μη(ν)» and «αυτή(ν)» only where a ν is too many** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/final-n.test.ts#L81)
 
 - **Given** «μην φύγεις», «αυτήν τη φορά» before consonants that drop the ν, and «μη επιλέξιμος», «αυτή είναι» without one before vowels
 - **When** the text is checked
@@ -430,7 +430,7 @@
 
 ### VT-FINALN-005
 
-**leaves the contrast particle and words in other scripts alone** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/final-n.test.ts#L101)
+**leaves the contrast particle and words in other scripts alone** · [`site/src/lib/final-n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/final-n.test.ts#L101)
 
 - **Given** «ο δε Γιάννης», «την Eurostat» and «την 1η»
 - **When** the text is checked
@@ -441,7 +441,7 @@
 
 ### VT-FINDER-001
 
-**reduce a question to the same simplified words as the Python rules** · [`site/src/lib/pagefinder/rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.test.ts#L23)
+**reduce a question to the same simplified words as the Python rules** · [`site/src/lib/pagefinder/rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.test.ts#L23)
 
 - **Given** questions in Greek, English and Greeklish, with the simplified words Python gave
 - **When** each question is simplified in TypeScript
@@ -449,7 +449,7 @@
 
 ### VT-FINDER-002
 
-**match the same pairs of words as the Python rules** · [`site/src/lib/pagefinder/rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.test.ts#L40)
+**match the same pairs of words as the Python rules** · [`site/src/lib/pagefinder/rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.test.ts#L40)
 
 - **Given** pairs of words that start alike, and whether Python takes them for the same word
 - **When** each pair is compared in TypeScript
@@ -457,7 +457,7 @@
 
 ### VT-FINDER-003
 
-**answer every saved question as the Python rules do** · [`site/src/lib/pagefinder/rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.test.ts#L57)
+**answer every saved question as the Python rules do** · [`site/src/lib/pagefinder/rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.test.ts#L57)
 
 - **Given** the Python rules' word list and their answers to the saved questions
 - **When** the same questions are asked in TypeScript, with the same word list
@@ -465,7 +465,7 @@
 
 ### VT-FINDER-004
 
-**completes the word being typed** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.test.ts#L47)
+**completes the word being typed** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.test.ts#L47)
 
 - **Given** the first letters of a word the finder knows, in English and Greek
 - **When** the search is asked what to show
@@ -475,7 +475,7 @@
 
 ### VT-FINDER-005
 
-**never takes a whole small word for the start of another** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.test.ts#L76)
+**never takes a whole small word for the start of another** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.test.ts#L76)
 
 - **Given** a search that is only a small word: how, the, what
 - **When** the search is asked what to show
@@ -483,7 +483,7 @@
 
 ### VT-FINDER-006
 
-**says which year it didn't use** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.test.ts#L92)
+**says which year it didn't use** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.test.ts#L92)
 
 - **Given** searches that name a year
 - **When** the search is asked what to show
@@ -494,7 +494,7 @@
 
 ### VT-FINDER-007
 
-**gives the reason when there is no page, or only one that comes near** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.test.ts#L131)
+**gives the reason when there is no page, or only one that comes near** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.test.ts#L131)
 
 - **Given** a search the site can't answer, or can only come near to
 - **When** the search is asked what to show
@@ -505,7 +505,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-FINDER-008
 
-**links a page in the reader's language, with its settings in the address and in the name** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.test.ts#L153)
+**links a page in the reader's language, with its settings in the address and in the name** · [`site/src/lib/pagefinder/search.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.test.ts#L153)
 
 - **Given** searches that name groups and settings, and one that names none
 - **When** the search is asked what to show
@@ -514,7 +514,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-FINDER-009
 
-**names only pages the build has** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.test.ts#L53)
+**names only pages the build has** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.test.ts#L53)
 
 - **Given** a build without the glossary's entries, and the same build with one of them
 - **When** the word list is made for each
@@ -524,7 +524,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-FINDER-010
 
-**is refused by the site check when it leads to a page that wasn't built** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.test.ts#L78)
+**is refused by the site check when it leads to a page that wasn't built** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.test.ts#L78)
 
 - **Given** a word list, changed to name a page and a setting that don't exist
 - **When** the site check looks at it
@@ -532,7 +532,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-FINDER-011
 
-**says which country a page is about when two pages share a title** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.test.ts#L98)
+**says which country a page is about when two pages share a title** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.test.ts#L98)
 
 - **Given** a topic whose own page and whose page for Greece have the same title
 - **When** the word list is made
@@ -540,7 +540,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-FINDER-012
 
-**has synonyms only for pages the site's sources can build** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.test.ts#L117)
+**has synonyms only for pages the site's sources can build** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.test.ts#L117)
 
 - **Given** every page named in the hand-written synonyms
 - **When** each is looked up in the site's sources (content files, checks, questions, menu)
@@ -548,7 +548,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-FINDER-013
 
-**knows the same Explore settings as Explore's own script** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.test.ts#L151)
+**knows the same Explore settings as Explore's own script** · [`site/src/lib/pagefinder/wordlist.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.test.ts#L151)
 
 - **Given** the measures, views, default groups and group limit the word list types in
 - **When** they are compared with the constants in Explore's script
@@ -559,7 +559,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-FMT-001
 
-**keeps each language's decimal mark** · [`site/src/lib/format.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/format.test.ts#L5)
+**keeps each language's decimal mark** · [`site/src/lib/format.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/format.test.ts#L5)
 
 - **Given** numbers formatted with the default one decimal
 - **When** they are formatted in English and in Greek
@@ -569,7 +569,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-FMT-002
 
-**splits thousands with a narrow space in both languages** · [`site/src/lib/format.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/format.test.ts#L26)
+**splits thousands with a narrow space in both languages** · [`site/src/lib/format.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/format.test.ts#L26)
 
 - **Given** numbers of three to five whole digits
 - **When** they are formatted in English and in Greek
@@ -582,7 +582,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-001
 
-**finds an inflected Greek form, whatever its case, and only the first mention** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L72)
+**finds an inflected Greek form, whatever its case, and only the first mention** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L72)
 
 - **Given** a Greek paragraph that mentions inflation twice, first capitalised, then inflected
 - **When** glossary terms are marked
@@ -591,7 +591,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-002
 
-**prefers the longest form and respects word edges in Greek** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L92)
+**prefers the longest form and respects word edges in Greek** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L92)
 
 - **Given** a paragraph mentioning ΕνΔΤΚ, ΔΤΚ, "annual average rate" and "annual rate"
 - **When** glossary terms are marked
@@ -600,7 +600,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-003
 
-**leaves headings and links alone, then marks the next mention** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L114)
+**leaves headings and links alone, then marks the next mention** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L114)
 
 - **Given** a term in a heading, then in a link, then in plain text
 - **When** glossary terms are marked
@@ -611,7 +611,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-004
 
-**doesn't mark a term on its own page** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L141)
+**doesn't mark a term on its own page** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L141)
 
 - **Given** a paragraph mentioning inflation, on inflation's own glossary page
 - **When** glossary terms are marked
@@ -619,7 +619,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-005
 
-**keeps the text around a term** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L156)
+**keeps the text around a term** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L156)
 
 - **Given** a paragraph with text before and after a term
 - **When** glossary terms are marked
@@ -627,7 +627,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-006
 
-**refuses a form claimed by two terms** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L175)
+**refuses a form claimed by two terms** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L175)
 
 - **Given** two terms with the same form, written in different case
 - **When** the matcher is built
@@ -635,7 +635,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-007
 
-**loads the real glossary in both languages without clashes** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L195)
+**loads the real glossary in both languages without clashes** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L195)
 
 - **Given** the site's glossary pages
 - **When** its terms are loaded in Greek and in English
@@ -645,7 +645,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-008
 
-**runs only on content pages in a site language and marks each term's first mention** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L260)
+**runs only on content pages in a site language and marks each term's first mention** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L260)
 
 - **Given** a site folder with the term inflation in its English glossary
 - **And** no file address, a file outside the content folder, a file one level too deep, a file in an unknown language, a file that isn't Markdown, and an English method page
@@ -657,7 +657,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-GLOSS-009
 
-**leaves a term's own page unmarked, names steps' popovers by their file and reads each language once** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.test.ts#L307)
+**leaves a term's own page unmarked, names steps' popovers by their file and reads each language once** · [`site/src/lib/glossary-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.test.ts#L307)
 
 - **Given** the same site folder, the term's own glossary page and two step files of one topic
 - **When** each page's text naming the term is passed through the plugin, the link text file removed after the first page
@@ -670,7 +670,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-I18N-001
 
-**returns a text in each language, with its slots filled** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.test.ts#L7)
+**returns a text in each language, with its slots filled** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.test.ts#L7)
 
 - **Given** the site's English and Greek texts
 - **When** texts are looked up, one with a value for its slot
@@ -680,7 +680,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-I18N-002
 
-**refuses a missing key, never falling back to the other language** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.test.ts#L28)
+**refuses a missing key, never falling back to the other language** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.test.ts#L28)
 
 - **Given** a key that has no text in either language
 - **And** a key added, for this test only, to the English texts alone
@@ -692,7 +692,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-I18N-003
 
-**refuses a missing slot value** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.test.ts#L63)
+**refuses a missing slot value** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.test.ts#L63)
 
 - **Given** a text with a {name} slot
 - **When** it is looked up without a value for the slot
@@ -700,7 +700,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-I18N-004
 
-**have the same keys** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.test.ts#L80)
+**have the same keys** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.test.ts#L80)
 
 - **Given** the Greek and English language files
 - **When** their keys are compared
@@ -708,7 +708,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-I18N-005
 
-**offer only built languages, at least one** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.test.ts#L97)
+**offer only built languages, at least one** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.test.ts#L97)
 
 - **Given** the built and the offered languages
 - **When** they are compared
@@ -718,7 +718,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-I18N-006
 
-**switch to the other language** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.test.ts#L118)
+**switch to the other language** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.test.ts#L118)
 
 - **Given** each of the two languages
 - **When** the other language is asked for
@@ -727,7 +727,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-I18N-007
 
-**puts a path under its language, with one slash at each end** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.test.ts#L136)
+**puts a path under its language, with one slash at each end** · [`site/src/lib/i18n.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.test.ts#L136)
 
 - **Given** paths with no slash, one slash or two slashes at their ends, and no path
 - **When** each is made into an address in a language
@@ -739,7 +739,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-001
 
-**follows the modified OECD scale** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L18)
+**follows the modified OECD scale** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L18)
 
 - **Given** households of people aged 14 or over and children under 14
 - **When** their equivalent size is computed
@@ -747,7 +747,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-002
 
-**refuses nobody aged 14 or over, a negative number of children, or a fractional person** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L39)
+**refuses nobody aged 14 or over, a negative number of children, or a fractional person** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L39)
 
 - **Given** a household with nobody aged 14 or over, a negative number of children, or a fractional number of people
 - **When** its equivalent size is computed
@@ -755,7 +755,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-003
 
-**gives every offered type a different size** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L57)
+**gives every offered type a different size** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L57)
 
 - **Given** the household types the site offers
 - **When** their equivalent sizes are computed
@@ -763,7 +763,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-004
 
-**uses the published cut-offs as they are for one person** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L75)
+**uses the published cut-offs as they are for one person** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L75)
 
 - **Given** Greece's published top cut-offs of the first four fifths
 - **When** the income ranges for one person (size 1) are built
@@ -771,7 +771,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-005
 
-**scales them by the household's size** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L96)
+**scales them by the household's size** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L96)
 
 - **Given** Greece's published top cut-offs
 - **When** the income ranges for a household of size 2.1 are built
@@ -780,7 +780,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-006
 
-**refuses a missing cut-off** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L115)
+**refuses a missing cut-off** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L115)
 
 - **Given** only three cut-offs
 - **When** the income ranges are built
@@ -788,7 +788,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-007
 
-**writes euros the same way in every language** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L132)
+**writes euros the same way in every language** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L132)
 
 - **Given** amounts in euros and in PPS
 - **When** they are written
@@ -800,7 +800,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-008
 
-**puts an income in its fifth, per adult equivalent** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L159)
+**puts an income in its fifth, per adult equivalent** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L159)
 
 - **Given** Greece's published top cut-offs
 - **When** incomes are placed for one person and for a household of size 2.1
@@ -809,7 +809,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-009
 
-**counts a cut-off as the top of its fifth** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L181)
+**counts a cut-off as the top of its fifth** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L181)
 
 - **Given** the first fifth's top cut-off (7 110)
 - **When** incomes at the cut-off and one euro above are placed for one person
@@ -818,7 +818,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-010
 
-**names the fifth across a limit within 5%** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L200)
+**names the fifth across a limit within 5%** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L200)
 
 - **Given** Greece's published top cut-offs
 - **When** incomes near a cut-off are placed for one person
@@ -829,7 +829,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-011
 
-**refuses an impossible income** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L223)
+**refuses an impossible income** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L223)
 
 - **Given** a negative income and one that isn't a number
 - **When** each is placed
@@ -837,7 +837,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-012
 
-**reads amounts typed either language's way** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L241)
+**reads amounts typed either language's way** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L241)
 
 - **Given** amounts typed with spaces, points, commas, narrow spaces and the euro sign
 - **When** each is read
@@ -848,7 +848,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-013
 
-**refuses what isn't an amount** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L274)
+**refuses what isn't an amount** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L274)
 
 - **Given** empty and blank input, letters, a negative number and misplaced separators
 - **When** each is read as an amount
@@ -856,7 +856,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-014
 
-**counts adults and dependent children as Eurostat does** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L298)
+**counts adults and dependent children as Eurostat does** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L298)
 
 - **Given** households given as people aged 14 or over, children under 14, and dependents among those aged 14 or over
 - **When** their household type is found
@@ -867,7 +867,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-INCOME-015
 
-**has no type without an adult, and never counts more dependents than people** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.test.ts#L326)
+**has no type without an adult, and never counts more dependents than people** · [`site/src/lib/income.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.test.ts#L326)
 
 - **Given** households whose only adult is a dependent, with more dependents than adults, with no adults, or with a negative number of children
 - **When** their household type is found
@@ -881,7 +881,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-M5-001
 
-**says where a check stands from its differences alone** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.test.ts#L36)
+**says where a check stands from its differences alone** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.test.ts#L36)
 
 - **Given** checks where every period agrees, where every difference is rounding, where differences are rounding and a revision, where some are not known, and where all are not known
 - **When** each check's status is worked out
@@ -890,7 +890,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-M5-002
 
-**gives each check an address without its country, and groups findings by page** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.test.ts#L59)
+**gives each check an address without its country, and groups findings by page** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.test.ts#L59)
 
 - **Given** a Greek check id, an id from another country, and a check with two differences on one finding page and one without a page
 - **When** the addresses and the findings are worked out
@@ -899,7 +899,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-M5-003
 
-**is live for Greece with its four pages, and its texts are Greece's** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.test.ts#L92)
+**is live for Greece with its four pages, and its texts are Greece's** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.test.ts#L92)
 
 - **Given** the consistency topic
 - **When** its addresses and texts are asked for
@@ -909,7 +909,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-M5-004
 
-**names a period of the survey's spending table by year, column and item, in either language** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.test.ts#L119)
+**names a period of the survey's spending table by year, column and item, in either language** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.test.ts#L119)
 
 - **Given** periods of the spending table for all households and for an income and a size band, and ELSTAT's English band names
 - **When** each is named in English and in Greek
@@ -920,7 +920,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-M5-005
 
-**joins the years where everything agrees and puts checks with differences first** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.test.ts#L156)
+**joins the years where everything agrees and puts checks with differences first** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.test.ts#L156)
 
 - **Given** a check's counts for 1999 to 2005 without 2004, where 2002 has a difference, and four checks: consistent, unexplained, explained, consistent
 - **When** the years are grouped and the checks ordered
@@ -930,7 +930,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-M5-006
 
-**gives a question's card one chip per kind of source, named by who we take it from** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.test.ts#L194)
+**gives a question's card one chip per kind of source, named by who we take it from** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.test.ts#L194)
 
 - **Given** a question whose lines are the census, the spending survey's households and persons, Eurostat's income survey table and tax returns, and one with a source no chip names
 - **When** their chips are worked out
@@ -940,7 +940,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-M5-007
 
-**names a check's glossary term by its published source, and counts rounding-only figures** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.test.ts#L239)
+**names a check's glossary term by its published source, and counts rounding-only figures** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.test.ts#L239)
 
 - **Given** checks whose published side comes from ELSTAT's CPI, Eurostat's HICP, ELSTAT's household budget survey and another source
 - **And** a consistent check with 2 of 10 figures differing by rounding, one where all agree, and an explained check with a rounding and a revision difference
@@ -950,7 +950,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-M5-008
 
-**states the years checked and lists the causes in their fixed order** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.test.ts#L268)
+**states the years checked and lists the causes in their fixed order** · [`site/src/lib/m5.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.test.ts#L268)
 
 - **Given** checks that compared no years (an empty list, and no list at all), one year, and three years given out of order
 - **And** a check with differences from an unknown cause, a revision and rounding, given in that order
@@ -965,7 +965,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-PARITY-001
 
-**has the exported files** · [`site/src/lib/engine/parity.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/parity.test.ts#L51)
+**has the exported files** · [`site/src/lib/engine/parity.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/parity.test.ts#L51)
 
 - **Given** the site's data folder
 - **When** it is checked for the exported files
@@ -973,7 +973,7 @@ Examples: `gives the reason: price of bread`, `gives the reason: poverty`, `give
 
 ### VT-PARITY-002
 
-**index, annual, monthly and annual-average rates match** · [`site/src/lib/engine/parity.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/parity.test.ts#L75)
+**index, annual, monthly and annual-average rates match** · [`site/src/lib/engine/parity.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/parity.test.ts#L75)
 
 - **Given** a preset in the exported calculator file and its group in the published series
 - **When** the calculator chains the preset with nothing changed and rounds as published
@@ -989,7 +989,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-SAME-001
 
-**reads what a reader sees or hears: text and labels, not scripts or styles** · [`site/src/lib/same-in-both.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/same-in-both.test.ts#L12)
+**reads what a reader sees or hears: text and labels, not scripts or styles** · [`site/src/lib/same-in-both.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/same-in-both.test.ts#L12)
 
 - **Given** a page with a figure in its text, one in an aria-label, one in a title, and others in a script and a style
 - **When** its text is read
@@ -997,7 +997,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-SAME-002
 
-**compares figures place by place, and names the ones that didn't change and aren't explained** · [`site/src/lib/same-in-both.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/same-in-both.test.ts#L37)
+**compares figures place by place, and names the ones that didn't change and aren't explained** · [`site/src/lib/same-in-both.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/same-in-both.test.ts#L37)
 
 - **Given** two builds of a page: the same number of figures, one of them unchanged; then a different number of figures; and a figure typed in the text
 - **When** the figures that read the same are found
@@ -1007,7 +1007,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-SAME-003
 
-**goes through every page of both builds and names the pages only one has** · [`site/src/lib/same-in-both.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/same-in-both.test.ts#L62)
+**goes through every page of both builds and names the pages only one has** · [`site/src/lib/same-in-both.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/same-in-both.test.ts#L62)
 
 - **Given** two builds: a page whose figure changed, one with a figure that didn't, and a page in the first only
 - **When** the builds are compared
@@ -1020,7 +1020,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRIP-001
 
-**has a row for every section declared with pages of its own, and for no other** · [`site/src/lib/strips.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/strips.test.ts#L12)
+**has a row for every section declared with pages of its own, and for no other** · [`site/src/lib/strips.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/strips.test.ts#L12)
 
 - **Given** the topics' declared inner sections and the rows in lib/strips.ts
 - **When** the two lists are compared
@@ -1029,7 +1029,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRIP-002
 
-**is built only for a page inside a declared section, and refuses a page inside any other** · [`site/src/lib/strips.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/strips.test.ts#L36)
+**is built only for a page inside a declared section, and refuses a page inside any other** · [`site/src/lib/strips.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/strips.test.ts#L36)
 
 - **Given** pages of the consistency topic at a section's own address and inside a section
 - **When** the layout asks which row the page shows
@@ -1039,7 +1039,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRIP-003
 
-**marks the page being read, or its parent, and only that** · [`site/src/lib/strips.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/strips.test.ts#L61)
+**marks the page being read, or its parent, and only that** · [`site/src/lib/strips.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/strips.test.ts#L61)
 
 - **Given** a row of two pages whose addresses share a beginning (a/ and ab/)
 - **When** it is marked for one page, for a page below it, and for a page it doesn't list
@@ -1049,7 +1049,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRIP-004
 
-**is built for a check's page in each language, from the page's address alone** · [`site/src/lib/strips.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/strips.test.ts#L87)
+**is built for a check's page in each language, from the page's address alone** · [`site/src/lib/strips.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/strips.test.ts#L87)
 
 - **Given** Greece's consistency results
 - **When** the strip is built for the second check's page, and for a finding under it
@@ -1061,7 +1061,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRUCT-001
 
-**gives full addresses, the licence's address and each file's media type** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/structured.test.ts#L33)
+**gives full addresses, the licence's address and each file's media type** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/structured.test.ts#L33)
 
 - **Given** a dataset under CC BY 4.0 from 2008-12 to 2026-09
 - **And** a page and CSV, Parquet and JSON files given as paths on the site
@@ -1074,7 +1074,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRUCT-002
 
-**refuses a licence or a file type it doesn't know, rather than guess** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/structured.test.ts#L74)
+**refuses a licence or a file type it doesn't know, rather than guess** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/structured.test.ts#L74)
 
 - **Given** the same dataset with an unknown licence (CC0), or with an .xlsx file
 - **When** its dataset block is built
@@ -1083,7 +1083,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRUCT-003
 
-**can't close its script element, and reads back the same** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/structured.test.ts#L97)
+**can't close its script element, and reads back the same** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/structured.test.ts#L97)
 
 - **Given** a value whose text holds a closing script tag, a script and an HTML comment
 - **When** it is written as JSON-LD
@@ -1092,7 +1092,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRUCT-004
 
-**lists each page in an offered language once, sorted, with full addresses** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/structured.test.ts#L120)
+**lists each page in an offered language once, sorted, with full addresses** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/structured.test.ts#L120)
 
 - **Given** page paths in English and Greek, with and without slashes, one listed twice
 - **And** English the only offered language
@@ -1101,7 +1101,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRUCT-005
 
-**writes sitemap.xml into the build's folder for the languages the site offers** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/structured.test.ts#L162)
+**writes sitemap.xml into the build's folder for the languages the site offers** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/structured.test.ts#L162)
 
 - **Given** the site's address from the Astro config
 - **And** built pages: the root, the English home, a Greek data page and a page in a language the site has no file for
@@ -1111,7 +1111,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STRUCT-006
 
-**stops the build when the Astro config has no site address** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/structured.test.ts#L197)
+**stops the build when the Astro config has no site address** · [`site/src/lib/structured.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/structured.test.ts#L197)
 
 - **Given** an Astro config without a site address
 - **When** the build finishes
@@ -1123,7 +1123,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STYLE-001
 
-**refuse spacing typed in, and accept the scale's tokens and arithmetic on them** · [`site/src/styles/stylelint.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/styles/stylelint.test.ts#L21)
+**refuse spacing typed in, and accept the scale's tokens and arithmetic on them** · [`site/src/styles/stylelint.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/styles/stylelint.test.ts#L21)
 
 - **Given** rules setting gap, margin and padding
 - **When** Stylelint checks them
@@ -1132,7 +1132,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STYLE-002
 
-**refuse font sizes and weights typed in, and control heights that skipped the token** · [`site/src/styles/stylelint.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/styles/stylelint.test.ts#L55)
+**refuse font sizes and weights typed in, and control heights that skipped the token** · [`site/src/styles/stylelint.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/styles/stylelint.test.ts#L55)
 
 - **Given** rules setting font-size, font-weight, min-height and height
 - **When** Stylelint checks them
@@ -1141,7 +1141,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STYLE-003
 
-**refuse colours typed in, except in tokens.css** · [`site/src/styles/stylelint.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/styles/stylelint.test.ts#L88)
+**refuse colours typed in, except in tokens.css** · [`site/src/styles/stylelint.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/styles/stylelint.test.ts#L88)
 
 - **Given** a hex colour, a named colour and an rgb() colour
 - **When** Stylelint checks them in global.css and in tokens.css
@@ -1150,7 +1150,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-STYLE-004
 
-**allow only the agreed breakpoints, written as ranges** · [`site/src/styles/stylelint.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/styles/stylelint.test.ts#L113)
+**allow only the agreed breakpoints, written as ranges** · [`site/src/styles/stylelint.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/styles/stylelint.test.ts#L113)
 
 - **Given** media queries at the agreed widths and at others, in range and min/max form
 - **When** Stylelint checks them
@@ -1163,7 +1163,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOKENS-001
 
-**match between the device setting and the reader's choice** · [`site/src/styles/tokens.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/styles/tokens.test.ts#L14)
+**match between the device setting and the reader's choice** · [`site/src/styles/tokens.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/styles/tokens.test.ts#L14)
 
 - **Given** the site's tokens.css
 - **When** the dark block for the device setting and the one for a reader who picked dark are compared
@@ -1176,7 +1176,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-001
 
-**each have a unique slug, and live ones cover at least one country** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L21)
+**each have a unique slug, and live ones cover at least one country** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L21)
 
 - **Given** the list of topics
 - **When** it is checked
@@ -1185,7 +1185,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-002
 
-**are found by slug, or refused** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L38)
+**are found by slug, or refused** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L38)
 
 - **Given** a known topic slug and an unknown one
 - **When** each is looked up
@@ -1194,7 +1194,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-003
 
-**give addresses only for pages that exist** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L57)
+**give addresses only for pages that exist** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L57)
 
 - **Given** the live topic inflation-by-group and a planned topic
 - **When** page addresses are asked for
@@ -1207,7 +1207,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-004
 
-**give the path inside a language** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L90)
+**give the path inside a language** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L90)
 
 - **Given** the topic inflation-by-group
 - **When** its path inside a language is asked for, alone, with a country, and with a country and a section
@@ -1217,7 +1217,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-005
 
-**build one page per language and country** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L113)
+**build one page per language and country** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L113)
 
 - **Given** the topic inflation-by-group and two languages
 - **When** its country pages are listed
@@ -1226,7 +1226,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-006
 
-**are the live topics' countries, as two-letter codes** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L135)
+**are the live topics' countries, as two-letter codes** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L135)
 
 - **Given** the live topics
 - **When** their countries are listed
@@ -1236,7 +1236,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-007
 
-**have a page and a data page, and an unknown one has neither** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L156)
+**have a page and a data page, and an unknown one has neither** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L156)
 
 - **Given** Greece and an unknown country
 - **When** their page and data page addresses are asked for
@@ -1246,7 +1246,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-008
 
-**each have a statistics office, then Eurostat** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L179)
+**each have a statistics office, then Eurostat** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L179)
 
 - **Given** the countries with data
 - **When** their official sources are listed
@@ -1257,7 +1257,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-009
 
-**each have a flag, drawn as a hidden SVG; a country without one stops the build** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L206)
+**each have a flag, drawn as a hidden SVG; a country without one stops the build** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L206)
 
 - **Given** every listed country and an unknown one
 - **When** their flags are drawn
@@ -1266,7 +1266,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-010
 
-**have their own written texts, never Greece's borrowed** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L229)
+**have their own written texts, never Greece's borrowed** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L229)
 
 - **Given** Greece and an unknown country
 - **When** their method text is asked for in English
@@ -1275,7 +1275,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-011
 
-**are distinct** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L250)
+**are distinct** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L250)
 
 - **Given** the glossary's categories
 - **When** they are listed
@@ -1283,7 +1283,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-012
 
-**is on only in release builds** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L273)
+**is on only in release builds** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L273)
 
 - **Given** the TRACECONOMICS_ANALYTICS environment variable
 - **When** the visit counter is asked whether it is on, with the variable unset, set to "yes", then set to "on"
@@ -1293,7 +1293,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TOPICS-013
 
-**loads from Cloudflare over https** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.test.ts#L297)
+**loads from Cloudflare over https** · [`site/src/lib/topics.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.test.ts#L297)
 
 - **Given** the visit counter's beacon address
 - **When** it is read
@@ -1304,7 +1304,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-001
 
-**accepts a Greek twin that uses the term in any form, case or final sigma** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L34)
+**accepts a Greek twin that uses the term in any form, case or final sigma** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L34)
 
 - **Given** an English text about inflation and its Greek twin with the term inflected, capitalised and ending in a final sigma
 - **When** the pairs are checked from English to Greek
@@ -1312,7 +1312,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-002
 
-**reports a Greek twin that says the concept another way** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L55)
+**reports a Greek twin that says the concept another way** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L55)
 
 - **Given** an English text naming the income fifth, whose Greek twin says «εισοδηματική ομάδα»
 - **When** the pairs are checked from English to Greek
@@ -1320,7 +1320,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-003
 
-**finds terms as the popovers do: longest form first, whole words only** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L78)
+**finds terms as the popovers do: longest form first, whole words only** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L78)
 
 - **Given** an English text with "annual average rate" only, and a Greek twin using «μέσος ετήσιος ρυθμός», plus an English word that merely contains a form
 - **When** the pairs are checked in both directions
@@ -1329,7 +1329,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-004
 
-**ignores what readers never see: link targets, tags, code and placeholders** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L101)
+**ignores what readers never see: link targets, tags, code and placeholders** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L101)
 
 - **Given** texts where "inflation" appears only in a link's address, an HTML attribute, inline code and a placeholder
 - **When** the visible text is taken and the pair is checked
@@ -1338,7 +1338,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-005
 
-**pairs a content page by its shown fields and by section** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L121)
+**pairs a content page by its shown fields and by section** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L121)
 
 - **Given** an English and a Greek page with the same headings, a title, a glossary-style forms field and two headings that share a slug
 - **When** the page is split into pairs
@@ -1348,7 +1348,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-006
 
-**pairs a page whole when its headings differ in number** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L154)
+**pairs a page whole when its headings differ in number** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L154)
 
 - **Given** an English page with two headings whose Greek twin has one, the term only in the English second section and the Greek first
 - **When** the page is split into pairs and checked
@@ -1357,7 +1357,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-007
 
-**lists Greek terms the English lacks when asked for that direction** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L174)
+**lists Greek terms the English lacks when asked for that direction** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L174)
 
 - **Given** a Greek twin that names the annual rate where the English says only "the rate"
 - **When** the pairs are checked from English to Greek, then from Greek to English
@@ -1366,7 +1366,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-008
 
-**lets the allow-list only shrink: new misses and stale entries both fail** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L194)
+**lets the allow-list only shrink: new misses and stale entries both fail** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L194)
 
 - **Given** today's misses a and b, and an allow-list holding a and c
 - **When** they are compared
@@ -1376,7 +1376,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-009
 
-**pairs every interface string and content page that has a Greek twin, in a fixed order** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L228)
+**pairs every interface string and content page that has a Greek twin, in a fixed order** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L228)
 
 - **Given** interface strings b and a in both languages, c in English only, and d whose Greek is not a string
 - **And** a method page with a Greek twin, a method page without one, a non-Markdown file, and a folder of Greek pages with no English folder
@@ -1388,7 +1388,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-TWINS-010
 
-**loads both languages' glossary terms and the allow-list's entries** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.test.ts#L284)
+**loads both languages' glossary terms and the allow-list's entries** · [`site/src/lib/twin-terms.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.test.ts#L284)
 
 - **Given** a glossary with one term in English and one in Greek
 - **And** an allow-list file with one entry, and one with no entries field
@@ -1401,7 +1401,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-UIRULES-001
 
-**refuse inline styles other than custom properties** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/ui-rules.test.ts#L24)
+**refuse inline styles other than custom properties** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/ui-rules.test.ts#L24)
 
 - **Given** elements with a style attribute: plain, a template, an expression, custom properties only
 - **When** the source rules read them
@@ -1410,7 +1410,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-UIRULES-002
 
-**refuse <style> blocks, <nav> in pages and breadcrumb markup outside its component** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/ui-rules.test.ts#L53)
+**refuse <style> blocks, <nav> in pages and breadcrumb markup outside its component** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/ui-rules.test.ts#L53)
 
 - **Given** a page and components with a <style> block, a <nav> and a breadcrumb's markup
 - **When** the source rules read them
@@ -1420,7 +1420,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-UIRULES-003
 
-**hold on every .astro file of the site** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/ui-rules.test.ts#L85)
+**hold on every .astro file of the site** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/ui-rules.test.ts#L85)
 
 - **Given** every .astro file under src/
 - **When** the source rules read each one
@@ -1428,7 +1428,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-UIRULES-004
 
-**know which addresses are pages inside a section** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/ui-rules.test.ts#L111)
+**know which addresses are pages inside a section** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/ui-rules.test.ts#L111)
 
 - **Given** addresses of a check, a finding, a method option, a section's page, a topic's overview, a topic across countries and a data page
 - **When** each is asked whether it is a page inside a section
@@ -1437,7 +1437,7 @@ Examples: `all/all: index, annual, monthly and annual-average rates match`, `B/Q
 
 ### VT-UIRULES-005
 
-**require one strip with one current item on a page inside a section** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/ui-rules.test.ts#L142)
+**require one strip with one current item on a page inside a section** · [`site/src/lib/ui-rules.test.ts`](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/ui-rules.test.ts#L142)
 
 - **Given** a page inside a section built without a strip, with two strips, with a strip marking none or two items, and with a correct strip
 - **When** the built-page rule reads each

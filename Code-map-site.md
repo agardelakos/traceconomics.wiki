@@ -2,7 +2,7 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-What the tests run comes from the coverage of commit [`f729c5a`](https://github.com/agardelakos/traceconomics/commit/f729c5ad82da1c79cd7be46cec542304a7c07521). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`349d77e`](https://github.com/agardelakos/traceconomics/commit/349d77ecf3ac3f7a21e2c9b09914b57736220731). A test that runs a line doesn't always check it.
 
 The site's own code (`site/src`: the scripts, the build code in `lib`, the components' and pages' script blocks), as the front-end coverage badge counts it. Vitest is measured per test file, so a file's Vitest cases are all the cases of the test files that run it; Playwright per case; Selenium per test. Statuses as on [the code map](Code-map#the-map). An `.astro` file's script block is numbered as the build numbers it; its line numbers count from the block's start.
 
@@ -39,7 +39,7 @@ The site's own code (`site/src`: the scripts, the build code in `lib`, the compo
 
 ### `src/lib/glossary-terms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary-terms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary-terms.mjs)
 
 **Tests:** 93 lines with code: unit 93, integration 0, e2e 0, none 0.
 
@@ -56,7 +56,7 @@ Vitest unit:
 
 ### `src/lib/twin-terms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/twin-terms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/twin-terms.mjs)
 
 **Tests:** 86 lines with code: unit 86, integration 0, e2e 0, none 0.
 
@@ -72,7 +72,7 @@ Vitest unit:
 
 ### `src/lib/income.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/income.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/income.ts)
 
 **Tests:** 50 lines with code: unit 50, integration 0, e2e 0, none 0.
 
@@ -168,9 +168,9 @@ Selenium:
 
 ### `src/lib/m5.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.ts)
 
-**Tests:** 50 lines with code: unit 49, integration 0, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5.ts#L65)).
+**Tests:** 50 lines with code: unit 49, integration 0, e2e 0, none 1 (no test: lines [65](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5.ts#L65)).
 
 <details><summary>Tests that run it: Vitest unit 2, Vitest integration 1</summary>
 
@@ -187,7 +187,7 @@ Vitest integration:
 
 ### `src/lib/topics.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/topics.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/topics.ts)
 
 **Tests:** 47 lines with code: unit 47, integration 0, e2e 0, none 0.
 
@@ -207,9 +207,9 @@ Vitest integration:
 
 ### `src/lib/headline.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/headline.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/headline.ts)
 
-**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/headline.ts#L60)).
+**Tests:** 38 lines with code: unit 0, integration 36, e2e 0, none 2 (no test: lines [45](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/headline.ts#L45), [60](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/headline.ts#L60)).
 
 <details><summary>Tests that run it: Vitest integration 1</summary>
 
@@ -221,7 +221,7 @@ Vitest integration:
 
 ### `src/lib/ui-rules.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/ui-rules.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/ui-rules.mjs)
 
 **Tests:** 33 lines with code: unit 33, integration 0, e2e 0, none 0.
 
@@ -235,7 +235,7 @@ Vitest unit:
 
 ### `src/lib/data.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/data.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/data.ts)
 
 **Tests:** 32 lines with code: unit 15, integration 17, e2e 0, none 0.
 
@@ -254,7 +254,7 @@ Vitest integration:
 
 ### `src/lib/quoted-figures.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/quoted-figures.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/quoted-figures.mjs)
 
 **Tests:** 30 lines with code: unit 30, integration 0, e2e 0, none 0.
 
@@ -269,9 +269,9 @@ Vitest unit:
 
 ### `src/lib/strips.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/strips.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/strips.ts)
 
-**Tests:** 29 lines with code: unit 26, integration 0, e2e 0, none 3 (no test: lines [33–34](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/strips.ts#L33-L34), [38](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/strips.ts#L38)).
+**Tests:** 29 lines with code: unit 26, integration 0, e2e 0, none 3 (no test: lines [33–34](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/strips.ts#L33-L34), [38](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/strips.ts#L38)).
 
 <details><summary>Tests that run it: Vitest unit 1, Vitest integration 1</summary>
 
@@ -287,7 +287,7 @@ Vitest integration:
 
 ### `src/lib/references.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/references.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/references.ts)
 
 **Tests:** 28 lines with code: unit 0, integration 28, e2e 0, none 0.
 
@@ -301,7 +301,7 @@ Vitest integration:
 
 ### `src/lib/m5-labels.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/m5-labels.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/m5-labels.ts)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -315,7 +315,7 @@ Vitest unit:
 
 ### `src/lib/same-in-both.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/same-in-both.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/same-in-both.mjs)
 
 **Tests:** 26 lines with code: unit 26, integration 0, e2e 0, none 0.
 
@@ -329,7 +329,7 @@ Vitest unit:
 
 ### `src/lib/final-n.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/final-n.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/final-n.mjs)
 
 **Tests:** 25 lines with code: unit 25, integration 0, e2e 0, none 0.
 
@@ -343,9 +343,9 @@ Vitest unit:
 
 ### `src/lib/i18n.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.ts)
 
-**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/i18n.ts#L22)).
+**Tests:** 22 lines with code: unit 21, integration 0, e2e 0, none 1 (no test: lines [22](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/i18n.ts#L22)).
 
 <details><summary>Tests that run it: Vitest unit 4, Vitest integration 1</summary>
 
@@ -364,7 +364,7 @@ Vitest integration:
 
 ### `src/lib/sitemap.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/sitemap.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/sitemap.mjs)
 
 **Tests:** 17 lines with code: unit 17, integration 0, e2e 0, none 0.
 
@@ -378,7 +378,7 @@ Vitest unit:
 
 ### `src/lib/format.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/format.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/format.ts)
 
 **Tests:** 14 lines with code: unit 10, integration 0, e2e 3, none 1.
 
@@ -656,7 +656,7 @@ Selenium:
 
 ### `src/lib/structured.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/structured.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/structured.ts)
 
 **Tests:** 13 lines with code: unit 13, integration 0, e2e 0, none 0.
 
@@ -670,7 +670,7 @@ Vitest unit:
 
 ### `src/lib/flags.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/flags.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/flags.ts)
 
 **Tests:** 5 lines with code: unit 5, integration 0, e2e 0, none 0.
 
@@ -684,7 +684,7 @@ Vitest unit:
 
 ### `src/lib/analytics.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/analytics.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/analytics.ts)
 
 **Tests:** 4 lines with code: unit 4, integration 0, e2e 0, none 0.
 
@@ -698,7 +698,7 @@ Vitest unit:
 
 ### `src/lib/context.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/context.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/context.ts)
 
 **Tests:** 3 lines with code: unit 0, integration 3, e2e 0, none 0.
 
@@ -712,7 +712,7 @@ Vitest integration:
 
 ### `src/lib/glossary.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/glossary.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/glossary.ts)
 
 **Tests:** 1 lines with code: unit 1, integration 0, e2e 0, none 0.
 
@@ -737,7 +737,7 @@ Vitest unit:
 
 ### `src/lib/pagefinder/rules.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts)
 
 **Tests:** 271 lines with code: unit 271, integration 0, e2e 0, none 0.
 
@@ -1009,9 +1009,9 @@ Selenium:
 
 ### `src/lib/pagefinder/wordlist.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.mjs)
 
-**Tests:** 152 lines with code: unit 128, integration 0, e2e 0, none 24 (no test: lines [373–377](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.mjs#L373-L377), [380–381](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.mjs#L380-L381), [388–392](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.mjs#L388-L392), [394–398](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.mjs#L394-L398), [412–413](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.mjs#L412-L413), [415](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.mjs#L415), [417–420](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/wordlist.mjs#L417-L420)).
+**Tests:** 152 lines with code: unit 128, integration 0, e2e 0, none 24 (no test: lines [373–377](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.mjs#L373-L377), [380–381](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.mjs#L380-L381), [388–392](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.mjs#L388-L392), [394–398](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.mjs#L394-L398), [412–413](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.mjs#L412-L413), [415](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.mjs#L415), [417–420](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/wordlist.mjs#L417-L420)).
 
 <details><summary>Tests that run it: Vitest unit 1</summary>
 
@@ -1023,7 +1023,7 @@ Vitest unit:
 
 ### `src/lib/pagefinder/search.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts)
 
 **Tests:** 73 lines with code: unit 73, integration 0, e2e 0, none 0.
 
@@ -1293,7 +1293,7 @@ Selenium:
 
 ### `src/lib/pagefinder/synonyms.mjs`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/synonyms.mjs)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/synonyms.mjs)
 
 **Tests:** 1 lines with code: unit 1, integration 0, e2e 0, none 0.
 
@@ -1324,9 +1324,9 @@ Vitest unit:
 
 ### `src/scripts/explore.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/explore.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/explore.ts)
 
-**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/explore.ts#L482-L483)).
+**Tests:** 203 lines with code: unit 0, integration 0, e2e 195, none 8 (no test: lines [245–246](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/explore.ts#L245-L246), [248](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/explore.ts#L248), [469](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/explore.ts#L469), [477–478](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/explore.ts#L477-L478), [482–483](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/explore.ts#L482-L483)).
 
 <details><summary>Tests that run it: Playwright 31, Selenium 32</summary>
 
@@ -1403,7 +1403,7 @@ Selenium:
 
 ### `src/scripts/calculator.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/calculator.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/calculator.ts)
 
 **Tests:** 106 lines with code: unit 0, integration 0, e2e 106, none 0.
 
@@ -1456,7 +1456,7 @@ Selenium:
 
 ### `src/scripts/page-search.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts)
 
 **Tests:** 39 lines with code: unit 0, integration 0, e2e 39, none 0.
 
@@ -1722,7 +1722,7 @@ Selenium:
 
 ### `src/scripts/chart.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/chart.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/chart.ts)
 
 **Tests:** 34 lines with code: unit 0, integration 0, e2e 34, none 0.
 
@@ -1829,7 +1829,7 @@ Selenium:
 
 ### `src/scripts/theme.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/theme.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/theme.ts)
 
 **Tests:** 19 lines with code: unit 0, integration 0, e2e 19, none 0.
 
@@ -2095,7 +2095,7 @@ Selenium:
 
 ### `src/scripts/finder.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/finder.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/finder.ts)
 
 **Tests:** 18 lines with code: unit 0, integration 0, e2e 18, none 0.
 
@@ -2161,7 +2161,7 @@ Selenium:
 
 ### `src/scripts/income.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/income.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/income.ts)
 
 **Tests:** 17 lines with code: unit 0, integration 0, e2e 17, none 0.
 
@@ -2227,7 +2227,7 @@ Selenium:
 
 ### `src/scripts/m5-filter.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/m5-filter.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/m5-filter.ts)
 
 **Tests:** 15 lines with code: unit 0, integration 0, e2e 15, none 0.
 
@@ -2260,7 +2260,7 @@ Selenium:
 
 ### `src/scripts/terms.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/terms.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/terms.ts)
 
 **Tests:** 13 lines with code: unit 0, integration 0, e2e 13, none 0.
 
@@ -2526,7 +2526,7 @@ Selenium:
 
 ### `src/scripts/topic-bar.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/topic-bar.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/topic-bar.ts)
 
 **Tests:** 13 lines with code: unit 0, integration 0, e2e 13, none 0.
 
@@ -2734,7 +2734,7 @@ Selenium:
 
 ### `src/lib/engine/calculator.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/calculator.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/calculator.ts)
 
 **Tests:** 75 lines with code: unit 64, integration 11, e2e 0, none 0.
 
@@ -2795,11 +2795,11 @@ Selenium:
 
 ### `src/lib/engine/round.ts`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/engine/round.ts)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/engine/round.ts)
 
 **Tests:** 17 lines with code: unit 17, integration 0, e2e 0, none 0.
 
-<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1, Playwright 16, Selenium 19</summary>
+<details><summary>Tests that run it: Vitest unit 1, Vitest integration 1, Playwright 15, Selenium 19</summary>
 
 Vitest unit:
 
@@ -2821,7 +2821,6 @@ Playwright:
 - [PW-CALC-008](Tests-Playwright#pw-calc-008) an unknown starting group falls back to the default
 - [PW-CALC-009](Tests-Playwright#pw-calc-009) a new starting group resets the sliders
 - [PW-CALC-010](Tests-Playwright#pw-calc-010) the chart's label names the starting group, then your basket
-- [PW-GRP-009](Tests-Playwright#pw-grp-009) the start buttons open the calculator from that group
 - [PW-LINK-002](Tests-Playwright#pw-link-002) every page in the sitemap loads, with a heading, and logs no error
 - [PW-PRIV-001](Tests-Playwright#pw-priv-001) the group finder sends nothing it is told, and stores nothing
 - [PW-PRIV-002](Tests-Playwright#pw-priv-002) the calculator sends nothing it is told, and stores nothing
@@ -2866,7 +2865,7 @@ Selenium:
 
 ### `src/pages/[lang]/glossary/index.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/pages/[lang]/glossary/index.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/pages/[lang]/glossary/index.astro)
 
 **Tests:** 7 lines with code: unit 0, integration 0, e2e 7, none 0.
 
@@ -2905,7 +2904,7 @@ Selenium:
 
 ### `src/pages/[lang]/data/[country].astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/pages/[lang]/data/[country].astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/pages/[lang]/data/[country].astro)
 
 **Tests:** 6 lines with code: unit 0, integration 0, e2e 6, none 0.
 
@@ -2939,7 +2938,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/groups.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/pages/[lang]/[country]/inflation-by-group/groups.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/pages/[lang]/[country]/inflation-by-group/groups.astro)
 
 **Tests:** 4 lines with code: unit 0, integration 0, e2e 4, none 0.
 
@@ -3005,7 +3004,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/calculator.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/pages/[lang]/[country]/inflation-by-group/calculator.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/pages/[lang]/[country]/inflation-by-group/calculator.astro)
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
@@ -3058,7 +3057,7 @@ Selenium:
 
 ### `src/pages/[lang]/[country]/inflation-by-group/explore.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/pages/[lang]/[country]/inflation-by-group/explore.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/pages/[lang]/[country]/inflation-by-group/explore.astro)
 
 **Tests:** 2 lines with code: unit 0, integration 0, e2e 2, none 0.
 
@@ -3148,7 +3147,7 @@ Selenium:
 
 ### `src/components/CountryBar.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/components/CountryBar.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/components/CountryBar.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -3345,7 +3344,7 @@ Selenium:
 
 ### `src/components/SiteHeader.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/components/SiteHeader.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/components/SiteHeader.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -3611,7 +3610,7 @@ Selenium:
 
 ### `src/components/TopicBar.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/components/TopicBar.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/components/TopicBar.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -3636,7 +3635,7 @@ Selenium:
 
 ### `src/components/topics/official-figures-consistency/M5CheckCards.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/components/topics/official-figures-consistency/M5CheckCards.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/components/topics/official-figures-consistency/M5CheckCards.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -3677,7 +3676,7 @@ Selenium:
 
 ### `src/layouts/Base.astro (script 0)`
 
-[source](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/layouts/Base.astro)
+[source](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/layouts/Base.astro)
 
 **Tests:** 1 lines with code: unit 0, integration 0, e2e 1, none 0.
 
@@ -3947,7 +3946,7 @@ Lines one browser suite runs and the other doesn't. Files where both run the sam
 
 | File | Playwright runs, Selenium doesn't | Selenium runs, Playwright doesn't |
 |---|---|---|
-| `src/lib/pagefinder/rules.ts` | 196: [164–171](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L164-L171), [174–185](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L174-L185), [188–189](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L188-L189), [193–200](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L193-L200), [206–209](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L206-L209), [212](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L212), [220–230](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L220-L230), [234–235](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L234-L235), [273–275](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L273-L275), [282–285](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L282-L285), [291–300](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L291-L300), [304](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L304), [306](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L306), [309](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L309), [311](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L311), [320–325](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L320-L325), [327](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L327), [331–335](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L331-L335), [338–344](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L338-L344), [347–348](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L347-L348), [352–354](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L352-L354), [356](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L356), [361–362](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L361-L362), [366–367](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L366-L367), [371–372](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L371-L372), [383–384](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L383-L384), [411–413](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L411-L413), [417](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L417), [421](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L421), [429–430](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L429-L430), [433](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L433), [437–438](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L437-L438), [440–442](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L440-L442), [451](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L451), [455–457](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L455-L457), [461](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L461), [466–469](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L466-L469), [471–473](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L471-L473), [475](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L475), [478–479](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L478-L479), [484–488](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L484-L488), [491](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L491), [501](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L501), [506](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L506), [511–515](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L511-L515), [517](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L517), [519–526](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L519-L526), [528](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L528), [530](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L530), [544–547](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L544-L547), [549–550](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L549-L550), [554–555](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L554-L555), [568](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L568), [571–573](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L571-L573), [575](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L575), [578–579](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L578-L579), [582–583](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L582-L583), [587](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L587), [589–591](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L589-L591), [601–606](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L601-L606), [613–614](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L613-L614), [631–635](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L631-L635), [638–639](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L638-L639), [642–643](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L642-L643), [662–665](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/rules.ts#L662-L665) |  |
-| `src/lib/pagefinder/search.ts` | 62: [26–27](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L26-L27), [35–36](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L35-L36), [47–51](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L47-L51), [56–61](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L56-L61), [63–64](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L63-L64), [67–72](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L67-L72), [78–84](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L78-L84), [90–92](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L90-L92), [94–98](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L94-L98), [103](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L103), [105](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L105), [109–110](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L109-L110), [115](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L115), [117](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L117), [119](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L119), [124–128](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L124-L128), [133–137](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L133-L137), [142–146](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L142-L146), [150](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L150), [153](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/lib/pagefinder/search.ts#L153) |  |
-| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/explore.ts#L232-L233) |  |
-| `src/scripts/page-search.ts` | 27: [43–44](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L43-L44), [48–51](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L48-L51), [55](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L55), [60](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L60), [78–79](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L78-L79), [87–88](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L87-L88), [91](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L91), [94](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L94), [108–111](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L108-L111), [113–115](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L113-L115), [122](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L122), [133–136](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L133-L136), [143](https://github.com/agardelakos/traceconomics/blob/f729c5ad82da1c79cd7be46cec542304a7c07521/site/src/scripts/page-search.ts#L143) |  |
+| `src/lib/pagefinder/rules.ts` | 196: [164–171](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L164-L171), [174–185](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L174-L185), [188–189](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L188-L189), [193–200](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L193-L200), [206–209](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L206-L209), [212](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L212), [220–230](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L220-L230), [234–235](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L234-L235), [273–275](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L273-L275), [282–285](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L282-L285), [291–300](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L291-L300), [304](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L304), [306](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L306), [309](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L309), [311](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L311), [320–325](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L320-L325), [327](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L327), [331–335](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L331-L335), [338–344](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L338-L344), [347–348](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L347-L348), [352–354](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L352-L354), [356](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L356), [361–362](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L361-L362), [366–367](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L366-L367), [371–372](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L371-L372), [383–384](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L383-L384), [411–413](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L411-L413), [417](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L417), [421](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L421), [429–430](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L429-L430), [433](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L433), [437–438](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L437-L438), [440–442](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L440-L442), [451](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L451), [455–457](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L455-L457), [461](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L461), [466–469](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L466-L469), [471–473](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L471-L473), [475](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L475), [478–479](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L478-L479), [484–488](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L484-L488), [491](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L491), [501](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L501), [506](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L506), [511–515](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L511-L515), [517](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L517), [519–526](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L519-L526), [528](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L528), [530](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L530), [544–547](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L544-L547), [549–550](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L549-L550), [554–555](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L554-L555), [568](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L568), [571–573](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L571-L573), [575](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L575), [578–579](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L578-L579), [582–583](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L582-L583), [587](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L587), [589–591](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L589-L591), [601–606](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L601-L606), [613–614](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L613-L614), [631–635](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L631-L635), [638–639](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L638-L639), [642–643](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L642-L643), [662–665](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/rules.ts#L662-L665) |  |
+| `src/lib/pagefinder/search.ts` | 62: [26–27](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L26-L27), [35–36](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L35-L36), [47–51](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L47-L51), [56–61](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L56-L61), [63–64](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L63-L64), [67–72](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L67-L72), [78–84](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L78-L84), [90–92](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L90-L92), [94–98](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L94-L98), [103](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L103), [105](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L105), [109–110](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L109-L110), [115](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L115), [117](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L117), [119](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L119), [124–128](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L124-L128), [133–137](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L133-L137), [142–146](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L142-L146), [150](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L150), [153](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/lib/pagefinder/search.ts#L153) |  |
+| `src/scripts/explore.ts` | 2: [232–233](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/explore.ts#L232-L233) |  |
+| `src/scripts/page-search.ts` | 27: [43–44](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L43-L44), [48–51](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L48-L51), [55](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L55), [60](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L60), [78–79](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L78-L79), [87–88](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L87-L88), [91](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L91), [94](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L94), [108–111](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L108-L111), [113–115](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L113-L115), [122](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L122), [133–136](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L133-L136), [143](https://github.com/agardelakos/traceconomics/blob/349d77ecf3ac3f7a21e2c9b09914b57736220731/site/src/scripts/page-search.ts#L143) |  |
