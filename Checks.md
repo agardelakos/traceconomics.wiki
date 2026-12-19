@@ -78,6 +78,7 @@ Run after every build ([`site/scripts/checks.mjs`](https://github.com/agardelako
 11. Figures typed into the text (src/lib/quoted-figures.mjs): every number with a unit (%, points, euros, PPS) in the interface strings and the content pages is on src/i18n/figures-allow.json, pair by pair and exactly as written, with its kind; typed figures don't follow the data, so a new or changed one fails until it is looked at and listed, and an entry that no longer matches fails too. `npm run figures:report`.
 12. UI rules on the sources (src/lib/ui-rules.mjs): a `style` attribute only sets custom properties; no &lt;style> blocks (CSS lives in src/styles/, where Stylelint checks it); no &lt;nav> in pages (navigation comes from components); breadcrumb markup only in its component.
 13. UI rules on the built pages: a page inside a section of a topic for one country shows the bar's third row once, with one item marked as the page being read.
+14. The page finder's word lists (/search/&lt;language>.json): every page they can send a reader to was built in that language and has a name to show, and every setting they can make is one Explore offers.
 
 ### Repository checks
 

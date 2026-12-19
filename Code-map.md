@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`6292baa`](https://github.com/agardelakos/traceconomics/commit/6292baa5884b0680ff2bd32f84065ac54a5104a5). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
+Made from commit [`f729c5a`](https://github.com/agardelakos/traceconomics/commit/f729c5ad82da1c79cd7be46cec542304a7c07521). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
 
-What the tests run comes from the coverage of commit [`6292baa`](https://github.com/agardelakos/traceconomics/commit/6292baa5884b0680ff2bd32f84065ac54a5104a5). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`f729c5a`](https://github.com/agardelakos/traceconomics/commit/f729c5ad82da1c79cd7be46cec542304a7c07521). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -60,7 +60,8 @@ The Selenium suite tests the same pages as Playwright with another tool, so it i
 | Front end | Lines | unit | integration | e2e | none |
 |---|--:|--:|--:|--:|--:|
 | lib | 672 | 86% | 12% | <1% | 1% |
-| scripts | 438 |  |  | 98% | 2% |
+| lib/pagefinder | 497 | 95% |  |  | 5% |
+| scripts | 477 |  |  | 98% | 2% |
 | lib/engine | 92 | 88% | 12% |  |  |
 | pages | 21 |  |  | 100% |  |
 | components | 4 |  |  | 100% |  |
@@ -91,7 +92,8 @@ A different count: each cell is the share of the area's lines that suite runs at
 | Front end | Vitest unit | Vitest integration | Playwright | Selenium |
 |---|--:|--:|--:|--:|
 | lib | 86% | 28% | 9% | 9% |
-| scripts | 0% | 0% | 98% | 98% |
+| lib/pagefinder | 95% | 0% | 60% | 8% |
+| scripts | 0% | 0% | 98% | 92% |
 | lib/engine | 88% | 85% | 83% | 83% |
 | pages | 0% | 0% | 100% | 100% |
 | components | 0% | 0% | 100% | 100% |
@@ -104,7 +106,8 @@ The two browser suites test the same pages. Lines one of them runs and the other
 | Folder | Lines | Playwright runs, Selenium doesn't | Selenium runs, Playwright doesn't |
 |---|--:|--:|--:|
 | lib | 672 | 0 | 0 |
-| scripts | 438 | 2 | 0 |
+| lib/pagefinder | 497 | 258 | 0 |
+| scripts | 477 | 29 | 0 |
 | lib/engine | 92 | 0 | 0 |
 | pages | 21 | 0 | 0 |
 | components | 4 | 0 | 0 |
