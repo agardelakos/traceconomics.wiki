@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`5886451`](https://github.com/agardelakos/traceconomics/commit/5886451b01b9af33e930f09f1914bbefc1fb36de). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
+Made from commit [`6292baa`](https://github.com/agardelakos/traceconomics/commit/6292baa5884b0680ff2bd32f84065ac54a5104a5). Part of the [testing showcase](Testing-showcase): which tests run each line of the code, from the last coverage run on `main`. What the code is for is the [code reference](Code).
 
-What the tests run comes from the coverage of commit [`5886451`](https://github.com/agardelakos/traceconomics/commit/5886451b01b9af33e930f09f1914bbefc1fb36de). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`6292baa`](https://github.com/agardelakos/traceconomics/commit/6292baa5884b0680ff2bd32f84065ac54a5104a5). A test that runs a line doesn't always check it.
 
 A line is *run by a test* when a test's own work runs it. Lines that run only while the tests are being loaded (imports, `def` and `class` lines, constants) are *imported only*: the README's coverage badge counts those as covered, so its figure is higher.
 
@@ -131,7 +131,7 @@ They test helpers under `tests/` (the made-up site data, the bibliography's read
 - [PY-PF-013](Tests-pytest#py-pf-013) Greek with or without accents and the common Greeklish spellings reduce to one skeleton (unit)
 - [PY-PF-014](Tests-pytest#py-pf-014) Two words match when equal, a Greek ending apart, plural, or one typo apart, and not otherwise (unit)
 - [PY-PF-015](Tests-pytest#py-pf-015) A phrase matches its words in order, at most three words apart, never across a negator, and "=" words exactly (unit)
-- [PY-PF-016](Tests-pytest#py-pf-016) The lexicon takes group names, glossary terms, method titles and topic titles from the site (unit)
+- [PY-PF-016](Tests-pytest#py-pf-016) The lexicon takes group names, glossary terms, method titles, page titles and menu labels from the site (unit)
 - [PY-PF-017](Tests-pytest#py-pf-017) Another country, the future, an uncovered subject, a missing group, a region and an early year get their status and reason (unit)
 - [PY-PF-018](Tests-pytest#py-pf-018) My own goes to the calculator, which group to the groups page, what is to the glossary, how/why to the method, a title to its page (unit)
 - [PY-PF-019](Tests-pytest#py-pf-019) Explore's answer has exactly the groups and settings named, defaults left out (unit)
@@ -150,6 +150,19 @@ They test helpers under `tests/` (the made-up site data, the bibliography's read
 - [PY-PF-036](Tests-pytest#py-pf-036) The JSON schema for a generative model admits every answer the catalog allows and refuses impossible ones (unit)
 - [PY-PF-038](Tests-pytest#py-pf-038) McNemar's exact test counts the questions only one finder gets right and gives the binomial p-value (unit)
 - [PY-PF-039](Tests-pytest#py-pf-039) The cascade takes the first finder's answer when it refuses and the second's otherwise, rescored (unit)
+- [PY-PF-040](Tests-pytest#py-pf-040) A run with the reference's score passes, also with other answers that cost nothing, and a better slice is noted (unit)
+- [PY-PF-041](Tests-pytest#py-pf-041) One more wrong answer in one slice fails the gate and names the slice, even when another slice gains as much (unit)
+- [PY-PF-042](Tests-pytest#py-pf-042) The gate's command exits 0 on a run like its reference and 1 on a worse one, and says why (unit)
+- [PY-PF-043](Tests-pytest#py-pf-043) Another finder version, another split, a question added, or a question's answer edited fails the gate (unit)
+- [PY-PF-044](Tests-pytest#py-pf-044) A malformed answer fails the gate even when the score holds (unit)
+- [PY-PF-047](Tests-pytest#py-pf-047) Two folders whose runs differ only in the run date are the same, and the command exits 0 (unit)
+- [PY-PF-048](Tests-pytest#py-pf-048) One answer that differs between the machines fails the comparison and is named, even with the same score (unit)
+- [PY-PF-049](Tests-pytest#py-pf-049) A run only one machine wrote, a difference outside the answers, or two empty folders fail the comparison (unit)
+- [PY-PF-050](Tests-pytest#py-pf-050) The page-list check passes on the build its catalog came from and fails, saying to retrain, when a page is gone (unit)
+- [PY-PF-051](Tests-pytest#py-pf-051) The ML Test Score is the lowest section's sum, not the average or the total (unit)
+- [PY-PF-052](Tests-pytest#py-pf-052) A missing test, points the rubric doesn't have, or a score without a reason is refused (unit)
+- [PY-PF-053](Tests-pytest#py-pf-053) A generated table is padded to its widest cell, numbers to the right (unit)
+- [PY-PF-055](Tests-pytest#py-pf-055) A menu label, an everyday word or a place typed alone finds its page; a product's price gets the closest page, not the answer (unit)
 - [PY-REFS-001](Tests-pytest#py-refs-001) the bibliography's keys are many and tidy (unit)
 - [PY-REFS-002](Tests-pytest#py-refs-002) every entry has a title, an author and a way to find it (unit)
 - [PY-SELSRV-001](Tests-pytest#py-selsrv-001) the server's blank page runs nothing and names an empty icon; the build is served as it is (unit)
