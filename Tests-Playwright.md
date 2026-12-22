@@ -607,7 +607,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** the chart's summary is written, for the HICP's own last month
 - **And** the page logs no error
 
-Release runs: ui-test –✓✓✓✓✓––––
+Release runs: ui-test ✓✓✓✓✓–––––
 
 ### PW-EXPL-024
 
@@ -619,7 +619,7 @@ Release runs: ui-test –✓✓✓✓✓––––
 - **And** the chart's summary is written, for the CPI's last month
 - **And** the page logs no error
 
-Release runs: ui-test ✓–––––✓✓✓✓
+Release runs: ui-test –––––✓✓✓✓✓
 
 
 ## GRP
@@ -925,7 +925,7 @@ Release runs: ui-test ––––––––––; smoke ✓✓✓✓✓✓�
 - **Then** it offers Explore with pensioners chosen
 - **And** the browser reports no Content Security Policy violation
 
-Release runs: ui-test ·········–; smoke ·········✓
+Release runs: ui-test ········––; smoke ········✓✓
 
 
 ## LINK
@@ -1513,7 +1513,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **When** the home page opens
 - **Then** the search box is not shown
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 
 ## PRIV
@@ -1579,7 +1579,7 @@ Release runs: ui-test ✓✓✓✓✓✓✓✓✓✓
 - **And** nothing is kept in the browser's local or session storage
 - **And** no cookie is set
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 
 ## SEARCH
@@ -1595,7 +1595,7 @@ Release runs: ui-test ·········✓
 
 Examples: `en: "pensioners" finds Explore with its group`, `el: "συνταξιούχοι" finds Explore with its group`, `en: "synta3iouxoi enoikiastes" finds Explore with its group`, `en: "rente" finds Explore with its group`
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-002
 
@@ -1606,7 +1606,7 @@ Release runs: ui-test ·········✓
 - **Then** Explore opens
 - **And** renters are the one group chosen
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-003
 
@@ -1620,7 +1620,7 @@ Release runs: ui-test ·········✓
 
 Examples: `"price of bread" gets the closest page and the reason`, `"inflation in Athens" gets the closest page and the reason`, `"inflation 1995" gets the closest page and the reason`, `"students" gets the closest page and the reason`
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-004
 
@@ -1633,7 +1633,7 @@ Release runs: ui-test ·········✓
 
 Examples: `el: another country gets the list of countries, not a page about Greece`, `en: another country gets the list of countries, not a page about Greece`
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-005
 
@@ -1644,7 +1644,7 @@ Release runs: ui-test ·········✓
 - **Then** Explore is offered
 - **And** a line says 2022 wasn't used
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-006
 
@@ -1655,7 +1655,7 @@ Release runs: ui-test ·········✓
 - **Then** it says no page was found, and links the topics and the glossary
 - **And** the email link opens a message to the project with the search as its subject
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-007
 
@@ -1667,7 +1667,7 @@ Release runs: ui-test ·········✓
 - **Then** no word list has been requested
 - **And** it is requested once
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-008
 
@@ -1679,7 +1679,7 @@ Release runs: ui-test ·········✓
 - **Then** the box says search didn't load
 - **And** the search typed is answered
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-009
 
@@ -1691,7 +1691,7 @@ Release runs: ui-test ·········✓
 - **Then** the link found has the focus
 - **And** the answer closes, the text typed stays and so does the focus
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-010
 
@@ -1701,7 +1701,7 @@ Release runs: ui-test ·········✓
 - **When** the page's title is clicked
 - **Then** the answer closes
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-011
 
@@ -1711,7 +1711,7 @@ Release runs: ui-test ·········✓
 - **When** price of bread is typed letter by letter
 - **Then** the status says one sentence: the reason and the page's name
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-012
 
@@ -1723,7 +1723,7 @@ Release runs: ui-test ·········✓
 - **Then** the box is out of sight before the menu opens, and is the first thing reached in it
 - **And** the answer shows between the box and the menu's first link, covering neither
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-013
 
@@ -1736,7 +1736,7 @@ Release runs: ui-test ·········✓
 
 Examples: `el, 320px: the box and its longest answer fit`, `el, 360px: the box and its longest answer fit`, `el, 700px: the box and its longest answer fit`, `el, 900px: the box and its longest answer fit`, `el, 1280px: the box and its longest answer fit`, `en, 320px: the box and its longest answer fit`, `en, 360px: the box and its longest answer fit`, `en, 700px: the box and its longest answer fit`, `en, 900px: the box and its longest answer fit`, `en, 1280px: the box and its longest answer fit`
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 ### PW-SEARCH-014
 
@@ -1748,7 +1748,7 @@ Release runs: ui-test ·········✓
 
 Examples: `the open answer passes the accessibility check: price of bread 2022`, `the open answer passes the accessibility check: zebra`, `the open answer passes the accessibility check: price of bread 2022`, `the open answer passes the accessibility check: zebra`
 
-Release runs: ui-test ·········✓
+Release runs: ui-test ········✓✓
 
 
 ## SENSOR

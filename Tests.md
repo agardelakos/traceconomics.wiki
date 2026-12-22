@@ -9,8 +9,8 @@ Every automated test carries its case (an ID and Given/When/Then). How it works:
 | Started (UTC) | Result | Commit | Passed | Failed | Flaky | Skipped | Environment | |
 |---|---|---|---|---|---|---|---|---|
 | Push to main (CI, made-up data): 2026-12-20 12:32 | ✓ passed | [`af9c2d9`](https://github.com/agardelakos/traceconomics/commit/af9c2d992f8752efffff1a78c1bbce87f52228f9)  | 2761 | 0 | 0 | 174 | linux-x86_64, made-up data | [report](https://github.com/agardelakos/traceconomics/actions/runs/50623910406) |
-| Release: full browser suite, before upload: 2026-12-20 00:29 | ✓ passed | [`349d77e`](https://github.com/agardelakos/traceconomics/commit/349d77ecf3ac3f7a21e2c9b09914b57736220731) build `20261219T235028Z` | 585 | 0 | 0 | 12 | linux-aarch64, real data |  |
-| Release: smoke set on the preview: 2026-12-20 00:36 | ✓ passed | [`349d77e`](https://github.com/agardelakos/traceconomics/commit/349d77ecf3ac3f7a21e2c9b09914b57736220731) build `20261219T235028Z` | 36 | 0 | 0 | 0 | linux-aarch64, real data |  |
+| Release: full browser suite, before upload: 2026-12-22 11:41 | ✓ passed | [`349d77e`](https://github.com/agardelakos/traceconomics/commit/349d77ecf3ac3f7a21e2c9b09914b57736220731) build `20261222T110214Z` | 585 | 0 | 0 | 12 | linux-aarch64, real data |  |
+| Release: smoke set on the preview: 2026-12-22 11:48 | ✓ passed | [`349d77e`](https://github.com/agardelakos/traceconomics/commit/349d77ecf3ac3f7a21e2c9b09914b57736220731) build `20261222T110214Z` | 36 | 0 | 0 | 0 | linux-aarch64, real data |  |
 | Release: check after a promote: 2026-12-20 10:51 | ✓ passed | [`349d77e`](https://github.com/agardelakos/traceconomics/commit/349d77ecf3ac3f7a21e2c9b09914b57736220731) build `20261219T235028Z` | 1 | 0 | 0 | 0 | linux-aarch64, real data |  |
 
 ## Cases per suite
