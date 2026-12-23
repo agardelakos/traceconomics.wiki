@@ -2,9 +2,9 @@
 
 > Generated, do not edit. Made from the code map (which tests run each line) on every update of the wiki; a correction goes into the tests or the code, and this page follows.
 
-Made from commit [`af9c2d9`](https://github.com/agardelakos/traceconomics/commit/af9c2d992f8752efffff1a78c1bbce87f52228f9).
+Made from commit [`3491c81`](https://github.com/agardelakos/traceconomics/commit/3491c81bd519573a7e5a3ca372bec1f7ab863d81).
 
-What the tests run comes from the coverage of commit [`af9c2d9`](https://github.com/agardelakos/traceconomics/commit/af9c2d992f8752efffff1a78c1bbce87f52228f9). A test that runs a line doesn't always check it.
+What the tests run comes from the coverage of commit [`3491c81`](https://github.com/agardelakos/traceconomics/commit/3491c81bd519573a7e5a3ca372bec1f7ab863d81). A test that runs a line doesn't always check it.
 
 [Code map](Code-map) · [Code reference: `traceconomics.archive`](Code-archive) · [`traceconomics.archive`](#traceconomicsarchive) · [`traceconomics.archive.local_only`](#traceconomicsarchivelocal_only) · [`traceconomics.archive.store`](#traceconomicsarchivestore)
 
@@ -18,13 +18,13 @@ What the tests run comes from the coverage of commit [`af9c2d9`](https://github.
 
 ## `traceconomics.archive`
 
-[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/af9c2d992f8752efffff1a78c1bbce87f52228f9/src/traceconomics/archive/__init__.py)
+[docs](Code-archive#traceconomicsarchive) · [src/traceconomics/archive/__init__.py](https://github.com/agardelakos/traceconomics/blob/3491c81bd519573a7e5a3ca372bec1f7ab863d81/src/traceconomics/archive/__init__.py)
 
 **Tests:** 2 lines with code: run by unit tests 0, by integration tests only 0, imported only 2, no test 0.
 
 ## `traceconomics.archive.local_only`
 
-[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/af9c2d992f8752efffff1a78c1bbce87f52228f9/src/traceconomics/archive/local_only.py)
+[docs](Code-archive#traceconomicsarchivelocal_only) · [src/traceconomics/archive/local_only.py](https://github.com/agardelakos/traceconomics/blob/3491c81bd519573a7e5a3ca372bec1f7ab863d81/src/traceconomics/archive/local_only.py)
 
 - class `LocalOnlyError`
 - `is_local_only` · tests: unit 6
@@ -47,7 +47,7 @@ Unit:
 
 ## `traceconomics.archive.store`
 
-[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/af9c2d992f8752efffff1a78c1bbce87f52228f9/src/traceconomics/archive/store.py)
+[docs](Code-archive#traceconomicsarchivestore) · [src/traceconomics/archive/store.py](https://github.com/agardelakos/traceconomics/blob/3491c81bd519573a7e5a3ca372bec1f7ab863d81/src/traceconomics/archive/store.py)
 
 - `utc_now` · tests: unit 78, integration 123
 - `iso` · tests: unit 74, integration 117
@@ -72,7 +72,7 @@ Unit:
   - `append_run` · tests: integration 48
   - `clean_tmp` · tests: integration 46
 
-**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/af9c2d992f8752efffff1a78c1bbce87f52228f9/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/af9c2d992f8752efffff1a78c1bbce87f52228f9/src/traceconomics/archive/store.py#L283)).
+**Tests:** 149 lines with code: run by unit tests 92, by integration tests only 8, imported only 47, no test 2 (lines [205](https://github.com/agardelakos/traceconomics/blob/3491c81bd519573a7e5a3ca372bec1f7ab863d81/src/traceconomics/archive/store.py#L205), [283](https://github.com/agardelakos/traceconomics/blob/3491c81bd519573a7e5a3ca372bec1f7ab863d81/src/traceconomics/archive/store.py#L283)).
 
 <details><summary>Test cases that run it: unit 106, integration 138</summary>
 
